@@ -6,7 +6,6 @@
     "repo": "hiyouga/LLaMA-Factory",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "中文社区最常用的微调框架，百种模型一套配置搞定。",
     "tags": [
       "中文团队",
@@ -27,7 +26,6 @@
     "repo": "unslothai/unsloth",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。",
     "tags": [
       "微调",
@@ -48,7 +46,6 @@
     "repo": "axolotl-ai-cloud/axolotl",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "beta",
     "summary": "用 YAML 描述训练，实验可复现性做得最好。",
     "tags": [
       "微调",
@@ -69,7 +66,6 @@
     "repo": "huggingface/trl",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "prod",
     "summary": "SFT、DPO、PPO、GRPO 都在里面，对齐训练的标准实现。",
     "tags": [
       "训练",
@@ -90,7 +86,6 @@
     "repo": "huggingface/peft",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "LoRA 与各种变体的参考实现，几乎所有微调框架都在用它。",
     "tags": [
       "微调",
@@ -111,7 +106,6 @@
     "repo": "deepspeedai/DeepSpeed",
     "type": "训练微调",
     "sub": "分布式训练",
-    "status": "beta",
     "summary": "ZeRO 系列让大模型能在有限卡数上训练，老牌基础设施。",
     "tags": [
       "训练",
@@ -132,7 +126,6 @@
     "repo": "NVIDIA/Megatron-LM",
     "type": "训练微调",
     "sub": "分布式训练",
-    "status": "beta",
     "summary": "NVIDIA 的万亿级预训练框架，并行策略的天花板。",
     "tags": [
       "训练",
@@ -153,7 +146,6 @@
     "repo": "volcengine/verl",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "beta",
     "summary": "字节的强化学习训练框架，推理模型后训练的主力之一。",
     "tags": [
       "中文团队",
@@ -174,7 +166,6 @@
     "repo": "OpenRLHF/OpenRLHF",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "beta",
     "summary": "把 PPO/DPO 训练做成可扩展服务，社区使用面广。",
     "tags": [
       "强化学习",
@@ -195,7 +186,6 @@
     "repo": "modelscope/ms-swift",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "魔搭团队的微调工具链，600+ 大模型与 300+ 多模态模型一套流程。",
     "tags": [
       "中文团队",
@@ -216,7 +206,6 @@
     "repo": "Dao-AILab/flash-attention",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "IO 感知的精确注意力实现，省显存又提速，训练侧事实标准。",
     "tags": [
       "注意力",
@@ -237,7 +226,6 @@
     "repo": "Lightning-AI/litgpt",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "beta",
     "summary": "20 多款开源 LLM 一套配方预训练到微调，单卡到千卡都能跑。",
     "tags": [
       "微调",
@@ -258,7 +246,6 @@
     "repo": "InternLM/xtuner",
     "type": "训练微调",
     "sub": "分布式训练",
-    "status": "beta",
     "summary": "书生 InternLM 团队的训练引擎，面向超大 MoE 与多机并行。",
     "tags": [
       "中文团队",
@@ -279,7 +266,6 @@
     "repo": "THUDM/slime",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "beta",
     "summary": "智谱的 RL 缩放训练框架，Megatron 训练接 SGLang 出 rollout。",
     "tags": [
       "中文团队",
@@ -300,7 +286,6 @@
     "repo": "inclusionAI/AReaL",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "beta",
     "summary": "蚂蚁与清华的大规模异步 RL 系统，为推理与 Agent 模型后训练设计。",
     "tags": [
       "强化学习",
@@ -321,7 +306,6 @@
     "repo": "ConardLi/easy-dataset",
     "type": "训练微调",
     "sub": "数据合成",
-    "status": "beta",
     "summary": "中文界面的微调数据集工具，文档解析、清洗增强到指令构造一条龙。",
     "tags": [
       "中文团队",
@@ -342,7 +326,6 @@
     "repo": "argilla-io/distilabel",
     "type": "训练微调",
     "sub": "数据合成",
-    "status": "beta",
     "summary": "可编排的合成数据与反馈标注流水线，按论文方法串起生成与打分。",
     "tags": [
       "合成数据",
@@ -363,7 +346,6 @@
     "repo": "huggingface/alignment-handbook",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "beta",
     "summary": "HF 官方对齐配方集，DPO/SFT 流程与超参可直接抄改。",
     "tags": [
       "对齐",
@@ -384,7 +366,6 @@
     "repo": "mosaicml/composer",
     "type": "训练微调",
     "sub": "分布式训练",
-    "status": "beta",
     "summary": "把训练循环做成可组合回调套件，实验管理与加速算法开箱即用。",
     "tags": [
       "训练",
@@ -405,7 +386,6 @@
     "repo": "linkedin/Liger-Kernel",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "beta",
     "summary": "LinkedIn 的 Triton 融合算子库，训练时省显存并去掉 Kernel 启动开销。",
     "tags": [
       "算子融合",
@@ -426,7 +406,6 @@
     "repo": "bitsandbytes-foundation/bitsandbytes",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "beta",
     "summary": "k-bit 量化与 8-bit 优化器，QLoRA 生态的底层依赖。",
     "tags": [
       "量化",
@@ -447,7 +426,6 @@
     "repo": "NVIDIA/NeMo",
     "type": "训练微调",
     "sub": "分布式训练",
-    "status": "beta",
     "summary": "NVIDIA 的生成式 AI 训练框架，LLM、语音、多模态一套工程体系。",
     "tags": [
       "训练",
@@ -468,7 +446,6 @@
     "repo": "google/tunix",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "watch",
     "summary": "Google 出的 JAX 后训练库，SFT、RL 与 Agentic RL 面向 TPU 优化。",
     "tags": [
       "强化学习",
@@ -489,7 +466,6 @@
     "repo": "pytorch/ao",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "watch",
     "summary": "PyTorch 原生量化与低比特训练库，float8 训练和 QAT 实验向。",
     "tags": [
       "量化训练",
@@ -510,7 +486,6 @@
     "repo": "NovaSky-AI/SkyRL",
     "type": "训练微调",
     "sub": "对齐",
-    "status": "watch",
     "summary": "模块化全栈 RL 库，训练、rollout、工具任务环境分层齐全。",
     "tags": [
       "强化学习",
@@ -531,7 +506,6 @@
     "repo": "argilla-io/argilla",
     "type": "训练微调",
     "sub": "数据合成",
-    "status": "watch",
     "summary": "人机协作的数据标注与评审平台，把反馈数据沉淀成可迭代数据集。",
     "tags": [
       "标注",
@@ -552,7 +526,6 @@
     "repo": "meta-pytorch/torchtune",
     "type": "训练微调",
     "sub": "微调框架",
-    "status": "prod",
     "summary": "PyTorch 官方后训练库，LoRA/QLoRA 与多机微调配方齐全。",
     "tags": [
       "微调",
@@ -564,6 +537,346 @@
     "notes": "官方已在 2025 年停止主动维护，新模型与新特性不再跟进。",
     "alt": [
       "Lightning-AI/litgpt"
+    ]
+  },
+  {
+    "id": "determined",
+    "name": "Determined",
+    "zh": "训练平台",
+    "repo": "determined-ai/determined",
+    "type": "训练微调",
+    "sub": "分布式训练",
+    "summary": "一体化深度学习平台，管分布式训练、超参搜索与 GPU 资源配额，YAML 描述实验。",
+    "tags": [
+      "分布式训练",
+      "超参搜索",
+      "资源管理"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "开源版可自托管，企业级调度与支持在商业版；平台本身要占一套集群运维。",
+    "alt": [
+      "mosaicml/composer"
+    ]
+  },
+  {
+    "id": "pytorch-lightning",
+    "name": "PyTorch Lightning",
+    "zh": "训练框架封装",
+    "repo": "Lightning-AI/pytorch-lightning",
+    "type": "训练微调",
+    "sub": "分布式训练",
+    "summary": "把训练循环抽成高层接口，单卡到万卡改少量代码，预训练与微调同一套抽象。",
+    "tags": [
+      "分布式训练",
+      "PyTorch",
+      "抽象层"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "高层抽象掩盖了底层细节，显存、通信出问题时调试链路比裸写 PyTorch 长。",
+    "alt": [
+      "mosaicml/composer"
+    ]
+  },
+  {
+    "id": "mlx-tune",
+    "name": "mlx-tune",
+    "zh": "苹果对齐微调",
+    "repo": "ARahim3/mlx-tune",
+    "type": "训练微调",
+    "sub": "对齐",
+    "summary": "Mac 上用 MLX 做 SFT、DPO、GRPO 及多模态微调，接口兼容 Unsloth。",
+    "tags": [
+      "对齐",
+      "DPO",
+      "GRPO"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "非官方 Unsloth 分支；GRPO 这类 RL 在 Mac 上 rollout 规模有限，大模型对齐要上 GPU 集群。",
+    "alt": [
+      "huggingface/trl"
+    ]
+  },
+  {
+    "id": "maestro",
+    "name": "maestro",
+    "zh": "视觉模型微调",
+    "repo": "roboflow/maestro",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "视觉模型微调套件，覆盖 Florence-2、PaliGemma 2、Qwen2.5-VL LoRA 配方。",
+    "tags": [
+      "微调",
+      "VLM",
+      "LoRA"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "围绕小尺寸视觉模型和检测/抽取任务，文本大模型训练不在范围内。",
+    "alt": [
+      "Neywa-Labs/mlx-vlm"
+    ]
+  },
+  {
+    "id": "whisper-finetune",
+    "name": "Whisper-Finetune",
+    "zh": "语音识别微调",
+    "repo": "yeyupiaoling/Whisper-Finetune",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "对 Whisper 做 LoRA 微调，支持有无时间戳训练，可导出 CTranslate2/GGML 格式。",
+    "tags": [
+      "微调",
+      "语音识别",
+      "LoRA"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "只围绕 Whisper 语音识别，导出加速格式也需对应推理端配合。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "gongbu",
+    "name": "GongBU",
+    "zh": "天功微调平台",
+    "repo": "Bolin97/GongBU",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "浏览器里操作的无代码本地微调平台，基于 Transformers/PEFT，微调、评估、部署一体。",
+    "tags": [
+      "微调",
+      "无代码",
+      "Web 平台"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "推荐 docker-compose 加 nvidia-docker 部署，非 NVIDIA 环境要自行装依赖调试。",
+    "alt": [
+      "h2oai/h2o-llmstudio"
+    ]
+  },
+  {
+    "id": "h2o-llmstudio",
+    "name": "H2O LLM Studio",
+    "zh": "可视化微调",
+    "repo": "h2oai/h2o-llmstudio",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "无代码 GUI 做 LLM 微调，LoRA 与 8-bit 低显存训练，数据和实验都在界面里配。",
+    "tags": [
+      "微调",
+      "GUI",
+      "低显存"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "适合快速试跑，自定义训练逻辑和新模型架构要改代码，深度定制不如命令行框架。",
+    "alt": [
+      "axolotl-ai-cloud/axolotl"
+    ]
+  },
+  {
+    "id": "oumi",
+    "name": "Oumi",
+    "zh": "端到端训练栈",
+    "repo": "oumi-ai/oumi",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "从 SFT、DPO 到 GRPO 的端到端栈，带工具调用环境与裁判模型，训练完可部署与评测。",
+    "tags": [
+      "微调",
+      "RL",
+      "工具调用"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "GRPO 依赖 verl 类 rollout 环境配套，框架与 Transformers/TRL/vLLM 版本要对齐。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "xturing",
+    "name": "xTuring",
+    "zh": "轻量微调库",
+    "repo": "stochasticai/xTuring",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "简单 API 完成数据准备、训练与推理，LoRA 加 INT8/INT4 压低单卡微调成本。",
+    "tags": [
+      "微调",
+      "LoRA",
+      "低显存"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "模型覆盖偏老牌与小尺寸，新架构支持跟进较慢，复杂并行训练不是它的强项。",
+    "alt": [
+      "axolotl-ai-cloud/axolotl"
+    ]
+  },
+  {
+    "id": "mlx-vlm",
+    "name": "MLX-VLM",
+    "zh": "苹果多模态微调",
+    "repo": "Neywa-Labs/mlx-vlm",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "Apple Silicon 上运行与微调多模态模型，文本、图像、视频、音频输入任意输出。",
+    "tags": [
+      "微调",
+      "MLX",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只面向 Mac MLX 生态，模型清单和多模态能力随上游 MLX 模型更新。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "soup",
+    "name": "Soup",
+    "zh": "一命令微调",
+    "repo": "MakazhanAlpamys/Soup",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "YAML 描述后一条命令完成微调与后训练，层流式训练让 8B 模型也能上单卡。",
+    "tags": [
+      "微调",
+      "配置化",
+      "省显存"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "项目较新，支持模型与训练技巧仍在补齐，遇到冷门架构要查模型清单。",
+    "alt": [
+      "axolotl-ai-cloud/axolotl"
+    ]
+  },
+  {
+    "id": "simpletuner",
+    "name": "SimpleTuner",
+    "zh": "扩散微调套件",
+    "repo": "bghira/SimpleTuner",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "面向图像/视频/音频扩散模型的微调套件，代码结构直白，配置驱动训练流程。",
+    "tags": [
+      "微调",
+      "扩散模型",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "定位学术向练习工程，生产级调度与数据管线要自己补。",
+    "alt": [
+      "huggingface/peft"
+    ]
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "zh": "大模型训练工具",
+    "repo": "yangjianxin1/Firefly",
+    "type": "训练微调",
+    "sub": "微调框架",
+    "summary": "把数据清洗、SFT 与评估脚本打包好的微调工具，支持多家开源底座模型。",
+    "tags": [
+      "微调",
+      "SFT",
+      "复现"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "调试基于旧版 torch 与 transformers，新模型需自行升级环境；仓库未附明确许可文件，商用前先确认。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "kiln",
+    "name": "Kiln",
+    "zh": "数据评测台",
+    "repo": "Kiln-AI/Kiln",
+    "type": "训练微调",
+    "sub": "数据合成",
+    "summary": "工作台覆盖评测、提示优化、标注打分与合成数据，Python 库可把同一批任务搬到生产。",
+    "tags": [
+      "数据合成",
+      "标注",
+      "评测"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "横跨评测与标注，单取合成数据一段时注意和现有评测/标注工具的边界重叠。",
+    "alt": [
+      "argilla-io/argilla"
+    ]
+  },
+  {
+    "id": "graphgen",
+    "name": "GraphGen",
+    "zh": "图谱造数",
+    "repo": "InternScience/GraphGen",
+    "type": "训练微调",
+    "sub": "数据合成",
+    "summary": "从源文本建细粒度知识图谱，按知识缺口优先生成长尾 QA 对，给 SFT 补训练数据。",
+    "tags": [
+      "数据合成",
+      "知识图谱",
+      "SFT"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "生成质量依赖源文本与图谱构建质量，缺口判定指标在小众领域未必准。",
+    "alt": [
+      "ConardLi/easy-dataset"
+    ]
+  },
+  {
+    "id": "datadreamer",
+    "name": "DataDreamer",
+    "zh": "造数训练库",
+    "repo": "datadreamer-dev/DataDreamer",
+    "type": "训练微调",
+    "sub": "数据合成",
+    "summary": "Python 库串起提示编写、合成数据生成与训练对齐流程，研究级效率与可复现。",
+    "tags": [
+      "数据合成",
+      "对齐",
+      "流水线"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "偏研究流水线，生产级数据治理、审核与版本管理要另接工具。",
+    "alt": [
+      "argilla-io/distilabel"
+    ]
+  },
+  {
+    "id": "autodistill",
+    "name": "Autodistill",
+    "zh": "自动标注蒸馏",
+    "repo": "autodistill/autodistill",
+    "type": "训练微调",
+    "sub": "数据合成",
+    "summary": "用大而慢的基础模型给无标注图打标签，再蒸馏出小而快的监督模型，省人工标注。",
+    "tags": [
+      "数据合成",
+      "蒸馏",
+      "标注"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "主要面向视觉检测/分类，教师模型的标注误差会原样带进学生模型，要抽检。",
+    "alt": [
+      "argilla-io/distilabel"
     ]
   }
 ]

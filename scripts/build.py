@@ -18,8 +18,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from taxonomy import (HOST_LABEL, STATUS, STATUS_CLASS, STATUS_COLOR, STATUS_LABEL,
-                      STATUS_ORDER, SUBS, SUB_ICON, TYPES, normalize)
+from taxonomy import HOST_LABEL, SUBS, SUB_ICON, TYPES, normalize
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -30,7 +29,7 @@ CACHE_LOGOS = ROOT / ".cache" / "logos"
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 SITE_URL = os.environ.get("SITE_URL", "https://example.github.io").rstrip("/")
 
-HIGH_STAR = 20000
+HIGH_STAR = 10000
 TOP_N = 30
 
 
@@ -107,10 +106,10 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                 age = (today - datetime.fromisoformat(updated).date()).days if updated else 9999
             except ValueError:
                 age = 9999
-            etype, sub, status = normalize(item)
+            etype, sub = normalize(item)
             row = dict(item)
             row.update(
-                type=etype, sub=sub, status=status,
+                type=etype, sub=sub,fresh=(age <= 30),
                 stars=m.get("stars"),
                 updated=updated,
                 license=lic,
@@ -139,7 +138,7 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             rows.append(row)
 
     # 单仓库粒度：用 meta 里上一份快照算单条增量（d7/d30 由 history 提供时更准）
-    rows.sort(key=lambda r: (STATUS_ORDER.get(r["status"], 9), -(r.get("stars") or 0)))
+    rows.sort(key=lambda r: -(r.get("stars") or 0))
     return rows, meta, generated, snaps
 
 
@@ -165,8 +164,12 @@ def main() -> int:
 
     type_counts = {t: sum(1 for r in rows if r["type"] == t) for t in TYPES}
     sub_counts = {t: {s: sum(1 for r in rows if r["type"] == t and r["sub"] == s) for s in SUBS[t]} for t in TYPES}
-    status_counts = {s: sum(1 for r in rows if r["status"] == s) for s in STATUS}
-    prod_count = status_counts["prod"]
+    fresh_count = sum(1 for r in rows if r["fresh"])
+    activity = [
+        ("近 30 天有提交", sum(1 for r in rows if r["age"] <= 30)),
+        ("30–180 天", sum(1 for r in rows if 30 < r["age"] <= 180)),
+        ("半年以上", sum(1 for r in rows if r["age"] > 180)),
+    ]
     high_star = sum(1 for r in rows if (r.get("stars") or 0) >= HIGH_STAR)
 
     # 榜单：按近 1 / 7 / 30 天 star 增量
@@ -189,8 +192,6 @@ def main() -> int:
                 alts.append({"id": match["id"], "name": match["name"]})
         r["alts"] = alts
         r["license_label"] = lic_label(r.get("license"))
-        r["status_label"] = STATUS_LABEL[r["status"]]
-        r["status_class"] = STATUS_CLASS[r["status"]]
 
     env = Environment(
         loader=FileSystemLoader(str(SITE / "templates")),
@@ -215,10 +216,7 @@ def main() -> int:
         sub_icon=SUB_ICON,
         type_counts=type_counts,
         sub_counts=sub_counts,
-        status_counts=status_counts,
-        status_label=STATUS_LABEL,
-        status_class=STATUS_CLASS,
-        prod_count=prod_count,
+        fresh_count=fresh_count,
         high_star=high_star,
         high_star_line=HIGH_STAR // 1000,
         trend_count=len(trend_ids),
@@ -249,7 +247,7 @@ def main() -> int:
         pool = [x for x in rows if x["id"] != r["id"] and x["sub"] == r["sub"]]
         if len(pool) < 3:
             pool += [x for x in rows if x["id"] != r["id"] and x["type"] == r["type"] and x not in pool]
-        pool.sort(key=lambda x: (STATUS_ORDER.get(x["status"], 9), -(x.get("stars") or 0)))
+        pool.sort(key=lambda x: -(x.get("stars") or 0))
         related = pool[:3]
         write(
             f"entry/{r['id']}/index.html",
@@ -269,8 +267,7 @@ def main() -> int:
             total_stars=sum(r.get("stars") or 0 for r in rows),
             fresh=sum(1 for r in rows if r["age"] <= 30),
             type_bars=bars([(t, type_counts[t]) for t in TYPES if type_counts[t]]),
-            status_bars=bars([(STATUS_LABEL[s], status_counts[s]) for s in STATUS if status_counts[s]],
-                             color_map={STATUS_LABEL[s]: STATUS_COLOR[s] for s in STATUS}),
+            activity_bars=bars(activity, color_map={"近 30 天有提交": "#b8f45f", "30–180 天": "#5ee7ff", "半年以上": "#ffc857"}),
             license_bars=bars([(lic_label(k), v) for k, v in sorted(lic_counts.items(), key=lambda kv: -kv[1])[:8]]),
             top_bars=bars([(r["name"], r["stars"] or 0) for r in top]),
         ),

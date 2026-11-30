@@ -40,7 +40,6 @@
           {{ logo(e, base, 48) }}
           <h1>{{ e.name }}</h1>
           {% if e.zh %}<span class="zh">{{ e.zh }}</span>{% endif %}
-          <span class="status {{ e.status_class }}">{{ e.status_label }}</span>
         </div>
         <p class="dsum">{{ e.summary }}</p>
 
@@ -91,12 +90,9 @@
         <div class="block">
           <h2>为什么在这里</h2>
           <p style="font-size:13.5px;line-height:1.9;margin:0">
-            归到「{{ e.type }} / {{ e.sub }}」。
-            {% if e.status == 'prod' %}状态是<b>生产可用</b>：文档、维护、社区都过关，可以直接进选型。
-            {% elif e.status == 'beta' %}状态是<b>有坑</b>：能上，但有明确限制，上面的「已知的坑」务必先看。
-            {% elif e.status == 'watch' %}状态是<b>观察</b>：还新、或者已经放缓，先别压生产。
-            {% else %}状态是<b>归档</b>：停止维护，只作历史参考。{% endif %}
-            最后人工验证：{{ e.verified }}。
+            归到「{{ e.type }} / {{ e.sub }}」，因为它的核心用途就是这一类。
+            最后提交在 {{ e.updated or '未知' }}{% if e.age <= 30 %}（近 30 天仍在动）{% elif e.age > 365 %}（已超过一年没提交，选型前务必自己看一眼）{% endif %}，
+            star {{ e.stars|stars_short }}，许可 {{ e.license|lic_label }}。最后人工验证：{{ e.verified }}。
           </p>
         </div>
 
@@ -131,7 +127,7 @@
           </div>
         </div>
         <p style="font-family:var(--font-px);font-size:10px;color:var(--dim);line-height:1.9;margin-top:14px">
-          星数与最后提交为自动抓取（{{ generated_at }}）；状态与「已知的坑」为人工判断。
+          星数与最后提交为自动抓取（{{ generated_at }}）；「已知的坑」为人工判断。
           {% if e.d7 is none %}Star 变化从每日快照累计，满 7 天后显示。{% endif %}
         </p>
       </div>

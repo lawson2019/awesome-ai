@@ -4,9 +4,8 @@
     "name": "Agent Skills",
     "zh": "Anthropic 官方技能库",
     "repo": "anthropics/skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "prod",
     "summary": "官方技能仓库，PDF/Word/Excel/PPT 处理、技能创建器、MCP 脚手架都在里面。",
     "tags": [
       "Skill",
@@ -25,9 +24,8 @@
     "name": "Superpowers",
     "zh": "技能与方法论框架",
     "repo": "obra/superpowers",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "prod",
     "summary": "把先想清楚再写代码落成一套可安装的技能，覆盖计划、测试、评审。",
     "tags": [
       "Skill",
@@ -46,9 +44,8 @@
     "name": "Agents",
     "zh": "插件与子 Agent 合集",
     "repo": "wshobson/agents",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "面向 Claude Code、Codex、Cursor 的插件、子 Agent 与命令合集。",
     "tags": [
       "Skill",
@@ -67,9 +64,8 @@
     "name": "Agentic Awesome Skills",
     "zh": "3000+ 技能索引",
     "repo": "sickn33/agentic-awesome-skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "跨 Claude Code、Codex、Cursor、Gemini CLI 的技能索引，规模是它最大的特点。",
     "tags": [
       "Skill",
@@ -90,7 +86,6 @@
     "repo": "travisvn/awesome-claude-skills",
     "type": "清单",
     "sub": "垂直清单",
-    "status": "watch",
     "summary": "早期最全的 Claude Skills 精选清单，分类清楚，可当历史索引。",
     "tags": [
       "清单",
@@ -108,9 +103,8 @@
     "name": "Awesome Claude Code Subagents",
     "zh": "子 Agent 合集",
     "repo": "VoltAgent/awesome-claude-code-subagents",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "100+ 专用子 Agent，按前端、后端、测试、文档等场景划分。",
     "tags": [
       "Skill",
@@ -131,7 +125,6 @@
     "repo": "hesreallyhim/awesome-claude-code",
     "type": "清单",
     "sub": "垂直清单",
-    "status": "prod",
     "summary": "手工精选的 Claude Code 生态资源，几乎日更，是这个方向事实上的入口。",
     "tags": [
       "清单",
@@ -150,9 +143,8 @@
     "name": "Claude Cookbooks",
     "zh": "Claude 实战手册",
     "repo": "anthropics/claude-cookbooks",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "官方 Notebook 合集，检索、工具调用、多模态的写法都能直接跑。",
     "tags": [
       "教程",
@@ -171,9 +163,8 @@
     "name": "Agent Skills Spec",
     "zh": "技能开放规范",
     "repo": "agentskills/agentskills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "prod",
     "summary": "Agent Skills 开放格式的标准仓库，定义 SKILL.md 元数据、触发时机与目录加载约定。",
     "tags": [
       "规范",
@@ -192,9 +183,8 @@
     "name": "Skills CLI",
     "zh": "技能安装器",
     "repo": "vercel-labs/skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "prod",
     "summary": "一条 npx 命令把技能装进 Claude Code、Codex、Cursor 等 Agent。",
     "tags": [
       "CLI",
@@ -213,9 +203,8 @@
     "name": "Addy Agent Skills",
     "zh": "工程技能库",
     "repo": "addyosmani/agent-skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "prod",
     "summary": "资深工程师的质量门禁与开发流程打包成 26 个技能，覆盖接口设计到代码评审全周期。",
     "tags": [
       "工程流程",
@@ -234,9 +223,8 @@
     "name": "Matt Pocock Skills",
     "zh": "实战工程技能",
     "repo": "mattpocock/skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "TypeScript 作者自用的一组小而可组合的工程技能，不绑定特定流程框架，可自行改造。",
     "tags": [
       "TypeScript",
@@ -255,9 +243,8 @@
     "name": "Claude Code Templates",
     "zh": "组件目录与 CLI",
     "repo": "davila7/claude-code-templates",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "收录近两千个 Claude Code 技能、子 Agent、命令与 hook 的目录，CLI 一键把文件落位。",
     "tags": [
       "组件目录",
@@ -276,9 +263,8 @@
     "name": "Vercel Agent Skills",
     "zh": "Vercel 官方技能集",
     "repo": "vercel-labs/agent-skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "Vercel 按开放格式发布的官方技能集，面向前端工程与部署相关场景。",
     "tags": [
       "前端",
@@ -297,9 +283,8 @@
     "name": "Claude Skills Pack",
     "zh": "技能大合集",
     "repo": "alirezarezvani/claude-skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "400 余个跨工程、产品、营销、合规场景的技能与插件，仓库内附逐条加载验证记录。",
     "tags": [
       "技能合集",
@@ -318,9 +303,8 @@
     "name": "Emilkowalski Skills",
     "zh": "设计动效技能",
     "repo": "emilkowalski/skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "动画与设计决策技能，帮编码 Agent 判断动效、交互与视觉取舍是否站得住脚。",
     "tags": [
       "设计",
@@ -339,9 +323,8 @@
     "name": "Scientific Agent Skills",
     "zh": "科研技能库",
     "repo": "K-Dense-AI/scientific-agent-skills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "177 个生物、化学、医学、物理与数据分析科研技能，按开放规范跨多种 Agent 可用。",
     "tags": [
       "科研",
@@ -358,9 +341,8 @@
     "name": "Diagram Design",
     "zh": "图表绘制技能",
     "repo": "cathrynlavery/diagram-design",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "把需求画成自包含 HTML 加 SVG 图表，52 种图型，不走 Mermaid 模板套话生成。",
     "tags": [
       "图表",
@@ -377,9 +359,8 @@
     "name": "Unslop",
     "zh": "界面去 AI 味",
     "repo": "heydamir/unslop",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "把 AI 生成的千篇一律界面逐屏改出设计方向，覆盖仪表盘、应用与落地页。",
     "tags": [
       "UI",
@@ -398,9 +379,8 @@
     "name": "Impeccable",
     "zh": "设计审计 Hook",
     "repo": "pbakaus/impeccable",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "给编码 Agent 装设计规范审查 hook，收工前扫出低对比、小字号等 AI 粗糙问题。",
     "tags": [
       "设计审计",
@@ -419,9 +399,8 @@
     "name": "SkillSpector",
     "zh": "技能安全扫描器",
     "repo": "NVIDIA/skillspector",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "安装前扫描技能仓库与压缩包，检出提示注入、数据外泄与供应链风险并输出报告。",
     "tags": [
       "安全扫描",
@@ -438,9 +417,8 @@
     "name": "Claude Code Skills ZH",
     "zh": "中文技能精选集",
     "repo": "laolaoshiren/claude-code-skills-zh",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "面向中文开发者的技能精选，覆盖公众号、小红书、飞书、企微场景，含 20 余个原创技能。",
     "tags": [
       "中文",
@@ -459,9 +437,8 @@
     "name": "Book to Skill",
     "zh": "文档转技能工具",
     "repo": "virgiliojr94/book-to-skill",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "beta",
     "summary": "把技术书、文档目录或资料集提炼成一个可安装的 Agent 技能，供工作时查阅引用。",
     "tags": [
       "脚手架",
@@ -478,9 +455,8 @@
     "name": "Nuwa Skill",
     "zh": "人格蒸馏技能",
     "repo": "alchaincyf/nuwa-skill",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "watch",
     "summary": "输入一个人物名，自动调研并提炼其心智模型与表达风格，蒸馏成可复用的技能。",
     "tags": [
       "人格模拟",
@@ -499,9 +475,8 @@
     "name": "Last30Days",
     "zh": "跨平台调研技能",
     "repo": "mvanhorn/last30days-skill",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "watch",
     "summary": "并行检索 Reddit、X、YouTube、HN 等平台近 30 天内容，按互动量合成一份调研简报。",
     "tags": [
       "调研",
@@ -518,9 +493,8 @@
     "name": "Marketing Skills",
     "zh": "营销技能库",
     "repo": "coreyhaines31/marketingskills",
-    "type": "Agent 协议",
+    "type": "Skill 与协议",
     "sub": "Skill",
-    "status": "watch",
     "summary": "覆盖 CRO、文案、SEO、分析与增长工程的营销技能集，兼容开放规范下的各 Agent。",
     "tags": [
       "营销",
@@ -531,5 +505,471 @@
     "doclang": "英文",
     "notes": "README 夹带作者代理机构与付费培训引流，部分工具集成属于商业合作项，选型时需甄别。",
     "alt": []
+  },
+  {
+    "id": "obsidian-skills",
+    "name": "Obsidian Skills",
+    "zh": "Obsidian 技能",
+    "repo": "obsidianmd/obsidian-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "官方技能集，教 Agent 用 Markdown 与 JSON Canvas 操作 Obsidian 知识库。",
+    "tags": [
+      "Skill",
+      "Obsidian",
+      "知识管理"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "遵循开放技能规范可跨 Agent 加载，部分能力依赖 Obsidian 插件目录；vault 结构不规范时定位会出错。",
+    "alt": [
+      "anthropics/skills"
+    ]
+  },
+  {
+    "id": "bama",
+    "name": "BAMA",
+    "zh": "macOS 应用构建技能",
+    "repo": "daveebbelaar/bama",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "21 个技能把想法做到原生 Mac 应用，Swift/SwiftUI 本地构建，不开 Xcode 界面。",
+    "tags": [
+      "Skill",
+      "macOS",
+      "SwiftUI"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "要求 macOS 26+ 与 Swift 6.2，只面向 Apple 平台；无 Xcode GUI 意味着报错排查要靠命令行日志。"
+  },
+  {
+    "id": "darwin-skill",
+    "name": "Darwin Skill",
+    "zh": "技能进化系统",
+    "repo": "alchaincyf/darwin-skill",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "给 Agent Skill 跑评估—改进—测试循环，达标保留、不达标回滚，像训练模型一样迭代。",
+    "tags": [
+      "Skill",
+      "自动优化",
+      "回滚"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "进化实验在本地 git 仓库内进行，跑前需提交或 stash 改动；盲评产出仍依赖评委模型判断力。"
+  },
+  {
+    "id": "skill-seekers",
+    "name": "Skill Seekers",
+    "zh": "文档转技能工具",
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "把文档站、GitHub 仓库与 PDF 提炼成可安装的 Claude 技能，并检测条目冲突。",
+    "tags": [
+      "Skill",
+      "脚手架",
+      "知识打包"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "提炼质量依赖底层模型，大部头仓库转出的技能要核对引用；Python 3.10+，附带 MCP 工具集。",
+    "alt": [
+      "virgiliojr94/book-to-skill"
+    ]
+  },
+  {
+    "id": "dev-browser",
+    "name": "Dev Browser",
+    "zh": "浏览器操作技能",
+    "repo": "SawyerHood/dev-browser",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "给编码 Agent 装的浏览器技能，用短 Puppeteer 脚本导航、检查页面并验证改动。",
+    "tags": [
+      "Skill",
+      "浏览器",
+      "Puppeteer"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "标签页在多次调用间保持状态，脚本残留会话要手动清；发布二进制内嵌 Bun，仍需本机 Chrome。"
+  },
+  {
+    "id": "skill-evaluator",
+    "name": "SkillEvaluator",
+    "zh": "技能评测框架",
+    "repo": "NVIDIA/SkillEvaluator",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "分层评测 Agent 技能与插件：质量门禁、安全扫描、兼容检查与语义重叠检测都有模板。",
+    "tags": [
+      "Skill",
+      "评测",
+      "安全扫描"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "要自备 harness 与评测样本集才能跑全流程；静态规则为主，语义类判断依赖可选的 LLM 评分。",
+    "alt": [
+      "NVIDIA/skillspector"
+    ]
+  },
+  {
+    "id": "sast-skills",
+    "name": "LLM SAST Skills",
+    "zh": "代码审计技能集",
+    "repo": "utkusen/sast-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "13 个漏洞检测技能并行跑静态分析，把编码助手变成无需第三方引擎的 SAST 扫描器。",
+    "tags": [
+      "Skill",
+      "安全",
+      "SAST"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "结论是 LLM 启发式判断，误报漏报都需人工复核；不替代专业 SAST 引擎，复杂数据流追踪有限。"
+  },
+  {
+    "id": "agent-vision-toolkit",
+    "name": "Agent Vision Toolkit",
+    "zh": "纯文本模型视觉工具箱",
+    "repo": "Anionex/agent-vision-toolkit",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "给纯文本模型补看图能力：多图问答、长截图 OCR、前端界面还原与 GUI 自动化技能。",
+    "tags": [
+      "Skill",
+      "多模态",
+      "OCR"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "视觉理解靠外挂的视觉模型或转写链路，准确率取决于该模型；接各 Agent 要按其目录约定落位。"
+  },
+  {
+    "id": "pm-skills",
+    "name": "PM Skills",
+    "zh": "产品经理技能集",
+    "repo": "phuryn/pm-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "72 个产品技能加 42 条串联流程，覆盖调研、策略、上线到增长的 PM 工作链路。",
+    "tags": [
+      "Skill",
+      "产品管理",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "流程按 Claude Code 与 Cowork 插件约定编写，换到其他 harness 命令链要重排；产出仍需 PM 本人判断。"
+  },
+  {
+    "id": "awesome-openclaw-skills",
+    "name": "Awesome OpenClaw Skills",
+    "zh": "OpenClaw 索引",
+    "repo": "VoltAgent/awesome-openclaw-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "从官方注册表筛出 5300+ OpenClaw 社区技能并分类，当技能目录检索用。",
+    "tags": [
+      "Skill",
+      "索引",
+      "技能市场"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "条目由社区提交、未逐条验证可用性，安装前要回看原仓库更新时间与评价；索引本身不含可执行能力。",
+    "alt": [
+      "sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "id": "vox-director",
+    "name": "Vox Director",
+    "zh": "拼贴解说视频技能",
+    "repo": "Alisa0808/vox-director",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "一句话选题自动出 Vox 风纸拼贴解说视频：脚本、关键帧、配音配乐与字幕走完流程。",
+    "tags": [
+      "Skill",
+      "视频",
+      "自动化"
+    ],
+    "host": "partial",
+    "doclang": "双语",
+    "notes": "画面生成走 Atlas Cloud 付费 API，本地只做 ffmpeg 组装；模板固定 9:16 拼贴风格，换风格要改技能。"
+  },
+  {
+    "id": "designer-skills",
+    "name": "Designer Skills",
+    "zh": "设计技能合集",
+    "repo": "Owl-Listener/designer-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "273 个设计技能加 76 条命令，从调研、系统、UI 到交互与交付分五组插件。",
+    "tags": [
+      "Skill",
+      "设计",
+      "UI"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "条目多、口味偏作者体系，跨团队照搬要对照自家设计规范；主面向 Claude Code 与 Gemini CLI。",
+    "alt": [
+      "emilkowalski/skills"
+    ]
+  },
+  {
+    "id": "agency-agents-zh",
+    "name": "Agency Agents ZH",
+    "zh": "专家角色中文包",
+    "repo": "jnMetaCode/agency-agents-zh",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "数百个即插即用的 AI 专家角色，覆盖经营、工程、营销等部门，兼容多款编码工具。",
+    "tags": [
+      "角色包",
+      "中文",
+      "编码工具"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "角色提示词为模板化人设，专业深度依赖所接模型；部分中国市场角色针对特定平台规则，时效性强。",
+    "alt": [
+      "wshobson/agents"
+    ]
+  },
+  {
+    "id": "oh-story-claudecode",
+    "name": "Oh Story",
+    "zh": "网文写作技能包",
+    "repo": "zenstory-ai/oh-story-claudecode",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "扫榜、拆文、大纲细纲、连载伏笔追踪到去 AI 味与封面图的网文写作全流程技能。",
+    "tags": [
+      "Skill",
+      "网文",
+      "中文创作"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "榜单与题材判断依赖抓取到的公开数据；长篇伏笔一致性仍要人工维护，模板化文风可能雷同。"
+  },
+  {
+    "id": "appllama-skills",
+    "name": "Appllama Skills",
+    "zh": "移动端 App 技能",
+    "repo": "Appllama/appllama-skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "对标头部爆款 App 模式的移动端界面技能，产出经模拟器校验的原生风格屏幕。",
+    "tags": [
+      "Skill",
+      "移动端",
+      "UI"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "案例模式来自头部 App 归纳，设计取向偏其产品范式；技术栈偏 Expo/React Native，其他框架要改造。"
+  },
+  {
+    "id": "autoprompt-skill",
+    "name": "Autoprompt Skill",
+    "zh": "编码自检工作流",
+    "repo": "Spielewoy/autoprompt-skill",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "编码 Agent 技能，做完先自查、修错再复检，按闭环流程降低任务失败率。",
+    "tags": [
+      "Skill",
+      "编码",
+      "自检"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "自查复检会增加轮次与 token 消耗；失败率下降来自特定基准，自家任务上效果需另测。"
+  },
+  {
+    "id": "distilly",
+    "name": "Distilly",
+    "zh": "人物画像蒸馏",
+    "repo": "titanwings/distilly",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "把聊天记录、文档与访谈里的经验和口吻蒸馏成可复用的 Agent 人物画像。",
+    "tags": [
+      "Skill",
+      "画像蒸馏",
+      "人设"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "画像质量取决于输入材料覆盖面，单一来源容易把偏见固化；生成档案仍需人工校对再交给 Agent。",
+    "alt": [
+      "coreyhaines31/marketingskills"
+    ]
+  },
+  {
+    "id": "sensenova-skills",
+    "name": "SenseNova Skills",
+    "zh": "商汤办公技能集",
+    "repo": "OpenSenseNova/SenseNova-Skills",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "模块化办公与生产力技能，覆盖文档处理、数据分析与演示文稿等助手工作流。",
+    "tags": [
+      "Skill",
+      "办公",
+      "文档处理"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "部分技能与 SenseNova 模型能力绑定，换到其他模型时工具链衔接要自测；技能按办公场景拆分。"
+  },
+  {
+    "id": "yao-meta-skill",
+    "name": "YAO Meta Skill",
+    "zh": "技能工程化体系",
+    "repo": "yaojingang/yao-meta-skill",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "把重复工作流做成可安装、可评测、可移植技能的元技能，含打包与治理流程。",
+    "tags": [
+      "Skill",
+      "元技能",
+      "工程化"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "本身是一套流程与规范，落地要投入梳理与评测；小团队单次任务直接用反而偏重。"
+  },
+  {
+    "id": "lanshu-presenter-video",
+    "name": "Lanshu Presenter Video",
+    "zh": "数字人讲解视频技能",
+    "repo": "cclank/lanshu-create-ai-presenter-video",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "凭脚本与一张授权形象照，生成带同步字幕与关键词动效的数字人讲解视频。",
+    "tags": [
+      "Skill",
+      "数字人",
+      "视频"
+    ],
+    "host": "partial",
+    "doclang": "双语",
+    "notes": "形象需获授权，克隆边界要自行把关；视频生成后端可换，音色与口型同步效果因后端而异。"
+  },
+  {
+    "id": "patent-disclosure-skill",
+    "name": "Patent Disclosure Skill",
+    "zh": "专利交底技能",
+    "repo": "handsomestWei/patent-disclosure-skill",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "辅助梳理专利点、撰写发明与实用新型交底书，并按专利文献做检索解读。",
+    "tags": [
+      "专利",
+      "交底书",
+      "文档"
+    ],
+    "host": "partial",
+    "doclang": "中文",
+    "notes": "专利检索依赖 Playwright 访问国知局等站点，站点改版会断链；产出不能替代专利代理人的正式撰写。"
+  },
+  {
+    "id": "humanizer",
+    "name": "Humanizer",
+    "zh": "去 AI 味写作",
+    "repo": "blader/humanizer",
+    "type": "Skill 与协议",
+    "sub": "Skill",
+    "summary": "按 AI 写作特征清单改写文案，去掉套话与腔调，不改动原意。",
+    "tags": [
+      "Skill",
+      "文案",
+      "改写"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "改写以抹平 AI 痕迹为目标，可能压掉原文语气与强调；效果依赖当前模型的语言风格判断。"
+  },
+  {
+    "id": "atmosphere",
+    "name": "Atmosphere",
+    "zh": "JVM 运行时",
+    "repo": "Atmosphere/atmosphere",
+    "type": "Skill 与协议",
+    "sub": "交互协议",
+    "summary": "JVM 上的实时 Agent 运行时，一条 SPI 接多家模型框架，出站讲 MCP、A2A 与 AG-UI。",
+    "tags": [
+      "协议",
+      "JVM",
+      "运行时"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "本质是 Agent 运行时而非协议规范，协议适配只是其一层；多框架抽象下个别能力要回原生 SDK 核对。"
+  },
+  {
+    "id": "trpc-agent-go",
+    "name": "tRPC-Agent-Go",
+    "zh": "Go 协议框架",
+    "repo": "trpc-group/trpc-agent-go",
+    "type": "Skill 与协议",
+    "sub": "交互协议",
+    "summary": "Go 生产级 Agent 框架，图工作流、工具与记忆之外内置 A2A、AG-UI、MCP 适配。",
+    "tags": [
+      "协议",
+      "Go",
+      "A2A"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "协议支持依附于整套 tRPC Agent 框架，单独只取协议客户端成本不低；版本跟随框架主线发布。"
+  },
+  {
+    "id": "a2a-python",
+    "name": "A2A Python SDK",
+    "zh": "A2A SDK",
+    "repo": "a2aproject/a2a-python",
+    "type": "Skill 与协议",
+    "sub": "交互协议",
+    "summary": "A2A 协议官方 Python 库，把应用跑成 A2A server 并对接其他 Agent。",
+    "tags": [
+      "协议",
+      "A2A",
+      "SDK"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "协议仍在快速迭代，字段与消息类型版本间可能调整；落地案例不多，互操作要先对齐双方协议版本。",
+    "alt": [
+      "a2aproject/A2A"
+    ]
+  },
+  {
+    "id": "sprix-sage-router",
+    "name": "Sprix SAGE Router",
+    "zh": "A2A 任务路由",
+    "repo": "wang2122/sprix-sage-router",
+    "type": "Skill 与协议",
+    "sub": "交互协议",
+    "summary": "面向开放 A2A 网络的执行中重路由：按已完成节点、质量与预算决定继续、协作或交接。",
+    "tags": [
+      "协议",
+      "A2A",
+      "路由"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "标注 Research Preview，路由算法与接口可能调整；依赖上游 Agent 回传完整状态，信息不全时决策质量下降。"
   }
 ]

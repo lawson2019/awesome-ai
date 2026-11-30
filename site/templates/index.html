@@ -14,7 +14,7 @@
     </div>
     <div class="side-group side-note">
       <h4 class="side-title">怎么用</h4>
-      <p>先点类型，再按二级分类收窄。三个质量筛选：生产可用、2 万星以上、上过日/周/月增速榜前 30。</p>
+      <p>先点类型，再按二级分类收窄。三个筛选：近 30 天更新、1 万星以上、上过日/周/月增速榜前 30。</p>
     </div>
   </aside>
 
@@ -23,12 +23,12 @@
       <img class="hero-art" src="{{ base }}/assets/hero-pixel.svg" alt="" width="288" height="224" loading="eager">
       <p class="kicker">PIXEL INDEX / v3.0</p>
       <h1 class="px-xl">从<span>「有哪些」</span>到<span>「该用哪个」</span></h1>
-      <p>12 个类型、每个类型再分二级。筛选只保留真正影响决策的信号：能不能上生产、star 有没有量、最近涨得快不快。每条都标注许可、最后提交和已知的坑。</p>
+      <p>12 个类型、每个类型再分二级。star 过千就收，筛选只留三个客观信号：最近有没有动、star 有没有量、涨得快不快。每条都标注许可、最后提交和已知的坑。</p>
       <div class="hero-meta">
         <div class="readout"><b>{{ total }}</b><span>PROJECTS</span></div>
         <div class="readout"><b>{{ types|length }}</b><span>TYPES</span></div>
-        <div class="readout"><b>{{ prod_count }}</b><span>PRODUCTION</span></div>
-        <div class="readout"><b>{{ high_star }}</b><span>20K+ STARS</span></div>
+        <div class="readout"><b>{{ fresh_count }}</b><span>FRESH 30D</span></div>
+        <div class="readout"><b>{{ high_star }}</b><span>{{ high_star_line }}K+ STARS</span></div>
       </div>
     </div>
 
@@ -47,8 +47,8 @@
         <div class="flabel">质量</div>
         <div class="chips" data-key="quality">
           <button class="chip on" data-v="all">全部</button>
-          <button class="chip" data-v="prod">生产可用</button>
-          <button class="chip" data-v="star">2 万星以上</button>
+          <button class="chip" data-v="recent">近 30 天更新</button>
+          <button class="chip" data-v="star">1 万星以上</button>
           <button class="chip" data-v="trend">上过榜 TOP 30</button>
         </div>
       </div>

@@ -42,8 +42,8 @@
     var d = card.dataset;
     if (state.type !== 'all' && d.type !== state.type) return false;
     if (state.sub !== 'all' && d.sub !== state.sub) return false;
-    if (state.quality === 'prod' && d.status !== 'prod') return false;
-    if (state.quality === 'star' && (+d.stars) < 20000) return false;
+    if (state.quality === 'recent' && d.fresh !== '1') return false;
+    if (state.quality === 'star' && (+d.stars) < 10000) return false;
     if (state.quality === 'trend' && d.trend !== '1') return false;
     if (state.q) {
       var q = state.q.toLowerCase();

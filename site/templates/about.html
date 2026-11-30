@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}关于与收录标准 · awesome-ai{% endblock %}
-{% block description %}awesome-ai 的定位、12 个类型与二级分类、收录硬门槛、状态定义、数据来源与更新方式。{% endblock %}
+{% block description %}awesome-ai 的定位、12 个类型与二级分类、收录硬门槛、字段含义、数据来源与更新方式。{% endblock %}
 
 {% block content %}
 <div class="wrap">
@@ -35,8 +35,8 @@
       </p>
       <div class="spec">
         <dl>
-          <div class="row"><dt>生产可用</dt><dd style="text-align:left">文档、维护、社区都过关，可以直接进选型</dd></div>
-          <div class="row"><dt>2 万星以上</dt><dd style="text-align:left">有真实用户规模，不是个人试验品</dd></div>
+          <div class="row"><dt>近 30 天更新</dt><dd style="text-align:left">最后提交在 30 天内，项目还在动</dd></div>
+          <div class="row"><dt>1 万星以上</dt><dd style="text-align:left">有真实用户规模，不是个人试验品</dd></div>
           <div class="row"><dt>上过榜 TOP 30</dt><dd style="text-align:left">进过日/周/月 star 增速榜前 30，说明最近真的在被用</dd></div>
         </dl>
       </div>
@@ -46,24 +46,12 @@
     </div>
 
     <div class="block">
-      <h2>状态怎么分</h2>
-      <div class="spec">
-        <dl>
-          <div class="row"><dt><span class="status s-prod">生产</span></dt><dd style="text-align:left">生产可用：文档、维护、社区都过关，可以直接选型</dd></div>
-          <div class="row"><dt><span class="status s-beta">有坑</span></dt><dd style="text-align:left">能用，但有明确限制，必须先看「已知的坑」</dd></div>
-          <div class="row"><dt><span class="status s-watch">观察</span></dt><dd style="text-align:left">新项目或明显放缓，先别压生产</dd></div>
-          <div class="row"><dt><span class="status s-archive">归档</span></dt><dd style="text-align:left">停止维护，仅作历史参考</dd></div>
-        </dl>
-      </div>
-    </div>
-
-    <div class="block">
       <h2>收录硬门槛</h2>
       <p style="margin:0 0 10px">缺一条就不收，没有例外：</p>
       <div class="spec">
         <dl>
           <div class="row"><dt>01</dt><dd style="text-align:left">有明确的开源许可，或权重可下载</dd></div>
-          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，停更的走归档）</dd></div>
+          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，停更两年的不收）</dd></div>
           <div class="row"><dt>03</dt><dd style="text-align:left">README 足以跑通最小示例</dd></div>
           <div class="row"><dt>04</dt><dd style="text-align:left">不是纯套壳、纯导流、纯刷星项目</dd></div>
           <div class="row"><dt>05</dt><dd style="text-align:left">能找到它解决的具体问题，并写进摘要</dd></div>
@@ -75,7 +63,7 @@
       <h2>我们不收什么</h2>
       <p style="font-size:14px;line-height:1.95;margin:0">
         不收只有落地页没有代码的项目；不收许可不明或明确禁止商用的“开源”；不收已经两年没动静却还在榜单上的僵尸项目；
-        不收为了 SEO 批量生成的聚合站。也不按 star 数决定去留——star 只影响排序，不影响收录。
+        不收为了 SEO 批量生成的聚合站。star 低于 1000 的一般不收，除非它正好补上某个没人覆盖的方向。
       </p>
     </div>
 
@@ -91,7 +79,7 @@
         开源模型条目会挂 Hugging Face / ModelScope 的权重入口，点开就能下载，不用再自己搜。
       </p>
       <p style="font-size:14px;line-height:1.95;margin:0">
-        摘要、状态、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
+        摘要、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
       </p>
     </div>
 
