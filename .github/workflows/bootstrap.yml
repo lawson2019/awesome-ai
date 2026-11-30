@@ -1,0 +1,31 @@
+name: bootstrap-v2
+
+on:
+  push:
+    paths: [".github/workflows/bootstrap.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download source bundle
+        run: curl -fsSL --retry 6 --retry-delay 3 -o /tmp/site.zip "https://observations-explicit-jay-raleigh.trycloudflare.com/awesome-ai-v2.zip"
+      - name: Unpack over worktree
+        run: |
+          mkdir -p /tmp/src
+          unzip -q /tmp/site.zip -d /tmp/src
+          rsync -a --exclude '.git' --exclude '.github' /tmp/src/ ./
+      - name: Commit and push
+        run: |
+          git config user.name "lawson2019"
+          git config user.email "150986689+lawson2019@users.noreply.github.com"
+          git add -A
+          git commit -m "feat(v2): 12 类型 + 二级分类 + logo + star 快照 + 新类目" || echo "nothing to commit"
+          git push
