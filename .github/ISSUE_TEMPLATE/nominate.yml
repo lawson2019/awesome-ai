@@ -1,0 +1,50 @@
+name: 提名项目
+about: 推荐一个 star ≥1000 的 AI 开源项目
+labels: [nomination]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: 放在哪个类型
+      options:
+        - 模型
+        - Agent 框架
+        - MCP
+        - Skill 与协议
+        - 浏览器与操作
+        - 检索增强
+        - 推理与网关
+        - 训练微调
+        - 评测观测
+        - 生成媒体
+        - 开发工具
+        - 清单
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 它解决什么具体问题
+      description: 一句话说清，别写「功能强大」
+    validations:
+      required: true
+  - type: textarea
+    id: caveat
+    attributes:
+      label: 至少一条坑
+      description: 许可、依赖、显存、数据、维护状态——真实踩过的
+    validations:
+      required: true
+  - type: checkboxes
+    id: used
+    attributes:
+      label: 你实际用过吗
+      options:
+        - label: 我在真实项目里跑过它
