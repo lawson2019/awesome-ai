@@ -204,5 +204,466 @@
     "alt": [
       "punkpeye/awesome-mcp-servers"
     ]
+  },
+  {
+    "id": "self-llm",
+    "name": "self-llm",
+    "zh": "模型食用指南",
+    "repo": "datawhalechina/self-llm",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "beta",
+    "summary": "中文手把手教程，覆盖开源 LLM/MLLM 的微调与本地部署，面向国内环境。",
+    "tags": [
+      "教程",
+      "微调",
+      "部署",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "示例跟随早期模型版本，部分旧框架接口已变动，跑通前先翻 issue 区的适配说明。",
+    "alt": [
+      "datawhalechina/happy-llm"
+    ]
+  },
+  {
+    "id": "llm-cookbook",
+    "name": "LLM Cookbook",
+    "zh": "大模型入门课",
+    "repo": "datawhalechina/llm-cookbook",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "archive",
+    "summary": "吴恩达大模型系列课程的中文译本与配套练习，零基础补概念的常用入口。",
+    "tags": [
+      "课程",
+      "翻译",
+      "入门",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "主仓库已停更一年以上，内容停留在早期 API 用法，新模型特性未覆盖。",
+    "alt": [
+      "mlabonne/llm-course"
+    ]
+  },
+  {
+    "id": "llm-universe",
+    "name": "LLM Universe",
+    "zh": "应用开发教程",
+    "repo": "datawhalechina/llm-universe",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "beta",
+    "summary": "面向小白的大模型应用开发教程，从知识库问答讲到完整 RAG 项目落地。",
+    "tags": [
+      "教程",
+      "RAG",
+      "项目实战",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "示例基于早期 LangChain 版本，部分调用链写法与当前框架已不一致。",
+    "alt": [
+      "NirDiamant/RAG_Techniques"
+    ]
+  },
+  {
+    "id": "happy-llm",
+    "name": "Happy-LLM",
+    "zh": "从零造大模型",
+    "repo": "datawhalechina/happy-llm",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "beta",
+    "summary": "中文系统化课程，从基础概念讲到预训练、对齐与应用构建，配套代码。",
+    "tags": [
+      "课程",
+      "从零实现",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "按训练营节奏编排，自学时部分作业缺少参考答案，本地环境说明也不全。",
+    "alt": [
+      "rasbt/LLMs-from-scratch"
+    ]
+  },
+  {
+    "id": "awesome-chinese-llm",
+    "name": "Awesome Chinese LLM",
+    "zh": "中文模型索引",
+    "repo": "HqWu-HITCS/Awesome-Chinese-LLM",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "beta",
+    "summary": "汇总可私有化部署的中文底座、垂直微调模型、数据集与教程，按规模分类。",
+    "tags": [
+      "清单",
+      "中文模型",
+      "私有化"
+    ],
+    "host": "no",
+    "doclang": "中文",
+    "notes": "模型条目更新滞后于新发布，只列名称与参数，缺少部署成本与效果对比。",
+    "alt": [
+      "Hannibal046/Awesome-LLM"
+    ]
+  },
+  {
+    "id": "llm-interview-note",
+    "name": "LLM Interview Note",
+    "zh": "面试知识笔记",
+    "repo": "wdndev/llm_interview_note",
+    "type": "清单",
+    "sub": "中文清单",
+    "status": "beta",
+    "summary": "中文整理的 LLM 算法与应用岗知识体系和面试题，适合查漏补缺式复习。",
+    "tags": [
+      "面试",
+      "知识体系",
+      "中文"
+    ],
+    "host": "no",
+    "doclang": "中文",
+    "notes": "以八股笔记为主，工程落地经验少；公式推导需要读者自己补数学基础。",
+    "alt": [
+      "mlabonne/llm-course"
+    ]
+  },
+  {
+    "id": "prompt-engineering-guide",
+    "name": "Prompt Engineering Guide",
+    "zh": "提示工程指南",
+    "repo": "dair-ai/Prompt-Engineering-Guide",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "prod",
+    "summary": "提示工程、上下文工程、RAG 与 Agent 方法的系统指南，配论文与 Notebook。",
+    "tags": [
+      "提示工程",
+      "上下文工程",
+      "指南"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "内容横跨多个主题，入门要先按目录挑章节；部分论文链接需翻墙访问。",
+    "alt": [
+      "anthropics/prompt-eng-interactive-tutorial"
+    ]
+  },
+  {
+    "id": "awesome-multimodal-llm",
+    "name": "Awesome Multimodal LLMs",
+    "zh": "多模态进展",
+    "repo": "BradyFU/Awesome-Multimodal-Large-Language-Models",
+    "type": "清单",
+    "sub": "垂直清单",
+    "status": "beta",
+    "summary": "跟踪多模态大模型的论文、基准与代表工作，按理解、生成与统一方向分类。",
+    "tags": [
+      "清单",
+      "多模态",
+      "论文"
+    ],
+    "host": "no",
+    "doclang": "双语",
+    "notes": "偏学术论文追踪，工程选型看不到部署门槛与实际效果，链接多指向 arXiv。",
+    "alt": []
+  },
+  {
+    "id": "awesome-vector-search",
+    "name": "Awesome Vector Search",
+    "zh": "向量检索清单",
+    "repo": "currentslab/awesome-vector-search",
+    "type": "清单",
+    "sub": "垂直清单",
+    "status": "watch",
+    "summary": "汇总向量检索相关的库、服务与研究论文，是梳理检索技术栈的入口。",
+    "tags": [
+      "清单",
+      "向量检索",
+      "论文"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "个人维护，条目数量有限，云服务部分更新慢，新出的检索引擎覆盖不足。",
+    "alt": [
+      "facebookresearch/faiss"
+    ]
+  },
+  {
+    "id": "awesome-deepseek-integration",
+    "name": "Awesome DeepSeek Integrations",
+    "zh": "DeepSeek 集成方案",
+    "repo": "deepseek-ai/awesome-deepseek-integration",
+    "type": "清单",
+    "sub": "垂直清单",
+    "status": "beta",
+    "summary": "官方维护的 DeepSeek API 接入清单，覆盖应用、Agent 框架与 RAG 等场景。",
+    "tags": [
+      "清单",
+      "DeepSeek",
+      "集成"
+    ],
+    "host": "no",
+    "doclang": "双语",
+    "notes": "只收录 DeepSeek 一家的接入方案，其他模型对接不在范围内；部分社区项目维护不明。",
+    "alt": []
+  },
+  {
+    "id": "awesome-ai-security",
+    "name": "Awesome AI Security",
+    "zh": "AI 安全资源清单",
+    "repo": "ottosulin/awesome-ai-security",
+    "type": "清单",
+    "sub": "垂直清单",
+    "status": "watch",
+    "summary": "汇集 AI 安全框架、红队技术、标准规范与评测基准，按攻击与治理分类。",
+    "tags": [
+      "清单",
+      "安全",
+      "红队"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "社区 PR 合集，工具质量参差，安全建议落地前需自行核对工具来源与适用范围。",
+    "alt": [
+      "promptfoo/promptfoo"
+    ]
+  },
+  {
+    "id": "awesome-local-llms",
+    "name": "Awesome Local LLMs",
+    "zh": "本地模型榜",
+    "repo": "vince-lam/awesome-local-llms",
+    "type": "清单",
+    "sub": "垂直清单",
+    "status": "watch",
+    "summary": "每日刷新开源 LLM 全栈项目的收藏增长、活跃度与提交时间，便于筛本地方案。",
+    "tags": [
+      "清单",
+      "本地部署",
+      "排行榜"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "收录面铺到训练、框架与应用，本地模型只是其中一类；增长数据不代表生产可用。",
+    "alt": [
+      "ollama/ollama"
+    ]
+  },
+  {
+    "id": "openai-cookbook",
+    "name": "OpenAI Cookbook",
+    "zh": "OpenAI 示例库",
+    "repo": "openai/openai-cookbook",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "prod",
+    "summary": "官方 API 用法示例与指南，覆盖结构化输出、RAG、函数调用等常见任务。",
+    "tags": [
+      "官方示例",
+      "API",
+      "示例代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例面向 OpenAI 付费 API，跑通需要 API Key；模型迭代后旧 Notebook 偶有参数过时。",
+    "alt": [
+      "anthropics/claude-cookbooks"
+    ]
+  },
+  {
+    "id": "gemini-cookbook",
+    "name": "Gemini Cookbook",
+    "zh": "Gemini 示例库",
+    "repo": "google-gemini/cookbook",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "beta",
+    "summary": "Google 官方 Gemini API 示例集，含多模态、RAG 与函数调用的可运行 Notebook。",
+    "tags": [
+      "官方示例",
+      "Gemini",
+      "示例代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例绑定 Gemini API 与 Google 生态，部分能力在其他模型上没有对应实现。",
+    "alt": [
+      "mistralai/cookbook"
+    ]
+  },
+  {
+    "id": "mistral-cookbook",
+    "name": "Mistral Cookbook",
+    "zh": "Mistral 示例库",
+    "repo": "mistralai/cookbook",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "watch",
+    "summary": "Mistral 官方与社区贡献的示例 Notebook，覆盖聊天、RAG、工具调用与审核。",
+    "tags": [
+      "官方示例",
+      "Mistral",
+      "示例代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "条目数量比 OpenAI、Google 的 cookbook 少，部分 Notebook 依赖最新 API 版本。",
+    "alt": [
+      "google-gemini/cookbook"
+    ]
+  },
+  {
+    "id": "anthropic-prompt-tutorial",
+    "name": "Prompt Engineering Interactive Tutorial",
+    "zh": "Anthropic 提示课",
+    "repo": "anthropics/prompt-eng-interactive-tutorial",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "archive",
+    "summary": "Anthropic 官方交互式提示工程教程，分章节讲清指令设计与结构化输出。",
+    "tags": [
+      "官方教程",
+      "提示工程",
+      "交互式"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仓库长期停更，示例接口与当前 Claude 版本能力有差距。",
+    "alt": [
+      "dair-ai/Prompt-Engineering-Guide"
+    ]
+  },
+  {
+    "id": "llms-from-scratch",
+    "name": "LLMs from Scratch",
+    "zh": "从零写大模型",
+    "repo": "rasbt/LLMs-from-scratch",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "prod",
+    "summary": "配套图书的 PyTorch 代码，逐步实现分词、训练、微调与推理，讲透原理。",
+    "tags": [
+      "从零实现",
+      "图书代码",
+      "PyTorch"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "复现需要一定 PyTorch 基础，章节按图书顺序编排，跳读会缺上下文。",
+    "alt": [
+      "karpathy/nanoGPT"
+    ]
+  },
+  {
+    "id": "nanogpt",
+    "name": "nanoGPT",
+    "zh": "极简 GPT 训练",
+    "repo": "karpathy/nanoGPT",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "beta",
+    "summary": "极简可读的 GPT 训练与微调代码，几百行讲清训练循环，适合精读源码。",
+    "tags": [
+      "从零实现",
+      "训练",
+      "教学代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "为教学做了极简取舍，不含分布式训练与生产服务化，不能直接当框架用。",
+    "alt": [
+      "karpathy/llm.c"
+    ]
+  },
+  {
+    "id": "nn-zero-to-hero",
+    "name": "Neural Networks: Zero to Hero",
+    "zh": "神经网络入门",
+    "repo": "karpathy/nn-zero-to-hero",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "archive",
+    "summary": "Karpathy 经典系列视频配套代码，从反向传播讲到 GPT，配 Notebook 可复现。",
+    "tags": [
+      "课程",
+      "神经网络",
+      "教学代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "代码仓库长期停更，内容以视频为准；框架版本较旧，复现需自行调依赖。",
+    "alt": [
+      "rasbt/LLMs-from-scratch"
+    ]
+  },
+  {
+    "id": "ml-for-beginners",
+    "name": "ML For Beginners",
+    "zh": "机器学习课",
+    "repo": "microsoft/ML-For-Beginners",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "beta",
+    "summary": "微软 12 周经典机器学习课程，概念、代码与测验齐全，补传统 ML 基础。",
+    "tags": [
+      "课程",
+      "微软",
+      "入门"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "内容偏传统机器学习与经典算法，大模型章节很少，不能当 LLM 课用。",
+    "alt": [
+      "microsoft/generative-ai-for-beginners"
+    ]
+  },
+  {
+    "id": "rag-techniques",
+    "name": "RAG Techniques",
+    "zh": "RAG 技巧集",
+    "repo": "NirDiamant/RAG_Techniques",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "beta",
+    "summary": "逐个讲解 RAG 进阶技巧的 Notebook 合集，每个技术点配可运行示例与讲解。",
+    "tags": [
+      "教程",
+      "RAG",
+      "示例代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例多为单点技术演示，缺少完整工程架构；部分 Notebook 需要付费模型 API。",
+    "alt": [
+      "NirDiamant/GenAI_Agents"
+    ]
+  },
+  {
+    "id": "genai-agents",
+    "name": "GenAI Agents Tutorials",
+    "zh": "Agent 技巧教程",
+    "repo": "NirDiamant/GenAI_Agents",
+    "type": "清单",
+    "sub": "学习路线",
+    "status": "beta",
+    "summary": "50+ Agent 技术的教程与实现，从对话机器人到多智能体协作，按难度递进。",
+    "tags": [
+      "教程",
+      "Agent",
+      "示例代码"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "教学示例偏简化，工具接入与生产可靠性问题未展开；部分 Notebook 依赖闭源 API。",
+    "alt": [
+      "e2b-dev/awesome-ai-agents"
+    ]
   }
 ]

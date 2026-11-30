@@ -68,5 +68,89 @@
     "host": "yes",
     "doclang": "英文",
     "notes": "插件市场兼容性不如上游，部分扩展装了跑不起来，迁移前先试常用插件。"
+  },
+  {
+    "id": "e2b",
+    "name": "E2B",
+    "zh": "代码执行沙箱",
+    "repo": "e2b-dev/E2B",
+    "type": "开发工具",
+    "sub": "ADE",
+    "status": "beta",
+    "summary": "给 Agent 用的隔离代码沙箱，云端按实例跑真实工具与命令。",
+    "tags": [
+      "沙箱",
+      "代码执行",
+      "容器"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "托管沙箱按使用时长计费，自托管要自备容器运行时与网络隔离方案。",
+    "alt": [
+      "daytonaio/daytona"
+    ]
+  },
+  {
+    "id": "daytona",
+    "name": "Daytona",
+    "zh": "弹性沙箱基建",
+    "repo": "daytonaio/daytona",
+    "type": "开发工具",
+    "sub": "ADE",
+    "status": "beta",
+    "summary": "弹性隔离的代码执行基础设施，为 AI 生成代码提供运行环境。",
+    "tags": [
+      "沙箱",
+      "弹性",
+      "基础设施"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "自托管依赖 Docker 与编排组件，资源开销高于单容器沙箱方案。",
+    "alt": [
+      "e2b-dev/E2B"
+    ]
+  },
+  {
+    "id": "humanlayer",
+    "name": "HumanLayer",
+    "zh": "人审控制面",
+    "repo": "humanlayer/humanlayer",
+    "type": "开发工具",
+    "sub": "ADE",
+    "status": "watch",
+    "summary": "编码 Agent 的团队协作控制面，任务、会话与审批统一管理。",
+    "tags": [
+      "人审",
+      "协作",
+      "编码 Agent"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "刚转向团队协作控制面，自托管只给参考栈需自行改造；本地构建依赖 Bun、Docker 与 Rust。",
+    "alt": [
+      "All-Hands-AI/OpenHands"
+    ]
+  },
+  {
+    "id": "swe-agent",
+    "name": "SWE-agent",
+    "zh": "自动修 Bug",
+    "repo": "SWE-agent/SWE-agent",
+    "type": "开发工具",
+    "sub": "编码 Agent",
+    "status": "beta",
+    "summary": "读 GitHub Issue 自动定位并修复代码的研究型编码 Agent。",
+    "tags": [
+      "修 Bug",
+      "Issue",
+      "研究"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "面向单条 Issue 的自动修复，长程多文件改造效果不稳定。",
+    "alt": [
+      "All-Hands-AI/OpenHands"
+    ]
   }
 ]

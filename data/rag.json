@@ -249,5 +249,527 @@
     "alt": [
       "qdrant/qdrant"
     ]
+  },
+  {
+    "id": "unstructured",
+    "name": "Unstructured",
+    "zh": "文档解析",
+    "repo": "Unstructured-IO/unstructured",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "beta",
+    "summary": "把 PDF、Office、HTML 等杂乱文档抽成结构化文本，供 RAG 入库。",
+    "tags": [
+      "文档解析",
+      "ETL",
+      "脚本"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "高级版面识别与 OCR 主要在商业托管版，开源版处理扫描件要自己接 OCR。",
+    "alt": [
+      "docling-project/docling"
+    ]
+  },
+  {
+    "id": "docling",
+    "name": "Docling",
+    "zh": "文档转换引擎",
+    "repo": "docling-project/docling",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "beta",
+    "summary": "IBM 开源的文档转结构化工具，PDF、表格、图片统一转成 LLM 友好格式。",
+    "tags": [
+      "文档解析",
+      "PDF",
+      "结构化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "复杂双栏与嵌套表格的中文版面仍在迭代，扫描件质量差时输出会错位。",
+    "alt": [
+      "Unstructured-IO/unstructured"
+    ]
+  },
+  {
+    "id": "markitdown",
+    "name": "MarkItDown",
+    "zh": "格式转换",
+    "repo": "microsoft/markitdown",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "prod",
+    "summary": "微软出的文件转 Markdown 工具，Word、PPT、Excel、音频都能一键转换。",
+    "tags": [
+      "格式转换",
+      "MD导出",
+      "办公文档"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "图片描述与语音转写依赖托管服务，扫描件 PDF 本身不做 OCR。",
+    "alt": [
+      "opendatalab/MinerU"
+    ]
+  },
+  {
+    "id": "mineru",
+    "name": "MinerU",
+    "zh": "PDF解析",
+    "repo": "opendatalab/MinerU",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "prod",
+    "summary": "面向中文复杂文档的解析工具，把论文、教材、表格 PDF 转成干净 Markdown。",
+    "tags": [
+      "中文解析",
+      "PDF",
+      "表格"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "双栏嵌套表格解析时可能串行；4.0 起 Tasks API 与旧接口不兼容，升级要改造。",
+    "alt": [
+      "infiniflow/ragflow"
+    ]
+  },
+  {
+    "id": "chonkie",
+    "name": "Chonkie",
+    "zh": "轻量切分库",
+    "repo": "chonkie-inc/chonkie",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "watch",
+    "summary": "面向 RAG 的轻量文本切分包，按句子、语义、文档结构切块，速度快。",
+    "tags": [
+      "文本切分",
+      "轻量",
+      "脚本"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "预置切分策略以英文分词为主，中文长段落需要自己补分隔规则。",
+    "alt": []
+  },
+  {
+    "id": "kotaemon",
+    "name": "Kotaemon",
+    "zh": "文档对话台",
+    "repo": "Cinnamon/kotaemon",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "beta",
+    "summary": "开源的文档问答前端，自带检索链路与多文档对话界面，部署即可用。",
+    "tags": [
+      "文档对话",
+      "知识库",
+      "界面"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "界面与文档偏英文，中文检索质量取决于外接的 embedding 与重排模型。",
+    "alt": [
+      "Mintplex-Labs/anything-llm"
+    ]
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "zh": "企业知识检索",
+    "repo": "onyx-dot-app/onyx",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "beta",
+    "summary": "企业内部知识库问答平台，连接器接 Slack、Confluence、Drive 等数据源。",
+    "tags": [
+      "企业检索",
+      "连接器",
+      "知识库"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "官方连接器以海外 SaaS 为主，国内文档与 IM 源要自己写适配器。",
+    "alt": [
+      "Mintplex-Labs/anything-llm"
+    ]
+  },
+  {
+    "id": "anything-llm",
+    "name": "AnythingLLM",
+    "zh": "本地知识库",
+    "repo": "Mintplex-Labs/anything-llm",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "prod",
+    "summary": "本地优先的知识库问答工具，文档入库后直接对话，单机即可跑完整链路。",
+    "tags": [
+      "本地知识库",
+      "多文档",
+      "对话"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "多用户权限与协作管控较轻，企业级审计与组织隔离需要二次开发。",
+    "alt": [
+      "onyx-dot-app/onyx"
+    ]
+  },
+  {
+    "id": "chatchat",
+    "name": "Langchain-Chatchat",
+    "zh": "知识库问答",
+    "repo": "chatchat-space/Langchain-Chatchat",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "beta",
+    "summary": "国内较早的本地知识库 RAG 项目，接 Qwen、ChatGLM 等模型做文档问答。",
+    "tags": [
+      "中文RAG",
+      "知识库",
+      "本地部署"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "要自备本地模型与向量库，组件多、配置链路长，升级版本偶有兼容性改动。",
+    "alt": [
+      "netease-youdao/QAnything"
+    ]
+  },
+  {
+    "id": "qanything",
+    "name": "QAnything",
+    "zh": "有道问答系统",
+    "repo": "netease-youdao/QAnything",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "beta",
+    "summary": "网易有道开源的中文问答系统，本地模型加向量检索，开箱答私有文档。",
+    "tags": [
+      "中文RAG",
+      "问答",
+      "知识库"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "默认绑定内置模型与向量检索链路，更换底层检索后端改动较大。",
+    "alt": [
+      "chatchat-space/Langchain-Chatchat"
+    ]
+  },
+  {
+    "id": "opensearch",
+    "name": "OpenSearch",
+    "zh": "开源搜索引擎",
+    "repo": "opensearch-project/OpenSearch",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "prod",
+    "summary": "Elasticsearch 的开源分叉，装 k-NN 插件后可做文本加向量混合检索。",
+    "tags": [
+      "搜索引擎",
+      "混合检索",
+      "分布式"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "向量检索要单独安装 k-NN 插件，集群分片与运维成本高于单机向量库。",
+    "alt": [
+      "vespa-engine/vespa"
+    ]
+  },
+  {
+    "id": "vespa",
+    "name": "Vespa",
+    "zh": "搜索平台",
+    "repo": "vespa-engine/vespa",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "watch",
+    "summary": "老牌分布式搜索平台，文本、向量、结构化字段可在同一查询里混合召回。",
+    "tags": [
+      "搜索平台",
+      "向量检索",
+      "分布式"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "配置语言与部署拓扑都比较重，中小团队上手成本高，更适合大规模检索。",
+    "alt": [
+      "opensearch-project/OpenSearch"
+    ]
+  },
+  {
+    "id": "marqo",
+    "name": "Marqo",
+    "zh": "电商向量搜索",
+    "repo": "marqo-ai/marqo",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "beta",
+    "summary": "开源的端到端向量搜索引擎，内置向量化与混合检索，偏向电商商品发现。",
+    "tags": [
+      "向量搜索",
+      "电商",
+      "混合检索"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "服务端需单独部署，内置模型镜像体积大，纯 CPU 环境建索引很慢。",
+    "alt": [
+      "opensearch-project/OpenSearch"
+    ]
+  },
+  {
+    "id": "txtai",
+    "name": "txtai",
+    "zh": "内嵌语义搜索",
+    "repo": "neuml/txtai",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "beta",
+    "summary": "纯 Python 的嵌入式 AI 框架，语义检索、流水线与工作流都在一个库内完成。",
+    "tags": [
+      "语义搜索",
+      "嵌入式",
+      "轻量"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "索引随进程内存加载，超大规模语料要自己做分片与外部持久化。",
+    "alt": [
+      "chroma-core/chroma"
+    ]
+  },
+  {
+    "id": "lancedb",
+    "name": "LanceDB",
+    "zh": "嵌入式向量库",
+    "repo": "lancedb/lancedb",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "beta",
+    "summary": "基于 Lance 列式格式的嵌入式向量库，多模态数据检索与本地文件友好。",
+    "tags": [
+      "向量库",
+      "嵌入式",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "索引格式跟随 Lance 版本演进，跨大版本升级可能需要重建数据集。",
+    "alt": [
+      "chroma-core/chroma"
+    ]
+  },
+  {
+    "id": "hnswlib",
+    "name": "HNSWlib",
+    "zh": "近邻检索库",
+    "repo": "nmslib/hnswlib",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "beta",
+    "summary": "高性能 HNSW 近邻检索算法库，C++ 加 Python 接口，适合内嵌进服务。",
+    "tags": [
+      "近邻检索",
+      "HNSW",
+      "内存"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只提供内存索引算法，不含持久化服务、元数据过滤与多租户管理。",
+    "alt": [
+      "facebookresearch/faiss"
+    ]
+  },
+  {
+    "id": "sqlite-vec",
+    "name": "sqlite-vec",
+    "zh": "向量扩展",
+    "repo": "asg017/sqlite-vec",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "beta",
+    "summary": "给 SQLite 加向量检索能力的扩展，单文件数据库即可存向量并做近邻查询。",
+    "tags": [
+      "向量索引",
+      "单文件",
+      "数据库"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "单文件嵌入式索引，不适合多进程并发写入，大规模召回性能有限。",
+    "alt": [
+      "pgvector/pgvector"
+    ]
+  },
+  {
+    "id": "nano-graphrag",
+    "name": "nano-graphrag",
+    "zh": "极简图谱",
+    "repo": "gusye1234/nano-graphrag",
+    "type": "检索增强",
+    "sub": "GraphRAG",
+    "status": "watch",
+    "summary": "精简可读的 GraphRAG 实现，用最少代码演示实体抽取与图谱召回流程。",
+    "tags": [
+      "图谱RAG",
+      "轻量",
+      "教学"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "单人维护的教学级代码，缺企业级持久化、权限与并发控制，生产需自行加固。",
+    "alt": [
+      "HKUDS/LightRAG"
+    ]
+  },
+  {
+    "id": "fast-graphrag",
+    "name": "Fast-GraphRAG",
+    "zh": "轻量图谱",
+    "repo": "circlemind-ai/fast-graphrag",
+    "type": "检索增强",
+    "sub": "GraphRAG",
+    "status": "archive",
+    "summary": "轻量 GraphRAG 方案，按查询与数据自适应调整图检索策略，代码比官方版薄。",
+    "tags": [
+      "图谱RAG",
+      "轻量"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仓库已一年多无提交，依赖与接口可能过时，目前只适合参考实现思路。",
+    "alt": [
+      "gusye1234/nano-graphrag"
+    ]
+  },
+  {
+    "id": "fastgpt",
+    "name": "FastGPT",
+    "zh": "知识库平台",
+    "repo": "labring/FastGPT",
+    "type": "检索增强",
+    "sub": "RAG 框架",
+    "status": "beta",
+    "summary": "国产知识库问答平台，RAG 检索加可视化工作流编排开箱即用。",
+    "tags": [
+      "国产",
+      "知识库",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "核心卖点是 RAG 知识库问答，纯 Agent 编排与多 Agent 协作能力弱于同类平台。",
+    "alt": [
+      "langgenius/dify"
+    ]
+  },
+  {
+    "id": "paddleocr",
+    "name": "PaddleOCR",
+    "zh": "OCR工具包",
+    "repo": "PaddlePaddle/PaddleOCR",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "prod",
+    "summary": "百度系 OCR 全家桶，识别、版面分析、表格识别与文档结构化齐全。",
+    "tags": [
+      "OCR",
+      "版面解析",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "强依赖 PaddlePaddle 框架，只要纯 ONNX CPU 推理应改走 RapidOCR 路线。",
+    "alt": [
+      "RapidAI/RapidOCR"
+    ]
+  },
+  {
+    "id": "surya",
+    "name": "surya",
+    "zh": "版面 OCR",
+    "repo": "VikParuchuri/surya",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "beta",
+    "summary": "90+ 语言的 OCR、版面分析、阅读顺序与表格识别一体方案。",
+    "tags": [
+      "OCR",
+      "版面分析",
+      "表格识别"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "英文与多语言版面为主，中文印刷体精度不及 PaddleOCR，首跑需下载模型权重。",
+    "alt": [
+      "PaddlePaddle/PaddleOCR"
+    ]
+  },
+  {
+    "id": "olmocr",
+    "name": "olmOCR",
+    "zh": "文档转写",
+    "repo": "allenai/olmocr",
+    "type": "检索增强",
+    "sub": "文档解析",
+    "status": "beta",
+    "summary": "把 PDF 线性化成干净 Markdown 的离线工具包，面向 LLM 数据集提纯。",
+    "tags": [
+      "文档解析",
+      "OCR",
+      "数据集"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "面向训练集整理的离线管线，单页 GPU 推理慢，扫描模糊页还原质量差。",
+    "alt": [
+      "VikParuchuri/surya"
+    ]
+  },
+  {
+    "id": "clip-retrieval",
+    "name": "CLIP Retrieval",
+    "zh": "图文检索",
+    "repo": "rom1504/clip-retrieval",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "watch",
+    "summary": "计算 CLIP 嵌入并搭图文检索系统，开箱跑向量化与索引流程。",
+    "tags": [
+      "图文检索",
+      "向量检索",
+      "CLIP"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "双塔检索不含重排模型，百万级以上图片库要自己接向量库与过滤管线。",
+    "alt": [
+      "openai/CLIP"
+    ]
+  },
+  {
+    "id": "colpali",
+    "name": "ColPali",
+    "zh": "页面检索",
+    "repo": "illuin-tech/ColPali",
+    "type": "检索增强",
+    "sub": "向量库",
+    "status": "watch",
+    "summary": "按页面图像做多模态检索，把文档截图直接当向量库内容。",
+    "tags": [
+      "图文检索",
+      "视觉检索",
+      "文档检索"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "按整页图像编码吃显存，中文页面效果未充分验证，代码偏研究版本。",
+    "alt": [
+      "rom1504/clip-retrieval"
+    ]
   }
 ]

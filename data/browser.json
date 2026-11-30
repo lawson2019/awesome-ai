@@ -126,5 +126,68 @@
     "host": "yes",
     "doclang": "中文",
     "notes": "要真机或模拟器加 ADB，长链路任务成功率还不稳定，只能当实验。"
+  },
+  {
+    "id": "ui-tars-desktop",
+    "name": "UI-TARS Desktop",
+    "zh": "桌面 Agent",
+    "repo": "bytedance/UI-TARS-desktop",
+    "type": "浏览器与操作",
+    "sub": "电脑操作",
+    "status": "beta",
+    "summary": "字节开源的多模态桌面 Agent 栈，模型与桌面端工具链配套交付。",
+    "tags": [
+      "桌面",
+      "GUI",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "桌面端与 UI-TARS 模型配套使用，跨应用操作的稳定性受屏幕分辨率与控件样式影响。",
+    "alt": [
+      "microsoft/OmniParser"
+    ]
+  },
+  {
+    "id": "omniparser",
+    "name": "OmniParser",
+    "zh": "屏幕解析",
+    "repo": "microsoft/OmniParser",
+    "type": "浏览器与操作",
+    "sub": "电脑操作",
+    "status": "beta",
+    "summary": "把截图解析成带坐标的 UI 元素，给纯视觉 GUI Agent 当感知层。",
+    "tags": [
+      "屏幕解析",
+      "GUI",
+      "视觉"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "需下载视觉模型权重，本地推理建议带 GPU；只出元素框，动作执行要另配 Agent。",
+    "alt": [
+      "bytedance/UI-TARS-desktop"
+    ]
+  },
+  {
+    "id": "agent-zero",
+    "name": "Agent Zero",
+    "zh": "本地沙箱 Agent",
+    "repo": "agent0ai/agent-zero",
+    "type": "浏览器与操作",
+    "sub": "电脑操作",
+    "status": "beta",
+    "summary": "自带 Linux 工作区的开源 Agent，终端、浏览器、桌面应用都能操作。",
+    "tags": [
+      "桌面",
+      "沙箱",
+      "本地执行"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "桌面组件跑在 Docker 沙箱里，挂载本机文件要手动授权；模型需自备 API key。",
+    "alt": [
+      "openinterpreter/openinterpreter"
+    ]
   }
 ]

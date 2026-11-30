@@ -414,5 +414,568 @@
         "u": "https://modelscope.cn/models/BAAI/bge-m3"
       }
     ]
+  },
+  {
+    "id": "qwen3-coder",
+    "name": "Qwen3-Coder",
+    "zh": "千问代码版",
+    "repo": "QwenLM/Qwen3-Coder",
+    "type": "模型",
+    "sub": "代码模型",
+    "status": "prod",
+    "summary": "阿里 Qwen3 家族的代码专用模型，长仓库理解与工具调用是主打方向。",
+    "tags": [
+      "代码模型",
+      "中文团队",
+      "MoE"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "满血 480B 级权重个人跑不动，日常用小尺寸蒸馏版更现实。",
+    "alt": [
+      "deepseek-ai/DeepSeek-Coder-V2"
+    ]
+  },
+  {
+    "id": "minicpm",
+    "name": "MiniCPM",
+    "zh": "面壁小模型",
+    "repo": "OpenBMB/MiniCPM",
+    "type": "模型",
+    "sub": "端侧小模型",
+    "status": "prod",
+    "summary": "面壁智能的端侧小模型家族，2B 级尺寸可在手机与边缘设备跑起来。",
+    "tags": [
+      "端侧小模型",
+      "中文团队",
+      "开源权重"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "2B 级端侧尺寸，长上下文与复杂推理相比旗舰模型明显掉点。",
+    "alt": [
+      "huggingface/smollm"
+    ]
+  },
+  {
+    "id": "minicpm-v",
+    "name": "MiniCPM-V",
+    "zh": "面壁视觉版",
+    "repo": "OpenBMB/MiniCPM-V",
+    "type": "模型",
+    "sub": "多模态模型",
+    "status": "prod",
+    "summary": "端侧视觉语言模型，覆盖图像、视频与文档理解，1B 到 35B 多尺寸。",
+    "tags": [
+      "端侧小模型",
+      "VLM",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "35B-A3B 版显存随图像分辨率上涨，1B 版细粒度文档识别会弱。",
+    "alt": [
+      "deepseek-ai/DeepSeek-VL2"
+    ]
+  },
+  {
+    "id": "qwen3-vl",
+    "name": "Qwen3-VL",
+    "zh": "千问视觉三",
+    "repo": "QwenLM/Qwen3-VL",
+    "type": "模型",
+    "sub": "多模态模型",
+    "status": "prod",
+    "summary": "阿里新一代视觉语言模型系列，文档、GUI 与视频理解统一支持。",
+    "tags": [
+      "VLM",
+      "中文团队",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "高分辨率与视频输入吃显存，量化后小字表格识别容易掉点。",
+    "alt": [
+      "OpenGVLab/InternVL"
+    ]
+  },
+  {
+    "id": "glm-5",
+    "name": "GLM-5",
+    "zh": "GLM-5",
+    "repo": "zai-org/GLM-5",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "beta",
+    "summary": "智谱 GLM-5 家族旗舰权重，面向长周期 Agent 任务与复杂系统编码。",
+    "tags": [
+      "中文团队",
+      "智能体向",
+      "开源权重"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "满血 744B（激活 40B），自托管多卡门槛高，多数场景只能走 API。",
+    "alt": [
+      "MoonshotAI/Kimi-K2"
+    ]
+  },
+  {
+    "id": "glm-45",
+    "name": "GLM-4.5",
+    "zh": "GLM4.5",
+    "repo": "zai-org/GLM-4.5",
+    "type": "模型",
+    "sub": "推理模型",
+    "status": "beta",
+    "summary": "智谱 ARC 方向底座，推理、编码与 Agent 能力合一，MoE 结构。",
+    "tags": [
+      "中文团队",
+      "MoE",
+      "推理模型"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "满血 355B（激活 32B），Air 版才是单机可尝试的尺寸。",
+    "alt": [
+      "QwenLM/Qwen3"
+    ]
+  },
+  {
+    "id": "yi",
+    "name": "Yi",
+    "zh": "零一 Yi",
+    "repo": "01-ai/Yi",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "watch",
+    "summary": "零一万物早期中英双语底座，6B/34B 尺寸曾是国产开源的常用基线。",
+    "tags": [
+      "中文团队",
+      "开源权重",
+      "双语"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "仓库停更近两年，后续版本在 Yi-1.5 独立仓库，新生态适配滞后。",
+    "alt": [
+      "internlm/InternLM"
+    ]
+  },
+  {
+    "id": "internlm",
+    "name": "InternLM",
+    "zh": "书生通用模型",
+    "repo": "internlm/InternLM",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "beta",
+    "summary": "上海 AI Lab 书生通用模型系列，从对话到工具调用一条线覆盖。",
+    "tags": [
+      "中文团队",
+      "开源权重",
+      "通用底座"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "中文资料不少，但社区工具链热度不如 Qwen，新框架适配常晚一步。",
+    "alt": [
+      "01-ai/Yi"
+    ]
+  },
+  {
+    "id": "gemma",
+    "name": "Gemma",
+    "zh": "Gemma",
+    "repo": "google-deepmind/gemma",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "beta",
+    "summary": "Google DeepMind 基于 Gemini 技术的开源权重家族，仓库提供 JAX 调用与微调库。",
+    "tags": [
+      "开源权重",
+      "谷歌",
+      "小模型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仓库是 JAX 使用与微调库，权重在 Hugging Face，非 JAX 生态要自己转格式。",
+    "alt": [
+      "QwenLM/Qwen3"
+    ]
+  },
+  {
+    "id": "deepseek-coder-v2",
+    "name": "DeepSeek-Coder-V2",
+    "zh": "求索代码二代",
+    "repo": "deepseek-ai/DeepSeek-Coder-V2",
+    "type": "模型",
+    "sub": "代码模型",
+    "status": "beta",
+    "summary": "DeepSeek 的 MoE 代码模型，代码智能对齐闭源商用模型。",
+    "tags": [
+      "代码模型",
+      "MoE",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "236B 满血版需多卡，16B 版代码深度与长仓库理解有限。",
+    "alt": [
+      "QwenLM/Qwen3-Coder"
+    ]
+  },
+  {
+    "id": "minimax-m2",
+    "name": "MiniMax-M2",
+    "zh": "MiniMax M2",
+    "repo": "MiniMax-AI/MiniMax-M2",
+    "type": "模型",
+    "sub": "代码模型",
+    "status": "beta",
+    "summary": "MiniMax 的紧凑型 MoE，230B 总参 10B 激活，主打编码与 Agent。",
+    "tags": [
+      "代码模型",
+      "MoE",
+      "智能体向"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "总参 230B，即使只激活 10B，加载全量权重仍需多卡。",
+    "alt": [
+      "MoonshotAI/Kimi-K2"
+    ]
+  },
+  {
+    "id": "mimo",
+    "name": "MiMo",
+    "zh": "小米推理模型",
+    "repo": "XiaomiMiMo/MiMo",
+    "type": "模型",
+    "sub": "推理模型",
+    "status": "beta",
+    "summary": "小米从零训练的 7B 推理模型系列，数学与代码 RL 对齐 o1-mini 级别。",
+    "tags": [
+      "推理模型",
+      "中文团队",
+      "7B"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "7B 小尺寸，数学代码推理强，通用对话与中文写作能力一般。",
+    "alt": [
+      "deepseek-ai/DeepSeek-R1"
+    ]
+  },
+  {
+    "id": "codegeex4",
+    "name": "CodeGeeX4",
+    "zh": "智谱代码四",
+    "repo": "THUDM/CodeGeeX4",
+    "type": "模型",
+    "sub": "代码模型",
+    "status": "beta",
+    "summary": "智谱 9B 多语言代码模型，补全、解释器、函数调用与仓库问答一体。",
+    "tags": [
+      "代码模型",
+      "中文团队",
+      "9B"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "基于 GLM-4-9B 继续训练，仓库权重在 HF，IDE 插件是另外的产品。",
+    "alt": [
+      "deepseek-ai/DeepSeek-Coder-V2"
+    ]
+  },
+  {
+    "id": "deepseek-vl2",
+    "name": "DeepSeek-VL2",
+    "zh": "求索视觉版",
+    "repo": "deepseek-ai/DeepSeek-VL2",
+    "type": "模型",
+    "sub": "多模态模型",
+    "status": "beta",
+    "summary": "DeepSeek 的 MoE 视觉语言模型，面向复杂多模态理解场景。",
+    "tags": [
+      "VLM",
+      "MoE",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "MoE 结构，中文文档解析与新版 Qwen-VL 相比细粒度识别偏弱。",
+    "alt": [
+      "OpenBMB/MiniCPM-V"
+    ]
+  },
+  {
+    "id": "cogvlm2",
+    "name": "CogVLM2",
+    "zh": "视觉二代",
+    "repo": "zai-org/CogVLM2",
+    "type": "模型",
+    "sub": "多模态模型",
+    "status": "beta",
+    "summary": "智基于 Llama3-8B 的开源 VLM，另含视频理解版本。",
+    "tags": [
+      "VLM",
+      "中文团队",
+      "外文基座"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "基座是 Llama3-8B，沿用 Llama 社区许可条款，商用前需核对。",
+    "alt": [
+      "deepseek-ai/DeepSeek-VL2"
+    ]
+  },
+  {
+    "id": "hy-mt2",
+    "name": "Hy-MT2",
+    "zh": "混元翻译模型",
+    "repo": "Tencent-Hunyuan/Hy-MT2",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "beta",
+    "summary": "腾讯混元多语言翻译模型家族，1.8B/7B/30B-A3B 三档，覆盖 33 语种。",
+    "tags": [
+      "翻译模型",
+      "MoE",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "翻译专用模型，通用对话、写作与 Agent 能力不是它的设计目标。",
+    "alt": []
+  },
+  {
+    "id": "starcoder2",
+    "name": "StarCoder2",
+    "zh": "代码二代",
+    "repo": "bigcode-project/starcoder2",
+    "type": "模型",
+    "sub": "代码模型",
+    "status": "watch",
+    "summary": "BigCode 的开源代码模型家族，3B/7B/15B，训练自 600 多种编程语言。",
+    "tags": [
+      "代码模型",
+      "补全模型",
+      "英文社区"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "定位代码补全而非指令跟随，直接下指令写函数效果差。",
+    "alt": [
+      "THUDM/CodeGeeX4"
+    ]
+  },
+  {
+    "id": "smollm",
+    "name": "SmolLM",
+    "zh": "轻量模型",
+    "repo": "huggingface/smollm",
+    "type": "模型",
+    "sub": "端侧小模型",
+    "status": "beta",
+    "summary": "Hugging Face 轻量模型家族，3B 级文本与小尺寸 VLM，主打端侧可跑。",
+    "tags": [
+      "端侧小模型",
+      "英文社区",
+      "开源权重"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "多语只覆盖英法西德意葡 6 种，中文不在官方支持语言内。",
+    "alt": [
+      "OpenBMB/MiniCPM"
+    ]
+  },
+  {
+    "id": "olmo",
+    "name": "OLMo",
+    "zh": "OLMo",
+    "repo": "allenai/OLMo",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "watch",
+    "summary": "Ai2 全开源研究模型，权重、数据与训练代码公开，可追溯复现。",
+    "tags": [
+      "全开源",
+      "英文社区",
+      "研究模型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "本仓库已声明停更，新版训练代码与权重迁到 allenai/OLMo-core。",
+    "alt": [
+      "allenai/OLMoE"
+    ]
+  },
+  {
+    "id": "olmoe",
+    "name": "OLMoE",
+    "zh": "OLMoE",
+    "repo": "allenai/OLMoE",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "watch",
+    "summary": "Ai2 开源 MoE，1.3B 激活 / 6.9B 总参，数据、代码与日志全部公开。",
+    "tags": [
+      "MoE",
+      "全开源",
+      "研究模型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "小尺寸 MoE，评测以英文为主，中文表现缺官方数据。",
+    "alt": [
+      "allenai/OLMo"
+    ]
+  },
+  {
+    "id": "kimi-vl",
+    "name": "Kimi-VL",
+    "zh": "KimiVL",
+    "repo": "moonshotai/Kimi-VL",
+    "type": "模型",
+    "sub": "多模态模型",
+    "status": "watch",
+    "summary": "月之暗面高效 MoE 视觉语言模型，解码器仅激活 2.8B，偏多模态推理。",
+    "tags": [
+      "VLM",
+      "MoE",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仓库偏模型卡与技术报告，推理服务示例要自己接 vLLM 等框架。",
+    "alt": [
+      "zai-org/CogVLM2"
+    ]
+  },
+  {
+    "id": "pythia",
+    "name": "Pythia",
+    "zh": "Pythia",
+    "repo": "EleutherAI/pythia",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "watch",
+    "summary": "EleutherAI 的研究模型套件，配套可解释性与学习动力学分析工具。",
+    "tags": [
+      "研究模型",
+      "可解释性",
+      "英文社区"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "面向可解释性与训练研究，开箱对话体验差，不适合直接做产品后端。",
+    "alt": [
+      "allenai/OLMo"
+    ]
+  },
+  {
+    "id": "grok-1",
+    "name": "Grok-1",
+    "zh": "Grok-1",
+    "repo": "xai-org/grok-1",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "archive",
+    "summary": "xAI 开放的 314B MoE 权重与 JAX 示例代码，研究 MoE 架构的经典样本。",
+    "tags": [
+      "MoE",
+      "开源权重",
+      "经典权重"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "314B 权重需大显存多卡机器，示例 MoE 层未用自定义内核、效率低。",
+    "alt": [
+      "deepseek-ai/DeepSeek-V3"
+    ]
+  },
+  {
+    "id": "chatglm3",
+    "name": "ChatGLM3",
+    "zh": "智谱对话三代",
+    "repo": "zai-org/ChatGLM3",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "archive",
+    "summary": "智谱早期双语对话模型，6B 级尺寸曾是中文开源对话的代表作。",
+    "tags": [
+      "对话模型",
+      "中文团队",
+      "经典权重"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "早期 6B 级对话模板，新工具链适配少，中文能力已被新版 GLM 超越。",
+    "alt": [
+      "zai-org/GLM-130B"
+    ]
+  },
+  {
+    "id": "glm-130b",
+    "name": "GLM-130B",
+    "zh": "百亿底座",
+    "repo": "zai-org/GLM-130B",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "archive",
+    "summary": "早期 130B 双语预训练底座，ICLR 2023 论文的开源权重参考。",
+    "tags": [
+      "通用底座",
+      "双语",
+      "经典权重"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "130B 参数需多卡推理，2022 年架构在效率与中文上均落后新一代。",
+    "alt": [
+      "zai-org/ChatGLM3"
+    ]
+  },
+  {
+    "id": "baichuan2",
+    "name": "Baichuan2",
+    "zh": "百川二代",
+    "repo": "baichuan-inc/Baichuan2",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "archive",
+    "summary": "百川智能早期 7B/13B 对话模型，国产第二代开源 LLM 的代表之一。",
+    "tags": [
+      "对话模型",
+      "中文团队",
+      "经典权重"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "仓库停更超两年，权重不再迭代，社区微调衍生版比原版更常用。",
+    "alt": [
+      "01-ai/Yi"
+    ]
+  },
+  {
+    "id": "gpt-2",
+    "name": "GPT-2",
+    "zh": "GPT-2",
+    "repo": "openai/gpt-2",
+    "type": "模型",
+    "sub": "LLM",
+    "status": "archive",
+    "summary": "OpenAI 初代开源权重与参考实现，理解 LLM 发展脉络的经典样本。",
+    "tags": [
+      "经典权重",
+      "研究参考",
+      "英文社区"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仅作架构与权重的历史参考，文本生成能力远落后当代几 B 小模型。",
+    "alt": []
   }
 ]

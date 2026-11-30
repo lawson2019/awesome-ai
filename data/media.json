@@ -203,5 +203,279 @@
     "host": "yes",
     "doclang": "英文",
     "notes": "训练成本很高，官方权重和闭源差距仍明显，适合研究不适合直接做产品。"
+  },
+  {
+    "id": "cosyvoice",
+    "name": "CosyVoice",
+    "zh": "语音合成",
+    "repo": "FunAudioLLM/CosyVoice",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "prod",
+    "summary": "多语言大模型 TTS，零样本克隆与多方言合成，流式延迟低。",
+    "tags": [
+      "语音合成",
+      "音色克隆",
+      "中文方言"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "零样本相似度依赖参考音频质量，流式与 TensorRT-LLM 加速需额外装依赖。",
+    "alt": [
+      "bilibili/GPT-SoVITS"
+    ]
+  },
+  {
+    "id": "gpt-sovits",
+    "name": "GPT-SoVITS",
+    "zh": "语音克隆",
+    "repo": "bilibili/GPT-SoVITS",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "prod",
+    "summary": "一分钟音频即可少样本克隆音色，中文 TTS 社区生态最完整。",
+    "tags": [
+      "语音合成",
+      "音色克隆",
+      "微调"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "高相似度仍需几分钟目标音频微调训练，底模与产出音色商用前要核对协议。",
+    "alt": [
+      "FunAudioLLM/CosyVoice",
+      "2noise/ChatTTS"
+    ]
+  },
+  {
+    "id": "chattts",
+    "name": "ChatTTS",
+    "zh": "对话语音",
+    "repo": "2noise/ChatTTS",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "面向日常对话的生成式语音模型，口语停顿与语气词自然。",
+    "tags": [
+      "对话语音",
+      "语音合成",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "模型权重 CC BY-NC 4.0 禁商用，代码 AGPLv3+，说话人音色不可长期固定。",
+    "alt": [
+      "FunAudioLLM/CosyVoice"
+    ]
+  },
+  {
+    "id": "index-tts",
+    "name": "IndexTTS",
+    "zh": "可控 TTS",
+    "repo": "index-tts/index-tts",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "工业级零样本 TTS，朗读可控、效率高，中文发音自然。",
+    "tags": [
+      "语音合成",
+      "可控生成",
+      "音色克隆"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "权重走 B 站自定义使用协议，商用需单独授权，长文本推理速度偏慢。",
+    "alt": [
+      "bilibili/GPT-SoVITS"
+    ]
+  },
+  {
+    "id": "sensevoice",
+    "name": "SenseVoice",
+    "zh": "多语 ASR",
+    "repo": "FunAudioLLM/SenseVoice",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "中英日韩粤多语言 ASR，附带语种识别、情绪与音频事件检测。",
+    "tags": [
+      "语音识别",
+      "情绪识别",
+      "多语言"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "只做识别与分类，不提供精细词级时间戳对齐，落地字幕要另接对齐工具。",
+    "alt": [
+      "modelscope/FunASR",
+      "openai/whisper"
+    ]
+  },
+  {
+    "id": "funasr",
+    "name": "FunASR",
+    "zh": "识别工具链",
+    "repo": "modelscope/FunASR",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "阿里系开源 ASR 工具包，含 VAD、标点、说话人分离与流式管线。",
+    "tags": [
+      "语音识别",
+      "工具链",
+      "流式"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "预训练权重托管在 ModelScope，离线部署要自行打包模型，模块拼装门槛偏高。",
+    "alt": [
+      "FunAudioLLM/SenseVoice"
+    ]
+  },
+  {
+    "id": "faster-whisper",
+    "name": "Faster Whisper",
+    "zh": "语音加速",
+    "repo": "SYSTRAN/faster-whisper",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "基于 CTranslate2 的 Whisper 推理实现，CPU 与 GPU 上都更快更省显存。",
+    "tags": [
+      "语音识别",
+      "推理加速",
+      "CPU"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只能推理不能继续训练 Whisper 原版权重，长音频切段与时间戳合并要自己写。",
+    "alt": [
+      "ggml-org/whisper.cpp",
+      "openai/whisper"
+    ]
+  },
+  {
+    "id": "whisper-cpp",
+    "name": "whisper.cpp",
+    "zh": "端侧识别",
+    "repo": "ggml-org/whisper.cpp",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "Whisper 的 C/C++ 移植，纯 CPU 与嵌入式设备上可跑语音识别。",
+    "tags": [
+      "语音识别",
+      "端侧",
+      "C++"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只做推理不支持微调，中文 large 权重需自行转换 ggml 格式，量化后精度有损。",
+    "alt": [
+      "SYSTRAN/faster-whisper"
+    ]
+  },
+  {
+    "id": "rvc-webui",
+    "name": "RVC WebUI",
+    "zh": "语音变声",
+    "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "十分钟内语音数据即可训练音色转换模型，翻唱变声社区主流方案。",
+    "tags": [
+      "音色转换",
+      "语音合成",
+      "WebUI"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "训练前要自己切分标注音频，推理建议配 GPU，冒用他人音色存在版权与合规风险。",
+    "alt": [
+      "bilibili/GPT-SoVITS"
+    ]
+  },
+  {
+    "id": "deepfilternet",
+    "name": "DeepFilterNet",
+    "zh": "深度降噪",
+    "repo": "Rikorose/DeepFilterNet",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "watch",
+    "summary": "深度滤波语音降噪与去混响，模型小，可在 CPU 上实时跑。",
+    "tags": [
+      "语音降噪",
+      "音频增强",
+      "端侧"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只做降噪去混响，不含回声消除，接入实时通话要自己补前端处理管线。",
+    "alt": []
+  },
+  {
+    "id": "qwen-image",
+    "name": "Qwen-Image",
+    "zh": "图像生成",
+    "repo": "QwenLM/Qwen-Image",
+    "type": "生成媒体",
+    "sub": "图像生成",
+    "status": "beta",
+    "summary": "20B MMDiT 图像底座，中文文字渲染与精确编辑是强项，Apache 2.0。",
+    "tags": [
+      "图像生成",
+      "图像编辑",
+      "中文文字"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "20B 权重出图显存占用高，复杂排版仍需多次抽卡，编辑能力看单独的 Edit 权重。",
+    "alt": [
+      "black-forest-labs/flux"
+    ]
+  },
+  {
+    "id": "animatediff",
+    "name": "AnimateDiff",
+    "zh": "图生动效",
+    "repo": "guoyww/AnimateDiff",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "archive",
+    "summary": "即插即用的动画模块，把 SD 系文生图模型变成短视频生成器。",
+    "tags": [
+      "图生视频",
+      "动画",
+      "SD1.5"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "主仓库 2024 年中后停更，仅适配 SD1.5/SDXL，长片段一致性靠社区工作流补。",
+    "alt": [
+      "comfyanonymous/ComfyUI"
+    ]
+  },
+  {
+    "id": "musetalk",
+    "name": "MuseTalk",
+    "zh": "唇形同步",
+    "repo": "TMElyralab/MuseTalk",
+    "type": "生成媒体",
+    "sub": "3D 与数字人",
+    "status": "beta",
+    "summary": "潜空间修复的实时唇形同步，让人物口型对齐给定音频。",
+    "tags": [
+      "唇形同步",
+      "数字人",
+      "音频驱动"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只对齐唇形，需先准备好正面人像视频与音频，侧脸、遮挡或低头时掉点明显。",
+    "alt": [
+      "KwaiVGI/LivePortrait"
+    ]
   }
 ]

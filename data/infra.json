@@ -187,5 +187,325 @@
     "alt": [
       "vllm-project/vllm"
     ]
+  },
+  {
+    "id": "lmdeploy",
+    "name": "LMDeploy",
+    "zh": "部署工具箱",
+    "repo": "InternLM/lmdeploy",
+    "type": "推理部署",
+    "sub": "推理引擎",
+    "status": "prod",
+    "summary": "InternLM 出品的压缩、部署与服务工具箱，TurboMind 引擎在主流 GPU 上落地，国产模型适配快。",
+    "tags": [
+      "推理",
+      "国产框架",
+      "部署"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "TurboMind 加速内核主要面向 NVIDIA 显卡，未收录的模型架构只能走较慢的 PyTorch 后端。",
+    "alt": [
+      "sgl-project/sglang",
+      "ModelTC/lightllm"
+    ]
+  },
+  {
+    "id": "lightllm",
+    "name": "LightLLM",
+    "zh": "轻量高速引擎",
+    "repo": "ModelTC/lightllm",
+    "type": "推理部署",
+    "sub": "推理引擎",
+    "status": "beta",
+    "summary": "Python 写的轻量 LLM 推理服务框架，显存占用小、易扩展，适合单机与多卡自建服务。",
+    "tags": [
+      "推理",
+      "轻量",
+      "脚本"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "模型接入靠社区逐个补，新架构跟进常晚于 vLLM；英文文档为主，中文示例少。",
+    "alt": [
+      "InternLM/lmdeploy",
+      "vllm-project/vllm"
+    ]
+  },
+  {
+    "id": "xorbits-inference",
+    "name": "Xorbits Inference",
+    "zh": "异构推理平台",
+    "repo": "xorbitsai/inference",
+    "type": "推理部署",
+    "sub": "推理引擎",
+    "status": "beta",
+    "summary": "覆盖语言、视觉、嵌入等模型的推理平台，多引擎接异构硬件，从笔记本到分布式集群都能部署。",
+    "tags": [
+      "推理",
+      "异构硬件",
+      "多引擎"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "平台层较厚，底层仍封装 vLLM、llama.cpp 等引擎，单机跑小模型场景用偏重。",
+    "alt": [
+      "triton-inference-server/server"
+    ]
+  },
+  {
+    "id": "openvino",
+    "name": "OpenVINO",
+    "zh": "英特尔推理包",
+    "repo": "openvinotoolkit/openvino",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "beta",
+    "summary": "英特尔开源的模型优化与部署工具包，CPU、核显与 NPU 上跑推理的成熟后端。",
+    "tags": [
+      "NPU",
+      "CPU",
+      "英特尔"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "优化深度绑定 Intel CPU/iGPU/NPU，换到 NVIDIA 或 AMD 显卡上基本吃不到它的优化。",
+    "alt": [
+      "ggml-org/llama.cpp"
+    ]
+  },
+  {
+    "id": "triton-server",
+    "name": "Triton Inference Server",
+    "zh": "多模型服务端",
+    "repo": "triton-inference-server/server",
+    "type": "推理部署",
+    "sub": "服务化",
+    "status": "prod",
+    "summary": "NVIDIA 出品的多框架推理服务端，统一 HTTP/gRPC 接口，云侧与边缘都能部署。",
+    "tags": [
+      "服务化",
+      "多框架",
+      "GPU"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "模型仓库与 backend 配置流程重，纯 LLM 对话场景相比 vLLM 多一层服务抽象。",
+    "alt": [
+      "kserve/kserve",
+      "vllm-project/vllm"
+    ]
+  },
+  {
+    "id": "kserve",
+    "name": "KServe",
+    "zh": "K8s 推理编排",
+    "repo": "kserve/kserve",
+    "type": "推理部署",
+    "sub": "服务化",
+    "status": "beta",
+    "summary": "Kubernetes 上的标准化推理服务平台，把多框架模型包装成可伸缩的在线服务。",
+    "tags": [
+      "K8s",
+      "服务化",
+      "编排"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "必须跑在 Kubernetes 集群上，单机裸机无法直接起服务；抽象层对小规模部署偏繁。",
+    "alt": [
+      "triton-inference-server/server"
+    ]
+  },
+  {
+    "id": "mnn",
+    "name": "MNN",
+    "zh": "端侧轻量引擎",
+    "repo": "alibaba/MNN",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "prod",
+    "summary": "阿里开源的端侧轻量推理引擎，手机、IoT 上跑 LLM 与多模态模型，包体小、无依赖。",
+    "tags": [
+      "端侧",
+      "移动端",
+      "嵌入式"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "主线是手机与嵌入式端侧，服务器多卡高并发不是产品方向；LLM 支持的模型列表有限。",
+    "alt": [
+      "Tencent/ncnn",
+      "ollama/ollama"
+    ]
+  },
+  {
+    "id": "ncnn",
+    "name": "ncnn",
+    "zh": "端侧推理框架",
+    "repo": "Tencent/ncnn",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "beta",
+    "summary": "腾讯开源的移动端推理框架，无第三方依赖，CPU 与 Vulkan 后端覆盖手机、嵌入式与浏览器。",
+    "tags": [
+      "端侧",
+      "移动端",
+      "CV"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "起家于移动端 CV，LLM 推理支持较晚且模型覆盖少；不带 OpenAI 兼容接口，要自己包服务。",
+    "alt": [
+      "alibaba/MNN"
+    ]
+  },
+  {
+    "id": "powerinfer",
+    "name": "PowerInfer",
+    "zh": "本地混合推理",
+    "repo": "Tiiny-AI/PowerInfer",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "watch",
+    "summary": "面向本地部署的高速 LLM 服务，CPU+GPU 混合调度稀疏激活，消费级显卡也能跑大模型。",
+    "tags": [
+      "本地",
+      "消费级",
+      "混合算力"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "靠 CPU+GPU 分层切分吃稀疏激活，硬件组合挑内存与显存；仓库转出原高校组织后 issue 响应不稳。",
+    "alt": [
+      "ollama/ollama",
+      "ggml-org/llama.cpp"
+    ]
+  },
+  {
+    "id": "llamafile",
+    "name": "llamafile",
+    "zh": "单文件跑模型",
+    "repo": "mozilla-ai/llamafile",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "beta",
+    "summary": "把模型和运行时打成单个可执行文件，双击即跑，免装依赖分发 LLM 的最简方式。",
+    "tags": [
+      "单文件",
+      "本地",
+      "无依赖"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "底层基于 llama.cpp，新模型与量化格式跟进慢；主要支持 x86 桌面平台，ARM 手机端能力有限。",
+    "alt": [
+      "ggml-org/llama.cpp"
+    ]
+  },
+  {
+    "id": "mistral-rs",
+    "name": "mistral.rs",
+    "zh": "Rust 推理库",
+    "repo": "EricLBuehler/mistral.rs",
+    "type": "推理部署",
+    "sub": "推理引擎",
+    "status": "watch",
+    "summary": "Rust 实现的 LLM 推理库，无 Python 依赖，CPU 与 CUDA 后端都支持，便于嵌入生产二进制。",
+    "tags": [
+      "Rust",
+      "CPU",
+      "端侧"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "个人主导项目，新模型架构跟进比官方引擎慢；只提供推理库，服务化组件要自己补。",
+    "alt": [
+      "ggml-org/llama.cpp"
+    ]
+  },
+  {
+    "id": "dynamo",
+    "name": "Dynamo",
+    "zh": "数据中心推理",
+    "repo": "ai-dynamo/dynamo",
+    "type": "推理部署",
+    "sub": "调度与缓存",
+    "status": "beta",
+    "summary": "面向数据中心的分布式推理服务框架，做前缀缓存复用与多模型调度，压低大规模部署成本。",
+    "tags": [
+      "分布式",
+      "高吞吐",
+      "调度"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "面向数据中心多节点部署，单机或小集群收益有限；调度与缓存配置链路复杂。",
+    "alt": [
+      "vllm-project/vllm"
+    ]
+  },
+  {
+    "id": "llm-d",
+    "name": "llm-d",
+    "zh": "K8s 推理优化",
+    "repo": "llm-d/llm-d",
+    "type": "推理部署",
+    "sub": "调度与缓存",
+    "status": "watch",
+    "summary": "Kubernetes 上的高性能推理项目，围绕现代加速卡做路由、调度与批处理优化。",
+    "tags": [
+      "K8s",
+      "调度",
+      "推理"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "项目较新，组件与 CRD 仍在快速变动；强依赖 Kubernetes 与 Gateway API Inference Extension。",
+    "alt": [
+      "kserve/kserve"
+    ]
+  },
+  {
+    "id": "gptcache",
+    "name": "GPTCache",
+    "zh": "语义缓存层",
+    "repo": "zilliztech/GPTCache",
+    "type": "推理部署",
+    "sub": "调度与缓存",
+    "status": "beta",
+    "summary": "LLM 语义缓存层，按相似度命中历史问答，可挂到 LangChain、llama_index 链路上降本。",
+    "tags": [
+      "缓存",
+      "语义匹配",
+      "降本"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "语义命中阈值要自己调，阈值松了会把不相关答案当缓存返回；相似度检索依赖外接向量库。",
+    "alt": [
+      "berriai/litellm"
+    ]
+  },
+  {
+    "id": "vllm-ascend",
+    "name": "vLLM Ascend",
+    "zh": "昇腾推理后端",
+    "repo": "vllm-project/vllm-ascend",
+    "type": "推理部署",
+    "sub": "端侧推理",
+    "status": "watch",
+    "summary": "vLLM 的昇腾 NPU 社区插件，补齐国产加速卡跑主流大模型的后端缺口。",
+    "tags": [
+      "昇腾",
+      "NPU",
+      "国产芯片"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "跟随 vLLM 主干版本节奏，版本错配要等插件适配；只支持昇腾 NPU，NVIDIA 卡用不上。",
+    "alt": [
+      "vllm-project/vllm"
+    ]
   }
 ]

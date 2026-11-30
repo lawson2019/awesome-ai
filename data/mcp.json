@@ -205,5 +205,537 @@
     "alt": [
       "github/github-mcp-server"
     ]
+  },
+  {
+    "id": "mcp-inspector",
+    "name": "MCP Inspector",
+    "zh": "MCP 调试器",
+    "repo": "modelcontextprotocol/inspector",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "prod",
+    "summary": "官方 MCP 调试工具，可视化查看 server 的工具、资源与报错，排障首选。",
+    "tags": [
+      "MCP",
+      "调试",
+      "官方"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "内置的 mcpdo 连接 CLI 仍是 experimental，输出结构后续可能调整。",
+    "alt": [
+      "modelcontextprotocol/servers"
+    ]
+  },
+  {
+    "id": "mcp-go-sdk",
+    "name": "MCP Go SDK",
+    "zh": "MCP Go SDK",
+    "repo": "modelcontextprotocol/go-sdk",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "prod",
+    "summary": "官方 Go 实现，与 Google 合作维护，写 Go 语言 MCP server/client 的基准库。",
+    "tags": [
+      "MCP",
+      "SDK",
+      "Go"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生态成熟度不及 Python/TS SDK，部分协议新特性跟进相对滞后。",
+    "alt": [
+      "modelcontextprotocol/python-sdk"
+    ]
+  },
+  {
+    "id": "mcp-csharp-sdk",
+    "name": "MCP C# SDK",
+    "zh": "MCP C# SDK",
+    "repo": "modelcontextprotocol/csharp-sdk",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "官方 C# 实现，与微软合作维护，.NET 工程接入 MCP 的起点。",
+    "tags": [
+      "MCP",
+      "SDK",
+      "C#"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "以 .NET 8+ 为目标框架，老版本 .NET Framework 项目不能直接套用。",
+    "alt": [
+      "modelcontextprotocol/typescript-sdk"
+    ]
+  },
+  {
+    "id": "mcp-rust-sdk",
+    "name": "MCP Rust SDK",
+    "zh": "MCP Rust SDK",
+    "repo": "modelcontextprotocol/rust-sdk",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "官方 Rust 实现，适合把 MCP 工具链编译进原生二进制服务。",
+    "tags": [
+      "MCP",
+      "SDK",
+      "Rust"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "API 随协议版本调整较频繁，锁定版本时要逐条对照 changelog。",
+    "alt": [
+      "modelcontextprotocol/python-sdk"
+    ]
+  },
+  {
+    "id": "microsoft-mcp",
+    "name": "Microsoft MCP",
+    "zh": "微软官方 MCP 集",
+    "repo": "microsoft/mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "微软官方 monorepo，集中放 Azure、Fabric 等 MCP server 的源码与工程基建。",
+    "tags": [
+      "MCP",
+      "官方",
+      "Azure"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "单仓多 server，发布节奏按子项目走，升级时要分别看各 server 的 changelog。",
+    "alt": [
+      "awslabs/mcp"
+    ]
+  },
+  {
+    "id": "aws-mcp",
+    "name": "AWS MCP Servers",
+    "zh": "AWS 官方 MCP 集",
+    "repo": "awslabs/mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "AWS 官方维护的一组 server，覆盖 EKS、ECR、Finch 等云上资源操作。",
+    "tags": [
+      "MCP",
+      "官方",
+      "AWS"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "现行版本只支持 stdio，SSE 已在大版本中移除，Streamable HTTP 仍在开发。",
+    "alt": [
+      "microsoft/mcp"
+    ]
+  },
+  {
+    "id": "cloudflare-mcp",
+    "name": "Cloudflare MCP Servers",
+    "zh": "Cloudflare MCP 集",
+    "repo": "cloudflare/mcp-server-cloudflare",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "Cloudflare 官方多产品 MCP，把 DNS、Workers、浏览器渲染等能力开放给 Agent。",
+    "tags": [
+      "MCP",
+      "官方",
+      "Cloudflare"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "旧 /sse 路径已 410 下线，客户端要改连 /mcp；部分产品功能属付费套餐。",
+    "alt": [
+      "awslabs/mcp"
+    ]
+  },
+  {
+    "id": "docker-mcp-gateway",
+    "name": "Docker MCP Gateway",
+    "zh": "Docker MCP 网关",
+    "repo": "docker/mcp-gateway",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "beta",
+    "summary": "Docker 官方 MCP 网关插件，统一托管多个 server 并处理密钥与 OAuth 流程。",
+    "tags": [
+      "MCP",
+      "网关",
+      "Docker"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "密钥依赖 Docker Desktop 的 secrets 管理，无头 Linux 环境不能照搬桌面配置。",
+    "alt": [
+      "metatool-ai/metamcp"
+    ]
+  },
+  {
+    "id": "metamcp",
+    "name": "MetaMCP",
+    "zh": "MCP 聚合网关",
+    "repo": "metatool-ai/metamcp",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "watch",
+    "summary": "一个 Docker 里跑的 MCP 聚合、编排与中间件网关，可给 server 分组挂公共端点。",
+    "tags": [
+      "MCP",
+      "网关",
+      "聚合"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "作者公开承认近期维护延迟，目前仅保证合并 PR，新功能排期不确定。",
+    "alt": [
+      "IBM/mcp-context-forge"
+    ]
+  },
+  {
+    "id": "mcp-proxy",
+    "name": "MCP Proxy",
+    "zh": "MCP 传输代理",
+    "repo": "sparfenyuk/mcp-proxy",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "beta",
+    "summary": "在 stdio 与 SSE/Streamable HTTP 之间双向桥接，让本地 server 能接远程客户端。",
+    "tags": [
+      "MCP",
+      "代理",
+      "传输"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只做传输层转发，鉴权与工具白名单需要在两侧另行配置。",
+    "alt": [
+      "docker/mcp-gateway"
+    ]
+  },
+  {
+    "id": "mcp-context-forge",
+    "name": "MCP Context Forge",
+    "zh": "MCP 网关中台",
+    "repo": "IBM/mcp-context-forge",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "beta",
+    "summary": "IBM 出品的 AI 网关，在 MCP/A2A/REST 前统一鉴权、限流、护栏与服务发现。",
+    "tags": [
+      "MCP",
+      "网关",
+      "权限"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "本地开发也必须配 JWT_SECRET_KEY 与 AUTH_ENCRYPTION_SECRET，缺密钥直接起不来。",
+    "alt": [
+      "metatool-ai/metamcp"
+    ]
+  },
+  {
+    "id": "mcp-scan",
+    "name": "Agent Scan",
+    "zh": "MCP 安全扫描",
+    "repo": "invariantlabs-ai/mcp-scan",
+    "type": "Agent 协议",
+    "sub": "MCP 生态",
+    "status": "beta",
+    "summary": "Snyk 旗下 Agent 组件扫描器，查已装 MCP server 与 skill 里的注入和恶意载荷。",
+    "tags": [
+      "安全",
+      "扫描",
+      "MCP"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "扫描会按配置拉起 stdio server 并发出网络请求，评估第三方配置时务必先放进沙箱。",
+    "alt": []
+  },
+  {
+    "id": "postgres-mcp",
+    "name": "Postgres MCP Pro",
+    "zh": "Postgres MCP",
+    "repo": "crystaldba/postgres-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "带索引建议、执行计划与健康检查的 Postgres server，可配只读模式与安全 SQL 解析。",
+    "tags": [
+      "MCP",
+      "数据库",
+      "PostgreSQL"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "SSE 与 HTTP 传输默认不带鉴权，暴露到公网前必须自己再加一层认证。",
+    "alt": [
+      "benborla/mcp-server-mysql"
+    ]
+  },
+  {
+    "id": "mysql-mcp-server",
+    "name": "MySQL MCP Server",
+    "zh": "MySQL MCP",
+    "repo": "benborla/mcp-server-mysql",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "只读访问 MySQL 的 MCP server，供 Agent 读库表结构并执行只读查询。",
+    "tags": [
+      "MCP",
+      "数据库",
+      "MySQL"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "默认只读，写操作要靠环境变量显式打开；远程模式用 bearer token 鉴权。",
+    "alt": [
+      "crystaldba/postgres-mcp"
+    ]
+  },
+  {
+    "id": "exa-mcp-server",
+    "name": "Exa MCP",
+    "zh": "Exa 网页搜索",
+    "repo": "exa-labs/exa-mcp-server",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "Exa 语义搜索与网页抓取 MCP，给 Agent 带来按语义检索网页的能力。",
+    "tags": [
+      "MCP",
+      "搜索",
+      "爬虫"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "匿名托管版有限流，更高额度与 Exa Agent 能力需要 OAuth 或自备 API key。",
+    "alt": [
+      "tavily-ai/tavily-mcp"
+    ]
+  },
+  {
+    "id": "tavily-mcp",
+    "name": "Tavily MCP",
+    "zh": "Tavily 搜索",
+    "repo": "tavily-ai/tavily-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "面向 Agent 的搜索 MCP，提供实时网页搜索、正文提取、站点地图与爬取。",
+    "tags": [
+      "MCP",
+      "搜索",
+      "研究"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "必须自备 Tavily API key，按调用量计费，匿名无法直接使用。",
+    "alt": [
+      "exa-labs/exa-mcp-server"
+    ]
+  },
+  {
+    "id": "browsermcp",
+    "name": "Browser MCP",
+    "zh": "浏览器控制 MCP",
+    "repo": "BrowserMCP/mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "通过浏览器扩展把当前 Chrome 标签页交给 Agent 控制，复用已登录的会话状态。",
+    "tags": [
+      "MCP",
+      "浏览器",
+      "自动化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "需要 Node 24 与 Chromium 内核浏览器，Firefox 没有 debugger API 无法支持；扩展首启要手动核对六位码。",
+    "alt": [
+      "microsoft/playwright-mcp"
+    ]
+  },
+  {
+    "id": "browser-tools-mcp",
+    "name": "Browser Tools MCP",
+    "zh": "浏览器日志",
+    "repo": "AgentDeskAI/browser-tools-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "在 Cursor 等 IDE 里直接读取浏览器控制台日志、网络请求与页面源码的调试 server。",
+    "tags": [
+      "MCP",
+      "浏览器",
+      "调试"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "要求 Node 22.19 以上；Windows 下 npx 找不到时要改用 cmd /c 调用。",
+    "alt": [
+      "microsoft/playwright-mcp"
+    ]
+  },
+  {
+    "id": "mcp-atlassian",
+    "name": "MCP Atlassian",
+    "zh": "Atlassian MCP",
+    "repo": "sooperset/mcp-atlassian",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "对接 Confluence 与 Jira 的 MCP server，让 Agent 读文档、查工单并检索项目。",
+    "tags": [
+      "MCP",
+      "协作",
+      "Jira"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "Cloud 版要个人 API token，Server/Data Center 改用 PAT；权限范围建议给到最小必要。",
+    "alt": [
+      "larksuite/lark-openapi-mcp"
+    ]
+  },
+  {
+    "id": "lark-openapi-mcp",
+    "name": "Lark OpenAPI MCP",
+    "zh": "飞书官方 MCP",
+    "repo": "larksuite/lark-openapi-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "飞书官方 OpenAPI MCP，把云文档、消息、日历等接口封装成 Agent 可调用的工具。",
+    "tags": [
+      "MCP",
+      "飞书",
+      "协作"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "以用户身份调用要自建飞书应用并配 OAuth 回调 localhost:3000/callback；版本仍标 Beta，接口可能调整。",
+    "alt": [
+      "sooperset/mcp-atlassian"
+    ]
+  },
+  {
+    "id": "mcp-12306",
+    "name": "12306 MCP",
+    "zh": "12306 购票搜索",
+    "repo": "Joooook/12306-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "watch",
+    "summary": "非官方 12306 余票查询 MCP，让 Agent 按日期、区间与车次检索火车票。",
+    "tags": [
+      "MCP",
+      "出行",
+      "中文数据"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "依赖非官方页面接口，12306 改版可能随时失效；运行需 Node 18+，调试模式另需 Node 22.19+。",
+    "alt": []
+  },
+  {
+    "id": "antv-chart-mcp",
+    "name": "AntV MCP Chart",
+    "zh": "AntV 图表 MCP",
+    "repo": "antvis/mcp-server-chart",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "蚂蚁 AntV 出品的图表 MCP，26+ 图表类型把结构化数据交给 Agent 直接出图。",
+    "tags": [
+      "MCP",
+      "可视化",
+      "图表"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "默认走公共渲染服务，私有化部署要自配渲染器与 SERVICE_ID；数据出本地需评估。",
+    "alt": []
+  },
+  {
+    "id": "rednote-mcp",
+    "name": "RedNote MCP",
+    "zh": "小红书 MCP",
+    "repo": "iFurySt/RedNote-MCP",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "watch",
+    "summary": "小红书内容访问 MCP，基于 Playwright 让 Agent 读笔记、搜帖子与取评论。",
+    "tags": [
+      "MCP",
+      "小红书",
+      "中文数据"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "首次 init 扫码登录，cookie 存本地 ~/.mcp/rednote/cookies.json；登录态过期要重新扫码，账号有风控风险。",
+    "alt": []
+  },
+  {
+    "id": "wenyan-mcp",
+    "name": "Wenyan MCP",
+    "zh": "公众号排版 MCP",
+    "repo": "caol64/wenyan-mcp",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "文颜 MCP，把 Markdown 排版后一键发布到微信公众号、知乎与今日头条。",
+    "tags": [
+      "MCP",
+      "公众号",
+      "排版"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "发布依赖公众号后台登录态，文章先进草稿箱，封面与摘要仍需人工在后台确认。",
+    "alt": []
+  },
+  {
+    "id": "figma-context-mcp",
+    "name": "Figma Context MCP",
+    "zh": "Figma 设计稿 MCP",
+    "repo": "GLips/Figma-Context-MCP",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "prod",
+    "summary": "把 Figma 设计稿的布局与组件信息喂给编码 Agent，减少对着截图猜样式。",
+    "tags": [
+      "MCP",
+      "设计",
+      "Figma"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "必须自己在 Figma 后台生成个人 access token；只能读取账号有权限访问的文件。",
+    "alt": []
+  },
+  {
+    "id": "word-mcp-server",
+    "name": "Word MCP Server",
+    "zh": "Word 文档 MCP",
+    "repo": "GongRzhe/Office-Word-MCP-Server",
+    "type": "Agent 协议",
+    "sub": "MCP 服务",
+    "status": "beta",
+    "summary": "用 python-docx 读写 Word 文档的 MCP server，让 Agent 生成与修改 .docx。",
+    "tags": [
+      "MCP",
+      "Office",
+      "文档"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "单人维护的社区实现，复杂排版（样式继承、目录域）支持有限，复杂模板要手工补。",
+    "alt": []
   }
 ]

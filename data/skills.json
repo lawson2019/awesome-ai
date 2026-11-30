@@ -165,5 +165,371 @@
     "alt": [
       "anthropics/skills"
     ]
+  },
+  {
+    "id": "agentskills-spec",
+    "name": "Agent Skills Spec",
+    "zh": "技能开放规范",
+    "repo": "agentskills/agentskills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "prod",
+    "summary": "Agent Skills 开放格式的标准仓库，定义 SKILL.md 元数据、触发时机与目录加载约定。",
+    "tags": [
+      "规范",
+      "标准",
+      "跨厂商"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "规范只定格式与目录约定，不含可执行能力；各 Agent 对触发与脚本的支持程度仍有差异。",
+    "alt": [
+      "anthropics/skills"
+    ]
+  },
+  {
+    "id": "skills-cli",
+    "name": "Skills CLI",
+    "zh": "技能安装器",
+    "repo": "vercel-labs/skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "prod",
+    "summary": "一条 npx 命令把技能装进 Claude Code、Codex、Cursor 等 Agent。",
+    "tags": [
+      "CLI",
+      "安装器",
+      "跨平台"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "安装路径按各 Agent 的目录约定写入，自定义技能目录要手动核对落点是否正确。",
+    "alt": [
+      "davila7/claude-code-templates"
+    ]
+  },
+  {
+    "id": "addyosmani-agent-skills",
+    "name": "Addy Agent Skills",
+    "zh": "工程技能库",
+    "repo": "addyosmani/agent-skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "prod",
+    "summary": "资深工程师的质量门禁与开发流程打包成 26 个技能，覆盖接口设计到代码评审全周期。",
+    "tags": [
+      "工程流程",
+      "质量门禁",
+      "插件命令"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "与内置 /review 等同名命令冲突时，必须走 /agent-skills:review 这类命名空间形式调用。",
+    "alt": [
+      "mattpocock/skills"
+    ]
+  },
+  {
+    "id": "mattpocock-skills",
+    "name": "Matt Pocock Skills",
+    "zh": "实战工程技能",
+    "repo": "mattpocock/skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "TypeScript 作者自用的一组小而可组合的工程技能，不绑定特定流程框架，可自行改造。",
+    "tags": [
+      "TypeScript",
+      "工程实践",
+      "可组合"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "插件与 skills.sh 两种装法只能二选一，混装会把同一批技能在项目里重复装两遍。",
+    "alt": [
+      "addyosmani/agent-skills"
+    ]
+  },
+  {
+    "id": "claude-code-templates",
+    "name": "Claude Code Templates",
+    "zh": "组件目录与 CLI",
+    "repo": "davila7/claude-code-templates",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "收录近两千个 Claude Code 技能、子 Agent、命令与 hook 的目录，CLI 一键把文件落位。",
+    "tags": [
+      "组件目录",
+      "命令行",
+      "Hook"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "条目由社区提交，质量参差；安装前先在目录页预览它会写入哪些文件，别整包照搬。",
+    "alt": [
+      "vercel-labs/skills"
+    ]
+  },
+  {
+    "id": "vercel-agent-skills",
+    "name": "Vercel Agent Skills",
+    "zh": "Vercel 官方技能集",
+    "repo": "vercel-labs/agent-skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "Vercel 按开放格式发布的官方技能集，面向前端工程与部署相关场景。",
+    "tags": [
+      "前端",
+      "官方",
+      "部署"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例与指引偏向 Vercel 工具链，换到其他部署平台时部分操作步骤要自行调整。",
+    "alt": [
+      "emilkowalski/skills"
+    ]
+  },
+  {
+    "id": "alirezarezvani-skills",
+    "name": "Claude Skills Pack",
+    "zh": "技能大合集",
+    "repo": "alirezarezvani/claude-skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "400 余个跨工程、产品、营销、合规场景的技能与插件，仓库内附逐条加载验证记录。",
+    "tags": [
+      "技能合集",
+      "跨平台",
+      "场景全"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "全量安装体积大，技能之间互相引用；建议按工程、营销分组挑选，不要一次性全装。",
+    "alt": [
+      "wshobson/agents"
+    ]
+  },
+  {
+    "id": "emilkowalski-skills",
+    "name": "Emilkowalski Skills",
+    "zh": "设计动效技能",
+    "repo": "emilkowalski/skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "动画与设计决策技能，帮编码 Agent 判断动效、交互与视觉取舍是否站得住脚。",
+    "tags": [
+      "设计",
+      "动效",
+      "前端"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "取舍标准来自作者本人的设计工程经验，审美体系偏个人化，照搬未必贴合自家产品。",
+    "alt": [
+      "vercel-labs/agent-skills"
+    ]
+  },
+  {
+    "id": "scientific-agent-skills",
+    "name": "Scientific Agent Skills",
+    "zh": "科研技能库",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "177 个生物、化学、医学、物理与数据分析科研技能，按开放规范跨多种 Agent 可用。",
+    "tags": [
+      "科研",
+      "数据分析",
+      "垂直领域"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "文档类技能已从官方仓库剔除；部分科研数据库检索要自备账号或接口密钥才能跑通。",
+    "alt": []
+  },
+  {
+    "id": "diagram-design",
+    "name": "Diagram Design",
+    "zh": "图表绘制技能",
+    "repo": "cathrynlavery/diagram-design",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "把需求画成自包含 HTML 加 SVG 图表，52 种图型，不走 Mermaid 模板套话生成。",
+    "tags": [
+      "图表",
+      "SVG",
+      "文档可视化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "产出是静态 HTML/SVG 文件，不支持导出可二次编辑的交互图表，改图要回到代码层。",
+    "alt": []
+  },
+  {
+    "id": "unslop",
+    "name": "Unslop",
+    "zh": "界面去 AI 味",
+    "repo": "heydamir/unslop",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "把 AI 生成的千篇一律界面逐屏改出设计方向，覆盖仪表盘、应用与落地页。",
+    "tags": [
+      "UI",
+      "设计改版",
+      "前端"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只改视觉与文案层，不重构业务逻辑；版本更新依赖 Claude Code 插件机制推送。",
+    "alt": [
+      "pbakaus/impeccable"
+    ]
+  },
+  {
+    "id": "impeccable",
+    "name": "Impeccable",
+    "zh": "设计审计 Hook",
+    "repo": "pbakaus/impeccable",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "给编码 Agent 装设计规范审查 hook，收工前扫出低对比、小字号等 AI 粗糙问题。",
+    "tags": [
+      "设计审计",
+      "Hook",
+      "质量检查"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "对比度、小字号等规则要渲染页面才能判定，只扫源码的 JSX/TSX 会漏掉视觉类问题。",
+    "alt": [
+      "heydamir/unslop"
+    ]
+  },
+  {
+    "id": "skillspector",
+    "name": "SkillSpector",
+    "zh": "技能安全扫描器",
+    "repo": "NVIDIA/skillspector",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "安装前扫描技能仓库与压缩包，检出提示注入、数据外泄与供应链风险并输出报告。",
+    "tags": [
+      "安全扫描",
+      "供应链",
+      "评测工具"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "以静态规则为主，LLM 语义分析是可选项；误报需要靠 baseline 规则逐条手动压制。",
+    "alt": []
+  },
+  {
+    "id": "claude-skills-zh",
+    "name": "Claude Code Skills ZH",
+    "zh": "中文技能精选集",
+    "repo": "laolaoshiren/claude-code-skills-zh",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "面向中文开发者的技能精选，覆盖公众号、小红书、飞书、企微场景，含 20 余个原创技能。",
+    "tags": [
+      "中文",
+      "技能合集",
+      "本土场景"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "原创技能只有 20 余个，其余是链接索引；技能按 Claude Code 目录约定编写，换 harness 要改路径。",
+    "alt": [
+      "anthropics/skills"
+    ]
+  },
+  {
+    "id": "book-to-skill",
+    "name": "Book to Skill",
+    "zh": "文档转技能工具",
+    "repo": "virgiliojr94/book-to-skill",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "beta",
+    "summary": "把技术书、文档目录或资料集提炼成一个可安装的 Agent 技能，供工作时查阅引用。",
+    "tags": [
+      "脚手架",
+      "知识打包",
+      "文档转换"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "长文档切分与提炼质量依赖底层模型，大部头转出的技能要人工核对引用是否准确。",
+    "alt": []
+  },
+  {
+    "id": "nuwa-skill",
+    "name": "Nuwa Skill",
+    "zh": "人格蒸馏技能",
+    "repo": "alchaincyf/nuwa-skill",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "watch",
+    "summary": "输入一个人物名，自动调研并提炼其心智模型与表达风格，蒸馏成可复用的技能。",
+    "tags": [
+      "人格模拟",
+      "知识蒸馏",
+      "中文"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "蒸馏结论来自公开网络资料，人物观点可能失真；单人维护，迭代节奏与路线都不稳定。",
+    "alt": [
+      "titanwings/distilly"
+    ]
+  },
+  {
+    "id": "last30days-skill",
+    "name": "Last30Days",
+    "zh": "跨平台调研技能",
+    "repo": "mvanhorn/last30days-skill",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "watch",
+    "summary": "并行检索 Reddit、X、YouTube、HN 等平台近 30 天内容，按互动量合成一份调研简报。",
+    "tags": [
+      "调研",
+      "信息检索",
+      "跨平台"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "Reddit、HN 免配置可用，X、YouTube、TikTok 等渠道要自备账号会话或 API 密钥才能解锁。",
+    "alt": []
+  },
+  {
+    "id": "marketing-skills",
+    "name": "Marketing Skills",
+    "zh": "营销技能库",
+    "repo": "coreyhaines31/marketingskills",
+    "type": "Agent 协议",
+    "sub": "Skill",
+    "status": "watch",
+    "summary": "覆盖 CRO、文案、SEO、分析与增长工程的营销技能集，兼容开放规范下的各 Agent。",
+    "tags": [
+      "营销",
+      "增长",
+      "文案"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "README 夹带作者代理机构与付费培训引流，部分工具集成属于商业合作项，选型时需甄别。",
+    "alt": []
   }
 ]

@@ -62,9 +62,12 @@ def fetch_one(repo: str) -> dict:
 def main() -> int:
     entries = []
     for path in sorted(DATA.glob("*.json")):
-        if path.name == "meta.json":
+        if path.name in {"meta.json", "history.json"}:
             continue
-        entries.extend(json.loads(path.read_text(encoding="utf-8")))
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(rows, list):
+            continue
+        entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo"))
 
     repos = sorted({e["repo"] for e in entries})
     print(f"repos: {len(repos)}", file=sys.stderr)

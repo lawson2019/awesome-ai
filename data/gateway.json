@@ -70,5 +70,27 @@
     "host": "yes",
     "doclang": "英文",
     "notes": "自托管要 ClickHouse，数据量一大运维成本就上来了，先算存储。"
+  },
+  {
+    "id": "agent-router",
+    "name": "Agent Router",
+    "zh": "AI 模型网关",
+    "repo": "theagentrouter/agent-router",
+    "type": "AI 网关",
+    "sub": "多模型路由",
+    "status": "beta",
+    "summary": "Envoy 生态的 AI 流量控制面，OpenAI 兼容入口统一路由多家模型，带配额、限流与故障转移。",
+    "tags": [
+      "网关",
+      "路由",
+      "多供应商"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "自身不带推理引擎，必须外接 vLLM、Ollama 等后端；刚从 Envoy 迁出更名，文档与版本仍在切换。",
+    "alt": [
+      "berriai/litellm",
+      "higress-group/higress"
+    ]
   }
 ]

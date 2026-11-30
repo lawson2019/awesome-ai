@@ -234,11 +234,11 @@ select:focus{border-color:var(--lime)}
 .card:active{transform:none;box-shadow:2px 2px 0 var(--shadow)}
 .card-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .logo-img{
-  width:26px;height:26px;flex:none;border:2px solid #2b3044;background:#0e111b;
-  image-rendering:auto;filter:saturate(.85);
+  width:30px;height:30px;flex:none;border:2px solid #2b3044;background:#eef1f8;
+  padding:2px;object-fit:contain;image-rendering:auto;
 }
 .logo-gh{
-  width:26px;height:26px;flex:none;border:2px solid #2b3044;background:#0e111b;
+  width:30px;height:30px;flex:none;border:2px solid #2b3044;background:#0e111b;
   display:inline-flex;align-items:center;justify-content:center;color:#5f6a8a;
 }
 .logo-gh svg{width:16px;height:16px}

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-11-30",
- "count": 131,
+ "count": 338,
  "repos": {
   "AUTOMATIC1111/stable-diffusion-webui": {
    "repo": "AUTOMATIC1111/stable-diffusion-webui",
@@ -786,6 +786,1248 @@
    "repo": "yzfly/Awesome-MCP-ZH",
    "stars": 7876,
    "updated": "2026-11-14",
+   "license": "MIT"
+  },
+  "01-ai/Yi": {
+   "repo": "01-ai/Yi",
+   "stars": 7824,
+   "updated": "2024-11-27",
+   "license": "Apache-2.0"
+  },
+  "2noise/ChatTTS": {
+   "repo": "2noise/ChatTTS",
+   "stars": 40050,
+   "updated": "2026-04-10",
+   "license": "AGPL-3.0"
+  },
+  "AgentDeskAI/browser-tools-mcp": {
+   "repo": "AgentDeskAI/browser-tools-mcp",
+   "stars": 7345,
+   "updated": "2026-10-27",
+   "license": "MIT"
+  },
+  "BradyFU/Awesome-Multimodal-Large-Language-Models": {
+   "repo": "BradyFU/Awesome-Multimodal-Large-Language-Models",
+   "stars": 18098,
+   "updated": "2026-10-29",
+   "license": "not specified"
+  },
+  "BrowserMCP/mcp": {
+   "repo": "BrowserMCP/mcp",
+   "stars": 7430,
+   "updated": "2026-11-12",
+   "license": "Apache-2.0"
+  },
+  "Cinnamon/kotaemon": {
+   "repo": "Cinnamon/kotaemon",
+   "stars": 25942,
+   "updated": "2026-05-30",
+   "license": "Apache-2.0"
+  },
+  "ConardLi/easy-dataset": {
+   "repo": "ConardLi/easy-dataset",
+   "stars": 15149,
+   "updated": "2026-05-01",
+   "license": "not identifiable by github"
+  },
+  "Dao-AILab/flash-attention": {
+   "repo": "Dao-AILab/flash-attention",
+   "stars": 25360,
+   "updated": "2026-11-30",
+   "license": "BSD-3-Clause"
+  },
+  "EleutherAI/pythia": {
+   "repo": "EleutherAI/pythia",
+   "stars": 3011,
+   "updated": "2025-11-15",
+   "license": "Apache-2.0"
+  },
+  "EricLBuehler/mistral.rs": {
+   "repo": "EricLBuehler/mistral.rs",
+   "stars": 7885,
+   "updated": "2026-11-20",
+   "license": "MIT"
+  },
+  "FoundationAgents/MetaGPT": {
+   "repo": "FoundationAgents/MetaGPT",
+   "stars": 71525,
+   "updated": "2026-01-21",
+   "license": "MIT"
+  },
+  "FoundationAgents/OpenManus": {
+   "repo": "FoundationAgents/OpenManus",
+   "stars": 59060,
+   "updated": "2026-08-16",
+   "license": "MIT"
+  },
+  "FunAudioLLM/CosyVoice": {
+   "repo": "FunAudioLLM/CosyVoice",
+   "stars": 24577,
+   "updated": "2026-05-25",
+   "license": "Apache-2.0"
+  },
+  "FunAudioLLM/SenseVoice": {
+   "repo": "FunAudioLLM/SenseVoice",
+   "stars": 9843,
+   "updated": "2026-09-30",
+   "license": "MIT"
+  },
+  "GLips/Figma-Context-MCP": {
+   "repo": "GLips/Figma-Context-MCP",
+   "stars": 16348,
+   "updated": "2026-06-24",
+   "license": "MIT"
+  },
+  "Giskard-AI/giskard": {
+   "repo": "Giskard-AI/giskard",
+   "stars": 5977,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "GongRzhe/Office-Word-MCP-Server": {
+   "repo": "GongRzhe/Office-Word-MCP-Server",
+   "stars": 2113,
+   "updated": "2025-12-31",
+   "license": "MIT"
+  },
+  "HqWu-HITCS/Awesome-Chinese-LLM": {
+   "repo": "HqWu-HITCS/Awesome-Chinese-LLM",
+   "stars": 22782,
+   "updated": "2026-05-10",
+   "license": "not specified"
+  },
+  "IBM/mcp-context-forge": {
+   "repo": "IBM/mcp-context-forge",
+   "stars": 4914,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "InternLM/lmdeploy": {
+   "repo": "InternLM/lmdeploy",
+   "stars": 8163,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "InternLM/xtuner": {
+   "repo": "InternLM/xtuner",
+   "stars": 5222,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "Joooook/12306-mcp": {
+   "repo": "Joooook/12306-mcp",
+   "stars": 2483,
+   "updated": "2026-07-31",
+   "license": "MIT"
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+   "repo": "K-Dense-AI/scientific-agent-skills",
+   "stars": 59006,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "Lightning-AI/litgpt": {
+   "repo": "Lightning-AI/litgpt",
+   "stars": 13769,
+   "updated": "2026-11-10",
+   "license": "Apache-2.0"
+  },
+  "MiniMax-AI/MiniMax-M2": {
+   "repo": "MiniMax-AI/MiniMax-M2",
+   "stars": 2604,
+   "updated": "2026-10-26",
+   "license": "not identifiable by github"
+  },
+  "Mintplex-Labs/anything-llm": {
+   "repo": "Mintplex-Labs/anything-llm",
+   "stars": 68782,
+   "updated": "2026-11-24",
+   "license": "MIT"
+  },
+  "ModelTC/lightllm": {
+   "repo": "ModelTC/lightllm",
+   "stars": 4379,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "NVIDIA/NeMo": {
+   "repo": "NVIDIA/NeMo",
+   "stars": 18799,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "NVIDIA/garak": {
+   "repo": "NVIDIA/garak",
+   "stars": 10250,
+   "updated": "2026-11-25",
+   "license": "Apache-2.0"
+  },
+  "NVIDIA/skillspector": {
+   "repo": "NVIDIA/skillspector",
+   "stars": 28262,
+   "updated": "2026-11-29",
+   "license": "Apache-2.0"
+  },
+  "NirDiamant/GenAI_Agents": {
+   "repo": "NirDiamant/GenAI_Agents",
+   "stars": 25164,
+   "updated": "2026-11-24",
+   "license": "not identifiable by github"
+  },
+  "NirDiamant/RAG_Techniques": {
+   "repo": "NirDiamant/RAG_Techniques",
+   "stars": 30582,
+   "updated": "2026-11-02",
+   "license": "not identifiable by github"
+  },
+  "NovaSky-AI/SkyRL": {
+   "repo": "NovaSky-AI/SkyRL",
+   "stars": 2586,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "OpenBMB/ChatDev": {
+   "repo": "OpenBMB/ChatDev",
+   "stars": 34904,
+   "updated": "2026-10-30",
+   "license": "Apache-2.0"
+  },
+  "OpenBMB/MiniCPM": {
+   "repo": "OpenBMB/MiniCPM",
+   "stars": 11939,
+   "updated": "2026-11-09",
+   "license": "Apache-2.0"
+  },
+  "OpenBMB/MiniCPM-V": {
+   "repo": "OpenBMB/MiniCPM-V",
+   "stars": 27217,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "OpenBMB/XAgent": {
+   "repo": "OpenBMB/XAgent",
+   "stars": 8546,
+   "updated": "2026-07-31",
+   "license": "Apache-2.0"
+  },
+  "PaddlePaddle/PaddleOCR": {
+   "repo": "PaddlePaddle/PaddleOCR",
+   "stars": 93491,
+   "updated": "2026-09-16",
+   "license": "Apache-2.0"
+  },
+  "QwenLM/Qwen-Image": {
+   "repo": "QwenLM/Qwen-Image",
+   "stars": 8511,
+   "updated": "2026-02-10",
+   "license": "Apache-2.0"
+  },
+  "QwenLM/Qwen3-Coder": {
+   "repo": "QwenLM/Qwen3-Coder",
+   "stars": 16879,
+   "updated": "2026-03-24",
+   "license": "not specified"
+  },
+  "QwenLM/Qwen3-VL": {
+   "repo": "QwenLM/Qwen3-VL",
+   "stars": 20277,
+   "updated": "2026-01-30",
+   "license": "Apache-2.0"
+  },
+  "RVC-Project/Retrieval-based-Voice-Conversion-WebUI": {
+   "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+   "stars": 39393,
+   "updated": "2026-08-04",
+   "license": "MIT"
+  },
+  "Rikorose/DeepFilterNet": {
+   "repo": "Rikorose/DeepFilterNet",
+   "stars": 5138,
+   "updated": "2026-11-06",
+   "license": "not identifiable by github"
+  },
+  "SWE-agent/SWE-agent": {
+   "repo": "SWE-agent/SWE-agent",
+   "stars": 20896,
+   "updated": "2026-07-16",
+   "license": "MIT"
+  },
+  "SWE-bench/SWE-bench": {
+   "repo": "SWE-bench/SWE-bench",
+   "stars": 6267,
+   "updated": "2026-09-02",
+   "license": "MIT"
+  },
+  "SYSTRAN/faster-whisper": {
+   "repo": "SYSTRAN/faster-whisper",
+   "stars": 27124,
+   "updated": "2026-11-12",
+   "license": "MIT"
+  },
+  "Significant-Gravitas/AutoGPT": {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "stars": 188230,
+   "updated": "2026-11-26",
+   "license": "not identifiable by github"
+  },
+  "THUDM/AgentBench": {
+   "repo": "THUDM/AgentBench",
+   "stars": 3836,
+   "updated": "2026-02-08",
+   "license": "Apache-2.0"
+  },
+  "THUDM/CodeGeeX4": {
+   "repo": "THUDM/CodeGeeX4",
+   "stars": 2614,
+   "updated": "2024-08-25",
+   "license": "Apache-2.0"
+  },
+  "THUDM/slime": {
+   "repo": "THUDM/slime",
+   "stars": 8893,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "TMElyralab/MuseTalk": {
+   "repo": "TMElyralab/MuseTalk",
+   "stars": 7087,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "Tencent-Hunyuan/Hy-MT2": {
+   "repo": "Tencent-Hunyuan/Hy-MT2",
+   "stars": 1807,
+   "updated": "2026-08-26",
+   "license": "not identifiable by github"
+  },
+  "Tencent/ncnn": {
+   "repo": "Tencent/ncnn",
+   "stars": 24121,
+   "updated": "2026-11-26",
+   "license": "not identifiable by github"
+  },
+  "Tiiny-AI/PowerInfer": {
+   "repo": "Tiiny-AI/PowerInfer",
+   "stars": 9901,
+   "updated": "2026-05-11",
+   "license": "MIT"
+  },
+  "UKGovernmentBEIS/inspect_ai": {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "stars": 3367,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "Unstructured-IO/unstructured": {
+   "repo": "Unstructured-IO/unstructured",
+   "stars": 15809,
+   "updated": "2026-11-24",
+   "license": "Apache-2.0"
+  },
+  "VikParuchuri/surya": {
+   "repo": "VikParuchuri/surya",
+   "stars": 21635,
+   "updated": "2026-11-13",
+   "license": "Apache-2.0"
+  },
+  "XiaomiMiMo/MiMo": {
+   "repo": "XiaomiMiMo/MiMo",
+   "stars": 2414,
+   "updated": "2026-10-29",
+   "license": "Apache-2.0"
+  },
+  "addyosmani/agent-skills": {
+   "repo": "addyosmani/agent-skills",
+   "stars": 121481,
+   "updated": "2026-11-24",
+   "license": "MIT"
+  },
+  "agent0ai/agent-zero": {
+   "repo": "agent0ai/agent-zero",
+   "stars": 20030,
+   "updated": "2026-11-20",
+   "license": "not identifiable by github"
+  },
+  "agentscope-ai/agentscope": {
+   "repo": "agentscope-ai/agentscope",
+   "stars": 36926,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "agentskills/agentskills": {
+   "repo": "agentskills/agentskills",
+   "stars": 27763,
+   "updated": "2026-11-04",
+   "license": "Apache-2.0"
+  },
+  "ai-dynamo/dynamo": {
+   "repo": "ai-dynamo/dynamo",
+   "stars": 8594,
+   "updated": "2026-11-30",
+   "license": "not identifiable by github"
+  },
+  "alchaincyf/nuwa-skill": {
+   "repo": "alchaincyf/nuwa-skill",
+   "stars": 39371,
+   "updated": "2026-11-21",
+   "license": "MIT"
+  },
+  "alibaba/MNN": {
+   "repo": "alibaba/MNN",
+   "stars": 16658,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "alirezarezvani/claude-skills": {
+   "repo": "alirezarezvani/claude-skills",
+   "stars": 30678,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "allenai/OLMo": {
+   "repo": "allenai/OLMo",
+   "stars": 6759,
+   "updated": "2025-11-24",
+   "license": "Apache-2.0"
+  },
+  "allenai/OLMoE": {
+   "repo": "allenai/OLMoE",
+   "stars": 1107,
+   "updated": "2025-03-14",
+   "license": "Apache-2.0"
+  },
+  "allenai/olmocr": {
+   "repo": "allenai/olmocr",
+   "stars": 19870,
+   "updated": "2026-03-25",
+   "license": "Apache-2.0"
+  },
+  "anthropics/prompt-eng-interactive-tutorial": {
+   "repo": "anthropics/prompt-eng-interactive-tutorial",
+   "stars": 40039,
+   "updated": "2024-04-08",
+   "license": "not specified"
+  },
+  "antvis/mcp-server-chart": {
+   "repo": "antvis/mcp-server-chart",
+   "stars": 4423,
+   "updated": "2026-08-27",
+   "license": "MIT"
+  },
+  "argilla-io/argilla": {
+   "repo": "argilla-io/argilla",
+   "stars": 5218,
+   "updated": "2025-08-05",
+   "license": "Apache-2.0"
+  },
+  "argilla-io/distilabel": {
+   "repo": "argilla-io/distilabel",
+   "stars": 3473,
+   "updated": "2025-12-15",
+   "license": "Apache-2.0"
+  },
+  "asg017/sqlite-vec": {
+   "repo": "asg017/sqlite-vec",
+   "stars": 8291,
+   "updated": "2026-05-18",
+   "license": "Apache-2.0"
+  },
+  "awslabs/mcp": {
+   "repo": "awslabs/mcp",
+   "stars": 9974,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "baichuan-inc/Baichuan2": {
+   "repo": "baichuan-inc/Baichuan2",
+   "stars": 4069,
+   "updated": "2024-11-08",
+   "license": "Apache-2.0"
+  },
+  "benborla/mcp-server-mysql": {
+   "repo": "benborla/mcp-server-mysql",
+   "stars": 2229,
+   "updated": "2026-07-27",
+   "license": "MIT"
+  },
+  "bigcode-project/starcoder2": {
+   "repo": "bigcode-project/starcoder2",
+   "stars": 2098,
+   "updated": "2024-03-06",
+   "license": "Apache-2.0"
+  },
+  "bilibili/GPT-SoVITS": {
+   "repo": "bilibili/GPT-SoVITS",
+   "stars": 64325,
+   "updated": "2026-11-11",
+   "license": "MIT"
+  },
+  "bitsandbytes-foundation/bitsandbytes": {
+   "repo": "bitsandbytes-foundation/bitsandbytes",
+   "stars": 8560,
+   "updated": "2026-11-27",
+   "license": "MIT"
+  },
+  "bytedance/UI-TARS-desktop": {
+   "repo": "bytedance/UI-TARS-desktop",
+   "stars": 39595,
+   "updated": "2026-10-09",
+   "license": "Apache-2.0"
+  },
+  "camel-ai/camel": {
+   "repo": "camel-ai/camel",
+   "stars": 18084,
+   "updated": "2026-11-23",
+   "license": "Apache-2.0"
+  },
+  "caol64/wenyan-mcp": {
+   "repo": "caol64/wenyan-mcp",
+   "stars": 1363,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "cathrynlavery/diagram-design": {
+   "repo": "cathrynlavery/diagram-design",
+   "stars": 75831,
+   "updated": "2026-11-26",
+   "license": "MIT"
+  },
+  "chatchat-space/Langchain-Chatchat": {
+   "repo": "chatchat-space/Langchain-Chatchat",
+   "stars": 38710,
+   "updated": "2025-11-10",
+   "license": "Apache-2.0"
+  },
+  "chonkie-inc/chonkie": {
+   "repo": "chonkie-inc/chonkie",
+   "stars": 4858,
+   "updated": "2026-08-26",
+   "license": "MIT"
+  },
+  "circlemind-ai/fast-graphrag": {
+   "repo": "circlemind-ai/fast-graphrag",
+   "stars": 3976,
+   "updated": "2025-11-01",
+   "license": "MIT"
+  },
+  "cloudflare/mcp-server-cloudflare": {
+   "repo": "cloudflare/mcp-server-cloudflare",
+   "stars": 4505,
+   "updated": "2026-10-22",
+   "license": "Apache-2.0"
+  },
+  "coreyhaines31/marketingskills": {
+   "repo": "coreyhaines31/marketingskills",
+   "stars": 63515,
+   "updated": "2026-11-26",
+   "license": "MIT"
+  },
+  "coze-dev/coze-studio": {
+   "repo": "coze-dev/coze-studio",
+   "stars": 21838,
+   "updated": "2026-07-29",
+   "license": "Apache-2.0"
+  },
+  "crystaldba/postgres-mcp": {
+   "repo": "crystaldba/postgres-mcp",
+   "stars": 3506,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "currentslab/awesome-vector-search": {
+   "repo": "currentslab/awesome-vector-search",
+   "stars": 1596,
+   "updated": "2026-07-06",
+   "license": "MIT"
+  },
+  "dair-ai/Prompt-Engineering-Guide": {
+   "repo": "dair-ai/Prompt-Engineering-Guide",
+   "stars": 80462,
+   "updated": "2026-03-11",
+   "license": "MIT"
+  },
+  "dataelement/bisheng": {
+   "repo": "dataelement/bisheng",
+   "stars": 12463,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "datawhalechina/happy-llm": {
+   "repo": "datawhalechina/happy-llm",
+   "stars": 35161,
+   "updated": "2026-08-08",
+   "license": "not identifiable by github"
+  },
+  "datawhalechina/llm-cookbook": {
+   "repo": "datawhalechina/llm-cookbook",
+   "stars": 24958,
+   "updated": "2025-06-12",
+   "license": "not specified"
+  },
+  "datawhalechina/llm-universe": {
+   "repo": "datawhalechina/llm-universe",
+   "stars": 14356,
+   "updated": "2026-11-25",
+   "license": "not specified"
+  },
+  "datawhalechina/self-llm": {
+   "repo": "datawhalechina/self-llm",
+   "stars": 32890,
+   "updated": "2026-11-17",
+   "license": "Apache-2.0"
+  },
+  "davila7/claude-code-templates": {
+   "repo": "davila7/claude-code-templates",
+   "stars": 34427,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "daytonaio/daytona": {
+   "repo": "daytonaio/daytona",
+   "stars": 71233,
+   "updated": "2026-06-25",
+   "license": "not specified"
+  },
+  "deepseek-ai/DeepSeek-Coder-V2": {
+   "repo": "deepseek-ai/DeepSeek-Coder-V2",
+   "stars": 7043,
+   "updated": "2025-11-11",
+   "license": "MIT"
+  },
+  "deepseek-ai/DeepSeek-VL2": {
+   "repo": "deepseek-ai/DeepSeek-VL2",
+   "stars": 5420,
+   "updated": "2025-02-26",
+   "license": "MIT"
+  },
+  "deepseek-ai/awesome-deepseek-integration": {
+   "repo": "deepseek-ai/awesome-deepseek-integration",
+   "stars": 40086,
+   "updated": "2026-11-13",
+   "license": "CC0-1.0"
+  },
+  "docker/mcp-gateway": {
+   "repo": "docker/mcp-gateway",
+   "stars": 1654,
+   "updated": "2026-11-19",
+   "license": "MIT"
+  },
+  "docling-project/docling": {
+   "repo": "docling-project/docling",
+   "stars": 71218,
+   "updated": "2026-11-28",
+   "license": "MIT"
+  },
+  "e2b-dev/E2B": {
+   "repo": "e2b-dev/E2B",
+   "stars": 15073,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "emilkowalski/skills": {
+   "repo": "emilkowalski/skills",
+   "stars": 61345,
+   "updated": "2026-11-29",
+   "license": "MIT"
+  },
+  "exa-labs/exa-mcp-server": {
+   "repo": "exa-labs/exa-mcp-server",
+   "stars": 5283,
+   "updated": "2026-11-21",
+   "license": "MIT"
+  },
+  "ggml-org/whisper.cpp": {
+   "repo": "ggml-org/whisper.cpp",
+   "stars": 55683,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "google-deepmind/gemma": {
+   "repo": "google-deepmind/gemma",
+   "stars": 5886,
+   "updated": "2026-11-25",
+   "license": "Apache-2.0"
+  },
+  "google-gemini/cookbook": {
+   "repo": "google-gemini/cookbook",
+   "stars": 18068,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "google/tunix": {
+   "repo": "google/tunix",
+   "stars": 2527,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "guoyww/AnimateDiff": {
+   "repo": "guoyww/AnimateDiff",
+   "stars": 12306,
+   "updated": "2024-07-17",
+   "license": "Apache-2.0"
+  },
+  "gusye1234/nano-graphrag": {
+   "repo": "gusye1234/nano-graphrag",
+   "stars": 4014,
+   "updated": "2026-01-27",
+   "license": "MIT"
+  },
+  "heydamir/unslop": {
+   "repo": "heydamir/unslop",
+   "stars": 23782,
+   "updated": "2026-11-15",
+   "license": "CC-BY-4.0"
+  },
+  "huggingface/alignment-handbook": {
+   "repo": "huggingface/alignment-handbook",
+   "stars": 5726,
+   "updated": "2026-09-23",
+   "license": "Apache-2.0"
+  },
+  "huggingface/lighteval": {
+   "repo": "huggingface/lighteval",
+   "stars": 2595,
+   "updated": "2026-10-29",
+   "license": "MIT"
+  },
+  "huggingface/smollm": {
+   "repo": "huggingface/smollm",
+   "stars": 3969,
+   "updated": "2026-10-03",
+   "license": "Apache-2.0"
+  },
+  "humanlayer/humanlayer": {
+   "repo": "humanlayer/humanlayer",
+   "stars": 12978,
+   "updated": "2026-11-23",
+   "license": "Apache-2.0"
+  },
+  "iFurySt/RedNote-MCP": {
+   "repo": "iFurySt/RedNote-MCP",
+   "stars": 1136,
+   "updated": "2025-05-11",
+   "license": "MIT"
+  },
+  "illuin-tech/ColPali": {
+   "repo": "illuin-tech/ColPali",
+   "stars": 2862,
+   "updated": "2026-08-24",
+   "license": "MIT"
+  },
+  "inclusionAI/AReaL": {
+   "repo": "inclusionAI/AReaL",
+   "stars": 5944,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "index-tts/index-tts": {
+   "repo": "index-tts/index-tts",
+   "stars": 25356,
+   "updated": "2026-09-29",
+   "license": "not identifiable by github"
+  },
+  "internlm/InternLM": {
+   "repo": "internlm/InternLM",
+   "stars": 7277,
+   "updated": "2025-07-24",
+   "license": "Apache-2.0"
+  },
+  "invariantlabs-ai/mcp-scan": {
+   "repo": "invariantlabs-ai/mcp-scan",
+   "stars": 3293,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "karpathy/nanoGPT": {
+   "repo": "karpathy/nanoGPT",
+   "stars": 65211,
+   "updated": "2025-11-12",
+   "license": "MIT"
+  },
+  "karpathy/nn-zero-to-hero": {
+   "repo": "karpathy/nn-zero-to-hero",
+   "stars": 26101,
+   "updated": "2024-02-20",
+   "license": "MIT"
+  },
+  "kserve/kserve": {
+   "repo": "kserve/kserve",
+   "stars": 6279,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "labring/FastGPT": {
+   "repo": "labring/FastGPT",
+   "stars": 30123,
+   "updated": "2026-11-30",
+   "license": "not identifiable by github"
+  },
+  "lancedb/lancedb": {
+   "repo": "lancedb/lancedb",
+   "stars": 12005,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "langchain-ai/deepagents": {
+   "repo": "langchain-ai/deepagents",
+   "stars": 31690,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "langflow-ai/langflow": {
+   "repo": "langflow-ai/langflow",
+   "stars": 157029,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "langwatch/langwatch": {
+   "repo": "langwatch/langwatch",
+   "stars": 5059,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "laolaoshiren/claude-code-skills-zh": {
+   "repo": "laolaoshiren/claude-code-skills-zh",
+   "stars": 928,
+   "updated": "2026-11-29",
+   "license": "MIT"
+  },
+  "larksuite/lark-openapi-mcp": {
+   "repo": "larksuite/lark-openapi-mcp",
+   "stars": 881,
+   "updated": "2025-08-14",
+   "license": "MIT"
+  },
+  "lastmile-ai/mcp-agent": {
+   "repo": "lastmile-ai/mcp-agent",
+   "stars": 8595,
+   "updated": "2026-01-25",
+   "license": "Apache-2.0"
+  },
+  "letta-ai/letta": {
+   "repo": "letta-ai/letta",
+   "stars": 25598,
+   "updated": "2026-10-18",
+   "license": "Apache-2.0"
+  },
+  "linkedin/Liger-Kernel": {
+   "repo": "linkedin/Liger-Kernel",
+   "stars": 6717,
+   "updated": "2026-11-30",
+   "license": "BSD-2-Clause"
+  },
+  "llm-d/llm-d": {
+   "repo": "llm-d/llm-d",
+   "stars": 5386,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "marqo-ai/marqo": {
+   "repo": "marqo-ai/marqo",
+   "stars": 5025,
+   "updated": "2026-04-10",
+   "license": "Apache-2.0"
+  },
+  "mattpocock/skills": {
+   "repo": "mattpocock/skills",
+   "stars": 335963,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "mem0ai/mem0": {
+   "repo": "mem0ai/mem0",
+   "stars": 69660,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "meta-pytorch/torchtune": {
+   "repo": "meta-pytorch/torchtune",
+   "stars": 5826,
+   "updated": "2026-11-19",
+   "license": "BSD-3-Clause"
+  },
+  "metatool-ai/metamcp": {
+   "repo": "metatool-ai/metamcp",
+   "stars": 2759,
+   "updated": "2026-11-12",
+   "license": "MIT"
+  },
+  "microsoft/ML-For-Beginners": {
+   "repo": "microsoft/ML-For-Beginners",
+   "stars": 92544,
+   "updated": "2026-11-06",
+   "license": "MIT"
+  },
+  "microsoft/OmniParser": {
+   "repo": "microsoft/OmniParser",
+   "stars": 25658,
+   "updated": "2026-11-25",
+   "license": "CC-BY-4.0"
+  },
+  "microsoft/PyRIT": {
+   "repo": "microsoft/PyRIT",
+   "stars": 5199,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "microsoft/TaskWeaver": {
+   "repo": "microsoft/TaskWeaver",
+   "stars": 6156,
+   "updated": "2026-03-23",
+   "license": "MIT"
+  },
+  "microsoft/markitdown": {
+   "repo": "microsoft/markitdown",
+   "stars": 199068,
+   "updated": "2026-11-07",
+   "license": "MIT"
+  },
+  "microsoft/mcp": {
+   "repo": "microsoft/mcp",
+   "stars": 3906,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "microsoft/semantic-kernel": {
+   "repo": "microsoft/semantic-kernel",
+   "stars": 28819,
+   "updated": "2026-11-27",
+   "license": "MIT"
+  },
+  "mistralai/cookbook": {
+   "repo": "mistralai/cookbook",
+   "stars": 2372,
+   "updated": "2026-11-24",
+   "license": "MIT"
+  },
+  "mlflow/mlflow": {
+   "repo": "mlflow/mlflow",
+   "stars": 29028,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "modelcontextprotocol/csharp-sdk": {
+   "repo": "modelcontextprotocol/csharp-sdk",
+   "stars": 4665,
+   "updated": "2026-11-24",
+   "license": "not identifiable by github"
+  },
+  "modelcontextprotocol/go-sdk": {
+   "repo": "modelcontextprotocol/go-sdk",
+   "stars": 5413,
+   "updated": "2026-11-27",
+   "license": "not identifiable by github"
+  },
+  "modelcontextprotocol/inspector": {
+   "repo": "modelcontextprotocol/inspector",
+   "stars": 11390,
+   "updated": "2026-11-27",
+   "license": "not identifiable by github"
+  },
+  "modelcontextprotocol/rust-sdk": {
+   "repo": "modelcontextprotocol/rust-sdk",
+   "stars": 4165,
+   "updated": "2026-11-26",
+   "license": "not identifiable by github"
+  },
+  "modelscope/FunASR": {
+   "repo": "modelscope/FunASR",
+   "stars": 21174,
+   "updated": "2026-11-28",
+   "license": "MIT"
+  },
+  "modelscope/evalscope": {
+   "repo": "modelscope/evalscope",
+   "stars": 3751,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "modelscope/ms-swift": {
+   "repo": "modelscope/ms-swift",
+   "stars": 16193,
+   "updated": "2026-11-28",
+   "license": "Apache-2.0"
+  },
+  "moonshotai/Kimi-VL": {
+   "repo": "moonshotai/Kimi-VL",
+   "stars": 1228,
+   "updated": "2025-07-15",
+   "license": "MIT"
+  },
+  "mosaicml/composer": {
+   "repo": "mosaicml/composer",
+   "stars": 5504,
+   "updated": "2026-04-29",
+   "license": "Apache-2.0"
+  },
+  "mozilla-ai/llamafile": {
+   "repo": "mozilla-ai/llamafile",
+   "stars": 26754,
+   "updated": "2026-11-05",
+   "license": "not identifiable by github"
+  },
+  "mvanhorn/last30days-skill": {
+   "repo": "mvanhorn/last30days-skill",
+   "stars": 77831,
+   "updated": "2026-11-28",
+   "license": "MIT"
+  },
+  "n8n-io/n8n": {
+   "repo": "n8n-io/n8n",
+   "stars": 212535,
+   "updated": "2026-11-30",
+   "license": "not identifiable by github"
+  },
+  "netease-youdao/QAnything": {
+   "repo": "netease-youdao/QAnything",
+   "stars": 14224,
+   "updated": "2026-09-22",
+   "license": "AGPL-3.0"
+  },
+  "neuml/txtai": {
+   "repo": "neuml/txtai",
+   "stars": 13752,
+   "updated": "2026-11-29",
+   "license": "Apache-2.0"
+  },
+  "nmslib/hnswlib": {
+   "repo": "nmslib/hnswlib",
+   "stars": 5373,
+   "updated": "2026-09-14",
+   "license": "Apache-2.0"
+  },
+  "onyx-dot-app/onyx": {
+   "repo": "onyx-dot-app/onyx",
+   "stars": 33603,
+   "updated": "2026-11-28",
+   "license": "not identifiable by github"
+  },
+  "open-compass/opencompass": {
+   "repo": "open-compass/opencompass",
+   "stars": 7657,
+   "updated": "2026-11-24",
+   "license": "Apache-2.0"
+  },
+  "openai/evals": {
+   "repo": "openai/evals",
+   "stars": 19820,
+   "updated": "2026-04-14",
+   "license": "not identifiable by github"
+  },
+  "openai/gpt-2": {
+   "repo": "openai/gpt-2",
+   "stars": 25017,
+   "updated": "2024-01-26",
+   "license": "not identifiable by github"
+  },
+  "openai/openai-cookbook": {
+   "repo": "openai/openai-cookbook",
+   "stars": 77567,
+   "updated": "2026-11-16",
+   "license": "MIT"
+  },
+  "opendatalab/MinerU": {
+   "repo": "opendatalab/MinerU",
+   "stars": 84532,
+   "updated": "2026-11-18",
+   "license": "not identifiable by github"
+  },
+  "opensearch-project/OpenSearch": {
+   "repo": "opensearch-project/OpenSearch",
+   "stars": 14093,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "openvinotoolkit/openvino": {
+   "repo": "openvinotoolkit/openvino",
+   "stars": 13227,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "ottosulin/awesome-ai-security": {
+   "repo": "ottosulin/awesome-ai-security",
+   "stars": 1635,
+   "updated": "2026-11-29",
+   "license": "MIT"
+  },
+  "pbakaus/impeccable": {
+   "repo": "pbakaus/impeccable",
+   "stars": 119231,
+   "updated": "2026-11-28",
+   "license": "Apache-2.0"
+  },
+  "pytorch/ao": {
+   "repo": "pytorch/ao",
+   "stars": 3040,
+   "updated": "2026-11-24",
+   "license": "not identifiable by github"
+  },
+  "rasbt/LLMs-from-scratch": {
+   "repo": "rasbt/LLMs-from-scratch",
+   "stars": 109330,
+   "updated": "2026-11-26",
+   "license": "not identifiable by github"
+  },
+  "rom1504/clip-retrieval": {
+   "repo": "rom1504/clip-retrieval",
+   "stars": 2801,
+   "updated": "2026-03-28",
+   "license": "MIT"
+  },
+  "sooperset/mcp-atlassian": {
+   "repo": "sooperset/mcp-atlassian",
+   "stars": 6171,
+   "updated": "2026-11-23",
+   "license": "MIT"
+  },
+  "sparfenyuk/mcp-proxy": {
+   "repo": "sparfenyuk/mcp-proxy",
+   "stars": 2848,
+   "updated": "2026-11-29",
+   "license": "MIT"
+  },
+  "stanford-crfm/helm": {
+   "repo": "stanford-crfm/helm",
+   "stars": 2979,
+   "updated": "2026-06-05",
+   "license": "Apache-2.0"
+  },
+  "strands-agents/harness-sdk": {
+   "repo": "strands-agents/harness-sdk",
+   "stars": 9320,
+   "updated": "2026-11-27",
+   "license": "Apache-2.0"
+  },
+  "tavily-ai/tavily-mcp": {
+   "repo": "tavily-ai/tavily-mcp",
+   "stars": 2506,
+   "updated": "2026-11-18",
+   "license": "MIT"
+  },
+  "theagentrouter/agent-router": {
+   "repo": "theagentrouter/agent-router",
+   "stars": 2467,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "topoteretes/cognee": {
+   "repo": "topoteretes/cognee",
+   "stars": 33737,
+   "updated": "2026-11-28",
+   "license": "Apache-2.0"
+  },
+  "traceloop/openllmetry": {
+   "repo": "traceloop/openllmetry",
+   "stars": 7560,
+   "updated": "2026-11-24",
+   "license": "Apache-2.0"
+  },
+  "triggerdotdev/trigger.dev": {
+   "repo": "triggerdotdev/trigger.dev",
+   "stars": 16851,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "triton-inference-server/server": {
+   "repo": "triton-inference-server/server",
+   "stars": 11169,
+   "updated": "2026-11-30",
+   "license": "NOASSERTION"
+  },
+  "vercel-labs/agent-skills": {
+   "repo": "vercel-labs/agent-skills",
+   "stars": 35203,
+   "updated": "2026-11-20",
+   "license": "not specified"
+  },
+  "vercel-labs/skills": {
+   "repo": "vercel-labs/skills",
+   "stars": 41450,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "vespa-engine/vespa": {
+   "repo": "vespa-engine/vespa",
+   "stars": 7204,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "vince-lam/awesome-local-llms": {
+   "repo": "vince-lam/awesome-local-llms",
+   "stars": 821,
+   "updated": "2026-11-16",
+   "license": "MIT"
+  },
+  "virgiliojr94/book-to-skill": {
+   "repo": "virgiliojr94/book-to-skill",
+   "stars": 39339,
+   "updated": "2026-11-24",
+   "license": "MIT"
+  },
+  "vllm-project/vllm-ascend": {
+   "repo": "vllm-project/vllm-ascend",
+   "stars": 3173,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "wandb/wandb": {
+   "repo": "wandb/wandb",
+   "stars": 11347,
+   "updated": "2026-11-25",
+   "license": "MIT"
+  },
+  "wdndev/llm_interview_note": {
+   "repo": "wdndev/llm_interview_note",
+   "stars": 15434,
+   "updated": "2026-06-14",
+   "license": "not specified"
+  },
+  "xai-org/grok-1": {
+   "repo": "xai-org/grok-1",
+   "stars": 52256,
+   "updated": "2024-03-19",
+   "license": "Apache-2.0"
+  },
+  "xorbitsai/inference": {
+   "repo": "xorbitsai/inference",
+   "stars": 9686,
+   "updated": "2026-11-30",
+   "license": "Apache-2.0"
+  },
+  "zai-org/ChatGLM3": {
+   "repo": "zai-org/ChatGLM3",
+   "stars": 13627,
+   "updated": "2025-01-13",
+   "license": "Apache-2.0"
+  },
+  "zai-org/CogVLM2": {
+   "repo": "zai-org/CogVLM2",
+   "stars": 2425,
+   "updated": "2025-03-03",
+   "license": "Apache-2.0"
+  },
+  "zai-org/GLM-130B": {
+   "repo": "zai-org/GLM-130B",
+   "stars": 7645,
+   "updated": "2023-07-25",
+   "license": "Apache-2.0"
+  },
+  "zai-org/GLM-4.5": {
+   "repo": "zai-org/GLM-4.5",
+   "stars": 4430,
+   "updated": "2026-02-01",
+   "license": "Apache-2.0"
+  },
+  "zai-org/GLM-5": {
+   "repo": "zai-org/GLM-5",
+   "stars": 7502,
+   "updated": "2026-10-15",
+   "license": "Apache-2.0"
+  },
+  "zilliztech/GPTCache": {
+   "repo": "zilliztech/GPTCache",
+   "stars": 8234,
+   "updated": "2026-09-22",
    "license": "MIT"
   }
  }

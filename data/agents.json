@@ -408,5 +408,423 @@
     "host": "yes",
     "doclang": "英文",
     "notes": "索引质量和文档格式强相关，PDF 表格多的库效果会明显掉。"
+  },
+  {
+    "id": "autogpt",
+    "name": "AutoGPT",
+    "zh": "自主 Agent",
+    "repo": "Significant-Gravitas/AutoGPT",
+    "type": "Agent 框架",
+    "sub": "个人助理",
+    "status": "beta",
+    "summary": "老牌自主任务 Agent，把目标拆成计划并循环调用工具推进。",
+    "tags": [
+      "自主 Agent",
+      "任务自动化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "平台与模板体量重，真实业务要自己拆工作流；部分市场模板依赖官方托管环境。",
+    "alt": [
+      "FoundationAgents/OpenManus"
+    ]
+  },
+  {
+    "id": "metagpt",
+    "name": "MetaGPT",
+    "zh": "多 Agent 公司",
+    "repo": "FoundationAgents/MetaGPT",
+    "type": "Agent 框架",
+    "sub": "多智能体",
+    "status": "beta",
+    "summary": "多 Agent 模拟软件公司，产品经理、工程师等角色分工协作交付方案。",
+    "tags": [
+      "多 Agent",
+      "角色分工",
+      "软件开发"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "角色协作演示味重，长程工程的错误恢复与真实代码落地能力偏弱。",
+    "alt": [
+      "crewAIInc/crewAI"
+    ]
+  },
+  {
+    "id": "chatdev",
+    "name": "ChatDev",
+    "zh": "开发协作模拟",
+    "repo": "OpenBMB/ChatDev",
+    "type": "Agent 框架",
+    "sub": "多智能体",
+    "status": "watch",
+    "summary": "多 Agent 模拟软件开发全流程，从需求到代码由分工对话推进。",
+    "tags": [
+      "多 Agent",
+      "软件开发",
+      "模拟"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "基于论文的流程模拟，真实仓库交付与工程维护能力有限，不建议直接上生产。",
+    "alt": [
+      "FoundationAgents/MetaGPT"
+    ]
+  },
+  {
+    "id": "agentscope",
+    "name": "AgentScope",
+    "zh": "多 Agent 框架",
+    "repo": "agentscope-ai/agentscope",
+    "type": "Agent 框架",
+    "sub": "多智能体",
+    "status": "beta",
+    "summary": "阿里出品的多 Agent 框架，内置角色、消息与工具编排，偏研究原型。",
+    "tags": [
+      "多 Agent",
+      "国产",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "框架偏研究原型，生产级部署、权限与监控文档不如商业平台齐全。",
+    "alt": [
+      "camel-ai/camel"
+    ]
+  },
+  {
+    "id": "camel",
+    "name": "CAMEL",
+    "zh": "角色协作研究",
+    "repo": "camel-ai/camel",
+    "type": "Agent 框架",
+    "sub": "多智能体",
+    "status": "beta",
+    "summary": "角色扮演式多 Agent 研究框架，对话驱动两个或多个 Agent 协作。",
+    "tags": [
+      "多 Agent",
+      "角色扮演",
+      "研究"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "研究导向，生产所需的记忆、观测与工具链要自己补，示例偏论文场景。",
+    "alt": [
+      "agentscope-ai/agentscope"
+    ]
+  },
+  {
+    "id": "xagent",
+    "name": "XAgent",
+    "zh": "长任务 Agent",
+    "repo": "OpenBMB/XAgent",
+    "type": "Agent 框架",
+    "sub": "个人助理",
+    "status": "watch",
+    "summary": "面向复杂长任务的自主 Agent，带分层规划与工具调用的研究原型。",
+    "tags": [
+      "自主 Agent",
+      "长任务"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "实验室原型，长任务规划稳定性一般，工具生态与工程化配套有限。",
+    "alt": [
+      "Significant-Gravitas/AutoGPT"
+    ]
+  },
+  {
+    "id": "semantic-kernel",
+    "name": "Semantic Kernel",
+    "zh": "微软插件框架",
+    "repo": "microsoft/semantic-kernel",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "微软的 Agent 开发框架，插件与函数调用体系成熟，主走 .NET。",
+    "tags": [
+      "微软",
+      "插件",
+      "C#"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "主生态在 .NET/C#，Python 侧功能与更新节奏明显滞后。",
+    "alt": [
+      "pydantic/pydantic-ai"
+    ]
+  },
+  {
+    "id": "deepagents",
+    "name": "DeepAgents",
+    "zh": "深度 Agent",
+    "repo": "langchain-ai/deepagents",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "LangChain 出品的深度 Agent 框架，内置子任务拆解与长期记忆。",
+    "tags": [
+      "深度 Agent",
+      "子任务",
+      "记忆"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "建立在 LangChain 工具与模型适配层上，脱离该生态后收益打折。",
+    "alt": [
+      "langchain-ai/langgraph"
+    ]
+  },
+  {
+    "id": "strands-sdk",
+    "name": "Strands SDK",
+    "zh": "亚马逊 Agent 套件",
+    "repo": "strands-agents/harness-sdk",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "亚马逊开源的生产级 Agent SDK，Python 与 TypeScript 双语言。",
+    "tags": [
+      "Agent SDK",
+      "Amazon",
+      "TypeScript"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "文档示例围绕 AWS Bedrock 语境，接入其他模型要自行配置凭证与适配层。",
+    "alt": [
+      "openai/openai-agents-python"
+    ]
+  },
+  {
+    "id": "mcp-agent",
+    "name": "MCP Agent",
+    "zh": "MCP 工具编排",
+    "repo": "lastmile-ai/mcp-agent",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "watch",
+    "summary": "基于 MCP 工具协议的轻量编排层，用简单工作流模式组装 Agent。",
+    "tags": [
+      "MCP",
+      "编排",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "迭代节奏慢于一线框架，复杂编排与生产部署的示例较少。",
+    "alt": [
+      "langchain-ai/deepagents"
+    ]
+  },
+  {
+    "id": "taskweaver",
+    "name": "TaskWeaver",
+    "zh": "数据分析 Agent",
+    "repo": "microsoft/TaskWeaver",
+    "type": "Agent 框架",
+    "sub": "垂直 Agent",
+    "status": "watch",
+    "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。",
+    "tags": [
+      "代码优先",
+      "数据分析",
+      "插件"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "定位偏数据分析任务，通用对话 Agent 与多轮工具协作不是主战场。",
+    "alt": [
+      "microsoft/semantic-kernel"
+    ]
+  },
+  {
+    "id": "letta",
+    "name": "Letta",
+    "zh": "记忆型 Agent",
+    "repo": "letta-ai/letta",
+    "type": "Agent 框架",
+    "sub": "个人助理",
+    "status": "beta",
+    "summary": "有状态 Agent 平台，自带可编辑的长期记忆，能随对话自我更新。",
+    "tags": [
+      "记忆",
+      "有状态",
+      "自托管"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "记忆与工具调用强依赖模型的函数调用能力，长对话 token 随记忆增长较快。",
+    "alt": [
+      "mem0ai/mem0"
+    ]
+  },
+  {
+    "id": "mem0",
+    "name": "Mem0",
+    "zh": "Agent 记忆层",
+    "repo": "mem0ai/mem0",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "prod",
+    "summary": "Agent 记忆层，给应用挂上可持久化、可检索的上下文记忆。",
+    "tags": [
+      "记忆层",
+      "向量检索",
+      "API"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生产记忆后端要自备向量库与效果评测，高级分析与团队协作功能在商业版。",
+    "alt": [
+      "topoteretes/cognee"
+    ]
+  },
+  {
+    "id": "cognee",
+    "name": "Cognee",
+    "zh": "长期记忆引擎",
+    "repo": "topoteretes/cognee",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "面向 Agent 的长期记忆平台，小模型抽取并构建可检索知识。",
+    "tags": [
+      "记忆层",
+      "知识图谱",
+      "本地"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "记忆管线含抽取与图谱构建，小模型抽取质量不稳，部署链路偏重。",
+    "alt": [
+      "mem0ai/mem0"
+    ]
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "zh": "可视化工作流",
+    "repo": "n8n-io/n8n",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "prod",
+    "summary": "带原生 AI 节点的可视化工作流平台，400+ 集成可自托管。",
+    "tags": [
+      "可视化",
+      "工作流",
+      "自动化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "主身份是通用工作流自动化，Agent 能力靠节点拼装；fair-code 许可，商用与白名单有条款限制。",
+    "alt": [
+      "langflow-ai/langflow"
+    ]
+  },
+  {
+    "id": "langflow",
+    "name": "Langflow",
+    "zh": "拖拽式 Agent",
+    "repo": "langflow-ai/langflow",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "prod",
+    "summary": "拖拽式搭建与部署 Agent 和工作流，原型验证速度快。",
+    "tags": [
+      "可视化",
+      "拖拽",
+      "原型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "拖拽搭原型快，复杂业务逻辑落到代码后可维护性一般。",
+    "alt": [
+      "n8n-io/n8n"
+    ]
+  },
+  {
+    "id": "bisheng",
+    "name": "Bisheng",
+    "zh": "企业 Agent 平台",
+    "repo": "dataelement/bisheng",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "国产企业级 Agent 平台，集成 Agent、工作流、知识库与桌面接入。",
+    "tags": [
+      "国产",
+      "企业级",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "企业级组件多，部署链路长，轻量单 Agent 场景显得偏重。",
+    "alt": [
+      "labring/FastGPT"
+    ]
+  },
+  {
+    "id": "coze-studio",
+    "name": "Coze Studio",
+    "zh": "扣子开源版",
+    "repo": "coze-dev/coze-studio",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "beta",
+    "summary": "扣子平台核心引擎开源版，低代码可视化搭建、调试与部署 Agent。",
+    "tags": [
+      "国产",
+      "可视化",
+      "Agent 平台"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "开源版不含云端插件商店与部分托管能力，部署依赖数据库、对象存储等组件。",
+    "alt": [
+      "dataelement/bisheng"
+    ]
+  },
+  {
+    "id": "trigger-dev",
+    "name": "Trigger.dev",
+    "zh": "持久化工作流",
+    "repo": "triggerdotdev/trigger.dev",
+    "type": "Agent 框架",
+    "sub": "编排框架",
+    "status": "watch",
+    "summary": "持久化执行的 Agent 与工作流运行时，失败可恢复、步骤可追溯。",
+    "tags": [
+      "持久化",
+      "工作流",
+      "TypeScript"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "TypeScript 技术栈，Python 团队无法直接复用；自托管文档与示例偏少。",
+    "alt": [
+      "n8n-io/n8n"
+    ]
+  },
+  {
+    "id": "openmanus",
+    "name": "OpenManus",
+    "zh": "Manus 复刻",
+    "repo": "FoundationAgents/OpenManus",
+    "type": "Agent 框架",
+    "sub": "个人助理",
+    "status": "watch",
+    "summary": "MetaGPT 团队的 Manus 轻量复刻，单仓可跑的自主 Agent 原型。",
+    "tags": [
+      "自主 Agent",
+      "原型",
+      "复刻"
+    ],
+    "host": "yes",
+    "doclang": "双语",
+    "notes": "轻量复刻原型，工具与记忆从简，复杂任务落地需要二次开发。",
+    "alt": [
+      "Significant-Gravitas/AutoGPT"
+    ]
   }
 ]
