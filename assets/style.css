@@ -406,7 +406,7 @@ select:focus{border-color:var(--lime)}
   .hud-stat{display:none}
   .search kbd{display:none}
   .wrap{padding:18px 16px 72px}
-  .hero h1.px-xl{font-size:24px;line-height:1.55;letter-spacing:0;text-shadow:2px 2px 0 #05060a}
+  .hero h1.px-xl{font-size:clamp(17px,5vw,24px);line-height:1.5;letter-spacing:0;text-shadow:2px 2px 0 #05060a;word-break:keep-all}
   .grid{grid-template-columns:1fr}
   .flabel{width:100%;padding:0 0 6px}
   .frow{flex-direction:column;gap:6px;padding:9px 11px}
