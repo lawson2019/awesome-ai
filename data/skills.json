@@ -1,0 +1,169 @@
+[
+  {
+    "id": "anthropic-skills",
+    "name": "Agent Skills",
+    "zh": "Anthropic 官方技能库",
+    "repo": "anthropics/skills",
+    "type": "Skill",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "官方技能仓库，PDF/Word/Excel/PPT 处理、技能创建器、MCP 脚手架都在里面。",
+    "tags": [
+      "Skill",
+      "官方",
+      "文档处理"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "优先适配 Claude 生态，跨到别的 harness 要改写。",
+    "alt": [
+      "obra/superpowers"
+    ]
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "zh": "技能与方法论框架",
+    "repo": "obra/superpowers",
+    "type": "Skill",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "把先想清楚再写代码落成一套可安装的技能，覆盖计划、测试、评审。",
+    "tags": [
+      "Skill",
+      "方法论",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "改变的是工作方式，不按它的流程走会觉得很别扭。",
+    "alt": [
+      "anthropics/skills"
+    ]
+  },
+  {
+    "id": "wshobson-agents",
+    "name": "Agents",
+    "zh": "插件与子 Agent 合集",
+    "repo": "wshobson/agents",
+    "type": "Skill",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "面向 Claude Code、Codex、Cursor 的插件、子 Agent 与命令合集。",
+    "tags": [
+      "Skill",
+      "子 Agent",
+      "插件"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "条目多，质量不均，按需挑别整包装。",
+    "alt": [
+      "VoltAgent/awesome-claude-code-subagents"
+    ]
+  },
+  {
+    "id": "agentic-awesome-skills",
+    "name": "Agentic Awesome Skills",
+    "zh": "3000+ 技能索引",
+    "repo": "sickn33/agentic-awesome-skills",
+    "type": "Skill",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "跨 Claude Code、Codex、Cursor、Gemini CLI 的技能索引，规模是它最大的特点。",
+    "tags": [
+      "Skill",
+      "跨平台",
+      "规模化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "3000+ 意味着大量条目没有验证过。",
+    "alt": [
+      "travisvn/awesome-claude-skills"
+    ]
+  },
+  {
+    "id": "awesome-claude-skills",
+    "name": "Awesome Claude Skills",
+    "zh": "Skills 精选",
+    "repo": "travisvn/awesome-claude-skills",
+    "type": "清单",
+    "scene": "写代码",
+    "tier": "watch",
+    "summary": "早期最全的 Claude Skills 精选清单，分类清楚，可当历史索引。",
+    "tags": [
+      "清单",
+      "Skill"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "已多月未更新，新技能基本没收录。",
+    "alt": [
+      "sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "id": "claude-subagents",
+    "name": "Awesome Claude Code Subagents",
+    "zh": "子 Agent 合集",
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "type": "Skill",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "100+ 专用子 Agent，按前端、后端、测试、文档等场景划分。",
+    "tags": [
+      "Skill",
+      "子 Agent",
+      "场景化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "公司维护，顺手给自家产品导流。",
+    "alt": [
+      "wshobson/agents"
+    ]
+  },
+  {
+    "id": "awesome-claude-code",
+    "name": "Awesome Claude Code",
+    "zh": "Claude Code 资源精选",
+    "repo": "hesreallyhim/awesome-claude-code",
+    "type": "清单",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "手工精选的 Claude Code 生态资源，几乎日更，是这个方向事实上的入口。",
+    "tags": [
+      "清单",
+      "Claude Code",
+      "日更"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "纯人工精选，收录速度慢于新项目爆发。",
+    "alt": [
+      "sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "id": "claude-cookbooks",
+    "name": "Claude Cookbooks",
+    "zh": "Claude 实战手册",
+    "repo": "anthropics/claude-cookbooks",
+    "type": "Skill",
+    "scene": "学方法",
+    "tier": "A",
+    "summary": "官方 Notebook 合集，检索、工具调用、多模态的写法都能直接跑。",
+    "tags": [
+      "教程",
+      "官方",
+      "Notebook"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例偏基础，生产化要自己补工程。",
+    "alt": [
+      "anthropics/skills"
+    ]
+  }
+]

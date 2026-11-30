@@ -1,0 +1,210 @@
+[
+  {
+    "id": "mcp-servers",
+    "name": "MCP Servers",
+    "zh": "官方参考 server",
+    "repo": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "S",
+    "summary": "官方维护的参考 server 集合，文件系统、Git、数据库、抓取都有现成实现。",
+    "tags": [
+      "MCP",
+      "官方",
+      "参考实现"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "官方实现不等于生产级，部分 server 仍标 experimental。",
+    "alt": [
+      "jlowin/fastmcp"
+    ]
+  },
+  {
+    "id": "mcp-python-sdk",
+    "name": "MCP Python SDK",
+    "zh": "MCP Python SDK",
+    "repo": "modelcontextprotocol/python-sdk",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "S",
+    "summary": "写 MCP server 与 client 的官方 Python 实现，协议细节都在这里对齐。",
+    "tags": [
+      "MCP",
+      "SDK",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "低层 API 偏啰嗦，日常开发建议直接上 FastMCP。",
+    "alt": [
+      "jlowin/fastmcp"
+    ]
+  },
+  {
+    "id": "mcp-ts-sdk",
+    "name": "MCP TypeScript SDK",
+    "zh": "MCP TypeScript SDK",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "S",
+    "summary": "官方 TS 实现，Node 与前端工具链接 MCP 的首选。",
+    "tags": [
+      "MCP",
+      "SDK",
+      "TypeScript"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "2.x 拆包后有破坏性变更，注意版本。",
+    "alt": [
+      "jlowin/fastmcp"
+    ]
+  },
+  {
+    "id": "fastmcp",
+    "name": "FastMCP",
+    "zh": "MCP 开发框架",
+    "repo": "jlowin/fastmcp",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "S",
+    "summary": "把 MCP server 写成几个装饰器，是目前最省事的开发方式。",
+    "tags": [
+      "MCP",
+      "框架",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "封装越高，越要回头读一遍协议原文。",
+    "alt": [
+      "modelcontextprotocol/python-sdk"
+    ]
+  },
+  {
+    "id": "mcp-registry",
+    "name": "MCP Registry",
+    "zh": "MCP 官方注册表",
+    "repo": "modelcontextprotocol/registry",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "A",
+    "summary": "官方注册表服务，给 server 一个可发现的权威入口。",
+    "tags": [
+      "MCP",
+      "注册表",
+      "官方"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生态仍在收敛，很多 server 尚未登记。",
+    "alt": [
+      "punkpeye/awesome-mcp-servers"
+    ]
+  },
+  {
+    "id": "mcp-use",
+    "name": "mcp-use",
+    "zh": "MCP 客户端库",
+    "repo": "mcp-use/mcp-use",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "A",
+    "summary": "把任意 MCP server 直接挂到 LangChain 风格 Agent 上的客户端库。",
+    "tags": [
+      "MCP",
+      "客户端",
+      "集成"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "抽象层较薄，异常处理要自己补。",
+    "alt": [
+      "jlowin/fastmcp"
+    ]
+  },
+  {
+    "id": "context7",
+    "name": "Context7",
+    "zh": "文档检索 MCP",
+    "repo": "upstash/context7",
+    "type": "MCP",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "给编码 Agent 喂最新文档的 MCP server，解决库版本对不上的问题。",
+    "tags": [
+      "MCP",
+      "文档",
+      "RAG"
+    ],
+    "host": "partial",
+    "doclang": "英文",
+    "notes": "依赖它的云端索引，私有库覆盖有限。",
+    "alt": []
+  },
+  {
+    "id": "github-mcp-server",
+    "name": "GitHub MCP Server",
+    "zh": "GitHub 官方 MCP",
+    "repo": "github/github-mcp-server",
+    "type": "MCP",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "GitHub 官方 MCP，仓库、Issue、PR、代码搜索都能直接给 Agent 用。",
+    "tags": [
+      "MCP",
+      "官方",
+      "GitHub"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "权限范围要给窄，别直接上全仓 token。",
+    "alt": [
+      "mcp-servers"
+    ]
+  },
+  {
+    "id": "playwright-mcp",
+    "name": "Playwright MCP",
+    "zh": "浏览器自动化 MCP",
+    "repo": "microsoft/playwright-mcp",
+    "type": "MCP",
+    "scene": "接工具",
+    "tier": "A",
+    "summary": "用可访问性树驱动浏览器，比截图方案稳定得多。",
+    "tags": [
+      "MCP",
+      "浏览器",
+      "自动化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "复杂页面仍会卡住，建议配超时与重试。",
+    "alt": [
+      "oraios/serena"
+    ]
+  },
+  {
+    "id": "serena",
+    "name": "Serena",
+    "zh": "语义代码检索 MCP",
+    "repo": "oraios/serena",
+    "type": "MCP",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "基于 LSP 的代码理解 MCP，按符号而不是按文本改代码。",
+    "tags": [
+      "MCP",
+      "代码理解",
+      "LSP"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "语言支持取决于 LSP 质量，小众语言体验一般。",
+    "alt": [
+      "github/github-mcp-server"
+    ]
+  }
+]

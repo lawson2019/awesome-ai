@@ -1,0 +1,56 @@
+{% macro icon(t, cls='') -%}
+<svg class="{{ cls }}" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">
+{%- if t == '模型' -%}
+  <rect x="2" y="2" width="4" height="4"/><rect x="1" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/>
+{%- elif t == 'Agent' -%}
+  <rect x="3" y="1" width="2" height="1"/><rect x="2" y="2" width="4" height="3"/><rect x="2" y="6" width="4" height="1"/><rect x="3" y="3" width="1" height="1" fill="#0a0b12"/><rect x="5" y="3" width="1" height="1" fill="#0a0b12"/>
+{%- elif t == 'MCP' -%}
+  <rect x="2" y="1" width="1" height="2"/><rect x="5" y="1" width="1" height="2"/><rect x="2" y="3" width="4" height="3"/><rect x="3" y="6" width="2" height="1"/>
+{%- elif t == 'Skill' -%}
+  <rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/><rect x="3" y="5" width="2" height="1"/>
+{%- elif t == '推理部署' -%}
+  <rect x="1" y="2" width="6" height="1"/><rect x="1" y="4" width="6" height="1"/><rect x="1" y="6" width="6" height="1"/><rect x="2" y="2" width="1" height="1" fill="#0a0b12"/>
+{%- elif t == '检索增强' -%}
+  <rect x="2" y="1" width="4" height="1"/><rect x="1" y="2" width="1" height="4"/><rect x="6" y="2" width="1" height="4"/><rect x="1" y="3" width="6" height="1"/><rect x="2" y="6" width="4" height="1"/>
+{%- elif t == '训练微调' -%}
+  <rect x="3" y="1" width="2" height="1"/><rect x="3" y="2" width="1" height="2"/><rect x="4" y="2" width="1" height="2"/><rect x="2" y="4" width="4" height="2"/><rect x="2" y="6" width="4" height="1"/>
+{%- elif t == '评测观测' -%}
+  <rect x="1" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="6" width="1" height="2"/><rect x="4" y="4" width="1" height="2"/><rect x="5" y="3" width="1" height="2"/><rect x="6" y="2" width="1" height="2"/>
+{%- elif t == '多模态' -%}
+  <rect x="1" y="1" width="6" height="1"/><rect x="1" y="6" width="6" height="1"/><rect x="1" y="2" width="1" height="4"/><rect x="6" y="2" width="1" height="4"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="5" width="4" height="1"/><rect x="5" y="4" width="1" height="1"/>
+{%- else -%}
+  <rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/>
+{%- endif -%}
+</svg>
+{%- endmacro %}
+
+{% macro tier_label(t) -%}
+{%- if t == 'S' -%}S{%- elif t == 'A' -%}A{%- elif t == 'watch' -%}W{%- else -%}Z{%- endif -%}
+{%- endmacro %}
+
+{% macro tier_class(t) -%}
+{%- if t == 'S' -%}t-S{%- elif t == 'A' -%}t-A{%- elif t == 'watch' -%}t-W{%- else -%}t-Z{%- endif -%}
+{%- endmacro %}
+
+{% macro card(e, base) -%}
+<a class="card" href="{{ base }}/entry/{{ e.id }}/"
+   data-type="{{ e.type }}" data-scene="{{ e.scene }}" data-tier="{{ e.tier }}"
+   data-host="{{ e.host }}" data-age="{{ e.age }}" data-lang="{{ e.doclang }}"
+   data-stars="{{ e.stars or 0 }}" data-updated="{{ e.updated or '' }}"
+   data-name="{{ e.name|lower }}" data-s="{{ e.search }}">
+  <div class="card-top">
+    <span class="tier {{ tier_class(e.tier) }}">{{ tier_label(e.tier) }}</span>
+    <span class="ctype">{{ icon(e.type) }}{{ e.type }}</span>
+  </div>
+  <h3>{{ e.name }}{% if e.zh %}<small>{{ e.zh }}</small>{% endif %}</h3>
+  <p class="summary">{{ e.summary }}</p>
+  <div class="tags">
+    {%- for t in e.tags %}<span class="tag">{{ t }}</span>{% endfor -%}
+  </div>
+  <div class="card-foot">
+    <span class="star">★ {{ e.stars|stars_short }}</span>
+    <span class="{% if e.age > 365 %}stale{% endif %}">{{ e.date_short }}</span>
+    <span class="lic">{{ e.license|lic_label }}</span>
+  </div>
+</a>
+{%- endmacro %}

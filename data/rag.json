@@ -1,0 +1,253 @@
+[
+  {
+    "id": "llama-index",
+    "name": "LlamaIndex",
+    "zh": "数据框架",
+    "repo": "run-llama/llama_index",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "把私有数据接进模型的完整工具箱，索引、检索、Agent 都覆盖。",
+    "tags": [
+      "RAG",
+      "数据接入",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "抽象层厚，出问题时要能读源码。",
+    "alt": [
+      "deepset-ai/haystack"
+    ]
+  },
+  {
+    "id": "haystack",
+    "name": "Haystack",
+    "zh": "生产级 RAG 框架",
+    "repo": "deepset-ai/haystack",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "偏工程化的 RAG 框架，管道清晰，企业项目里常见。",
+    "tags": [
+      "RAG",
+      "管道",
+      "生产"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "文档偏重概念，快速原型不如 LlamaIndex 顺手。",
+    "alt": [
+      "run-llama/llama_index"
+    ]
+  },
+  {
+    "id": "ragflow",
+    "name": "RAGFlow",
+    "zh": "文档理解 RAG",
+    "repo": "infiniflow/ragflow",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "S",
+    "summary": "带深度文档解析的 RAG 引擎，表格和扫描件处理是它的强项。",
+    "tags": [
+      "中文团队",
+      "RAG",
+      "文档解析"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "部署组件多，资源占用不小。",
+    "alt": [
+      "langgenius/dify"
+    ]
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "zh": "LLM 应用平台",
+    "repo": "langgenius/dify",
+    "type": "检索增强",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "可视化编排 Agent 与知识库，非工程团队最快出成品的路径。",
+    "tags": [
+      "中文团队",
+      "低代码",
+      "平台"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "深度定制会撞到平台边界，复杂逻辑仍要写代码。",
+    "alt": [
+      "infiniflow/ragflow"
+    ]
+  },
+  {
+    "id": "graphrag",
+    "name": "GraphRAG",
+    "zh": "图谱增强检索",
+    "repo": "microsoft/graphrag",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "先用 LLM 抽实体关系建图，再回答全局性问题，适合长文档集。",
+    "tags": [
+      "RAG",
+      "知识图谱",
+      "微软"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "建图成本高，小数据集上性价比不明显。",
+    "alt": [
+      "HKUDS/LightRAG"
+    ]
+  },
+  {
+    "id": "lightrag",
+    "name": "LightRAG",
+    "zh": "轻量图谱 RAG",
+    "repo": "HKUDS/LightRAG",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "比 GraphRAG 轻得多的图增强检索，增量更新友好。",
+    "tags": [
+      "RAG",
+      "图谱",
+      "轻量"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "图质量依赖抽取模型，中文实体要调提示词。",
+    "alt": [
+      "microsoft/graphrag"
+    ]
+  },
+  {
+    "id": "qdrant",
+    "name": "Qdrant",
+    "zh": "向量数据库",
+    "repo": "qdrant/qdrant",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "S",
+    "summary": "Rust 写的向量库，过滤与混合检索做得好，自托管体验佳。",
+    "tags": [
+      "向量库",
+      "Rust",
+      "自托管"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "集群运维仍需经验，小项目单机足够。",
+    "alt": [
+      "milvus-io/milvus"
+    ]
+  },
+  {
+    "id": "milvus",
+    "name": "Milvus",
+    "zh": "分布式向量库",
+    "repo": "milvus-io/milvus",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "S",
+    "summary": "为十亿级向量设计的分布式库，国内生产环境最常见。",
+    "tags": [
+      "向量库",
+      "分布式",
+      "中文团队"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "组件多，轻量场景属于过度设计。",
+    "alt": [
+      "qdrant/qdrant"
+    ]
+  },
+  {
+    "id": "chroma",
+    "name": "Chroma",
+    "zh": "轻量向量库",
+    "repo": "chroma-core/chroma",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "原型阶段最省事的向量库，几行代码就能跑起来。",
+    "tags": [
+      "向量库",
+      "轻量",
+      "原型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "大规模与高并发场景要换库。",
+    "alt": [
+      "qdrant/qdrant"
+    ]
+  },
+  {
+    "id": "weaviate",
+    "name": "Weaviate",
+    "zh": "混合检索库",
+    "repo": "weaviate/weaviate",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "内置向量化模块与混合检索，开箱即用的功能最多。",
+    "tags": [
+      "向量库",
+      "混合检索"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "模块化配置复杂，版本升级注意兼容。",
+    "alt": [
+      "qdrant/qdrant"
+    ]
+  },
+  {
+    "id": "pgvector",
+    "name": "pgvector",
+    "zh": "Postgres 向量扩展",
+    "repo": "pgvector/pgvector",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "S",
+    "summary": "在现有 Postgres 上加向量检索，少一个组件的诱惑很难拒绝。",
+    "tags": [
+      "向量库",
+      "Postgres",
+      "简单"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "千万级以上要仔细调索引参数。",
+    "alt": [
+      "qdrant/qdrant"
+    ]
+  },
+  {
+    "id": "faiss",
+    "name": "Faiss",
+    "zh": "向量检索库",
+    "repo": "facebookresearch/faiss",
+    "type": "检索增强",
+    "scene": "做检索",
+    "tier": "S",
+    "summary": "向量检索的底层标准库，几乎所有向量库都在它之上做封装。",
+    "tags": [
+      "向量检索",
+      "库",
+      "Meta"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只管索引不管服务，持久化和增删要自己设计。",
+    "alt": [
+      "qdrant/qdrant"
+    ]
+  }
+]

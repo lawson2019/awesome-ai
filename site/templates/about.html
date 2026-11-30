@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}关于与收录标准 · awesome-ai{% endblock %}
+{% block description %}awesome-ai 的定位、收录硬门槛、Tier 定义、数据来源与更新方式。{% endblock %}
+
+{% block content %}
+<div class="wrap">
+  <aside>
+    <div class="side-group">
+      <h4 class="side-title">关于</h4>
+      <div class="side-item on">定位</div>
+      <div class="side-item" onclick="location.href='{{ base }}/'">← 回到目录</div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="hero">
+      <p class="kicker">ABOUT / RULES</p>
+      <h1 class="px-xl">这不是一份<span>链接清单</span></h1>
+      <p>清单回答“有哪些”，这里回答“该用哪个、有什么坑”。差别不在长度，在每一条后面那行小字。</p>
+    </div>
+
+    <div class="block">
+      <h2>定位</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        中文优先的 AI 开源索引。覆盖模型、Agent 框架、MCP、Skill、推理部署、检索增强、训练微调、评测观测、多模态与学习清单十个类别。
+        按场景组织而不是按字母排序，因为大多数人不是来“逛”的，是带着一个具体问题来的。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>收录硬门槛</h2>
+      <p style="margin:0 0 10px">缺一条就不收，没有例外：</p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>01</dt><dd style="text-align:left">有明确的开源许可，或权重可下载</dd></div>
+          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，归档项目走 Z 类）</dd></div>
+          <div class="row"><dt>03</dt><dd style="text-align:left">README 足以跑通最小示例</dd></div>
+          <div class="row"><dt>04</dt><dd style="text-align:left">不是纯套壳、纯导流、纯刷星项目</dd></div>
+          <div class="row"><dt>05</dt><dd style="text-align:left">能找到它解决的具体问题，并写进摘要</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>Tier 怎么分</h2>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt><span class="tier t-S">S</span></dt><dd style="text-align:left">生产可用：文档、维护、社区都过关，可以直接选型</dd></div>
+          <div class="row"><dt><span class="tier t-A">A</span></dt><dd style="text-align:left">可用有坑：能上，但有明确限制，必须先看「已知的坑」</dd></div>
+          <div class="row"><dt><span class="tier t-W">W</span></dt><dd style="text-align:left">观察：新项目或明显放缓，先别压生产</dd></div>
+          <div class="row"><dt><span class="tier t-Z">Z</span></dt><dd style="text-align:left">归档：停止维护，仅作历史参考</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>我们不收什么</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        不收只有落地页没有代码的项目；不收许可不明或明确禁止商用的“开源”；不收已经两年没动静却还在榜单上的僵尸项目；
+        不收为了 SEO 批量生成的聚合站。也不按 star 数决定去留——star 只影响排序，不影响收录。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>数据怎么来</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        星数、最后提交、许可由脚本抓取：仓库公开页面取 star，commits atom feed 取最后提交，shields 取许可。
+        每周一由 GitHub Actions 重跑，产物直接部署到 Pages。抓取失败时保留旧值并打 stale 标记，不会让站点构建失败。
+      </p>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        摘要、Tier、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>免责</h2>
+      <div class="note"><p><b>star 不等于可用。</b>一个 30 万星的项目可能已经半年没合并 PR；一个 800 星的项目可能正好解决你的问题。请结合最后提交、许可和「已知的坑」判断。</p></div>
+    </div>
+
+    <div class="block">
+      <h2>参与</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        不接受直接改数据的 PR。请在 Issue 里提名，附上仓库、它能解决的问题、以及你踩过的坑。
+        信息过期也走 Issue，标签用 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">stale</code>。
+      </p>
+      <p style="margin:16px 0 0"><a class="btn" style="display:inline-block;width:auto;padding:12px 24px" href="{{ repo_url }}/issues/new" target="_blank" rel="noopener">去 GitHub 提名 ↗</a></p>
+    </div>
+  </main>
+</div>
+{% endblock %}

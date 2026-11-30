@@ -1,0 +1,374 @@
+[
+  {
+    "id": "langgraph",
+    "name": "LangGraph",
+    "zh": "图式 Agent 编排",
+    "repo": "langchain-ai/langgraph",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "用状态图描述 Agent，生产环境里最常被选中的编排框架。",
+    "tags": [
+      "编排",
+      "状态机",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "灵活换来的心智负担，简单任务会显得重。",
+    "alt": [
+      "crewAIInc/crewAI"
+    ]
+  },
+  {
+    "id": "crewai",
+    "name": "CrewAI",
+    "zh": "角色协作框架",
+    "repo": "crewAIInc/crewAI",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "角色分工式多 Agent 框架，上手快，适合流程明确的任务。",
+    "tags": [
+      "多 Agent",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "复杂分支与错误恢复不如图模型可控。",
+    "alt": [
+      "langgraph"
+    ]
+  },
+  {
+    "id": "autogen",
+    "name": "AutoGen",
+    "zh": "多 Agent 对话框架",
+    "repo": "microsoft/autogen",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "微软的多 Agent 对话框架，研究味重，能力全面。",
+    "tags": [
+      "多 Agent",
+      "微软"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "处在向 Agent Framework 合并的迁移期，教程容易对不上代码。",
+    "alt": [
+      "langgraph"
+    ]
+  },
+  {
+    "id": "openai-agents",
+    "name": "OpenAI Agents SDK",
+    "zh": "OpenAI Agent 开发套件",
+    "repo": "openai/openai-agents-python",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "官方 Agent SDK，handoff、guardrail、tracing 都给齐了。",
+    "tags": [
+      "官方",
+      "Agent SDK",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "深度绑定 OpenAI 生态，换模型要适配。",
+    "alt": [
+      "anthropics/claude-agent-sdk-python"
+    ]
+  },
+  {
+    "id": "claude-agent-sdk",
+    "name": "Claude Agent SDK",
+    "zh": "Claude Agent 开发套件",
+    "repo": "anthropics/claude-agent-sdk-python",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "Claude 官方 Agent SDK，技能、子 Agent、沙箱、权限一次给全。",
+    "tags": [
+      "官方",
+      "Agent SDK",
+      "技能"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "能力与 Claude 生态强绑定，换模型基本要重写。",
+    "alt": [
+      "openai/openai-agents-python"
+    ]
+  },
+  {
+    "id": "smolagents",
+    "name": "smolagents",
+    "zh": "极简 Agent 库",
+    "repo": "huggingface/smolagents",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "HF 的极简 Agent 库，核心思路是让模型直接写 Python 代码当动作。",
+    "tags": [
+      "轻量",
+      "代码执行",
+      "HF"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "代码执行必须配沙箱，安全边界要自己兜。",
+    "alt": [
+      "pydantic/pydantic-ai"
+    ]
+  },
+  {
+    "id": "pydantic-ai",
+    "name": "PydanticAI",
+    "zh": "类型安全 Agent 框架",
+    "repo": "pydantic/pydantic-ai",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "把类型系统带进 Agent，结构化输出与依赖注入做得很干净。",
+    "tags": [
+      "类型安全",
+      "结构化输出",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生态比 LangGraph 小，复杂编排要自己补。",
+    "alt": [
+      "langgraph"
+    ]
+  },
+  {
+    "id": "agno",
+    "name": "Agno",
+    "zh": "轻量 Agent 运行时",
+    "repo": "agno-agi/agno",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "强调性能与内置记忆的 Agent 框架，多模态是一等公民。",
+    "tags": [
+      "轻量",
+      "记忆",
+      "多模态"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "迭代很快，API 偶有破坏性变更。",
+    "alt": [
+      "pydantic/pydantic-ai"
+    ]
+  },
+  {
+    "id": "mastra",
+    "name": "Mastra",
+    "zh": "TypeScript Agent 框架",
+    "repo": "mastra-ai/mastra",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "TS 侧的 Agent 框架，工作流、RAG、评测一套带走。",
+    "tags": [
+      "TypeScript",
+      "工作流"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "JS 生态，Python 团队慎入。",
+    "alt": []
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands",
+    "zh": "自主软件工程师",
+    "repo": "All-Hands-AI/OpenHands",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "开源版自主软件工程师，在沙箱里跑完整个开发闭环。",
+    "tags": [
+      "编码 Agent",
+      "沙箱",
+      "自主"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "资源消耗大，任务成功率仍高度依赖底层模型。",
+    "alt": [
+      "cline/cline"
+    ]
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "zh": "终端结对编程",
+    "repo": "Aider-AI/aider",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "终端里的结对编程工具，git 集成是它最舒服的地方。",
+    "tags": [
+      "编码 Agent",
+      "终端",
+      "Git"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "偏改现有代码，不适合从零生成大项目。",
+    "alt": [
+      "cline/cline"
+    ]
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "zh": "VS Code 编码 Agent",
+    "repo": "cline/cline",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "VS Code 里的自主编码 Agent，计划与执行分离，权限可控。",
+    "tags": [
+      "编码 Agent",
+      "VS Code"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "长任务容易跑偏，token 消耗要盯紧。",
+    "alt": [
+      "openhands"
+    ]
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "zh": "开源编码 Agent",
+    "repo": "sst/opencode",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "开源编码 Agent，多模型可切换，TUI 体验完整。",
+    "tags": [
+      "编码 Agent",
+      "TUI",
+      "多模型"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "仓库地址迁移过，认准新地址。",
+    "alt": [
+      "google-gemini/gemini-cli"
+    ]
+  },
+  {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "zh": "Gemini 终端 Agent",
+    "repo": "google-gemini/gemini-cli",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "Google 的终端 Agent，长上下文与免费额度是主要卖点。",
+    "tags": [
+      "编码 Agent",
+      "终端",
+      "Google"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "免费额度与配额策略变化频繁。",
+    "alt": [
+      "opencode"
+    ]
+  },
+  {
+    "id": "codex",
+    "name": "Codex CLI",
+    "zh": "OpenAI 编码 Agent",
+    "repo": "openai/codex",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "OpenAI 的编码 Agent CLI，沙箱与审批机制做得很细。",
+    "tags": [
+      "编码 Agent",
+      "终端",
+      "OpenAI"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "与 ChatGPT 订阅绑定较深。",
+    "alt": [
+      "cline/cline"
+    ]
+  },
+  {
+    "id": "goose",
+    "name": "Goose",
+    "zh": "本地可扩展 Agent",
+    "repo": "block/goose",
+    "type": "Agent",
+    "scene": "写代码",
+    "tier": "A",
+    "summary": "Block 开源的本地 Agent，扩展机制清晰，桌面端可用。",
+    "tags": [
+      "编码 Agent",
+      "本地",
+      "可扩展"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "中文资料少，生态仍在早期。",
+    "alt": [
+      "cline/cline"
+    ]
+  },
+  {
+    "id": "adk-python",
+    "name": "Agent Development Kit",
+    "zh": "Google Agent 套件",
+    "repo": "google/adk-python",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "Google 的 Agent 开发套件，多 Agent 编排与部署一体。",
+    "tags": [
+      "编排",
+      "Google",
+      "部署"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "文档更新快于示例代码。",
+    "alt": [
+      "langgraph"
+    ]
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "zh": "LLM 应用框架",
+    "repo": "langchain-ai/langchain",
+    "type": "Agent",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "LLM 应用的老牌框架，生态最全，抽象层也最厚。",
+    "tags": [
+      "框架",
+      "生态",
+      "Python"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "新项目建议直接用 LangGraph，别从链式 API 起步。",
+    "alt": [
+      "langgraph"
+    ]
+  }
+]

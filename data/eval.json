@@ -1,0 +1,147 @@
+[
+  {
+    "id": "langfuse",
+    "name": "Langfuse",
+    "zh": "LLM 可观测",
+    "repo": "langfuse/langfuse",
+    "type": "评测观测",
+    "scene": "搭 Agent",
+    "tier": "S",
+    "summary": "追踪、成本、评测、提示词管理一体，自托管友好。",
+    "tags": [
+      "可观测",
+      "追踪",
+      "自托管"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "数据量大后存储成本要规划。",
+    "alt": [
+      "Arize-ai/phoenix"
+    ]
+  },
+  {
+    "id": "promptfoo",
+    "name": "promptfoo",
+    "zh": "提示词评测",
+    "repo": "promptfoo/promptfoo",
+    "type": "评测观测",
+    "scene": "学方法",
+    "tier": "S",
+    "summary": "把提示词测试塞进 CI，改一版跑一遍，红队测试也能做。",
+    "tags": [
+      "评测",
+      "CI",
+      "红队"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "评测集要自己维护，否则只是自嗨。",
+    "alt": [
+      "confident-ai/deepeval"
+    ]
+  },
+  {
+    "id": "ragas",
+    "name": "Ragas",
+    "zh": "RAG 评测",
+    "repo": "explodinggradients/ragas",
+    "type": "评测观测",
+    "scene": "做检索",
+    "tier": "A",
+    "summary": "专门评 RAG 的指标集，忠实度、召回、上下文相关性都有现成实现。",
+    "tags": [
+      "评测",
+      "RAG",
+      "指标"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "指标依赖 LLM 打分，结果有波动。",
+    "alt": [
+      "confident-ai/deepeval"
+    ]
+  },
+  {
+    "id": "deepeval",
+    "name": "DeepEval",
+    "zh": "单元测试式评测",
+    "repo": "confident-ai/deepeval",
+    "type": "评测观测",
+    "scene": "学方法",
+    "tier": "A",
+    "summary": "像写 pytest 一样写 LLM 测试，断言、指标、报告一条龙。",
+    "tags": [
+      "评测",
+      "测试",
+      "CI"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "内置指标偏通用，业务指标要自定义。",
+    "alt": [
+      "promptfoo/promptfoo"
+    ]
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "zh": "追踪与评测",
+    "repo": "Arize-ai/phoenix",
+    "type": "评测观测",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "开源的 LLM 追踪与实验分析，界面做得比多数同类好。",
+    "tags": [
+      "可观测",
+      "追踪",
+      "实验"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生产部署文档不如 Langfuse 细。",
+    "alt": [
+      "langfuse/langfuse"
+    ]
+  },
+  {
+    "id": "opik",
+    "name": "Opik",
+    "zh": "评测与监控",
+    "repo": "comet-ml/opik",
+    "type": "评测观测",
+    "scene": "搭 Agent",
+    "tier": "A",
+    "summary": "Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。",
+    "tags": [
+      "可观测",
+      "评测",
+      "平台"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "生态较新，集成数量还在追赶。",
+    "alt": [
+      "langfuse/langfuse"
+    ]
+  },
+  {
+    "id": "lm-eval",
+    "name": "lm-evaluation-harness",
+    "zh": "模型评测基准",
+    "repo": "EleutherAI/lm-evaluation-harness",
+    "type": "评测观测",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "跑 benchmark 的事实标准，论文里的分数大多出自它。",
+    "tags": [
+      "评测",
+      "基准",
+      "研究"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "跑全量很慢，注意版本与提示模板差异。",
+    "alt": []
+  }
+]

@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, icon %}
+
+{% block content %}
+<div class="wrap">
+  <aside>
+    <div class="side-group">
+      <h4 class="side-title">按场景</h4>
+      <div class="side-item on" data-scene="all">全部 <i>{{ total }}</i></div>
+      {% for s in scenes %}
+      <div class="side-item" data-scene="{{ s }}">{{ s }} <i>{{ scene_counts[s] }}</i></div>
+      {% endfor %}
+    </div>
+    <div class="side-group">
+      <h4 class="side-title">按类型</h4>
+      {% for t in types %}
+      <div class="side-item" data-type="{{ t }}">{{ icon(t) }} {{ t }} <i>{{ type_counts[t] }}</i></div>
+      {% endfor %}
+    </div>
+  </aside>
+
+  <main>
+    <div class="hero">
+      <img class="hero-art" src="{{ base }}/assets/hero-pixel.svg" alt="" width="288" height="224" loading="eager">
+      <p class="kicker">PIXEL INDEX / v0.1</p>
+      <h1 class="px-xl">从<span>「有哪些」</span>到<span>「该用哪个」</span></h1>
+      <p>按场景导航，按类型、Tier、自托管、活跃度、文档语言筛选。每条都标注许可、最后提交和已知的坑——这是它和一份 README 的区别。</p>
+      <div class="hero-meta">
+        <div class="readout"><b>{{ total }}</b><span>PROJECTS</span></div>
+        <div class="readout"><b>{{ types|length }}</b><span>TYPES</span></div>
+        <div class="readout"><b>{{ scenes|length }}</b><span>SCENES</span></div>
+        <div class="readout"><b>{{ s_count }}</b><span>TIER S</span></div>
+      </div>
+    </div>
+
+    <button class="filter-toggle" id="ftog" aria-controls="filters" aria-expanded="false">
+      <span>筛选</span><b id="fcount">0</b>
+    </button>
+
+    <section class="filters" id="filters" aria-label="筛选">
+      <div class="frow">
+        <div class="flabel">TIER</div>
+        <div class="chips" data-key="tier">
+          <button class="chip on" data-v="all">全部</button>
+          <button class="chip" data-v="S">S 生产可用</button>
+          <button class="chip" data-v="A">A 可用有坑</button>
+          <button class="chip" data-v="watch">W 观察</button>
+          <button class="chip" data-v="archive">Z 已归档</button>
+        </div>
+      </div>
+      <div class="frow">
+        <div class="flabel">部署</div>
+        <div class="chips" data-key="host">
+          <button class="chip on" data-v="all">不限</button>
+          <button class="chip" data-v="yes">可自托管</button>
+          <button class="chip" data-v="partial">部分</button>
+          <button class="chip" data-v="no">仅云端</button>
+        </div>
+      </div>
+      <div class="frow">
+        <div class="flabel">活跃</div>
+        <div class="chips" data-key="active">
+          <button class="chip on" data-v="all">不限</button>
+          <button class="chip" data-v="30">近 30 天</button>
+          <button class="chip" data-v="180">近半年</button>
+          <button class="chip" data-v="stale">仓库停更&gt;1年</button>
+        </div>
+      </div>
+      <div class="frow">
+        <div class="flabel">文档</div>
+        <div class="chips" data-key="lang">
+          <button class="chip on" data-v="all">不限</button>
+          <button class="chip" data-v="中文">中文</button>
+          <button class="chip" data-v="英文">英文</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="count">MATCH <b><em id="shown">{{ total }}</em> / {{ total }}</b></div>
+      <button class="ghost" id="reset">清除筛选</button>
+      <div class="sortwrap">
+        SORT
+        <select id="sort" aria-label="排序">
+          <option value="rec">编辑推荐</option>
+          <option value="stars">星数</option>
+          <option value="updated">最近更新</option>
+          <option value="name">名称</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      {% for e in entries %}{{ card(e, base) }}{% endfor %}
+    </div>
+
+    <div class="empty hidden" id="empty">
+      <b>NO MATCH</b>
+      没有符合条件的条目。减少筛选，或换个更短的关键词。
+    </div>
+  </main>
+</div>
+{% endblock %}

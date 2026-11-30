@@ -1,0 +1,209 @@
+[
+  {
+    "id": "awesome-llm",
+    "name": "Awesome-LLM",
+    "zh": "LLM 老牌清单",
+    "repo": "Hannibal046/Awesome-LLM",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "archive",
+    "summary": "论文、开源模型、训练推理工具的经典索引，很多人的第一份 LLM 地图。",
+    "tags": [
+      "清单",
+      "论文",
+      "历史"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "停更已久，模型部分严重过时，只看方法论章节。",
+    "alt": [
+      "aishwaryanr/awesome-generative-ai-guide"
+    ]
+  },
+  {
+    "id": "genai-guide",
+    "name": "Awesome Generative AI Guide",
+    "zh": "生成式 AI 指南",
+    "repo": "aishwaryanr/awesome-generative-ai-guide",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "A",
+    "summary": "研究进展、面试题、Notebook 混在一起，偏学习路径而非选型。",
+    "tags": [
+      "清单",
+      "学习",
+      "面试"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "跨度大，找具体工具时效率低。",
+    "alt": [
+      "Hannibal046/Awesome-LLM"
+    ]
+  },
+  {
+    "id": "best-of-ml",
+    "name": "Best of ML Python",
+    "zh": "自动排名 ML 清单",
+    "repo": "lukasmasuch/best-of-ml-python",
+    "type": "清单",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "脚本每周抓数据、自动算质量分排名，自动化清单最成功的样本。",
+    "tags": [
+      "清单",
+      "自动更新",
+      "Python"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "分数只是相对排序，不代表适合你的场景。",
+    "alt": []
+  },
+  {
+    "id": "awesome-ai-agents",
+    "name": "Awesome AI Agents",
+    "zh": "Agent 清单",
+    "repo": "e2b-dev/awesome-ai-agents",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "A",
+    "summary": "按开源/闭源与用途整理的 Agent 目录，快速建立地图感。",
+    "tags": [
+      "清单",
+      "Agent"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "更新放缓，新项目覆盖不足。",
+    "alt": [
+      "Shubhamsaboo/awesome-llm-apps"
+    ]
+  },
+  {
+    "id": "awesome-llm-apps",
+    "name": "Awesome LLM Apps",
+    "zh": "可运行应用集",
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "type": "清单",
+    "scene": "写代码",
+    "tier": "S",
+    "summary": "100+ 能直接跑起来的 Agent、Skill、RAG 应用，每个都有代码。",
+    "tags": [
+      "清单",
+      "示例",
+      "可运行"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例质量参差，挑 star 多、目录完整的先跑。",
+    "alt": [
+      "e2b-dev/awesome-ai-agents"
+    ]
+  },
+  {
+    "id": "llm-course",
+    "name": "LLM Course",
+    "zh": "大模型课程",
+    "repo": "mlabonne/llm-course",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "S",
+    "summary": "从数学基础到微调部署的路线图，配 Colab 能直接练。",
+    "tags": [
+      "课程",
+      "路线图",
+      "入门"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "英文为主，部分章节链接已老化。",
+    "alt": [
+      "microsoft/generative-ai-for-beginners"
+    ]
+  },
+  {
+    "id": "genai-beginners",
+    "name": "Generative AI for Beginners",
+    "zh": "生成式 AI 入门课",
+    "repo": "microsoft/generative-ai-for-beginners",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "S",
+    "summary": "微软的 21 节课，概念、代码、练习都齐，适合零基础。",
+    "tags": [
+      "课程",
+      "微软",
+      "入门"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "偏应用入门，深度不够。",
+    "alt": [
+      "mlabonne/llm-course"
+    ]
+  },
+  {
+    "id": "ai-agents-beginners",
+    "name": "AI Agents for Beginners",
+    "zh": "Agent 入门课",
+    "repo": "microsoft/ai-agents-for-beginners",
+    "type": "清单",
+    "scene": "学方法",
+    "tier": "A",
+    "summary": "18 节课讲清 Agent 的基本构件与常见模式。",
+    "tags": [
+      "课程",
+      "微软",
+      "Agent"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "示例偏简单，生产问题基本没覆盖。",
+    "alt": [
+      "mlabonne/llm-course"
+    ]
+  },
+  {
+    "id": "awesome-mcp",
+    "name": "Awesome MCP Servers",
+    "zh": "MCP 总目录",
+    "repo": "punkpeye/awesome-mcp-servers",
+    "type": "清单",
+    "scene": "接工具",
+    "tier": "S",
+    "summary": "全网最大的 MCP server 汇总，几十个分类，带语言与部署方式标记。",
+    "tags": [
+      "清单",
+      "MCP",
+      "目录"
+    ],
+    "host": "no",
+    "doclang": "英文",
+    "notes": "PR 敞开导致积压，当发现引擎用，别当已验证用。",
+    "alt": [
+      "yzfly/Awesome-MCP-ZH"
+    ]
+  },
+  {
+    "id": "awesome-mcp-zh",
+    "name": "Awesome MCP ZH",
+    "zh": "中文 MCP 精选",
+    "repo": "yzfly/Awesome-MCP-ZH",
+    "type": "清单",
+    "scene": "接工具",
+    "tier": "A",
+    "summary": "中文社区维护的 MCP 资源精选，含指南与客户端说明。",
+    "tags": [
+      "清单",
+      "MCP",
+      "中文"
+    ],
+    "host": "no",
+    "doclang": "中文",
+    "notes": "更新跟随作者个人时间，部分条目落后上游。",
+    "alt": [
+      "punkpeye/awesome-mcp-servers"
+    ]
+  }
+]

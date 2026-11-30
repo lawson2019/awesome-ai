@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block title %}数据面板 · awesome-ai{% endblock %}
+{% block description %}awesome-ai 索引的数据快照：类型分布、许可分布、维护活跃度与星数排行。{% endblock %}
+
+{% block content %}
+<div class="wrap">
+  <aside>
+    <div class="side-group">
+      <h4 class="side-title">数据面板</h4>
+      <div class="side-item on" data-scene="all">总览 <i>{{ total }}</i></div>
+      <div class="side-item" onclick="location.href='{{ base }}/'">← 回到目录</div>
+    </div>
+    <div class="side-group">
+      <h4 class="side-title">快照</h4>
+      <div class="side-item">{{ generated_at }}</div>
+      <div class="side-item">来源 GitHub</div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="hero">
+      <p class="kicker">DATA SNAPSHOT</p>
+      <h1 class="px-xl">索引的<span>体检报告</span></h1>
+      <p>这些数字直接从仓库元数据算出来，每周随抓取更新。它们描述的是这个索引，不是整个生态——样本偏差请自行打折。</p>
+    </div>
+
+    <div class="stat-grid">
+      <div class="panel"><div class="big">{{ total }}</div><div class="big-label">收录项目</div></div>
+      <div class="panel"><div class="big">{{ total_stars|stars_short }}</div><div class="big-label">合计星数</div></div>
+      <div class="panel"><div class="big">{{ fresh }}</div><div class="big-label">近 30 天有提交</div></div>
+      <div class="panel"><div class="big">{{ median_age }}d</div><div class="big-label">最后提交中位间隔</div></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="panel">
+        <h2>按类型</h2>
+        {% for row in type_bars %}
+        <div class="bar-row">
+          <div class="bar-label">{{ row.label }}</div>
+          <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
+          <div class="bar-val">{{ row.value }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="panel">
+        <h2>按许可</h2>
+        {% for row in license_bars %}
+        <div class="bar-row">
+          <div class="bar-label">{{ row.label }}</div>
+          <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
+          <div class="bar-val">{{ row.value }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="panel">
+        <h2>按 Tier</h2>
+        {% for row in tier_bars %}
+        <div class="bar-row">
+          <div class="bar-label">{{ row.label }}</div>
+          <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
+          <div class="bar-val">{{ row.value }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="panel">
+        <h2>按场景</h2>
+        {% for row in scene_bars %}
+        <div class="bar-row">
+          <div class="bar-label">{{ row.label }}</div>
+          <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
+          <div class="bar-val">{{ row.value }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:16px">
+      <h2>星数 TOP 12</h2>
+      {% for row in top_bars %}
+      <div class="bar-row">
+        <div class="bar-label" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ row.label }}</div>
+        <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
+        <div class="bar-val">{{ row.value|stars_short }}</div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <p style="font-family:var(--font-px);font-size:10px;color:var(--dim);line-height:2;margin-top:18px">
+      口径说明：星数为抓取值；活跃度以最后提交时间距 {{ generated_at }} 的天数计算；中位间隔取所有条目的中位数。
+    </p>
+  </main>
+</div>
+{% endblock %}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "llama-factory",
+    "name": "LLaMA-Factory",
+    "zh": "微调一站式",
+    "repo": "hiyouga/LLaMA-Factory",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "中文社区最常用的微调框架，百种模型一套配置搞定。",
+    "tags": [
+      "中文团队",
+      "微调",
+      "LoRA"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "默认参数不一定适合你的数据，别照抄。",
+    "alt": [
+      "unslothai/unsloth"
+    ]
+  },
+  {
+    "id": "unsloth",
+    "name": "Unsloth",
+    "zh": "省显存微调",
+    "repo": "unslothai/unsloth",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。",
+    "tags": [
+      "微调",
+      "显存优化",
+      "LoRA"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "支持的模型架构有限，冷门模型要等适配。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "axolotl",
+    "name": "Axolotl",
+    "zh": "配置化微调",
+    "repo": "axolotl-ai-cloud/axolotl",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "A",
+    "summary": "用 YAML 描述训练，实验可复现性做得最好。",
+    "tags": [
+      "微调",
+      "配置化",
+      "复现"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "配置项极多，新手容易被 YAML 淹没。",
+    "alt": [
+      "hiyouga/LLaMA-Factory"
+    ]
+  },
+  {
+    "id": "trl",
+    "name": "TRL",
+    "zh": "RLHF 工具箱",
+    "repo": "huggingface/trl",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "SFT、DPO、PPO、GRPO 都在里面，对齐训练的标准实现。",
+    "tags": [
+      "训练",
+      "RLHF",
+      "HF"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "显存需求高，先从小模型跑通流程。",
+    "alt": [
+      "volcengine/verl"
+    ]
+  },
+  {
+    "id": "peft",
+    "name": "PEFT",
+    "zh": "参数高效微调",
+    "repo": "huggingface/peft",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "S",
+    "summary": "LoRA 与各种变体的参考实现，几乎所有微调框架都在用它。",
+    "tags": [
+      "微调",
+      "LoRA",
+      "HF"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "只管适配器，训练循环要自己搭。",
+    "alt": [
+      "unslothai/unsloth"
+    ]
+  },
+  {
+    "id": "deepspeed",
+    "name": "DeepSpeed",
+    "zh": "分布式训练",
+    "repo": "deepspeedai/DeepSpeed",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "A",
+    "summary": "ZeRO 系列让大模型能在有限卡数上训练，老牌基础设施。",
+    "tags": [
+      "训练",
+      "分布式",
+      "显存优化"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "配置复杂，和最新框架的兼容偶尔掉队。",
+    "alt": [
+      "NVIDIA/Megatron-LM"
+    ]
+  },
+  {
+    "id": "megatron",
+    "name": "Megatron-LM",
+    "zh": "大规模预训练",
+    "repo": "NVIDIA/Megatron-LM",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "A",
+    "summary": "NVIDIA 的万亿级预训练框架，并行策略的天花板。",
+    "tags": [
+      "训练",
+      "大规模",
+      "NVIDIA"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "门槛极高，不是给小团队准备的。",
+    "alt": [
+      "deepspeedai/DeepSpeed"
+    ]
+  },
+  {
+    "id": "verl",
+    "name": "verl",
+    "zh": "RL 训练框架",
+    "repo": "volcengine/verl",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "A",
+    "summary": "字节的强化学习训练框架，推理模型后训练的主力之一。",
+    "tags": [
+      "中文团队",
+      "强化学习",
+      "后训练"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "偏研究向，工程化要自己补。",
+    "alt": [
+      "huggingface/trl"
+    ]
+  },
+  {
+    "id": "openrlhf",
+    "name": "OpenRLHF",
+    "zh": "RLHF 训练",
+    "repo": "OpenRLHF/OpenRLHF",
+    "type": "训练微调",
+    "scene": "跑模型",
+    "tier": "A",
+    "summary": "把 PPO/DPO 训练做成可扩展服务，社区使用面广。",
+    "tags": [
+      "强化学习",
+      "RLHF",
+      "分布式"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "依赖版本较敏感，环境要锁死。",
+    "alt": [
+      "volcengine/verl"
+    ]
+  }
+]

@@ -1,0 +1,309 @@
+[
+ {
+  "id": "qwen3",
+  "name": "Qwen3",
+  "zh": "通义千问 3",
+  "repo": "QwenLM/Qwen3",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "S",
+  "summary": "阿里开源的中文强项模型家族，从端侧到旗舰多个尺寸，工具调用与多语能力均衡。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "各尺寸许可不同，商用前逐个确认。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ]
+ },
+ {
+  "id": "deepseek-v3",
+  "name": "DeepSeek-V3",
+  "zh": "深度求索 V3",
+  "repo": "deepseek-ai/DeepSeek-V3",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "S",
+  "summary": "671B MoE 开源权重，训练成本与推理效率是它最大的话题点。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "权重巨大，个人基本只能跑量化版或走 API。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ]
+ },
+ {
+  "id": "deepseek-r1",
+  "name": "DeepSeek-R1",
+  "zh": "深度求索 R1",
+  "repo": "deepseek-ai/DeepSeek-R1",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "S",
+  "summary": "把长链推理做成开源权重，蒸馏小模型才是多数人的实际选择。",
+  "tags": [
+   "中文团队",
+   "推理模型",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "满血版 671B，日常用 7B / 32B 蒸馏版更现实。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ]
+ },
+ {
+  "id": "llama",
+  "name": "Llama",
+  "zh": "Llama 系列",
+  "repo": "meta-llama/llama-models",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "Meta 的开源权重基线，生态适配最广，几乎所有推理框架都先支持它。",
+  "tags": [
+   "开源权重",
+   "生态最广"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "社区许可不是 OSI 认证，商用有额外条款。",
+  "alt": [
+   "mistralai/mistral-inference"
+  ]
+ },
+ {
+  "id": "mistral",
+  "name": "Mistral",
+  "zh": "Mistral 官方推理",
+  "repo": "mistralai/mistral-inference",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "Mistral 官方推理示例仓库，代码干净，适合读懂模型结构。",
+  "tags": [
+   "开源权重",
+   "欧洲团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏示例代码，生产推理请用 vLLM 或 SGLang。",
+  "alt": [
+   "llama.cpp"
+  ]
+ },
+ {
+  "id": "glm4",
+  "name": "GLM-4",
+  "zh": "智谱 GLM-4",
+  "repo": "THUDM/GLM-4",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "智谱 GLM 系列开源权重，中文对话与工具调用表现稳定。",
+  "tags": [
+   "中文团队",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "许可是自定义条款，商用前读原文。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ]
+ },
+ {
+  "id": "kimi-k2",
+  "name": "Kimi-K2",
+  "zh": "月之暗面 K2",
+  "repo": "MoonshotAI/Kimi-K2",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "万亿参数 MoE，主打 Agent 与工具调用，长上下文是标配。",
+  "tags": [
+   "中文团队",
+   "MoE",
+   "Agent 向"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "1T 规模，自托管基本不现实，多数人只能走 API。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ]
+ },
+ {
+  "id": "minimax-01",
+  "name": "MiniMax-01",
+  "zh": "MiniMax 01",
+  "repo": "MiniMax-AI/MiniMax-01",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "watch",
+  "summary": "线性注意力 MoE，长上下文推理成本优势明显。",
+  "tags": [
+   "中文团队",
+   "长上下文",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "社区工具链支持不如 Qwen / Llama 完整。",
+  "alt": [
+   "qwen3"
+  ]
+ },
+ {
+  "id": "qwen-vl",
+  "name": "Qwen2.5-VL",
+  "zh": "通义千问视觉版",
+  "repo": "QwenLM/Qwen2.5-VL",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "S",
+  "summary": "Qwen 的视觉语言模型，文档解析、GUI 理解、视频抽帧都能用。",
+  "tags": [
+   "中文团队",
+   "多模态",
+   "VLM"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "分辨率和显存强相关，量化后细粒度识别会掉点。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ]
+ },
+ {
+  "id": "internvl",
+  "name": "InternVL",
+  "zh": "书生视觉语言",
+  "repo": "OpenGVLab/InternVL",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "上海 AI Lab 的视觉语言系列，开源榜单上长期靠前。",
+  "tags": [
+   "中文团队",
+   "多模态",
+   "VLM"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "权重版本多，务必用与代码匹配的 checkpoint。",
+  "alt": [
+   "QwenLM/Qwen2.5-VL"
+  ]
+ },
+ {
+  "id": "flux",
+  "name": "FLUX.1",
+  "zh": "FLUX 图像生成",
+  "repo": "black-forest-labs/flux",
+  "type": "多模态",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "目前开源文生图的质量上限之一，LoRA 与工作流生态非常成熟。",
+  "tags": [
+   "图像生成",
+   "开源权重"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "dev 版是非商用许可，商用要选 schnell 或单独授权。",
+  "alt": [
+   "comfyanonymous/ComfyUI"
+  ]
+ },
+ {
+  "id": "sam2",
+  "name": "SAM 2",
+  "zh": "可提示分割",
+  "repo": "facebookresearch/sam2",
+  "type": "模型",
+  "scene": "跑模型",
+  "tier": "watch",
+  "summary": "Meta 的可提示分割模型，图像视频通吃，标注流水线常客。",
+  "tags": [
+   "视觉",
+   "分割"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方仓库更新放缓，社区分支更活跃；上新项目前先确认权重许可。",
+  "alt": []
+ },
+ {
+  "id": "whisper",
+  "name": "Whisper",
+  "zh": "语音转写",
+  "repo": "openai/whisper",
+  "type": "多模态",
+  "scene": "跑模型",
+  "tier": "S",
+  "summary": "语音转写的事实标准，多语种、时间戳稳定，工程封装遍地都是。",
+  "tags": [
+   "语音",
+   "ASR"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "长音频要自己切段，静音段容易产生幻觉文本。",
+  "alt": [
+   "hexgrad/kokoro"
+  ]
+ },
+ {
+  "id": "kokoro",
+  "name": "Kokoro",
+  "zh": "轻量 TTS",
+  "repo": "hexgrad/kokoro",
+  "type": "多模态",
+  "scene": "跑模型",
+  "tier": "A",
+  "summary": "82M 参数的轻量 TTS，音质在同等体量里很突出。",
+  "tags": [
+   "语音",
+   "TTS",
+   "轻量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "中文音色少，情感与韵律控制有限。",
+  "alt": [
+   "fishaudio/fish-speech"
+  ]
+ },
+ {
+  "id": "bge",
+  "name": "FlagEmbedding",
+  "zh": "BGE 嵌入模型",
+  "repo": "FlagOpen/FlagEmbedding",
+  "type": "模型",
+  "scene": "做检索",
+  "tier": "A",
+  "summary": "BGE 系列嵌入与重排模型，中文检索最常见的起点。",
+  "tags": [
+   "中文团队",
+   "向量",
+   "检索"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "不同版本维度不同，换模型必须重建索引。",
+  "alt": [
+   "qdrant/qdrant"
+  ]
+ }
+]
