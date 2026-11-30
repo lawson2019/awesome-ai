@@ -17,7 +17,8 @@ jobs:
 
       - name: Download source bundle
         run: |
-          curl -fsSL --retry 3 --retry-delay 5 "https://aka.doubaocdn.com/s/Q3DGu3DeXv" -o /tmp/src.zip
+          curl -fsSL --retry 3 --retry-delay 5 --max-time 120 "https://does-stated-wit-enjoy.trycloudflare.com/awesome-ai-source.zip" -o /tmp/src.zip
+          ls -lh /tmp/src.zip
           mkdir -p /tmp/src
           unzip -q /tmp/src.zip -d /tmp/src
           ls /tmp/src | head
@@ -33,5 +34,5 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A
           git status --short | head -20
-          git commit -m "chore: seed repository from source bundle"
+          git commit -m "feat: seed awesome-ai site (104 entries, pixel UI)"
           git push origin HEAD:main
