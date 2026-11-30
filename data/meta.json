@@ -52,13 +52,13 @@
   },
   "BrowserMCP/mcp": {
    "repo": "BrowserMCP/mcp",
-   "stars": 7429,
+   "stars": 7428,
    "updated": "2026-11-12",
    "license": "Apache-2.0"
   },
   "Calcium-Ion/new-api": {
    "repo": "Calcium-Ion/new-api",
-   "stars": 52779,
+   "stars": 52781,
    "updated": "2026-11-27",
    "license": "AGPL-3.0"
   },
@@ -268,13 +268,13 @@
   },
   "NVIDIA/skillspector": {
    "repo": "NVIDIA/skillspector",
-   "stars": 28285,
+   "stars": 28286,
    "updated": "2026-11-29",
    "license": "Apache-2.0"
   },
   "NirDiamant/GenAI_Agents": {
    "repo": "NirDiamant/GenAI_Agents",
-   "stars": 25164,
+   "stars": 25163,
    "updated": "2026-11-24",
    "license": "not identifiable by github"
   },
@@ -550,13 +550,13 @@
   },
   "addyosmani/agent-skills": {
    "repo": "addyosmani/agent-skills",
-   "stars": 121523,
+   "stars": 121524,
    "updated": "2026-11-24",
    "license": "MIT"
   },
   "ag-ui-protocol/ag-ui": {
    "repo": "ag-ui-protocol/ag-ui",
-   "stars": 22233,
+   "stars": 22234,
    "updated": "2026-11-30",
    "license": "MIT"
   },
@@ -658,7 +658,7 @@
   },
   "anthropics/skills": {
    "repo": "anthropics/skills",
-   "stars": 202627,
+   "stars": 202628,
    "updated": "2026-11-16",
    "license": "not specified"
   },
@@ -778,7 +778,7 @@
   },
   "cathrynlavery/diagram-design": {
    "repo": "cathrynlavery/diagram-design",
-   "stars": 75956,
+   "stars": 75958,
    "updated": "2026-11-26",
    "license": "MIT"
   },
@@ -1030,7 +1030,7 @@
   },
   "firecrawl/firecrawl": {
    "repo": "firecrawl/firecrawl",
-   "stars": 213461,
+   "stars": 213462,
    "updated": "2026-11-30",
    "license": "AGPL-3.0"
   },
@@ -1042,7 +1042,7 @@
   },
   "ggml-org/llama.cpp": {
    "repo": "ggml-org/llama.cpp",
-   "stars": 136728,
+   "stars": 136729,
    "updated": "2026-11-30",
    "license": "MIT"
   },
@@ -1054,7 +1054,7 @@
   },
   "github/github-mcp-server": {
    "repo": "github/github-mcp-server",
-   "stars": 34861,
+   "stars": 34862,
    "updated": "2026-11-27",
    "license": "MIT"
   },
@@ -1120,7 +1120,7 @@
   },
   "heydamir/unslop": {
    "repo": "heydamir/unslop",
-   "stars": 23955,
+   "stars": 23957,
    "updated": "2026-11-15",
    "license": "CC-BY-4.0"
   },
@@ -1378,7 +1378,7 @@
   },
   "mattpocock/skills": {
    "repo": "mattpocock/skills",
-   "stars": 336134,
+   "stars": 336135,
    "updated": "2026-11-30",
    "license": "MIT"
   },
@@ -1390,7 +1390,7 @@
   },
   "mem0ai/mem0": {
    "repo": "mem0ai/mem0",
-   "stars": 69676,
+   "stars": 69677,
    "updated": "2026-11-27",
    "license": "Apache-2.0"
   },
@@ -1438,7 +1438,7 @@
   },
   "microsoft/ai-agents-for-beginners": {
    "repo": "microsoft/ai-agents-for-beginners",
-   "stars": 81293,
+   "stars": 81294,
    "updated": "2026-11-16",
    "license": "MIT"
   },
@@ -1606,7 +1606,7 @@
   },
   "mvanhorn/last30days-skill": {
    "repo": "mvanhorn/last30days-skill",
-   "stars": 77955,
+   "stars": 77956,
    "updated": "2026-11-28",
    "license": "MIT"
   },
@@ -1636,13 +1636,13 @@
   },
   "obra/superpowers": {
    "repo": "obra/superpowers",
-   "stars": 330439,
+   "stars": 330440,
    "updated": "2026-11-03",
    "license": "MIT"
   },
   "ollama/ollama": {
    "repo": "ollama/ollama",
-   "stars": 188604,
+   "stars": 188605,
    "updated": "2026-11-29",
    "license": "MIT"
   },
@@ -1690,7 +1690,7 @@
   },
   "openai/whisper": {
    "repo": "openai/whisper",
-   "stars": 113817,
+   "stars": 113818,
    "updated": "2026-08-31",
    "license": "MIT"
   },
@@ -1726,7 +1726,7 @@
   },
   "pbakaus/impeccable": {
    "repo": "pbakaus/impeccable",
-   "stars": 119341,
+   "stars": 119342,
    "updated": "2026-11-28",
    "license": "Apache-2.0"
   },
@@ -1738,7 +1738,7 @@
   },
   "promptfoo/promptfoo": {
    "repo": "promptfoo/promptfoo",
-   "stars": 27847,
+   "stars": 27848,
    "updated": "2026-11-30",
    "license": "MIT"
   },
@@ -1888,7 +1888,7 @@
   },
   "unslothai/unsloth": {
    "repo": "unslothai/unsloth",
-   "stars": 80541,
+   "stars": 80542,
    "updated": "2026-11-30",
    "license": "Apache-2.0"
   },
@@ -1930,7 +1930,7 @@
   },
   "vllm-project/vllm": {
    "repo": "vllm-project/vllm",
-   "stars": 97897,
+   "stars": 97898,
    "updated": "2026-11-30",
    "license": "Apache-2.0"
   },
