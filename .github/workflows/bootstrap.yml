@@ -20,11 +20,11 @@ jobs:
           curl -fsSL --retry 3 --retry-delay 5 "https://aka.doubaocdn.com/s/Q3DGu3DeXv" -o /tmp/src.zip
           mkdir -p /tmp/src
           unzip -q /tmp/src.zip -d /tmp/src
+          ls /tmp/src | head
 
       - name: Copy files into repo
         run: |
-          rsync -a --exclude dist --exclude .git /tmp/src/ ./
-          rm -f .github/workflows/bootstrap.yml
+          rsync -a --exclude dist --exclude .git --exclude .github /tmp/src/ ./
           find . -maxdepth 2 -type f | sort | head -40
 
       - name: Commit and push
@@ -32,5 +32,6 @@ jobs:
           git config user.name "awesome-ai bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
+          git status --short | head -20
           git commit -m "chore: seed repository from source bundle"
           git push origin HEAD:main
