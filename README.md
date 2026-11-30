@@ -64,11 +64,13 @@ python -m http.server 8000 --directory dist
 
 ## 部署到 GitHub Pages
 
-仓库已带 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)：
+仓库已带 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)：push 到 `main` 后由 Actions 构建，再把 `dist/` 发布到 `gh-pages` 分支，Pages 从该分支取站点。
 
-1. Settings → Pages → Source 选 **GitHub Actions**。
-2. push 到 `main` 自动构建部署；每周一 02:00 UTC 定时重抓 star。
+1. 首次部署：`gh-pages` 分支一出现，GitHub 会自动开通 Pages 并从该分支发布，**不需要手动改 Settings**。
+2. 之后每次 push 到 `main` 自动构建部署；每周一 02:00 UTC 定时重抓 star。
 3. 项目页会自动设置 `BASE_PATH=/<repo>`；用户页（`<user>.github.io`）自动置空，不需要手改。
+
+> 踩过的坑：走 `actions/deploy-pages` 的 workflow 方案时，`configure-pages` 带 `enablement: true` 需要管理员级权限，`GITHUB_TOKEN` 会报 `Resource not accessible by integration`，站点永远 404。所以这里改成「发布到 `gh-pages` 分支」。
 
 想换域名，改 `SITE_URL` 环境变量即可（canonical / og:url 会跟着变）。
 
@@ -134,12 +136,10 @@ star 数是抓取值，不是实时值；star 不等于可用，请结合最后�
 ## 发布状态
 
 - 仓库：<https://github.com/lawson2019/awesome-ai>
-- 站点：<https://lawson2019.github.io/awesome-ai/>（首次 push 后由 Actions 自动部署）
+- 站点：<https://lawson2019.github.io/awesome-ai/>（已上线，push 到 `main` 即自动更新）
 - 待办：仓库 Social preview 换成 `assets/og.png`
 
-## 发布前要改的两处
+## 发布前要改的
 
 1. 换仓库名或用户名时，全仓库搜 `lawson2019` 和 `awesome-ai` 同步替换。
-2. Settings → Pages → Source 选 GitHub Actions（workflow 里已带 `enablement: true`，通常无需手动）。
-
-仓库 topics 建议：`awesome-list` `ai` `llm` `agents` `mcp` `chinese` `github-pages` `pixel-art`。
+2. 仓库 topics 建议：`awesome-list` `ai` `llm` `agents` `mcp` `chinese` `github-pages` `pixel-art`。
