@@ -1,0 +1,30 @@
+name: 条目过期 / 纠错
+about: 报一个死链、改名、归档或数据错误
+labels: [stale]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 条目 id 或仓库
+      placeholder: entry-id 或 owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 仓库 404 / 已改名
+        - 已归档 / 停止维护
+        - star / 许可 / 最后提交 不对
+        - 分类放错了
+        - 摘要或「已知的坑」不准确
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体情况
+      description: 带链接或截图更好
+    validations:
+      required: true
