@@ -1,0 +1,72 @@
+[
+  {
+    "id": "continue",
+    "name": "Continue",
+    "zh": "开源 AI 编程助手",
+    "repo": "continuedev/continue",
+    "type": "开发工具",
+    "sub": "AI IDE",
+    "status": "prod",
+    "summary": "VS Code 和 JetBrains 插件加 CLI，能接本地模型，规则和配置留在自己仓库里。",
+    "tags": ["IDE", "补全", "本地模型"],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "YAML 配置项很多，团队要统一规则得花时间；交互流畅度还不如闭源 IDE。"
+  },
+  {
+    "id": "roo-code",
+    "name": "Roo Code",
+    "zh": "VS Code 编码 Agent",
+    "repo": "RooCodeInc/Roo-Code",
+    "type": "开发工具",
+    "sub": "编码 Agent",
+    "status": "beta",
+    "summary": "Cline 的分支，分写码、架构、调试几种模式，模型和提示词都能自己换。",
+    "tags": ["编码", "Agent", "VS Code"],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "自动改文件的范围容易超出预期，务必先开 git 保护再放手跑。"
+  },
+  {
+    "id": "crush",
+    "name": "Crush",
+    "zh": "终端编码 Agent",
+    "repo": "charmbracelet/crush",
+    "type": "开发工具",
+    "sub": "编码 Agent",
+    "status": "beta",
+    "summary": "Charm 出的 TUI 编码助手，Go 单二进制，换模型和接 MCP 都走配置文件。",
+    "tags": ["终端", "TUI", "编码"],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "项目很新，插件和规则生态少，出问题基本只能读源码，团队用要有人兜底。"
+  },
+  {
+    "id": "qwen-code",
+    "name": "Qwen Code",
+    "zh": "通义命令行 Agent",
+    "repo": "QwenLM/qwen-code",
+    "type": "开发工具",
+    "sub": "编码 Agent",
+    "status": "beta",
+    "summary": "从 Gemini CLI 分支而来，默认接 Qwen 系列，中文注释和国内网络都更顺。",
+    "tags": ["CLI", "Qwen", "编码"],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "默认绑定 Qwen 模型，换别家要改配置，工具调用的兼容性会打折。"
+  },
+  {
+    "id": "void",
+    "name": "Void",
+    "zh": "开源 AI 编辑器",
+    "repo": "voideditor/void",
+    "type": "开发工具",
+    "sub": "AI IDE",
+    "status": "beta",
+    "summary": "VS Code 分支，内置补全和 Agent 模式，可以完全接本地模型跑。",
+    "tags": ["编辑器", "AI IDE", "本地"],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "插件市场兼容性不如上游，部分扩展装了跑不起来，迁移前先试常用插件。"
+  }
+]

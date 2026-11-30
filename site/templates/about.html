@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}关于与收录标准 · awesome-ai{% endblock %}
-{% block description %}awesome-ai 的定位、收录硬门槛、Tier 定义、数据来源与更新方式。{% endblock %}
+{% block description %}awesome-ai 的定位、12 个类型与二级分类、收录硬门槛、状态定义、数据来源与更新方式。{% endblock %}
 
 {% block content %}
 <div class="wrap">
@@ -22,9 +22,39 @@
     <div class="block">
       <h2>定位</h2>
       <p style="font-size:14px;line-height:1.95;margin:0">
-        中文优先的 AI 开源索引。覆盖模型、Agent 框架、MCP、Skill、推理部署、检索增强、训练微调、评测观测、多模态与学习清单十个类别。
-        按场景组织而不是按字母排序，因为大多数人不是来“逛”的，是带着一个具体问题来的。
+        中文优先的 AI 开源索引。12 个类型：模型、Agent 框架、Agent 协议、浏览器与操作、检索增强、推理部署、AI 网关、训练微调、评测观测、生成媒体、开发工具、清单。
+        每个类型再分二级分类（比如「模型」下面是 LLM / 推理模型 / 语音识别 / 嵌入与重排 / 端侧小模型），
+        因为“模型”这个词对一个要做选型的人来说太大了。
       </p>
+    </div>
+
+    <div class="block">
+      <h2>筛选只有三个质量信号</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        类型和二级分类负责“找什么”，剩下三个开关负责“值不值得看”：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>生产可用</dt><dd style="text-align:left">文档、维护、社区都过关，可以直接进选型</dd></div>
+          <div class="row"><dt>2 万星以上</dt><dd style="text-align:left">有真实用户规模，不是个人试验品</dd></div>
+          <div class="row"><dt>上过榜 TOP 30</dt><dd style="text-align:left">进过日/周/月 star 增速榜前 30，说明最近真的在被用</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        不再按 Tier 字母、部署形态、文档语言做筛选项——那三个维度更像给作者看的标签，不是给选型的人用的开关。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>状态怎么分</h2>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt><span class="status s-prod">生产</span></dt><dd style="text-align:left">生产可用：文档、维护、社区都过关，可以直接选型</dd></div>
+          <div class="row"><dt><span class="status s-beta">有坑</span></dt><dd style="text-align:left">能用，但有明确限制，必须先看「已知的坑」</dd></div>
+          <div class="row"><dt><span class="status s-watch">观察</span></dt><dd style="text-align:left">新项目或明显放缓，先别压生产</dd></div>
+          <div class="row"><dt><span class="status s-archive">归档</span></dt><dd style="text-align:left">停止维护，仅作历史参考</dd></div>
+        </dl>
+      </div>
     </div>
 
     <div class="block">
@@ -33,22 +63,10 @@
       <div class="spec">
         <dl>
           <div class="row"><dt>01</dt><dd style="text-align:left">有明确的开源许可，或权重可下载</dd></div>
-          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，归档项目走 Z 类）</dd></div>
+          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，停更的走归档）</dd></div>
           <div class="row"><dt>03</dt><dd style="text-align:left">README 足以跑通最小示例</dd></div>
           <div class="row"><dt>04</dt><dd style="text-align:left">不是纯套壳、纯导流、纯刷星项目</dd></div>
           <div class="row"><dt>05</dt><dd style="text-align:left">能找到它解决的具体问题，并写进摘要</dd></div>
-        </dl>
-      </div>
-    </div>
-
-    <div class="block">
-      <h2>Tier 怎么分</h2>
-      <div class="spec">
-        <dl>
-          <div class="row"><dt><span class="tier t-S">S</span></dt><dd style="text-align:left">生产可用：文档、维护、社区都过关，可以直接选型</dd></div>
-          <div class="row"><dt><span class="tier t-A">A</span></dt><dd style="text-align:left">可用有坑：能上，但有明确限制，必须先看「已知的坑」</dd></div>
-          <div class="row"><dt><span class="tier t-W">W</span></dt><dd style="text-align:left">观察：新项目或明显放缓，先别压生产</dd></div>
-          <div class="row"><dt><span class="tier t-Z">Z</span></dt><dd style="text-align:left">归档：停止维护，仅作历史参考</dd></div>
         </dl>
       </div>
     </div>
@@ -65,10 +83,15 @@
       <h2>数据怎么来</h2>
       <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
         星数、最后提交、许可由脚本抓取：仓库公开页面取 star，commits atom feed 取最后提交，shields 取许可。
-        每周一由 GitHub Actions 重跑，产物直接部署到 Pages。抓取失败时保留旧值并打 stale 标记，不会让站点构建失败。
+        <b>每天</b>跑一次，同时把当天星数写进 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">data/history.json</code> 快照，
+        用来算「近 1 / 7 / 30 天新增 star」和日/周/月榜——所以变化数据要积累，第一天是空的。
+      </p>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        项目 Logo 用仓库所属账号的 GitHub 头像，抓不到就退回 GitHub 图标。
+        开源模型条目会挂 Hugging Face / ModelScope 的权重入口，点开就能下载，不用再自己搜。
       </p>
       <p style="font-size:14px;line-height:1.95;margin:0">
-        摘要、Tier、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
+        摘要、状态、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
       </p>
     </div>
 

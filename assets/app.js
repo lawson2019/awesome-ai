@@ -13,7 +13,6 @@
   var isIndex = !!grid;
 
   if (!isIndex) {
-    // 非目录页：搜索框回车跳回目录页
     if (qInput) {
       qInput.addEventListener('keydown', function (e) {
         if (e.key === 'Enter' && qInput.value.trim()) {
@@ -25,11 +24,15 @@
     return;
   }
 
+  var SUBS = {}, SUBCOUNT = {};
+  try { SUBS = JSON.parse(document.getElementById('submap').textContent); } catch (e) {}
+  try { SUBCOUNT = JSON.parse(document.getElementById('subcount').textContent); } catch (e) {}
+
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var state = { q: '', scene: 'all', type: 'all', tier: 'all', host: 'all', active: 'all', lang: 'all', sort: 'rec' };
+  var state = { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' };
 
   var params = new URLSearchParams(location.search);
-  ['q', 'scene', 'type', 'tier', 'host', 'active', 'lang', 'sort'].forEach(function (k) {
+  ['q', 'type', 'sub', 'quality', 'sort'].forEach(function (k) {
     if (params.get(k)) state[k] = params.get(k);
   });
   if (qInput) qInput.value = state.q;
@@ -38,16 +41,10 @@
   function matches(card) {
     var d = card.dataset;
     if (state.type !== 'all' && d.type !== state.type) return false;
-    if (state.scene !== 'all' && d.scene !== state.scene) return false;
-    if (state.tier !== 'all' && d.tier !== state.tier) return false;
-    if (state.host !== 'all' && d.host !== state.host) return false;
-    if (state.lang !== 'all' && d.lang !== state.lang) return false;
-    if (state.active !== 'all') {
-      var age = parseInt(d.age, 10);
-      if (state.active === '30' && age > 30) return false;
-      if (state.active === '180' && age > 180) return false;
-      if (state.active === 'stale' && age <= 365) return false;
-    }
+    if (state.sub !== 'all' && d.sub !== state.sub) return false;
+    if (state.quality === 'prod' && d.status !== 'prod') return false;
+    if (state.quality === 'star' && (+d.stars) < 20000) return false;
+    if (state.quality === 'trend' && d.trend !== '1') return false;
     if (state.q) {
       var q = state.q.toLowerCase();
       if ((d.s || '').indexOf(q) === -1) return false;
@@ -59,6 +56,8 @@
     var copy = list.slice();
     if (state.sort === 'stars') {
       copy.sort(function (a, b) { return (+b.dataset.stars) - (+a.dataset.stars); });
+    } else if (state.sort === 'growth') {
+      copy.sort(function (a, b) { return (+b.dataset.d7) - (+a.dataset.d7); });
     } else if (state.sort === 'updated') {
       copy.sort(function (a, b) { return (b.dataset.updated || '').localeCompare(a.dataset.updated || ''); });
     } else if (state.sort === 'name') {
@@ -67,6 +66,24 @@
       copy.sort(function (a, b) { return (+a.dataset.rank) - (+b.dataset.rank); });
     }
     copy.forEach(function (c) { grid.appendChild(c); });
+  }
+
+  function renderSubChips() {
+    var box = document.getElementById('subchips');
+    if (!box) return;
+    var subs = state.type === 'all' ? [] : (SUBS[state.type] || []);
+    var count = state.type === 'all' ? {} : (SUBCOUNT[state.type] || {});
+    var html = '<button class="chip' + (state.sub === 'all' ? ' on' : '') + '" data-v="all">全部</button>';
+    subs.forEach(function (s) {
+      var n = count[s] || 0;
+      html += '<button class="chip' + (state.sub === s ? ' on' : '') + '" data-v="' + s + '">' +
+        s + (n ? ' <i>' + n + '</i>' : '') + '</button>';
+    });
+    box.innerHTML = html;
+    box.classList.toggle('dim', state.type === 'all');
+    if (state.type === 'all') {
+      box.insertAdjacentHTML('beforeend', '<span class="chip-hint">选一个类型后可按二级分类细筛</span>');
+    }
   }
 
   function render() {
@@ -81,18 +98,18 @@
     var fc = document.getElementById('fcount');
     if (fc) {
       var n = 0;
-      ['scene', 'type', 'tier', 'host', 'active', 'lang'].forEach(function (k) {
-        if (state[k] !== 'all') n++;
-      });
+      if (state.type !== 'all') n++;
+      if (state.sub !== 'all') n++;
+      if (state.quality !== 'all') n++;
       fc.textContent = n;
       fc.classList.toggle('on', n > 0);
     }
     if (emptyEl) emptyEl.classList.toggle('hidden', visible.length !== 0);
     var p = new URLSearchParams();
     if (state.q) p.set('q', state.q);
-    ['scene', 'type', 'tier', 'host', 'active', 'lang'].forEach(function (k) {
-      if (state[k] !== 'all') p.set(k, state[k]);
-    });
+    if (state.type !== 'all') p.set('type', state.type);
+    if (state.sub !== 'all') p.set('sub', state.sub);
+    if (state.quality !== 'all') p.set('quality', state.quality);
     if (state.sort !== 'rec') p.set('sort', state.sort);
     var qs = p.toString();
     try { history.replaceState(null, '', qs ? '?' + qs : location.pathname); } catch (e) {}
@@ -105,10 +122,8 @@
   }
 
   function setSide() {
-    document.querySelectorAll('.side-item').forEach(function (n) {
-      if (n.dataset.scene !== undefined) n.classList.toggle('on', n.dataset.scene === state.scene);
-      else if (n.dataset.type !== undefined) n.classList.toggle('on', n.dataset.type === state.type);
-      else n.classList.remove('on');
+    document.querySelectorAll('.side-item[data-type]').forEach(function (n) {
+      n.classList.toggle('on', n.dataset.type === state.type);
     });
   }
 
@@ -118,24 +133,23 @@
       var btn = e.target.closest('.chip');
       if (!btn) return;
       state[key] = btn.dataset.v;
-      setChips(key);
+      if (key === 'sub') setChips('sub'); else setChips(key);
       render();
     });
   });
 
-  document.querySelectorAll('.side-item').forEach(function (n) {
+  document.querySelectorAll('.side-item[data-type]').forEach(function (n) {
     n.setAttribute('role', 'button');
     n.setAttribute('tabindex', '0');
     n.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); n.click(); }
     });
     n.addEventListener('click', function () {
-      if (n.dataset.scene !== undefined) {
-        state.scene = n.dataset.scene;
-      } else if (n.dataset.type !== undefined) {
-        state.type = (state.type === n.dataset.type) ? 'all' : n.dataset.type;
-      } else return;
+      var t = n.dataset.type;
+      state.type = (t !== 'all' && state.type === t) ? 'all' : t;
+      state.sub = 'all';
       setSide();
+      renderSubChips();
       render();
     });
   });
@@ -167,15 +181,14 @@
   var reset = document.getElementById('reset');
   if (reset) {
     reset.addEventListener('click', function () {
-      Object.assign(state, { q: '', scene: 'all', type: 'all', tier: 'all', host: 'all', active: 'all', lang: 'all', sort: 'rec' });
+      Object.assign(state, { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' });
       if (qInput) qInput.value = '';
       if (sortSel) sortSel.value = 'rec';
-      setChips('tier'); setChips('host'); setChips('active'); setChips('lang'); setSide();
+      setChips('quality'); setSide(); renderSubChips();
       render();
     });
   }
 
-  // 键盘
   document.addEventListener('keydown', function (e) {
     if (e.key === '/' && document.activeElement !== qInput && document.activeElement.tagName !== 'INPUT') {
       e.preventDefault();
@@ -186,10 +199,9 @@
     }
   });
 
-  // 给卡片补一个默认排序权重（服务端已按推荐顺序输出）
   cards.forEach(function (c, i) { c.dataset.rank = i; });
 
-  setChips('tier'); setChips('host'); setChips('active'); setChips('lang'); setSide();
+  setChips('quality'); setSide(); renderSubChips();
   render();
   wireTop();
 

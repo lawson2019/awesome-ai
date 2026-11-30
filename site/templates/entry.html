@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import icon, tier_label, tier_class, card %}
+{% from "_macros.html" import icon, card, logo %}
 {% block title %}{{ e.name }}{% if e.zh %}（{{ e.zh }}）{% endif %} · awesome-ai{% endblock %}
 {% block description %}{{ e.summary }}{% endblock %}
 {% block head_extra %}
@@ -16,29 +16,31 @@
 <div class="wrap">
   <aside>
     <div class="side-group">
-      <h4 class="side-title">同一场景</h4>
-      {% for x in siblings %}
-      <div class="side-item {% if x.id == e.id %}on{% endif %}" onclick="location.href='{{ base }}/entry/{{ x.id }}/'">
+      <h4 class="side-title">同类的其他选择</h4>
+      {% for x in related %}
+      <div class="side-item" onclick="location.href='{{ base }}/entry/{{ x.id }}/'">
         {{ x.name }} <i>{{ x.stars|stars_short }}</i>
       </div>
       {% endfor %}
     </div>
     <div class="side-group">
       <h4 class="side-title">返回</h4>
-      <div class="side-item" onclick="location.href='{{ base }}/'">← 全部条目</div>
+      <div class="side-item" onclick="location.href='{{ base }}/?type={{ e.type|urlencode }}'">← {{ e.type }}</div>
+      <div class="side-item" onclick="location.href='{{ base }}/'">全部条目</div>
       <div class="side-item" onclick="location.href='{{ base }}/stats/'">数据面板</div>
     </div>
   </aside>
 
   <main>
-    <div class="crumb"><a href="{{ base }}/">目录</a> / {{ e.type }} / {{ e.name }}</div>
+    <div class="crumb"><a href="{{ base }}/">目录</a> / <a href="{{ base }}/?type={{ e.type|urlencode }}">{{ e.type }}</a> / {{ e.name }}</div>
 
     <div class="detail">
       <div>
         <div class="dtitle">
-          <span class="tier {{ tier_class(e.tier) }}">{{ tier_label(e.tier) }}</span>
+          {{ logo(e, base, 48) }}
           <h1>{{ e.name }}</h1>
           {% if e.zh %}<span class="zh">{{ e.zh }}</span>{% endif %}
+          <span class="status {{ e.status_class }}">{{ e.status_label }}</span>
         </div>
         <p class="dsum">{{ e.summary }}</p>
 
@@ -46,12 +48,33 @@
         <div class="note"><p><b>已知的坑：</b>{{ e.notes }}</p></div>
         {% endif %}
 
+        {% if e.hubs %}
+        <div class="block">
+          <h2>权重与模型卡</h2>
+          <div class="hub-list">
+            {% for h in e.hubs %}
+            <a class="hub" href="{{ h.u }}" target="_blank" rel="noopener">
+              {% if h.k == 'hf' %}Hugging Face{% elif h.k == 'ms' %}ModelScope{% else %}模型主页{% endif %} ↗
+            </a>
+            {% endfor %}
+          </div>
+        </div>
+        {% elif e.type == '模型' %}
+        <div class="block">
+          <h2>权重与模型卡</h2>
+          <div class="hub-list">
+            <a class="hub" href="https://huggingface.co/models?search={{ e.name|urlencode }}" target="_blank" rel="noopener">HF 搜索 ↗</a>
+            <a class="hub" href="https://modelscope.cn/models?name={{ e.name|urlencode }}" target="_blank" rel="noopener">魔搭搜索 ↗</a>
+          </div>
+        </div>
+        {% endif %}
+
         <div class="block">
           <h2>标签</h2>
           <div class="tags">
+            {% if e.sub not in e.tags %}<span class="tag sub">{{ e.sub }}</span>{% endif %}
             {% for t in e.tags %}<span class="tag">{{ t }}</span>{% endfor %}
             <span class="tag">{{ e.type }}</span>
-            <span class="tag">{{ e.scene }}</span>
             <span class="tag">{{ e.doclang }}文档</span>
           </div>
         </div>
@@ -68,19 +91,18 @@
         <div class="block">
           <h2>为什么在这里</h2>
           <p style="font-size:13.5px;line-height:1.9;margin:0">
-            收录进 {{ e.type }} 分类，归到「{{ e.scene }}」场景。
-            Tier {{ tier_label(e.tier) }} 表示
-            {% if e.tier == 'S' %}它已被验证可用于生产或日常主力，文档与维护状态都过关。
-            {% elif e.tier == 'A' %}它可用，但有明确的限制或坑，上面的提示务必先看。
-            {% elif e.tier == 'watch' %}它还新、或已明显放缓，先观察，不建议直接上生产。
-            {% else %}它已经停止维护，只作为历史参考保留。{% endif %}
+            归到「{{ e.type }} / {{ e.sub }}」。
+            {% if e.status == 'prod' %}状态是<b>生产可用</b>：文档、维护、社区都过关，可以直接进选型。
+            {% elif e.status == 'beta' %}状态是<b>有坑</b>：能上，但有明确限制，上面的「已知的坑」务必先看。
+            {% elif e.status == 'watch' %}状态是<b>观察</b>：还新、或者已经放缓，先别压生产。
+            {% else %}状态是<b>归档</b>：停止维护，只作历史参考。{% endif %}
             最后人工验证：{{ e.verified }}。
           </p>
         </div>
 
         {% if related %}
         <div class="block">
-          <h2>同场景的其他选择</h2>
+          <h2>同类的其他选择</h2>
           <div class="rel-grid">
             {% for r2 in related %}{{ card(r2, base) }}{% endfor %}
           </div>
@@ -93,12 +115,14 @@
           <div class="spec-head">SPEC</div>
           <dl>
             <div class="row"><dt>STARS</dt><dd class="mono">{{ e.stars|stars_short }}</dd></div>
+            <div class="row"><dt>STAR 7D</dt><dd class="mono">{% if e.d7 is not none %}{{ e.d7|delta }}{% else %}积累中{% endif %}</dd></div>
+            <div class="row"><dt>STAR 30D</dt><dd class="mono">{% if e.d30 is not none %}{{ e.d30|delta }}{% else %}积累中{% endif %}</dd></div>
             <div class="row"><dt>LAST COMMIT</dt><dd class="mono">{{ e.updated or '—' }}</dd></div>
             <div class="row"><dt>LICENSE</dt><dd class="mono">{{ e.license|lic_label }}</dd></div>
+            <div class="row"><dt>TYPE</dt><dd>{{ e.type }}</dd></div>
+            <div class="row"><dt>SUB</dt><dd>{{ e.sub }}</dd></div>
             <div class="row"><dt>DEPLOY</dt><dd>{{ e.host_label }}</dd></div>
             <div class="row"><dt>DOCS</dt><dd>{{ e.doclang }}</dd></div>
-            <div class="row"><dt>TYPE</dt><dd>{{ e.type }}</dd></div>
-            <div class="row"><dt>SCENE</dt><dd>{{ e.scene }}</dd></div>
             <div class="row"><dt>REPO</dt><dd class="mono" style="font-size:10px">{{ e.repo }}</dd></div>
           </dl>
           <div style="padding:0 12px 14px">
@@ -107,7 +131,8 @@
           </div>
         </div>
         <p style="font-family:var(--font-px);font-size:10px;color:var(--dim);line-height:1.9;margin-top:14px">
-          星数与最后提交为自动抓取（{{ generated_at }}），可能滞后；Tier 与「已知的坑」为人工判断。
+          星数与最后提交为自动抓取（{{ generated_at }}）；状态与「已知的坑」为人工判断。
+          {% if e.d7 is none %}Star 变化从每日快照累计，满 7 天后显示。{% endif %}
         </p>
       </div>
     </div>

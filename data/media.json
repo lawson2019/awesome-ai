@@ -1,128 +1,207 @@
 [
- {
-  "id": "comfyui",
-  "name": "ComfyUI",
-  "zh": "节点式图像工作流",
-  "repo": "comfyanonymous/ComfyUI",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "S",
-  "summary": "节点式生成工作流，图生图、视频、ControlNet 全靠连。",
-  "tags": [
-   "图像生成",
-   "工作流",
-   "节点"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "节点生态混乱，装插件前先看维护状态。",
-  "alt": [
-   "AUTOMATIC1111/stable-diffusion-webui"
-  ]
- },
- {
-  "id": "diffusers",
-  "name": "Diffusers",
-  "zh": "扩散模型库",
-  "repo": "huggingface/diffusers",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "S",
-  "summary": "扩散模型的官方级实现库，训练与推理都能写。",
-  "tags": [
-   "图像生成",
-   "库",
-   "HF"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "API 迭代快，教程容易过期。",
-  "alt": [
-   "comfyanonymous/ComfyUI"
-  ]
- },
- {
-  "id": "sd-webui",
-  "name": "Stable Diffusion WebUI",
-  "zh": "SD 网页界面",
-  "repo": "AUTOMATIC1111/stable-diffusion-webui",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "watch",
-  "summary": "最经典的 SD 网页界面，插件和教程存量巨大。",
-  "tags": [
-   "图像生成",
-   "界面",
-   "插件"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "2024 年后基本停更，生态靠分支与插件延续，新项目优先 ComfyUI。",
-  "alt": [
-   "comfyanonymous/ComfyUI"
-  ]
- },
- {
-  "id": "fish-speech",
-  "name": "Fish Speech",
-  "zh": "语音合成",
-  "repo": "fishaudio/fish-speech",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "A",
-  "summary": "多语种 TTS，中文效果在开源里靠前，支持声音克隆。",
-  "tags": [
-   "中文团队",
-   "TTS",
-   "语音克隆"
-  ],
-  "host": "yes",
-  "doclang": "中文",
-  "notes": "克隆音色涉及授权，商用注意合规。",
-  "alt": [
-   "hexgrad/kokoro"
-  ]
- },
- {
-  "id": "hunyuanvideo",
-  "name": "HunyuanVideo",
-  "zh": "混元视频生成",
-  "repo": "Tencent-Hunyuan/HunyuanVideo",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "A",
-  "summary": "腾讯开源的视频生成模型，画质与运动一致性表现不错。",
-  "tags": [
-   "中文团队",
-   "视频生成",
-   "开源权重"
-  ],
-  "host": "yes",
-  "doclang": "中文",
-  "notes": "显存需求高，生成速度慢。",
-  "alt": [
-   "Wan-Video/Wan2.1"
-  ]
- },
- {
-  "id": "wan21",
-  "name": "Wan2.1",
-  "zh": "万相视频生成",
-  "repo": "Wan-Video/Wan2.1",
-  "type": "多模态",
-  "scene": "跑模型",
-  "tier": "A",
-  "summary": "阿里的开源视频生成系列，消费级显卡也能跑。",
-  "tags": [
-   "中文团队",
-   "视频生成",
-   "消费级"
-  ],
-  "host": "yes",
-  "doclang": "中文",
-  "notes": "长视频一致性仍是通病。",
-  "alt": [
-   "Tencent-Hunyuan/HunyuanVideo"
-  ]
- }
+  {
+    "id": "comfyui",
+    "name": "ComfyUI",
+    "zh": "节点式图像工作流",
+    "repo": "comfyanonymous/ComfyUI",
+    "type": "生成媒体",
+    "sub": "图像生成",
+    "status": "prod",
+    "summary": "节点式生成工作流，图生图、视频、ControlNet 全靠连。",
+    "tags": [
+      "图像生成",
+      "工作流",
+      "节点"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "节点生态混乱，装插件前先看维护状态。",
+    "alt": [
+      "AUTOMATIC1111/stable-diffusion-webui"
+    ]
+  },
+  {
+    "id": "diffusers",
+    "name": "Diffusers",
+    "zh": "扩散模型库",
+    "repo": "huggingface/diffusers",
+    "type": "生成媒体",
+    "sub": "图像生成",
+    "status": "prod",
+    "summary": "扩散模型的官方级实现库，训练与推理都能写。",
+    "tags": [
+      "图像生成",
+      "库",
+      "HF"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "API 迭代快，教程容易过期。",
+    "alt": [
+      "comfyanonymous/ComfyUI"
+    ]
+  },
+  {
+    "id": "sd-webui",
+    "name": "Stable Diffusion WebUI",
+    "zh": "SD 网页界面",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "type": "生成媒体",
+    "sub": "图像生成",
+    "status": "watch",
+    "summary": "最经典的 SD 网页界面，插件和教程存量巨大。",
+    "tags": [
+      "图像生成",
+      "界面",
+      "插件"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "2024 年后基本停更，生态靠分支与插件延续，新项目优先 ComfyUI。",
+    "alt": [
+      "comfyanonymous/ComfyUI"
+    ]
+  },
+  {
+    "id": "fish-speech",
+    "name": "Fish Speech",
+    "zh": "语音合成",
+    "repo": "fishaudio/fish-speech",
+    "type": "生成媒体",
+    "sub": "语音音频",
+    "status": "beta",
+    "summary": "多语种 TTS，中文效果在开源里靠前，支持声音克隆。",
+    "tags": [
+      "中文团队",
+      "TTS",
+      "语音克隆"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "克隆音色涉及授权，商用注意合规。",
+    "alt": [
+      "hexgrad/kokoro"
+    ],
+    "hubs": [
+      {
+        "k": "hf",
+        "u": "https://huggingface.co/fishaudio/fish-speech-1.5"
+      }
+    ]
+  },
+  {
+    "id": "hunyuanvideo",
+    "name": "HunyuanVideo",
+    "zh": "混元视频生成",
+    "repo": "Tencent-Hunyuan/HunyuanVideo",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "beta",
+    "summary": "腾讯开源的视频生成模型，画质与运动一致性表现不错。",
+    "tags": [
+      "中文团队",
+      "视频生成",
+      "开源权重"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "显存需求高，生成速度慢。",
+    "alt": [
+      "Wan-Video/Wan2.1"
+    ],
+    "hubs": [
+      {
+        "k": "hf",
+        "u": "https://huggingface.co/tencent/HunyuanVideo"
+      }
+    ]
+  },
+  {
+    "id": "wan21",
+    "name": "Wan2.1",
+    "zh": "万相视频生成",
+    "repo": "Wan-Video/Wan2.1",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "beta",
+    "summary": "阿里的开源视频生成系列，消费级显卡也能跑。",
+    "tags": [
+      "中文团队",
+      "视频生成",
+      "消费级"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "长视频一致性仍是通病。",
+    "alt": [
+      "Tencent-Hunyuan/HunyuanVideo"
+    ],
+    "hubs": [
+      {
+        "k": "hf",
+        "u": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B"
+      }
+    ]
+  },
+  {
+    "id": "wan22",
+    "name": "Wan2.2",
+    "zh": "万相 2.2 视频生成",
+    "repo": "Wan-Video/Wan2.2",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "beta",
+    "summary": "阿里的 MoE 视频模型，文生视频和图生视频都支持，中文提示词理解好。",
+    "tags": [
+      "视频生成",
+      "MoE",
+      "国产"
+    ],
+    "host": "yes",
+    "doclang": "中文",
+    "notes": "14B 权重对显存要求高，单卡 24G 只能跑量化版，画质会掉一档。",
+    "alt": [
+      "wan21",
+      "hunyuanvideo"
+    ]
+  },
+  {
+    "id": "ltx-video",
+    "name": "LTX-Video",
+    "zh": "实时视频生成",
+    "repo": "Lightricks/LTX-Video",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "beta",
+    "summary": "Lightricks 的 DiT 视频模型，主打快，几秒出片，适合素材快速迭代。",
+    "tags": [
+      "视频生成",
+      "实时",
+      "DiT"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "时长和一致性弱于头部闭源模型，长镜头容易崩，适合短素材。",
+    "alt": [
+      "wan22"
+    ]
+  },
+  {
+    "id": "open-sora",
+    "name": "Open-Sora",
+    "zh": "开源 Sora 复现",
+    "repo": "hpcaitech/Open-Sora",
+    "type": "生成媒体",
+    "sub": "视频生成",
+    "status": "beta",
+    "summary": "从数据清洗到训练推理的全流程实现，可以自己训视频模型，不只是推理脚本。",
+    "tags": [
+      "视频生成",
+      "训练",
+      "复现"
+    ],
+    "host": "yes",
+    "doclang": "英文",
+    "notes": "训练成本很高，官方权重和闭源差距仍明显，适合研究不适合直接做产品。"
+  }
 ]
