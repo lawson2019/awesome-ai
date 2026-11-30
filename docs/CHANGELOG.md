@@ -6,3 +6,4 @@
 - 开源模型条目直挂 Hugging Face / ModelScope 权重入口。
 - 档案页有了 star 的 7 日 / 30 日变化，数据面板出日榜、周榜、月榜 TOP 30。
 - 修了 `fetch_meta.py` 把 `data/history.json` 当条目读取的问题。
+- 移动端标题自适应字号，不再被容器裁切；首页版本号刷到 v3.0。
