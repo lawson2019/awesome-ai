@@ -2524,5 +2524,313 @@
   "doclang": "英文",
   "notes": "基准负载与真实业务分布有差距，云厂商结果受配置与数据集影响，正式选型需按自身场景复测。",
   "alt": []
+ },
+ {
+  "id": "local-deep-research",
+  "name": "Local Deep Research",
+  "zh": "本地深度研究代理",
+  "repo": "LearningCircuit/local-deep-research",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "离线跑的深度研究代理，本地模型检索与整理资料生成报告，支持 Docker 部署，隐私不出本机。",
+  "tags": [
+   "本地模型",
+   "深度研究",
+   "Docker"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本地跑大模型对显存与内存有要求，深度研究多轮检索会拉长单次任务耗时。",
+  "alt": [
+   "infiniflow/ragflow"
+  ]
+ },
+ {
+  "id": "papersgpt",
+  "name": "PapersGPT",
+  "zh": "Zotero 论文研究代理",
+  "repo": "papersgpt/papersgpt-for-zotero",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "Zotero 插件，跨整库检索、多篇论文对比、夜间批量精读并回写笔记；可接云端模型或内置本地模型离线用。",
+  "tags": [
+   "Zotero",
+   "整库检索",
+   "批量精读"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "AGPL-3.0；云端模型按用量计费，本地离线模型能力有限，跨库精读依赖 Zotero 数据结构。",
+  "alt": [
+   "run-llama/llama_index"
+  ]
+ },
+ {
+  "id": "sag-wiki",
+  "name": "SAG-Wiki",
+  "zh": "轻量知识库检索",
+  "repo": "Zleap-AI/SAG-Wiki",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "面向人与代理的轻量知识库，本地文件先建索引，检索不调用模型，问答答案可回溯到原文出处。",
+  "tags": [
+   "本地索引",
+   "免模型检索",
+   "出处回溯"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "索引检索免模型，问答环节仍要接模型；OCR 与表格增强是后台异步完成，初期结果待补全。",
+  "alt": [
+   "langgenius/dify"
+  ]
+ },
+ {
+  "id": "lumos-rag",
+  "name": "Lumos",
+  "zh": "本地网页阅读副驾",
+  "repo": "andrewnguonly/Lumos",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "Chrome 扩展，靠本机 Ollama 跑本地 LLM，在浏览网页时做 RAG 问答，不依赖远端服务器。",
+  "tags": [
+   "浏览器扩展",
+   "Ollama",
+   "本地 RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "受浏览器扩展沙箱限制，需本机再起 Ollama 本地服务；只能读当前页面上下文，跨站记忆有限。",
+  "alt": [
+   "deepset-ai/haystack"
+  ]
+ },
+ {
+  "id": "pgvecto-rs",
+  "name": "pgvecto.rs",
+  "zh": "Postgres 向量扩展",
+  "repo": "tensorchord/pgvecto.rs",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Rust 写的 Postgres 向量检索扩展，支持高维向量与过滤下推；官方已推继任者 VectorChord。",
+  "tags": [
+   "Postgres 扩展",
+   "高维向量",
+   "过滤下推"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方已鼓励迁移到继任者 VectorChord，新项目建议直接评估后者，本仓库维护投入在下降。",
+  "alt": [
+   "pgvector/pgvector"
+  ]
+ },
+ {
+  "id": "ai-knowledge-graph",
+  "name": "AI Knowledge Graph",
+  "zh": "文档知识图谱",
+  "repo": "robert-mcdermott/ai-knowledge-graph",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "把文档转成可浏览、追问与修正的知识图谱，关系带来源段落与页码，可选 LLM，本地存文件并导出交互 HTML。",
+  "tags": [
+   "文档建图",
+   "来源溯源",
+   "本地存储"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "关系抽取依赖所选 LLM 质量，本地文件存储规模变大后浏览与检索性能需自测。",
+  "alt": [
+   "microsoft/graphrag"
+  ]
+ },
+ {
+  "id": "openspg",
+  "name": "OpenSPG",
+  "zh": "语义可编程图谱引擎",
+  "repo": "OpenSPG/openspg",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "蚂蚁集团联合 OpenKG 开源的 SPG 知识图谱引擎，面向金融等领域构建与应用领域图谱，可服务图谱检索场景。",
+  "tags": [
+   "领域图谱",
+   "SPG",
+   "金融场景"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "体系偏重企业领域图谱建模，上手概念多；中小场景直接用偏图谱 RAG 框架会更轻。",
+  "alt": [
+   "HKUDS/LightRAG"
+  ]
+ },
+ {
+  "id": "kg-gen",
+  "name": "kg-gen",
+  "zh": "文本图谱抽取",
+  "repo": "stair-lab/kg-gen",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "从任意纯文本抽取知识图谱，支持长文本与对话格式，提供 Python 包与 MCP 接入；仓库未声明明确许可证。",
+  "tags": [
+   "图谱抽取",
+   "长文本",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库未标注明确许可证，商用前需先与作者确认；抽取质量随模型与文本领域波动。",
+  "alt": [
+   "microsoft/graphrag"
+  ]
+ },
+ {
+  "id": "iwe",
+  "name": "IWE",
+  "zh": "Markdown 知识图谱",
+  "repo": "iwe-org/iwe",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "把文件夹 Markdown 变成知识图谱，编辑器内经 LSP 浏览，代理经 CLI 与 MCP 查询，无需数据库。",
+  "tags": [
+   "Markdown",
+   "LSP",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以 Markdown 文件为唯一数据源，不适合非文本资料；代理侧能力经 CLI/MCP 暴露，生态仍早期。",
+  "alt": [
+   "HKUDS/LightRAG"
+  ]
+ },
+ {
+  "id": "beir",
+  "name": "BEIR",
+  "zh": "异构检索基准",
+  "repo": "beir-cellar/beir",
+  "type": "检索增强",
+  "sub": "检索评测",
+  "summary": "覆盖多种异构 IR 任务的检索基准，统一框架评测 NLP 检索模型，附带十余个数据集便于复现对比。",
+  "tags": [
+   "IR 基准",
+   "数据集",
+   "检索评测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏检索/IR 评测，不含生成质量打分；数据集规模与领域有限，做生成式 RAG 需另配指标。",
+  "alt": [
+   "EleutherAI/lm-evaluation-harness"
+  ]
+ },
+ {
+  "id": "parsr",
+  "name": "Parsr",
+  "zh": "文档解析工具链",
+  "repo": "axa-group/Parsr",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "轻量文档解析抽取工具链，把图片、PDF、docx、eml 整理成 JSON、Markdown、CSV 结构化数据。",
+  "tags": [
+   "文档解析",
+   "结构化抽取",
+   "版式还原"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以规则与版式分析为主，复杂表格与手写场景需配合模型；项目更新节奏较慢，部署链路需自行组装。",
+  "alt": []
+ },
+ {
+  "id": "deepdoctection",
+  "name": "deepdoctection",
+  "zh": "文档理解流水线库",
+  "repo": "deepdoctection/deepdoctection",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "Python 文档理解库，编排扫描件与 PDF 版式分析、OCR 与抽取流水线，可接 LayoutLM 等模型。",
+  "tags": [
+   "版式分析",
+   "OCR 流水线",
+   "文档抽取"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需自行选择并下载检测/OCR 模型，PyTorch 环境依赖较重；偏流水线库而非开箱即用服务。",
+  "alt": []
+ },
+ {
+  "id": "text-extract-api",
+  "name": "text-extract-api",
+  "zh": "文档转 Markdown 服务",
+  "repo": "CatchTheTornado/text-extract-api",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "文档解析 API，图片/PDF/Office 转 Markdown，含表格公式，Docker 本地部署。",
+  "tags": [
+   "文档抽取",
+   "Markdown",
+   "自托管 API"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖 EasyOCR 与 Ollama 完成识别与整理，长文档异步处理；公式与复杂表格准确率受模型限制。",
+  "alt": []
+ },
+ {
+  "id": "sparrow-doc",
+  "name": "Sparrow",
+  "zh": "企业文档智能抽取",
+  "repo": "katanaml/sparrow",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "API 优先的企业文档智能平台，用 ML、LLM 与视觉模型把发票、对账单、表单抽成结构化数据，自带工作流代理。",
+  "tags": [
+   "票据抽取",
+   "结构化数据",
+   "工作流代理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向企业单据场景，自定义版式需配置抽取规则；自托管不调外部云，但模型与算力成本需自备。",
+  "alt": []
+ },
+ {
+  "id": "paperless-gpt",
+  "name": "paperless-gpt",
+  "zh": "文档库 LLM 助手",
+  "repo": "icereed/paperless-gpt",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "paperless-ngx 的 LLM/OCR 助手，归档文档问答整理，Docker 部署，支持本地 Ollama。",
+  "tags": [
+   "文档问答",
+   "视觉 OCR",
+   "Docker"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "依赖 paperless-ngx 作为文档库；接云端模型时数据会出本机，离线效果受本地模型能力限制。",
+  "alt": []
+ },
+ {
+  "id": "layout-parser",
+  "name": "Layout Parser",
+  "zh": "文档图像分析工具包",
+  "repo": "Layout-Parser/layout-parser",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "基于深度学习的文档图像分析统一工具包，封装版面检测模型与数据结构，供文档抽取流水线调用。",
+  "tags": [
+   "版面检测",
+   "文档图像",
+   "模型封装"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本身是模型与检测器封装层，不提供端到端文档问答；需自行搭配 OCR 与下游解析流程。",
+  "alt": []
  }
 ]

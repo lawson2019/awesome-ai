@@ -2117,5 +2117,204 @@
    "ml-explore/mlx",
    "Tencent/ncnn"
   ]
+ },
+ {
+  "id": "onnx-tensorrt",
+  "name": "ONNX-TensorRT",
+  "zh": "ONNX TensorRT 后端",
+  "repo": "onnx/onnx-tensorrt",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "解析 ONNX 模型交 NVIDIA TensorRT 执行，作为推理加速后端接入工程，受版本与算子覆盖约束。",
+  "tags": [
+   "ONNX",
+   "TensorRT",
+   "推理加速"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "受 TensorRT 版本与算子覆盖约束，不被支持的算子需回退或改图；NVIDIA 硬件专属。",
+  "alt": [
+   "NVIDIA/TensorRT-LLM"
+  ]
+ },
+ {
+  "id": "uzu",
+  "name": "uzu",
+  "zh": "端侧高性能推理引擎",
+  "repo": "trymirai/uzu",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "面向端侧的高性能模型推理引擎，直接嵌入应用实现近零延迟与本地隐私，复用苹果设备统一内存，多语言绑定。",
+  "tags": [
+   "端侧嵌入",
+   "统一内存",
+   "多语言绑定"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "围绕苹果设备统一内存优化，跨平台与非 Apple 硬件支持有限；模型覆盖面仍在扩充。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "sidekick-mac",
+  "name": "Sidekick",
+  "zh": "本地模型桌面助手",
+  "repo": "johnbean393/Sidekick",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "本地 Mac 应用，内置 llama.cpp 跑 GGUF，结合本地文件与网页离线问答，兼容 OpenAI 接口。",
+  "tags": [
+   "本地优先",
+   "GGUF",
+   "文件问答"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "内置 llama.cpp 后端只支持 GGUF，其他架构模型需走 OpenAI 兼容接口；功能聚焦 Mac 本地对话。",
+  "alt": [
+   "ml-explore/mlx"
+  ]
+ },
+ {
+  "id": "turbo-fieldfare",
+  "name": "TurboFieldfare",
+  "zh": "苹果硅大模型运行时",
+  "repo": "drumih/turbo-fieldfare",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "自研 Swift+Metal 运行时，让 26B 模型在 8GB 内存苹果硅 Mac 跑起，仅支持较新 macOS。",
+  "tags": [
+   "Metal",
+   "低内存",
+   "苹果硅"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持 Apple Silicon 与较新 macOS，面向单一大模型，跨芯片与多模型通用性弱。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "tokenspeed",
+  "name": "TokenSpeed",
+  "zh": "代理负载推理引擎",
+  "repo": "lightseekorg/tokenspeed",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "面向代理工作负载的高性能 LLM 推理引擎，C++ 调度与内核，请求路径无 Python，对标 vLLM 易用性。",
+  "tags": [
+   "推理引擎",
+   "代理负载",
+   "KV 调度"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 Blackwell 等新硬件优化，老显卡与冷门算子的覆盖需要自行验证；nightly 发布节奏快。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "xllm",
+  "name": "xLLM",
+  "zh": "多模态高性能推理引擎",
+  "repo": "xLLM-AI/xllm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "面向 LLM、VLM 与 DiT 的高性能推理引擎，支持国产加速卡与多模型日零适配，提供 Docker 部署。",
+  "tags": [
+   "推理引擎",
+   "多模态",
+   "国产芯片"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "模型与硬件适配按版本推进，冷门架构需要核对官方支持列表；部署依赖配套运行时与驱动。",
+  "alt": [
+   "sgl-project/sglang"
+  ]
+ },
+ {
+  "id": "mlx-serve",
+  "name": "MLX-Serve",
+  "zh": "苹果硅本地模型服务",
+  "repo": "ddalcu/mlx-serve",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "苹果硅 Mac 模型服务，应用加本地服务器，兼容 OpenAI、Anthropic、Ollama 接口，离线运行。",
+  "tags": [
+   "本地服务",
+   "OpenAI 兼容",
+   "苹果硅"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仅支持 Apple Silicon 与较新 macOS，模型需自行下载；媒体与多模态能力按机型内存取舍。",
+  "alt": [
+   "huggingface/text-generation-inference"
+  ]
+ },
+ {
+  "id": "kvcached",
+  "name": "kvcached",
+  "zh": "弹性 KV 缓存守护进程",
+  "repo": "ovg-project/kvcached",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "面向共享 GPU 的 KV 缓存库，用操作系统式虚拟内存抽象按需分配显存，提升动态混合负载利用率。",
+  "tags": [
+   "KV 缓存",
+   "显存调度",
+   "GPU 共享"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需接入 SGLang 或 vLLM 等服务引擎使用，本身不提供完整推理服务；内存上限要配合 CLI 或控制器配置。",
+  "alt": []
+ },
+ {
+  "id": "llmgateway",
+  "name": "LLM Gateway",
+  "zh": "多供应商 LLM 网关",
+  "repo": "theopenco/llmgateway",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "开源 LLM API 网关，统一接入多家供应商，路由密钥管理、用量成本统计与性能监控，兼容 OpenAI 接口。",
+  "tags": [
+   "API 网关",
+   "路由计费",
+   "用量分析"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "核心 AGPLv3，多组织与白标等企业功能需商业授权；自托管依赖 PostgreSQL 与 Redis。",
+  "alt": [
+   "Portkey-AI/gateway",
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "bigmoe-on-edge",
+  "name": "BigMoeOnEdge",
+  "zh": "边缘 MoE 大模型运行时",
+  "repo": "Helldez/BigMoeOnEdge",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "在手机、笔记本与桌面端跑超过本机内存的 MoE 模型，常用权重留内存、其余专家按需从闪存读取。",
+  "tags": [
+   "MoE",
+   "端侧推理",
+   "权重换入换出"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "基于 llama.cpp 构建并跨端自动配置；超大模型受闪存速度与内存容量限制，首 token 延迟偏高。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
  }
 ]

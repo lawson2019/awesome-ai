@@ -1813,5 +1813,225 @@
    "firecrawl/firecrawl",
    "ScrapeGraphAI/Scrapegraph-ai"
   ]
+ },
+ {
+  "id": "shortest",
+  "name": "Shortest",
+  "zh": "自然语言 E2E 测试",
+  "repo": "antiwork/shortest",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "基于 Playwright 的自然语言 E2E 测试框架，AI 执行步骤；执行依赖 Anthropic 等模型接口。",
+  "tags": [
+   "Playwright",
+   "自然语言",
+   "E2E 测试"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "测试执行走 Anthropic Claude 模型，跑长流程测试账单随步骤数增长；2FA 与邮件校验需额外配置。",
+  "alt": [
+   "browser-use/browser-use"
+  ]
+ },
+ {
+  "id": "e2e-test",
+  "name": "e2e",
+  "zh": "代理化测试框架",
+  "repo": "e2e-inc/e2e",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "面向 Web 与移动端的代理化测试框架，用自然语言描述目标，代理驱动应用到达结果并配定位器与断言校验。",
+  "tags": [
+   "代理驱动",
+   "断言校验",
+   "跨端"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "代理驱动步骤的稳定性取决于模型与页面可访问性，复杂断言仍要写定位器；BYO 模型费用自理。",
+  "alt": [
+   "browserbase/stagehand"
+  ]
+ },
+ {
+  "id": "local-file-organizer",
+  "name": "Local File Organizer",
+  "zh": "本地文件整理代理",
+  "repo": "QiuYannnn/Local-File-Organizer",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "完全在本机运行的 AI 文件整理助手，默认本地 3B 模型分类归档图片、文档与表格，数据不上云。",
+  "tags": [
+   "本地整理",
+   "文件分类",
+   "隐私优先"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "默认 3B 本地模型分类准确度有限，Copilot 人工确认模式尚在规划；大目录首次扫描耗时。",
+  "alt": [
+   "OpenInterpreter/open-interpreter"
+  ]
+ },
+ {
+  "id": "phoneclaw",
+  "name": "PhoneClaw",
+  "zh": "手机端代理运行时",
+  "repo": "kellyvv/PhoneClaw",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "把手机变成本地 AI 代理运行时，iOS 17+ 内置技能与自定义技能，可配 Mac 远端推理，Apache 开源。",
+  "tags": [
+   "iOS",
+   "本地运行时",
+   "自定义技能"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仅 iOS 17 以上，能力围绕手机端技能与远端推理；安卓与桌面覆盖尚在路线图中。",
+  "alt": [
+   "X-PLUG/MobileAgent"
+  ]
+ },
+ {
+  "id": "anycrawl",
+  "name": "AnyCrawl",
+  "zh": "LLM 就绪网页爬虫",
+  "repo": "any4ai/AnyCrawl",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "Node/TypeScript 网页爬虫，把站点抓取整理成 LLM 可用数据，面向 RAG 与知识库入库场景。",
+  "tags": [
+   "网页采集",
+   "LLM 就绪",
+   "RAG 入库"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "采集范围与合规需自行遵守目标站点条款；动态渲染与反爬场景可能需要补充浏览器后端。",
+  "alt": [
+   "unclecode/crawl4ai"
+  ]
+ },
+ {
+  "id": "memoh-agents",
+  "name": "Memoh",
+  "zh": "多代理云电脑平台",
+  "repo": "felinics/Memoh",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "开源多代理平台，为每个代理分配独立云电脑：文件系统、桌面、浏览器、网络与长期记忆，可自托管并自带密钥。",
+  "tags": [
+   "代理电脑",
+   "桌面浏览器",
+   "长期记忆"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "默认提供托管云电脑，自托管需自备宿主机与隔离环境；代理执行能力取决于外接模型与内置代理配置。",
+  "alt": [
+   "OpenInterpreter/open-interpreter"
+  ]
+ },
+ {
+  "id": "webcmd",
+  "name": "Webcmd",
+  "zh": "自学习浏览器代理基础设施",
+  "repo": "agentrhq/webcmd",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "给 AI 代理用的自学习浏览器基础设施，记录站点导航上下文沉淀本地记忆，减少重复探索与 token 消耗。",
+  "tags": [
+   "浏览器自动化",
+   "站点记忆",
+   "降本"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "记忆层依赖代理过往访问积累，新站点初期仍需重新探索；浏览器控制需配合对应代理运行。",
+  "alt": [
+   "browser-use/browser-use"
+  ]
+ },
+ {
+  "id": "openadapt",
+  "name": "OpenAdapt",
+  "zh": "GUI 工作流录制回放",
+  "repo": "OpenAdaptAI/OpenAdapt",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "录制、校验并回放任意 GUI 工作流或 AI 代理操作，每次写入带签名回执，可结合浏览器扩展与本地模型。",
+  "tags": [
+   "GUI 自动化",
+   "录制回放",
+   "工作流校验"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "界面元素随系统与应用版本变化会导致回放失配；内置模型能力有限，复杂流程需外接更强模型。",
+  "alt": [
+   "OpenInterpreter/open-interpreter"
+  ]
+ },
+ {
+  "id": "omnibot",
+  "name": "OmniBot",
+  "zh": "安卓端侧 AI 代理",
+  "repo": "omnimind-ai/OmniBot",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "原生安卓端侧 AI 代理，打通理解、决策、执行与反思闭环，内置工具环境、浏览器、MCP 与系统级能力。",
+  "tags": [
+   "移动端",
+   "端侧代理",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本地模式能力受手机端模型限制，复杂任务需外接云端模型；部分系统级能力依赖安卓权限授予。",
+  "alt": [
+   "X-PLUG/MobileAgent"
+  ]
+ },
+ {
+  "id": "sim-use",
+  "name": "sim-use",
+  "zh": "模拟器屏幕观察操作工具",
+  "repo": "lycorp-jp/sim-use",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "让 AI 代理观察并操作 iOS 模拟器与安卓模拟器或真机屏幕，把界面转成低 token 大纲供模型推理。",
+  "tags": [
+   "移动端",
+   "模拟器",
+   "界面解析"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "覆盖模拟器与真机调试场景，动作执行仍需外接代理决策；不同平台控件层级解析存在差异。",
+  "alt": [
+   "X-PLUG/MobileAgent"
+  ]
+ },
+ {
+  "id": "watercrawl",
+  "name": "WaterCrawl",
+  "zh": "网页采集转 LLM 数据",
+  "repo": "watercrawl/WaterCrawl",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "自托管网页采集应用，基于 Django、Scrapy、Celery 爬取页面抽取数据，输出可直接供 LLM 使用。",
+  "tags": [
+   "网页采集",
+   "结构化抽取",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本地 Docker 部署需配齐队列与存储；反爬站点的稳定性与抽取准确率受目标页面结构影响。",
+  "alt": [
+   "unclecode/crawl4ai"
+  ]
  }
 ]

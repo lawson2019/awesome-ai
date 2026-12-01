@@ -34,7 +34,11 @@ TOP_N = 30
 
 
 def lic_label(v) -> str:
-    return "未标注" if not v or v == "NOASSERTION" else v
+    if not v or v == "NOASSERTION":
+        return "未标注"
+    if v.lower() == "other":
+        return "自定义"
+    return v
 
 
 def stars_short(n) -> str:
@@ -108,14 +112,24 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                 age = 9999
             etype, sub = normalize(item)
             row = dict(item)
+            is_hf = item.get("source") == "hf"
+            stars = None if is_hf else m.get("stars")
+            likes = m.get("likes") if is_hf else None
+            downloads = m.get("downloads") if is_hf else None
             row.update(
                 type=etype, sub=sub,fresh=(age <= 30),
-                stars=m.get("stars"),
+                stars=stars,
+                likes=likes,
+                downloads=downloads,
+                source="hf" if is_hf else "github",
+                metric_icon="♥" if is_hf else "★",
+                metric_value=(likes if is_hf else stars),
+                metric_label="likes" if is_hf else "stars",
                 updated=updated,
                 license=lic,
                 age=age,
                 host_label=HOST_LABEL.get(item.get("host", ""), "—"),
-                repo_url=f"https://github.com/{item['repo']}",
+                repo_url=f"https://huggingface.co/{item['repo']}" if is_hf else f"https://github.com/{item['repo']}",
                 verified=item.get("verified", generated),
                 owner=item["repo"].split("/")[0],
             )
@@ -138,7 +152,7 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             rows.append(row)
 
     # 单仓库粒度：用 meta 里上一份快照算单条增量（d7/d30 由 history 提供时更准）
-    rows.sort(key=lambda r: -(r.get("stars") or 0))
+    rows.sort(key=lambda r: -(r.get("metric_value") or 0))
     return rows, meta, generated, snaps
 
 
@@ -247,7 +261,7 @@ def main() -> int:
         pool = [x for x in rows if x["id"] != r["id"] and x["sub"] == r["sub"]]
         if len(pool) < 3:
             pool += [x for x in rows if x["id"] != r["id"] and x["type"] == r["type"] and x not in pool]
-        pool.sort(key=lambda x: -(x.get("stars") or 0))
+        pool.sort(key=lambda x: -(x.get("metric_value") or 0))
         related = pool[:3]
         write(
             f"entry/{r['id']}/index.html",
@@ -257,7 +271,7 @@ def main() -> int:
     lic_counts: dict[str, int] = {}
     for r in rows:
         lic_counts[r["license"]] = lic_counts.get(r["license"], 0) + 1
-    top = sorted(rows, key=lambda r: -(r.get("stars") or 0))[:12]
+    top = sorted(rows, key=lambda r: -(r.get("metric_value") or 0))[:12]
 
     tpl = env.get_template("stats.html")
     write(

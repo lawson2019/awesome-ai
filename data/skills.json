@@ -1695,5 +1695,221 @@
    "agentskills/agentskills",
    "yusufkaraaslan/Skill_Seekers"
   ]
+ },
+ {
+  "id": "ponytail",
+  "name": "Ponytail",
+  "zh": "资深开发者人设技能",
+  "repo": "DietrichGebert/ponytail",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "一套资深开发者人设技能包，主张少说多写一行可用代码，约束 Agent 给精简、可落地的实现而非长篇解释。",
+  "tags": [
+   "人设约束",
+   "极简实现",
+   "编码风格"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "风格偏好较强，偏精简的产出在需要详尽注释或教学讲解的场景下会被过度压缩，按任务切换使用。",
+  "alt": [
+   "obra/superpowers"
+  ]
+ },
+ {
+  "id": "im-not-ai",
+  "name": "Humanize KR",
+  "zh": "韩文去 AI 味技能",
+  "repo": "epoko77-ai/im-not-ai",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "韩文去 AI 味 CLI 技能，不改事实与数字，只把翻译腔、英文夹杂和机械排比改成自然韩语表达。",
+  "tags": [
+   "文本润色",
+   "韩文",
+   "CLI 技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只调整文体与表达，不修正事实错误；对中文等其他语言没有专门处理，润色效果以韩文语料为准。",
+  "alt": []
+ },
+ {
+  "id": "codex-ppt-skill",
+  "name": "Codex PPT Skill",
+  "zh": "图文 PPT 生成技能",
+  "repo": "ningzimu/codex-ppt-skill",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "把文章、报告、论文与笔记转成图文幻灯片的 PPT 技能，兼容 Codex、Claude Code 编码 Agent。",
+  "tags": [
+   "PPT 生成",
+   "图文排版",
+   "内容转演示"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "图片环节通常要外接生图 API 或兼容接口，未配置时只能出版式与文案；模板风格覆盖有限需手动微调。",
+  "alt": [
+   "chuspeeism/dashi-ppt-skill",
+   "op7418/guizang-ppt-skill"
+  ]
+ },
+ {
+  "id": "scroll-craft",
+  "name": "scroll-craft",
+  "zh": "滚动叙事网站技能",
+  "repo": "nateherkai/scroll-craft",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "滚动叙事网站构建技能，内置设计规范，指导 Agent 分屏排版、动效与浏览器检查完成高质量落地页。",
+  "tags": [
+   "网页构建",
+   "动效规范",
+   "设计标准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "技能依赖 Agent 能编辑文件、跑命令并检视浏览器，纯对话环境下流程走不通；复杂交互动效仍需前端打磨。",
+  "alt": []
+ },
+ {
+  "id": "founder-skill",
+  "name": "Founder Skill",
+  "zh": "创业验证技能包",
+  "repo": "Jakeschincariol/founder-skill",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "十一个面向创业前验证的 Claude 技能包，覆盖市场调研、营销、财务、用户访谈与发布前检查，无需 API Key。",
+  "tags": [
+   "创业验证",
+   "调研清单",
+   "多技能组合"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "产出是结构化检查清单与提问框架，不替代真实用户访谈和财务测算；结论需要创始人自行落地验证。",
+  "alt": []
+ },
+ {
+  "id": "supervisor-skills",
+  "name": "Supervisor-Skills",
+  "zh": "科研副导师技能集",
+  "repo": "HKUSTDial/Supervisor-Skills",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "把科研导师经验沉淀为 AI 副导师技能集，让 Agent 边做课题边讲清研究判断与取舍依据。",
+  "tags": [
+   "科研指导",
+   "方法论",
+   "技能集"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "许可为 CC BY-NC-SA 非商用相同方式共享，商用项目不能直接沿用；研究判断质量依赖输入资料的完整度。",
+  "alt": [
+   "anthropics/skills"
+  ]
+ },
+ {
+  "id": "microsoft-skills",
+  "name": "Microsoft Agent Skills",
+  "zh": "微软官方技能库",
+  "repo": "microsoft/skills",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "微软官方 Agent Skills 仓库，按最新 SDK 模式组织可复用技能与配套 MCP 工具，测试覆盖仍在补齐。",
+  "tags": [
+   "官方技能",
+   "可复用",
+   "SDK 模式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库标注仍在活跃开发中，技能接口与目录可能随版本调整；新加入技能的评测覆盖还在逐步补齐。",
+  "alt": [
+   "agentskills/agentskills",
+   "anthropics/skills"
+  ]
+ },
+ {
+  "id": "stitch-skills",
+  "name": "Stitch Design Skills",
+  "zh": "Stitch 设计技能集",
+  "repo": "google-labs-code/stitch-skills",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "Stitch 设计技能与插件集，遵循 Agent Skills 开放标准，供主流编码 Agent 直接调用。",
+  "tags": [
+   "设计技能",
+   "开放标准",
+   "多 Agent 兼容"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "技能围绕 Stitch 设计场景组织，脱离该设计体系后部分指令参考价值有限；手动安装到非兼容 Agent 需自行配置。",
+  "alt": [
+   "agentskills/agentskills",
+   "Owl-Listener/designer-skills"
+  ]
+ },
+ {
+  "id": "aris-research-skills",
+  "name": "ARIS",
+  "zh": "自主 ML 研究技能",
+  "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "面向 ML 研究的纯 Markdown 技能与方法论，组织跨模型评审循环、想法挖掘与实验自动化，不绑定特定平台。",
+  "tags": [
+   "ML 研究",
+   "评审循环",
+   "Markdown 技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "它是工作流方法而非托管平台，实验执行仍要自备模型额度与代码环境；跨模型评审的质量受所选模型差异影响。",
+  "alt": []
+ },
+ {
+  "id": "mcp-ext-apps",
+  "name": "MCP Apps",
+  "zh": "MCP 应用界面协议",
+  "repo": "modelcontextprotocol/ext-apps",
+  "type": "Skill 与协议",
+  "sub": "交互协议",
+  "summary": "MCP Apps 官方协议规范与 SDK，让工具附带图表、表单、仪表盘等交互界面，在合规聊天客户端内联渲染。",
+  "tags": [
+   "MCP Apps",
+   "界面协议",
+   "官方规范"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "界面能否内联渲染取决于客户端实现进度，未支持的客户端会降级为普通工具；规范仍在迭代，字段可能调整。",
+  "alt": [
+   "ag-ui-protocol/ag-ui",
+   "a2aproject/A2A"
+  ]
+ },
+ {
+  "id": "agent-skills-platform",
+  "name": "Agent Skills Platform",
+  "zh": "技能市场治理平台",
+  "repo": "FrancyJGLisboa/agent-skills-platform",
+  "type": "Skill 与协议",
+  "sub": "Skill",
+  "summary": "把真实工作流沉淀为可测试、可安装的 Agent 技能，并按团队定义的市场安全发布与治理技能生命周期。",
+  "tags": [
+   "技能市场",
+   "生命周期治理",
+   "可测试"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "技能质量门槛依赖配套测试流程，未经过验证的技能不应直接发布到团队市场；平台能力以仓库文档为准。",
+  "alt": [
+   "agentskills/agentskills"
+  ]
  }
 ]

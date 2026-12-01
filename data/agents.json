@@ -2881,5 +2881,507 @@
    "Narcooo/inkos",
    "PenglongHuang/chinese-novelist-skill"
   ]
+ },
+ {
+  "id": "stream-agents",
+  "name": "Stream Agents",
+  "zh": "Go 对话后端 SDK",
+  "repo": "GetStream/Agents",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Stream 的 Go 后端 SDK，用于构建文本、语音与视频 Agent，提供会话、工具与工作流等后端能力支撑。",
+  "tags": [
+   "Go",
+   "后端 SDK",
+   "多模态 Agent"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "SDK 开源可自建，但生产级会话、语音与推送能力多依赖 Stream 托管后端，脱离云服务需自行补齐。",
+  "alt": [
+   "openai/openai-agents-python",
+   "huggingface/smolagents"
+  ]
+ },
+ {
+  "id": "generic-agent",
+  "name": "GenericAgent",
+  "zh": "精简自进化 Agent 框架",
+  "repo": "lsdefine/GenericAgent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "精简自进化自主 Agent 框架，约三百行种子代码与九个原子工具，循环本体不到一百行，便于二次改造。",
+  "tags": [
+   "极简框架",
+   "自主执行",
+   "可改造"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "框架刻意保持精简，生产所需的权限隔离、记忆持久化与观测都要自行补上；官方站点外的商业合作方勿混淆。",
+  "alt": [
+   "langchain-ai/langgraph"
+  ]
+ },
+ {
+  "id": "mission-control",
+  "name": "Mission Control",
+  "zh": "Agent 任务控制面",
+  "repo": "builderz-labs/mission-control",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "自托管 Agent 控制面，本地 SQLite 后端，集中派发任务、查看运行、复盘失败并追踪运行花费。",
+  "tags": [
+   "控制面",
+   "运行追踪",
+   "本地存储"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向本地团队调度编码类运行时，跨团队权限与长期留存能力有限；花费统计依赖接入运行时回传的数据。",
+  "alt": [
+   "n8n-io/n8n"
+  ]
+ },
+ {
+  "id": "nasiko",
+  "name": "Nasiko",
+  "zh": "Agent 开放运行时",
+  "repo": "Nasiko-Labs/nasiko",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "团队 Agent 开放运行时，统一查看编码 Agent 运行情况与成本，按所选模型路由并部署治理。",
+  "tags": [
+   "运行时",
+   "成本路由",
+   "团队治理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "文档与部分能力围绕托管服务展开，自部署可用范围需对照官方说明；模型路由与账单数据要自行核对口径。",
+  "alt": [
+   "n8n-io/nod"
+  ]
+ },
+ {
+  "id": "antigravity-sdk-python",
+  "name": "Antigravity SDK Python",
+  "zh": "Antigravity Agent SDK",
+  "repo": "google-antigravity/antigravity-sdk-python",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Antigravity 的 Python SDK，封装有状态基础设施与 Agent 循环，业务层无需自己搭建运行时。",
+  "tags": [
+   "Python SDK",
+   "有状态运行时",
+   "官方"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "SDK 依赖编译后的运行时与 Antigravity/Gemini 后端环境，本地脱离对应服务难以完整跑通示例流程。",
+  "alt": [
+   "openai/openai-agents-python",
+   "anthropics/claude-agent-sdk-python"
+  ]
+ },
+ {
+  "id": "heym",
+  "name": "Heym",
+  "zh": "自托管 Agent 运行平台",
+  "repo": "heymrun/heym",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "可自托管的 Agent 系统运行时与平台，支持可视化编排、运行观测、评测与管控，接入模型、工具、MCP 与知识库。",
+  "tags": [
+   "自托管",
+   "编排平台",
+   "观测评测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "平台覆盖面广意味着配置项较多，初次部署要梳理模型、工具与知识库接入；部分模块成熟度仍在快速迭代。",
+  "alt": [
+   "langchain-ai/langgraph"
+  ]
+ },
+ {
+  "id": "loopforge",
+  "name": "LoopForge",
+  "zh": "编码交付工作流框架",
+  "repo": "Tencent/LoopForge",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "腾讯出品的自托管工作区，以 LOOP 流程组织编码 Agent 交付软件，支持两种工作模式与本地/云端部署。",
+  "tags": [
+   "工作流",
+   "编码交付",
+   "腾讯"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "本地模式已标注弃用，新部署更偏云端工作区；流程模板与企业内工具的打通需要按文档另行配置。",
+  "alt": [
+   "n8n-io/n8n"
+  ]
+ },
+ {
+  "id": "nanocode",
+  "name": "nanocode",
+  "zh": "嵌入式 Agent SDK",
+  "repo": "nanocodexyz/nanocode",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Rust 编写的嵌入式 Agent SDK，单一运行时把编码能力集成进应用，供上层产品内嵌自主执行 Agent。",
+  "tags": [
+   "Rust",
+   "嵌入式",
+   "SDK"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位被产品内嵌的底层运行时，上层对话界面与业务编排仍需自行开发；周边语言绑定与文档相对有限。",
+  "alt": [
+   "huggingface/smolagents"
+  ]
+ },
+ {
+  "id": "tutti",
+  "name": "Tutti",
+  "zh": "多人多 Agent 协作空间",
+  "repo": "tutti-os/tutti",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "多人多 Agent 实时协作空间，连接既有 Agent 与订阅额度，人和 Agent 在同一环境内分工协作完成项目。",
+  "tags": [
+   "多智能体",
+   "协作空间",
+   "实时"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "开源版与托管 VM 版能力有差异，部分内置应用与账号额度走托管服务；自部署可用范围以开源仓库为准。",
+  "alt": [
+   "crewAIInc/crewAI"
+  ]
+ },
+ {
+  "id": "agenticx",
+  "name": "AgenticX",
+  "zh": "统一 Agent 技术栈",
+  "repo": "DemonDamon/AgenticX",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "统一 Agent 技术栈，横跨 Python 运行时、桌面端与企业侧，提供基础能力、示例与可扩展的多组件架构。",
+  "tags": [
+   "技术栈",
+   "Python 运行时",
+   "企业侧"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "组件跨桌面与企业多个层次，上手前需按架构文档厘清各模块边界；示例覆盖度随开发进度逐步完善。",
+  "alt": [
+   "microsoft/autogen"
+  ]
+ },
+ {
+  "id": "agent-teams-ai",
+  "name": "Agent Teams",
+  "zh": "分层团队多智能体",
+  "repo": "777genius/agent-teams-ai",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "分层团队式多智能体系统，给每个成员分配角色、团队负责人统筹层级，Agent 间分工、委派、沟通并互审产出。",
+  "tags": [
+   "团队分层",
+   "委派互审",
+   "多角色"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0 许可，SaaS 或闭源分发需谨慎合规；层级越深协调开销越大，任务拆解质量直接影响产出。",
+  "alt": [
+   "crewAIInc/crewAI"
+  ]
+ },
+ {
+  "id": "career-ops",
+  "name": "Career Ops",
+  "zh": "求职 Agent",
+  "repo": "career-ops-hq/career-ops",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "开源求职 Agent，自动梳理简历、岗位匹配与投递跟进流程，辅助求职者系统化推进职位搜寻。",
+  "tags": [
+   "求职",
+   "简历匹配",
+   "流程跟进"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "岗位信息与投递渠道依赖接入的来源，命中率受简历与岗位描述质量影响；不同地区招聘平台覆盖并不均衡。",
+  "alt": []
+ },
+ {
+  "id": "deeptutor",
+  "name": "DeepTutor",
+  "zh": "个性化辅导 Agent",
+  "repo": "HKUDS/DeepTutor",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "终身个性化辅导 Agent，围绕学习者知识画像规划讲解、练习与复盘，提供 CLI 与本地可跑的教学流程。",
+  "tags": [
+   "教育辅导",
+   "个性化",
+   "知识画像"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "教学效果依赖模型讲解能力与错题反馈数据，学科覆盖以实验场景为主；长期画像需要持续对话积累。",
+  "alt": []
+ },
+ {
+  "id": "easel",
+  "name": "Easel",
+  "zh": "社媒运营助手",
+  "repo": "ZJU-REAL/Easel",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "面向社媒创作者的开源内容工作台，串联 Agent、账号画像、内容技能与媒体工具，完成选题、创作、发布与复盘。",
+  "tags": [
+   "社媒运营",
+   "内容工作台",
+   "选题复盘"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "发布到具体平台需要授权对应账号，平台接口变动可能影响自动发布；账号画像与内容风格需在使用中逐步校准。",
+  "alt": []
+ },
+ {
+  "id": "ghostwright-phantom",
+  "name": "Ghostwright Phantom",
+  "zh": "持久桌面协作者",
+  "repo": "ghostwright/phantom",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "自带一台电脑的 AI 同事，为 Agent 保留持久记忆与桌面会话，接手任务时无需每次从零交代背景。",
+  "tags": [
+   "持久记忆",
+   "桌面环境",
+   "长期会话"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "同时提供托管版与自托管路径，托管功能与额度以官网为准；长期积累的记忆与文件需自行备份与清理。",
+  "alt": [
+   "letta-ai/letta"
+  ]
+ },
+ {
+  "id": "wechat-bot",
+  "name": "WeChat Bot",
+  "zh": "多平台 IM 接入 Agent",
+  "repo": "wangrongding/wechat-bot",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "基于 Wechaty 的 IM Agent，把微信、Telegram、WhatsApp 消息转给多家大模型回复。",
+  "tags": [
+   "IM 接入",
+   "消息路由",
+   "多模型"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "个人微信扫码登录存在账号风控风险，生产环境建议优先用官方 Bot API 渠道；渠道连接稳定性随平台政策波动。",
+  "alt": []
+ },
+ {
+  "id": "paperdebugger",
+  "name": "PaperDebugger",
+  "zh": "论文写作多智能体",
+  "repo": "PaperDebugger/paperdebugger",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "插件化多智能体学术写作助手，对接 Overleaf 检查论文论证与表达，给出修改建议辅助投稿打磨。",
+  "tags": [
+   "科研写作",
+   "Overleaf",
+   "多智能体"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "AGPL-3.0 许可，闭源商用需谨慎合规；修改建议需作者结合领域判断，不替代导师与审稿意见。",
+  "alt": []
+ },
+ {
+  "id": "eve-agent-framework",
+  "name": "eve",
+  "zh": "Eve Agent 框架",
+  "repo": "vercel/eve",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Vercel 开源的 Agent 框架，以文件系统为创作界面组织指令、工具、技能与定时任务，本地起终端 UI 调试。",
+  "tags": [
+   "Agent 框架",
+   "文件系统",
+   "TypeScript"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "默认模型走内置 AI 网关，更换 Provider 需自行配置；框架聚焦本地工程结构，生产部署另接运行环境。",
+  "alt": []
+ },
+ {
+  "id": "embabel-agent-framework",
+  "name": "Embabel",
+  "zh": "Embabel Agent",
+  "repo": "embabel/embabel-agent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "JVM 上的 Agent 流编排框架，混合 LLM 提示交互、代码与领域模型，提供可复用的流程抽象。",
+  "tags": [
+   "JVM",
+   "流程编排",
+   "Agent 框架"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "框架本体可自托管，配套 hub.embabel.com 托管目录为可选；JVM 技术栈接入需对应语言生态。",
+  "alt": []
+ },
+ {
+  "id": "adk-java",
+  "name": "ADK for Java",
+  "zh": "ADK Java",
+  "repo": "google/adk-java",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Google 官方 Java 版 Agent 开发套件，代码优先构建、评测与部署 Agent，支持工具与会话编排。",
+  "tags": [
+   "Java",
+   "官方",
+   "Agent 套件"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "与官方 Python / Go ADK 同口径；企业部署的模型接入与凭据配置需按文档自行管理。",
+  "alt": [
+   "google/adk-python"
+  ]
+ },
+ {
+  "id": "langgraphjs",
+  "name": "LangGraph JS",
+  "zh": "LangGraph JS",
+  "repo": "langchain-ai/langgraphjs",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "LangGraph 的 JS 实现，以图结构构建可恢复、有状态的语言 Agent，支持节点、边与中断恢复。",
+  "tags": [
+   "LangGraph",
+   "TypeScript",
+   "图编排"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "与 Python 版 LangGraph 能力对齐情况以官方文档为准；图状态与持久化需自行配置存储后端。",
+  "alt": [
+   "langchain-ai/langgraph"
+  ]
+ },
+ {
+  "id": "gh-aw-workflows",
+  "name": "GitHub Agentic Workflows",
+  "zh": "GH Agentic Workflows",
+  "repo": "github/gh-aw",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "GitHub 官方 Agent 工作流，基于 Actions 编排任务与安全校验，issue、PR 或定时触发执行。",
+  "tags": [
+   "GitHub Actions",
+   "工作流",
+   "官方"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "流程定义在仓库内，执行运行于 GitHub Actions 平台；权限与 Secrets 需按最小范围配置。",
+  "alt": []
+ },
+ {
+  "id": "frontier-agent",
+  "name": "FrontierAgent",
+  "zh": "FrontierAgent",
+  "repo": "ApodexAI/FrontierAgent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "自带命令行 TUI 的 ReAct Agent 框架，提供工具调用、记忆与多步推理编排，可对接在线服务能力。",
+  "tags": [
+   "ReAct",
+   "CLI TUI",
+   "Agent 框架"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "同时提供 Apodex 在线服务，自托管范围以开源仓库为准；工具与模型接入需对照文档配置。",
+  "alt": []
+ },
+ {
+  "id": "ag2-agentos",
+  "name": "AG2",
+  "zh": "AG2 AgentOS",
+  "repo": "ag2ai/ag2",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "AG2（原 AutoGen）开源 AgentOS，支持多 Agent 对话协作、工具调用与会话编排。",
+  "tags": [
+   "多智能体",
+   "AgentOS",
+   "Python"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "由 AutoGen 分支演进，接口与历史版本存在差异；复杂多 Agent 拓扑的稳定性需结合业务压测。",
+  "alt": [
+   "microsoft/autogen"
+  ]
+ },
+ {
+  "id": "botsharp",
+  "name": "BotSharp",
+  "zh": "BotSharp",
+  "repo": "SciSharp/BotSharp",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": ".NET 生态的开源多智能体应用框架，把大模型接入现有业务系统，编排对话、工具与插件能力。",
+  "tags": [
+   "C#/.NET",
+   "多智能体",
+   "业务接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 .NET 技术栈落地，模型 Provider 与工具插件需按框架约定接入；文档完整度低于主流 Python 框架。",
+  "alt": []
+ },
+ {
+  "id": "langgraph-swarm",
+  "name": "LangGraph Swarm",
+  "zh": "LangGraph Swarm",
+  "repo": "langchain-ai/langgraph-swarm-py",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "基于 LangGraph 的 Python 群集式多智能体库，Agent 间按角色动态交接任务并共享状态协作。",
+  "tags": [
+   "多智能体",
+   "群集协作",
+   "Python"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "属于 LangGraph 生态的多 Agent 模式库，生产调度与状态持久化仍需自行补齐。",
+  "alt": [
+   "langchain-ai/langgraph"
+  ]
  }
 ]

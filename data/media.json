@@ -2669,5 +2669,506 @@
   "alt": [
    "FunAudioLLM/CosyVoice"
   ]
+ },
+ {
+  "id": "stable-diffusion-v1",
+  "name": "Stable Diffusion v1",
+  "zh": "初代稳定扩散模型",
+  "repo": "CompVis/stable-diffusion",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "原始 latent 文生图扩散模型，SD v1 系列代码与权重起点，后续大量图像生成方案基于该先验模型改造。",
+  "tags": [
+   "文生图",
+   "扩散模型",
+   "初代权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "分辨率与提示遵循能力停留在 v1 时代，文字渲染与复杂构图较弱；模型许可需核对原始权重条款。",
+  "alt": [
+   "black-forest-labs/flux"
+  ]
+ },
+ {
+  "id": "ip-adapter",
+  "name": "IP-Adapter",
+  "zh": "图像提示适配器",
+  "repo": "tencent-ailab/IP-Adapter",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "图像提示适配器，让预训练文生图扩散模型接收图片作为条件，按参考图风格或内容生成新图，权重可下载。",
+  "tags": [
+   "图像条件",
+   "适配器",
+   "风格迁移"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "它是叠加在 SD 等上游模型上的适配器，本体不单独出图；需配套对应版本的扩散主干与权重使用。",
+  "alt": [
+   "black-forest-labs/flux"
+  ]
+ },
+ {
+  "id": "generative-models",
+  "name": "Generative Models",
+  "zh": "SDXL 生成模型代码库",
+  "repo": "Stability-AI/generative-models",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Stability AI 生成模型代码库，发布 SDXL 与 SD3 图像扩散模型的训练采样代码与开放权重。",
+  "tags": [
+   "文生图",
+   "扩散模型",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库同时含多代模型代码，训练脚本依赖较重；SD3 部分权重与许可需按对应模型卡单独确认。",
+  "alt": [
+   "black-forest-labs/flux"
+  ]
+ },
+ {
+  "id": "stable-dreamfusion",
+  "name": "Stable-Dreamfusion",
+  "zh": "神经辐射场三维生成",
+  "repo": "ashawkey/stable-dreamfusion",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "NeRF 加扩散先验的文生图生三维方案，文本或参考图驱动拟合神经辐射场并导出网格，自带图形界面。",
+  "tags": [
+   "文生三维",
+   "NeRF",
+   "网格导出"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "逐场景优化训练耗时较长，多视角一致性与精细几何有限；作者已建议新项目参考更新的 threestudio。",
+  "alt": [
+   "xxlong0/Wonder3D",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "lgm",
+  "name": "LGM",
+  "zh": "多视角高斯三维模型",
+  "repo": "3DTopia/LGM",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "大视角高斯模型，先由图像生成一致多视角图，再拟合高分辨率三维高斯点云，快速产出可渲染的三维资产。",
+  "tags": [
+   "三维生成",
+   "高斯泼溅",
+   "多视角"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "输出以高斯点云为主，可用网格需再经提取步骤；单图背面与遮挡结构由先验推测，细节随原图受限。",
+  "alt": [
+   "xxlong0/Wonder3D",
+   "microsoft/TRELLIS"
+  ]
+ },
+ {
+  "id": "zero123plus",
+  "name": "Zero123++",
+  "zh": "单图多视角扩散模型",
+  "repo": "SUDO-AI-3D/zero123plus",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "单图转一致多视角扩散基座模型，从一张参考图生成环形多角度视图，作为三维重建与新视角合成的前置环节。",
+  "tags": [
+   "多视角生成",
+   "扩散模型",
+   "三维前置"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只产出多视角图像，完整三维网格需接后续重建模型；视角间一致性受参考图角度与背景影响。",
+  "alt": [
+   "xxlong0/Wonder3D",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "cube-3d",
+  "name": "Cube",
+  "zh": "Roblox 三维基座模型",
+  "repo": "Roblox/cube",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "Roblox 面向三维智能的基座模型家族，支撑物体与场景生成、角色绑骨及程序化行为脚本，模型权重逐步开放。",
+  "tags": [
+   "三维基座",
+   "场景生成",
+   "数字人"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型分批开源，部分能力与 Roblox 运行环境绑定；跨引擎使用前需核对各检查点的许可与可用范围。",
+  "alt": [
+   "microsoft/TRELLIS",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "stylestts2",
+  "name": "StyleTTS 2",
+  "zh": "风格扩散语音合成模型",
+  "repo": "yl4579/StyleTTS2",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "StyleTTS 2 语音合成模型，风格扩散与对抗训练结合语音大模型，单人自然度接近录音，支持零样本音色适配。",
+  "tags": [
+   "语音合成",
+   "风格扩散",
+   "零样本克隆"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "英文单说话人效果最好，多语言与情感覆盖有限；训练依赖 WavLM 等外部语音骨干，复现环境较重。",
+  "alt": [
+   "myshell-ai/OpenVoice",
+   "neonbjb/tortoise-tts"
+  ]
+ },
+ {
+  "id": "espnet",
+  "name": "ESPnet",
+  "zh": "端到端语音工具包",
+  "repo": "espnet/espnet",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "端到端语音处理工具包，集成语音识别、合成、翻译与声码器等多类模型，提供 HF 检查点与完整训练推理链路。",
+  "tags": [
+   "语音识别",
+   "语音合成",
+   "工具包"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "覆盖任务广但各模型分散在实验目录，环境与版本随任务不同；追求单任务极致效果建议用专用模型。",
+  "alt": [
+   "openai/whisper",
+   "modelscope/FunASR"
+  ]
+ },
+ {
+  "id": "supir-restore",
+  "name": "SUPIR",
+  "zh": "高分辨率图像修复模型",
+  "repo": "Fanghua-Yu/SUPIR",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "面向真实场景的高分辨率图像修复扩散模型，提升老旧或低清照片的细节、纹理与整体画质表现。",
+  "tags": [
+   "图像修复",
+   "扩散模型",
+   "超分辨率"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "修复结果可能生成训练先验中的虚构细节，并非还原原始信息；显存占用高，大图需分块处理。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "swinir-restore",
+  "name": "SwinIR",
+  "zh": "Swin 图像修复超分模型",
+  "repo": "JingyunLiang/SwinIR",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "基于 Swin Transformer 的图像超分与修复模型家族，覆盖 2D/3D 图像降噪、去模糊与放大重建任务。",
+  "tags": [
+   "超分辨率",
+   "图像修复",
+   "Transformer"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型按不同退化任务分检查点，需匹配对应权重；重度失真与合成伪影的恢复能力有限。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "moss-image",
+  "name": "MOSS-Image",
+  "zh": "复旦 MOSS 图像基座",
+  "repo": "OpenMOSS/MOSS-Image",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "复旦 MOSS 开源 5B 参数 DiT 图像基座模型，含基座与对话微调版本，支持文生图并开放训练与推理代码。",
+  "tags": [
+   "文生图",
+   "DiT",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "5B 基座在复杂构图与文字渲染上不及头部商用模型；配套训练脚本依赖 DiffSynth-Studio 等外部链路。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "hunyuanimage-3",
+  "name": "HunyuanImage-3.0",
+  "zh": "混元图像 3.0",
+  "repo": "Tencent-Hunyuan/HunyuanImage-3.0",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "混元图像 3.0 原生多模态文生图模型，强调高保真主体与细节，权重在 HF 开放，配中英双语文档。",
+  "tags": [
+   "文生图",
+   "原生多模态",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "部分权重与许可需按模型卡核对；复杂多主体与长提示遵循仍需实测，推理显存要求较高。",
+  "alt": [
+   "QwenLM/Qwen-Image",
+   "black-forest-labs/flux"
+  ]
+ },
+ {
+  "id": "zero123",
+  "name": "Zero-1-to-3",
+  "zh": "零样本单图三维模型",
+  "repo": "cvlab-columbia/zero123",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "零样本单图转三维物体模型，从一张参考图生成多视角图像并重建 NeRF 三维物体，为后续三维资产生成打底。",
+  "tags": [
+   "单图重建",
+   "多视角",
+   "NeRF"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持前向视角有限的物体重建，大角度遮挡与透明反光材质还原受限；需外接渲染与网格提取步骤。",
+  "alt": [
+   "xxlong0/Wonder3D",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "moss-tts-nano",
+  "name": "MOSS-TTS-Nano",
+  "zh": "百兆参数端侧 TTS",
+  "repo": "OpenMOSS/MOSS-TTS-Nano",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "MOSS-TTS-Nano 百兆参数 TTS，面向 CPU 实时推理与声音克隆，提供 ONNX 量化版与开放权重。",
+  "tags": [
+   "语音合成",
+   "端侧量化",
+   "声音克隆"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "小模型自然度与情感表现力不及大参数 TTS；多语种音色克隆效果随目标语种训练数据变化。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "myshell-ai/OpenVoice"
+  ]
+ },
+ {
+  "id": "whisperspeech",
+  "name": "WhisperSpeech",
+  "zh": "Whisper 反推 TTS",
+  "repo": "WhisperSpeech/WhisperSpeech",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "由 Whisper 语音模型反向构建的开源 TTS 系统，复用语音表征做语音合成，提供训练代码与开放检查点。",
+  "tags": [
+   "语音合成",
+   "开源权重",
+   "Whisper"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "合成音质与自然度不及专用商用 TTS，长句韵律偶有割裂；训练与推理链路围绕 Whisper 结构搭建。",
+  "alt": [
+   "myshell-ai/OpenVoice",
+   "huggingface/parler-tts"
+  ]
+ },
+ {
+  "id": "metavoice-1b",
+  "name": "MetaVoice-1B",
+  "zh": "表现力语音合成模型",
+  "repo": "metavoiceio/metavoice-src",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "MetaVoice-1B 表现力 TTS 基座模型，支持自然语音合成与零样本音色克隆，权重在 HF 开放。",
+  "tags": [
+   "语音合成",
+   "零样本克隆",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "英文表现为主，多语言与情感细腻度有限；克隆音色的稳定性受参考录音质量影响。",
+  "alt": [
+   "myshell-ai/OpenVoice",
+   "FunAudioLLM/CosyVoice"
+  ]
+ },
+ {
+  "id": "misotts",
+  "name": "MisoTTS",
+  "zh": "8B 情感语音合成模型",
+  "repo": "MisoLabsAI/MisoTTS",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Miso 8B 高情感 TTS 模型，强调富有表现力的语音合成，开放模型权重与推理代码，可本地部署朗读文本。",
+  "tags": [
+   "语音合成",
+   "情感表现力",
+   "大参数"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "8B 体量显存与推理开销较大，轻量设备需量化；情感与多语种覆盖需对照模型卡说明。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "SWivid/F5-TTS"
+  ]
+ },
+ {
+  "id": "lux-tts",
+  "name": "LuxTTS",
+  "zh": "轻量克隆 TTS 模型",
+  "repo": "ysharma3501/LuxTTS",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "基于 ZipVoice 的轻量 TTS 克隆模型，48kHz 输出，以小体量达到大模型级克隆音质，权重开放。",
+  "tags": [
+   "语音克隆",
+   "轻量模型",
+   "48kHz"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖 ZipVoice 上游骨干，长文本与多人对话稳定性待验证；零样本克隆受参考录音时长与质量约束。",
+  "alt": [
+   "myshell-ai/OpenVoice",
+   "SWivid/F5-TTS"
+  ]
+ },
+ {
+  "id": "rerender-video",
+  "name": "Rerender A Video",
+  "zh": "文本引导视频重绘",
+  "repo": "williamyang1991/Rerender_A_Video",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "Rerender A Video 零样本视频翻译模型，文本引导重绘，ControlNet 保帧间一致，权重开放。",
+  "tags": [
+   "视频翻译",
+   "扩散模型",
+   "帧间一致"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 SD1.5 与 ControlNet 先验，风格迁移依赖参考提示词；长视频需 Ebsynth 后处理，工程链路较重。",
+  "alt": [
+   "zai-org/CogVideo",
+   "Tencent-Hunyuan/HunyuanVideo"
+  ]
+ },
+ {
+  "id": "infiniteyou",
+  "name": "InfiniteYou",
+  "zh": "保身份照片重绘",
+  "repo": "bytedance/InfiniteYou",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "InfiniteYou 保身份照片重绘模型，换发型背景风格时保留人脸身份，提供 FLUX 与 SDXL 权重。",
+  "tags": [
+   "人脸保持",
+   "图像编辑",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "身份保持依赖人脸质量输入，侧脸、遮挡与多人脸场景易串脸；生成自由度受主干模型能力限制。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "stablesr",
+  "name": "StableSR",
+  "zh": "扩散先验图像超分",
+  "repo": "IceClear/StableSR",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "StableSR 借扩散先验做真实世界图像超分辨率，修复模糊与压缩伪影，提供检查点与 WebUI 接入。",
+  "tags": [
+   "图像超分",
+   "扩散先验",
+   "复原"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "高保真细节依赖 SD 先验，放大倍数与面部细节需调参；训练与推理显存占用高于传统超分模型。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "llamagen",
+  "name": "LlamaGen",
+  "zh": "自回归图像生成",
+  "repo": "FoundationVision/LlamaGen",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "LlamaGen 自回归图像生成模型族，100M–3B 参数，离散 tokenizer 生成条件图像，权重开放。",
+  "tags": [
+   "自回归",
+   "文生图",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AR 路线在采样速度与细节上与扩散模型各有取舍；小参数模型复杂构图与文字渲染能力有限。",
+  "alt": [
+   "black-forest-labs/flux",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "partcrafter",
+  "name": "PartCrafter",
+  "zh": "部件化 3D 网格生成",
+  "repo": "wgsxm/PartCrafter",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "PartCrafter 组合式潜空间扩散 Transformer，生成带部件结构的 3D 网格，含物体与场景模型。",
+  "tags": [
+   "3D 生成",
+   "网格",
+   "扩散 Transformer"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "输出为分部件网格，拓扑与可打印性需后处理；场景模型对复杂室内外结构还原有限。",
+  "alt": [
+   "xxlong0/Wonder3D",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
  }
 ]

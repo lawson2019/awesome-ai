@@ -1897,5 +1897,843 @@
   "alt": [
    "oraios/serena"
   ]
+ },
+ {
+  "id": "unreal-mcp",
+  "name": "Unreal MCP",
+  "zh": "虚幻引擎 MCP",
+  "repo": "chongdashu/unreal-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "客户端经 MCP 用自然语言操控 Unreal Engine，读写关卡场景并触发编辑器调试流程。",
+  "tags": [
+   "游戏引擎",
+   "编辑器接入",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需在运行中的 UE5 编辑器内挂载插件并保持连接，裸本地入口不带鉴权，不要直接暴露到公网。",
+  "alt": [
+   "CoplayDev/unity-mcp",
+   "hi-godot/godot-ai"
+  ]
+ },
+ {
+  "id": "jcodemunch-mcp",
+  "name": "jCodeMunch MCP",
+  "zh": "符号级代码检索 MCP",
+  "repo": "jgravelle/jcodemunch-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "用 tree-sitter AST 按符号而非文件检索源码，单次查找比 grep 后通读平均少耗约九成 token。",
+  "tags": [
+   "代码检索",
+   "AST 索引",
+   "省 token"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "符号解析质量受语言覆盖影响，冷门语言或宏展开场景定位会退化，结果仍需 Agent 自行判断引用是否准确。",
+  "alt": [
+   "oraios/serena",
+   "MinishLab/semble"
+  ]
+ },
+ {
+  "id": "wordpress-mcp-adapter",
+  "name": "WordPress MCP Adapter",
+  "zh": "WordPress 官方 MCP",
+  "repo": "WordPress/mcp-adapter",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "WordPress 官方 MCP 适配包，把文章、媒体、站点设置等能力以 MCP 工具暴露给 Agent 调用。",
+  "tags": [
+   "内容管理",
+   "官方适配",
+   "站点接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "走站点自身权限体系，写操作前要确认登录用户角色；GPL-2.0 许可分发与二次发布需保留授权。",
+  "alt": [
+   "makenotion/notion-mcp-server",
+   "GongRzhe/Office-Word-MCP-Server"
+  ]
+ },
+ {
+  "id": "search2ai",
+  "name": "search2ai",
+  "zh": "自托管搜索网关",
+  "repo": "fatwang2/search2ai",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "自托管搜索网关，把已配置的搜索与网页抽取服务经 MCP、HTTP API 或 JS 库接给 Agent，限流可轮换。",
+  "tags": [
+   "搜索",
+   "网页抽取",
+   "自托管"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "本体可自托管，但实际检索结果依赖你配置的搜索供应商额度，被限流后需手动或自动切换备用渠道。",
+  "alt": [
+   "upstash/context7",
+   "exa-labs/exa-mcp-server"
+  ]
+ },
+ {
+  "id": "korean-law-mcp",
+  "name": "Korean Law MCP",
+  "zh": "韩国法令判例 MCP",
+  "repo": "chrisryugj/korean-law-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "把韩国法制处四十余个 API 收成十个工具，检索法令判例与行政规则，并对照原文核验法条引用。",
+  "tags": [
+   "法律检索",
+   "韩国法规",
+   "引用核验"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "数据源为韩国政府公开接口，条文更新与接口可用性依赖对方；结论不能替代执业律师的正式法律意见。",
+  "alt": []
+ },
+ {
+  "id": "radar-mcp",
+  "name": "Radar",
+  "zh": "K8s 观测 MCP",
+  "repo": "skyhook-io/radar",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "单文件开源 Kubernetes UI，内置 MCP 服务让 Agent 直接排查集群资源、事件与工作负载状态。",
+  "tags": [
+   "Kubernetes",
+   "排障",
+   "单二进制"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Agent 能读到集群资源状态，写操作与变更仍受你配置的 kubeconfig 权限约束，先给最小权限再接入。",
+  "alt": [
+   "grafana/mcp-grafana"
+  ]
+ },
+ {
+  "id": "jadx-ai-mcp",
+  "name": "JADX-AI-MCP",
+  "zh": "APK 逆向 MCP",
+  "repo": "zinja-coder/jadx-ai-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "JADX 插件加 MCP 服务，让大模型在会话中拆解 APK、定位漏洞并辅助 Android 逆向分析。",
+  "tags": [
+   "Android",
+   "逆向分析",
+   "插件接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向授权样本与安全研究场景，分析受混淆与加固程度影响；请勿用于未授权应用的破解或绕过。",
+  "alt": [
+   "bethington/ghidra-mcp"
+  ]
+ },
+ {
+  "id": "x64dbg-mcp-server",
+  "name": "x64dbg MCP",
+  "zh": "调试器逆向 MCP",
+  "repo": "duty1g/x64dbg-mcp-server",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "为 x64dbg 调试器接入 MCP，Agent 可下断点、读寄存器与内存、跟踪调用流做逆向分析。",
+  "tags": [
+   "动态调试",
+   "逆向分析",
+   "本地工具"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要在 Windows 调试环境内加载对应插件并保持调试器开启，反汇编与内存解读仍需人工复核结论。",
+  "alt": [
+   "bethington/ghidra-mcp"
+  ]
+ },
+ {
+  "id": "engram",
+  "name": "Engram",
+  "zh": "编码 Agent 记忆 MCP",
+  "repo": "Gentleman-Programming/engram",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "编码 Agent 持久记忆系统，SQLite 存决策与上下文，提供 MCP、HTTP、CLI 与 TUI 多种入口。",
+  "tags": [
+   "持久记忆",
+   "本地存储",
+   "多入口"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "记忆召回依赖本地索引质量，陈旧决策不会自动过期；可切云端同步，但同步后数据存放位置要自行评估。",
+  "alt": [
+   "doobidoo/mcp-memory-service",
+   "mem0ai/mem0"
+  ]
+ },
+ {
+  "id": "meigen-design-mcp",
+  "name": "MeiGen AI Design MCP",
+  "zh": "图生视频设计 MCP",
+  "repo": "jau123/MeiGen-AI-Design-MCP",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "开源 MCP 设计工具集，在兼容 MCP Apps 的客户端里调用最新模型生成灵感图与短视频素材。",
+  "tags": [
+   "图像生成",
+   "视频生成",
+   "设计素材"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "生图与生视频走外部模型接口，需自备对应 Key 并按调用计费；可交互界面随客户端支持程度不同。",
+  "alt": []
+ },
+ {
+  "id": "godot-mcp",
+  "name": "Godot MCP",
+  "zh": "Godot 引擎 MCP",
+  "repo": "Coding-Solo/godot-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Godot 引擎 MCP 服务，提供启动编辑器、运行项目、抓取调试输出等工具，供编码 Agent 驱动开发。",
+  "tags": [
+   "游戏引擎",
+   "编辑器接入",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Agent 操作的是编辑器会话内的场景与节点，项目脚本逻辑仍需作者评审；插件需随 Godot 版本匹配。",
+  "alt": [
+   "hi-godot/godot-ai",
+   "CoplayDev/unity-mcp"
+  ]
+ },
+ {
+  "id": "kordoc",
+  "name": "kordoc",
+  "zh": "韩文公文解析 MCP",
+  "repo": "chrisryugj/kordoc",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "把韩国 HWP、HWPX、PDF 与扫描公文解析成 Markdown，也可反向回填 HWPX 表单。",
+  "tags": [
+   "文档解析",
+   "公文处理",
+   "格式转换"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "复杂合并单元格与扫描件识别准确率依赖排版规整度，正式归档前需人工核对表格与署名字段。",
+  "alt": [
+   "GongRzhe/Office-Word-MCP-Server",
+   "haris-musa/excel-mcp-server"
+  ]
+ },
+ {
+  "id": "mcp-php-sdk",
+  "name": "MCP PHP SDK",
+  "zh": "MCP PHP 官方 SDK",
+  "repo": "modelcontextprotocol/php-sdk",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "MCP 官方 PHP SDK，框架无关地实现服务端与客户端，覆盖工具、资源、提示词、传输与会话授权。",
+  "tags": [
+   "官方 SDK",
+   "PHP",
+   "服务端客户端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "协议双时代的握手与授权流程都需自行接入；仓库许可文件未标准标注，商用前先核对官方许可条款。",
+  "alt": [
+   "modelcontextprotocol/python-sdk",
+   "modelcontextprotocol/java-sdk"
+  ]
+ },
+ {
+  "id": "mcp-swift-sdk",
+  "name": "MCP Swift SDK",
+  "zh": "MCP Swift 官方 SDK",
+  "repo": "modelcontextprotocol/swift-sdk",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "MCP 官方 Swift SDK，同时实现客户端与服务端组件，供 Apple 平台应用按协议接入模型工具。",
+  "tags": [
+   "官方 SDK",
+   "Swift",
+   "Apple 平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主要面向 Apple 生态，跨平台服务端能力有限；许可标注不完整，分发前需确认官方授权条款。",
+  "alt": [
+   "modelcontextprotocol/typescript-sdk"
+  ]
+ },
+ {
+  "id": "mcp-kotlin-sdk",
+  "name": "MCP Kotlin SDK",
+  "zh": "MCP Kotlin 多平台 SDK",
+  "repo": "modelcontextprotocol/kotlin-sdk",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "MCP 官方 Kotlin 多平台 SDK，JVM、Native、JS、Wasm 目标均可实现协议客户端与服务端。",
+  "tags": [
+   "官方 SDK",
+   "Kotlin",
+   "多平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "多平台各目标的成熟度不一，Native 与 Wasm 端示例较少；许可标注待补全，商用前核对官方条款。",
+  "alt": [
+   "modelcontextprotocol/java-sdk",
+   "modelcontextprotocol/typescript-sdk"
+  ]
+ },
+ {
+  "id": "mcp-ui",
+  "name": "mcp-ui",
+  "zh": "MCP 界面 SDK",
+  "repo": "MCP-UI-Org/mcp-ui",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "MCP UI SDK，为 MCP 工具构建图表、表单、仪表盘等可交互界面组件，并在合规客户端内联渲染。",
+  "tags": [
+   "界面组件",
+   "MCP Apps",
+   "前端集成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "组件能否内联渲染取决于客户端对 MCP Apps 的支持程度，老版本客户端只能退回普通工具调用。",
+  "alt": [
+   "mcp-use/mcp-use"
+  ]
+ },
+ {
+  "id": "xmcp",
+  "name": "xmcp",
+  "zh": "TS MCP 框架",
+  "repo": "basementstudio/xmcp",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "TypeScript 版 MCP 框架，沿用既有 TS 技术栈编写并发布 MCP 服务端，附带工具与资源封装。",
+  "tags": [
+   "TypeScript",
+   "服务端框架",
+   "封装层"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "核心说明在 packages/xmcp 子目录文档中；框架较新，跨版本兼容性与生产案例还在积累阶段。",
+  "alt": [
+   "jlowin/fastmcp",
+   "mcp-use/mcp-use"
+  ]
+ },
+ {
+  "id": "supergateway",
+  "name": "Supergateway",
+  "zh": "stdio 远程桥接",
+  "repo": "supercorp-ai/supergateway",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "一条命令把 stdio 型 MCP 服务转成 SSE 或 WebSocket 端点，便于跨机调试与远端连接。",
+  "tags": [
+   "协议桥接",
+   "远程接入",
+   "调试"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "转发层本身不带鉴权与加密，公网暴露时要额外套反向代理和访问控制，避免工具被任意调用。",
+  "alt": [
+   "sparfenyuk/mcp-proxy"
+  ]
+ },
+ {
+  "id": "unla",
+  "name": "Unla",
+  "zh": "API 转 MCP 网关",
+  "repo": "AmoyLab/Unla",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "MCP 网关，不改代码把既有 REST API 与 MCP 服务统一封装成标准 MCP 端点供 Agent 调用。",
+  "tags": [
+   "协议转换",
+   "API 接入",
+   "网关"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "项目仍在快速迭代，向后兼容不做百分百保证；接口鉴权与参数映射需要按 API 文档逐项配置。",
+  "alt": [
+   "mcp-use/mcp-use"
+  ]
+ },
+ {
+  "id": "mcphub",
+  "name": "MCPHub",
+  "zh": "MCP 网关控制面",
+  "repo": "samanhappy/mcphub",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "开源自托管 MCP 网关与控制面，在 AI 客户端与 MCP 服务之间统一接入、连接、管控本地与远程服务。",
+  "tags": [
+   "网关",
+   "控制面",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "作为统一入口需要维护服务清单与鉴权配置，接入的工具权限越大，控制面自身的安全边界越要收紧。",
+  "alt": [
+   "metatool-ai/metamcp"
+  ]
+ },
+ {
+  "id": "jarvis-registry",
+  "name": "Jarvis Registry",
+  "zh": "企业 MCP 网关注册表",
+  "repo": "ascending-llc/jarvis-registry",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "企业级 MCP 网关与注册表，集中鉴权、访问控制与可观测，把内部工具安全接到各类 Copilot 与 Agent。",
+  "tags": [
+   "注册表",
+   "访问控制",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位企业内网接入场景，身份与权限体系需要对接组织目录；开源版与商业版能力边界以官方文档为准。",
+  "alt": [
+   "modelcontextprotocol/registry"
+  ]
+ },
+ {
+  "id": "mcp-gateway-registry",
+  "name": "MCP Gateway Registry",
+  "zh": "Agent 服务注册表",
+  "repo": "agentic-community/mcp-gateway-registry",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "统一的 Agent 与 MCP 服务注册表加网关，集中收录服务元数据并代理 AI 开发工具到后端的连接。",
+  "tags": [
+   "注册表",
+   "网关",
+   "元数据"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "README 篇幅受 CI 限制，设计与配置细节散落在 docs 目录；社区项目，生产落地前需评估维护节奏。",
+  "alt": [
+   "modelcontextprotocol/registry",
+   "metatool-ai/metamcp"
+  ]
+ },
+ {
+  "id": "buildwithclaude",
+  "name": "Build with Claude",
+  "zh": "Claude 扩展市场",
+  "repo": "davepoon/buildwithclaude",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "面向 Claude Code 的插件市场与发现平台，汇编精选的技能、Agent、命令、钩子、插件与市场清单。",
+  "tags": [
+   "技能市场",
+   "资源发现",
+   "Claude 生态"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "收录内容多为社区第三方项目，质量与维护状态参差，安装前需逐条核查权限与更新情况。",
+  "alt": [
+   "agentskills/agentskills"
+  ]
+ },
+ {
+  "id": "drawio-mcp",
+  "name": "drawio MCP",
+  "zh": "draw.io 图表 MCP",
+  "repo": "jgraph/drawio-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "draw.io 官方 MCP 服务，让 LLM 在编辑器里创建、打开并编辑流程图与架构图。",
+  "tags": [
+   "图表",
+   "官方",
+   "编辑器接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "图表结构与连线仍需人工检查可读性；服务依赖本地 draw.io 编辑器运行，浏览器版能力受限。",
+  "alt": []
+ },
+ {
+  "id": "talk-to-figma-mcp",
+  "name": "TalkToFigma",
+  "zh": "Figma 双向 MCP",
+  "repo": "grab/cursor-talk-to-figma-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Figma 双向 MCP 接入，AI Agent 读取设计稿并回写图层、样式与组件到 Figma 文件。",
+  "tags": [
+   "设计工具",
+   "双向读写",
+   "Figma"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "写操作受 Figma 文件权限与节点结构约束，批量改稿前先备份；接入需完成 Figma 侧授权。",
+  "alt": [
+   "GLips/Figma-Context-MCP"
+  ]
+ },
+ {
+  "id": "excalidraw-mcp",
+  "name": "Excalidraw MCP",
+  "zh": "手绘草图 MCP",
+  "repo": "excalidraw/excalidraw-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Excalidraw MCP 应用服务，流式推送手绘风格草图，支持视口跟随与全屏交互编辑。",
+  "tags": [
+   "白板草图",
+   "MCP Apps",
+   "画布"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "交互界面依赖客户端对 MCP Apps 的支持，不支持时只能退回普通工具调用；许可标注不完整，商用前核对。",
+  "alt": []
+ },
+ {
+  "id": "supabase-mcp",
+  "name": "Supabase MCP",
+  "zh": "Supabase 后端 MCP",
+  "repo": "supabase/mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Supabase 官方 MCP，把项目数据库、表与后端能力接给 Cursor、Claude 等 Agent 查询。",
+  "tags": [
+   "后端服务",
+   "数据库",
+   "官方"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "可接云端 Supabase 项目，自托管 Supabase 需自行部署；写库操作要按最小权限配置数据库角色。",
+  "alt": []
+ },
+ {
+  "id": "kubernetes-mcp-server",
+  "name": "Kubernetes MCP",
+  "zh": "K8s 运维 MCP",
+  "repo": "containers/kubernetes-mcp-server",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Kubernetes MCP 服务，封装集群资源查看、排障与常用运维命令，供 Agent 直接操作集群。",
+  "tags": [
+   "Kubernetes",
+   "运维排障",
+   "容器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Agent 可用操作受 kubeconfig 权限约束，生产集群建议只读接入；敏感变更仍需人工复核后执行。",
+  "alt": []
+ },
+ {
+  "id": "gitlab-mcp",
+  "name": "GitLab MCP",
+  "zh": "GitLab 工具 MCP",
+  "repo": "zereight/gitlab-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "GitLab MCP 服务，提供项目、合并请求、议题、流水线与 Wiki 等数百个工具给 Agent 调用。",
+  "tags": [
+   "代码托管",
+   "研发流程",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "工具数量多，token 开销随发现工具增长；写操作需配置对应项目权限令牌，注意令牌过期与 scope。",
+  "alt": [
+   "github/github-mcp-server"
+  ]
+ },
+ {
+  "id": "ida-pro-mcp",
+  "name": "IDA Pro MCP",
+  "zh": "官方 IDA MCP",
+  "repo": "HexRaysSA/ida-mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Hex-Rays 官方 IDA Pro MCP 服务，把反汇编、调试与分析能力接给 AI 助手做逆向研究。",
+  "tags": [
+   "逆向分析",
+   "官方",
+   "调试器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需自备合法授权的 IDA Pro 环境，结论供授权样本研究使用；反汇编解读仍需安全人员复核。",
+  "alt": [
+   "bethington/ghidra-mcp"
+  ]
+ },
+ {
+  "id": "matlab-mcp-server",
+  "name": "MATLAB MCP",
+  "zh": "MATLAB 官方 MCP",
+  "repo": "matlab/matlab-mcp-server",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "MathWorks 官方 MATLAB MCP 服务，AI 应用可启停 MATLAB、执行脚本并读取计算结果。",
+  "tags": [
+   "科学计算",
+   "官方",
+   "脚本执行"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "运行端需安装 MATLAB 并持有有效许可，计算环境与工具箱版本会影响可调用函数范围。",
+  "alt": []
+ },
+ {
+  "id": "mongodb-mcp-server",
+  "name": "MongoDB MCP",
+  "zh": "MongoDB 官方 MCP",
+  "repo": "mongodb-js/mongodb-mcp-server",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "MongoDB 官方 MCP，连接数据库与 Atlas，让 Agent 查询集合、文档与索引结构。",
+  "tags": [
+   "数据库",
+   "官方",
+   "文档查询"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "可连本地库或 Atlas 云实例，连接凭证需按最小权限发放；聚合与查询性能受数据量与索引设计影响。",
+  "alt": [
+   "crystaldba/postgres-mcp"
+  ]
+ },
+ {
+  "id": "brave-search-mcp-server",
+  "name": "Brave Search MCP",
+  "zh": "Brave 搜索 MCP",
+  "repo": "brave/brave-search-mcp-server",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Brave Search 官方 MCP 服务，接入网页、本地商户、地点与图片视频搜索结果供 Agent 检索。",
+  "tags": [
+   "网页搜索",
+   "官方",
+   "本地检索"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "检索走 Brave Search API，需自备 API Key 并按调用量计费；结果覆盖与排序以 Brave 索引为准。",
+  "alt": [
+   "exa-labs/exa-mcp-server",
+   "tavily-ai/tavily-mcp"
+  ]
+ },
+ {
+  "id": "mslearn-mcp",
+  "name": "Microsoft Learn MCP",
+  "zh": "微软文档 MCP",
+  "repo": "MicrosoftDocs/mcp",
+  "type": "MCP",
+  "sub": "MCP 服务",
+  "summary": "Microsoft Learn 官方文档 MCP 服务，让 AI 助手直接检索最新官方文档，减少版本过期带来的幻觉。",
+  "tags": [
+   "文档检索",
+   "官方",
+   "知识来源"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "数据源为微软在线文档，离线环境不可用；文档更新节奏快，引用 API 时仍需核对对应版本页面。",
+  "alt": [
+   "upstash/context7"
+  ]
+ },
+ {
+  "id": "mcp-go-mark3labs",
+  "name": "mcp-go",
+  "zh": "Go MCP SDK",
+  "repo": "mark3labs/mcp-go",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "Go 语言 MCP SDK，封装服务端与客户端实现，用 Go 快速开发带工具、资源与提示词的 MCP 服务。",
+  "tags": [
+   "Go",
+   "SDK",
+   "服务端客户端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "第三方实现，与官方协议版本的跟进节奏需留意；复杂传输与授权流程要按文档自行接入。",
+  "alt": [
+   "modelcontextprotocol/go-sdk"
+  ]
+ },
+ {
+  "id": "ruby-fast-mcp",
+  "name": "Fast MCP",
+  "zh": "Ruby MCP 实现",
+  "repo": "yjacquin/fast-mcp",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "Ruby 语言 MCP 实现，用简洁表达把 AI 模型接入 Ruby 应用，封装协议通信与工具注册。",
+  "tags": [
+   "Ruby",
+   "SDK",
+   "应用接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "社区第三方实现，生态与示例少于主流语言 SDK；协议新特性的支持进度需对照仓库更新记录。",
+  "alt": [
+   "modelcontextprotocol/python-sdk"
+  ]
+ },
+ {
+  "id": "mcporter",
+  "name": "MCPorter",
+  "zh": "TS MCP 调用运行时",
+  "repo": "openclaw/mcporter",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "TypeScript 运行时与命令行工具，在脚本、CLI 与 Agent 中发现并调用 MCP 服务的工具。",
+  "tags": [
+   "TypeScript",
+   "客户端",
+   "脚本调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位是把 MCP 工具带进脚本侧运行，服务端开发仍需另选框架；远端服务连接配置要自行管理。",
+  "alt": [
+   "mcp-use/mcp-use"
+  ]
+ },
+ {
+  "id": "arcade-mcp",
+  "name": "Arcade MCP",
+  "zh": "MCP 工具开发框架",
+  "repo": "ArcadeAI/arcade-mcp",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "Arcade MCP 服务框架与工具开发库，用于构建内部 API、自定义 OAuth 与领域集成类 MCP 工具。",
+  "tags": [
+   "框架",
+   "工具库",
+   "OAuth"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "部分托管能力依赖 Arcade 平台目录，自建工具的鉴权与部署需对照官方文档配置。",
+  "alt": [
+   "jlowin/fastmcp"
+  ]
+ },
+ {
+  "id": "mcp-remote-bridge",
+  "name": "mcp-remote",
+  "zh": "远程 MCP 桥接",
+  "repo": "punkpeye/mcp-remote",
+  "type": "MCP",
+  "sub": "MCP 开发",
+  "summary": "把只支持本地 stdio 的 MCP 客户端连到远程 MCP 服务，自带鉴权，解决本地安装服务的远程接入。",
+  "tags": [
+   "协议桥接",
+   "远程接入",
+   "鉴权"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "转发链路的鉴权与加密需按部署环境配置，公网开放时要额外限制来源，避免工具被未授权调用。",
+  "alt": [
+   "sparfenyuk/mcp-proxy"
+  ]
+ },
+ {
+  "id": "mcpjungle",
+  "name": "MCPJungle",
+  "zh": "MCP 统一接入网关",
+  "repo": "mcpjungle/MCPJungle",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "把全部 MCP 服务收敛到同一端点后的网关与管理台，统一接入本地与远程服务并做连接管控。",
+  "tags": [
+   "网关",
+   "服务管理",
+   "统一端点"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "作为统一入口需要维护服务清单与连接配置，接入工具的权限越大，网关自身边界越要收紧。",
+  "alt": [
+   "metatool-ai/metamcp"
+  ]
+ },
+ {
+  "id": "mcpm-sh",
+  "name": "mcpm.sh",
+  "zh": "MCP 包管理器",
+  "repo": "pathintegral-institute/mcpm.sh",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "跨平台本地 MCP 包管理器与注册表 CLI，搜索、添加、配置 MCP 服务，支持路由、配置档与远程源。",
+  "tags": [
+   "包管理",
+   "注册表",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "远程源收录内容质量参差，安装第三方服务前需核查其权限与维护状态；配置档切换注意环境隔离。",
+  "alt": [
+   "modelcontextprotocol/registry"
+  ]
+ },
+ {
+  "id": "toolhive",
+  "name": "ToolHive",
+  "zh": "企业 MCP 运行平台",
+  "repo": "stacklok/toolhive",
+  "type": "MCP",
+  "sub": "MCP 生态",
+  "summary": "企业级 MCP 运行平台，在现有 K8s 基础设施上安全运行服务，提供隔离与 token 节省。",
+  "tags": [
+   "企业平台",
+   "Kubernetes",
+   "安全隔离"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向平台工程场景，部署与策略配置需要 K8s 与运维基础；单机轻量使用略显偏重。",
+  "alt": [
+   "metatool-ai/metamcp"
+  ]
  }
 ]

@@ -59,7 +59,7 @@
     {%- for t in e.tags %}<span class="tag">{{ t }}</span>{% endfor -%}
   </div>
   <div class="card-foot">
-    <span class="star">★ {{ e.stars|stars_short }}</span>
+    <span class="star">{{ e.metric_icon }} {{ e.metric_value|stars_short }}</span>
     {%- if e.d7 is not none %}<span class="growth {% if e.d7 > 0 %}up{% endif %}">{{ e.d7|delta }}/7d</span>{% endif %}
     <span class="{% if e.age > 365 %}stale{% endif %}">{{ e.date_short }}</span>
     <span class="lic">{{ e.license|lic_label }}</span>

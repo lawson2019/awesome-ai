@@ -1424,5 +1424,205 @@
    "deepspeedai/DeepSpeed",
    "NVIDIA/Megatron-LM"
   ]
+ },
+ {
+  "id": "synthetic-data-kit",
+  "name": "Synthetic Data Kit",
+  "zh": "合成数据集工具",
+  "repo": "meta-llama/synthetic-data-kit",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "为微调 LLM 生成高质量合成数据集，产出推理轨迹与问答对，并按常见微调训练格式直接落盘保存。",
+  "tags": [
+   "数据合成",
+   "微调",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "生成质量依赖所用教师模型与提示设计，批量产出前应先抽样校验问答对的正确性。",
+  "alt": [
+   "Data-Centric-AI-Community/fg-data-synthetic"
+  ]
+ },
+ {
+  "id": "aisheets",
+  "name": "AI Sheets",
+  "zh": "无代码数据集工具",
+  "repo": "huggingface/aisheets",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "无表格界面用 AI 模型批量构建、扩充与转换数据集，可本地部署或挂到 Hub，直接产出训练可用样本。",
+  "tags": [
+   "数据合成",
+   "无代码",
+   "标注"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "批量标注质量依赖所选模型，免费或本地模型出错率偏高，导出前应抽样核对字段正确性。",
+  "alt": [
+   "Data-Centric-AI-Community/fg-data-synthetic"
+  ]
+ },
+ {
+  "id": "rllm",
+  "name": "rLLM",
+  "zh": "语言 Agent 强化学习",
+  "repo": "rllm-org/rllm",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "面向语言 Agent 的强化学习框架，可接任意 harness、后端与基准，跑 Agentic RL 训练。",
+  "tags": [
+   "强化学习",
+   "Agentic RL",
+   "对齐"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Agentic RL 依赖所接 harness 与沙箱环境，奖励与任务定义需要自行接入，训练成本不低。",
+  "alt": [
+   "huggingface/trl"
+  ]
+ },
+ {
+  "id": "maxtext",
+  "name": "MaxText",
+  "zh": "JAX 大模型训练库",
+  "repo": "AI-Hypercomputer/maxtext",
+  "type": "训练微调",
+  "sub": "分布式训练",
+  "summary": "纯 Python/JAX 的可扩展 LLM 参考实现，单主机到万卡集群支持预训练、SFT 与 GRPO 等后训练。",
+  "tags": [
+   "JAX",
+   "大规模训练",
+   "后训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 TPU/GPU 集群优化，本地小卡复现需要裁剪模型规模与并行配置。",
+  "alt": [
+   "deepspeedai/DeepSpeed"
+  ]
+ },
+ {
+  "id": "kubeflow-trainer",
+  "name": "Kubeflow Trainer",
+  "zh": "K8s 分布式训练",
+  "repo": "kubeflow/trainer",
+  "type": "训练微调",
+  "sub": "分布式训练",
+  "summary": "K8s 原生分布式训练平台，用 TrainJob 调度 MPI/JAX 运行时，支持 LLM 后训练与资源调度。",
+  "tags": [
+   "Kubernetes",
+   "训练调度",
+   "分布式训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要 K8s 集群与节点资源规划，单机试用先从最小示例和配额限制开始。",
+  "alt": [
+   "kubeflow/kubeflow"
+  ]
+ },
+ {
+  "id": "dlrover",
+  "name": "DLRover",
+  "zh": "自动分布式训练",
+  "repo": "intelligent-machine-learning/dlrover",
+  "type": "训练微调",
+  "sub": "分布式训练",
+  "summary": "自动运维 K8s/Ray 上的深度学习训练任务，提供容错、弹性扩缩容、检查点恢复与加速扩展库。",
+  "tags": [
+   "弹性调度",
+   "容错恢复",
+   "分布式训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "工程组件面向集群环境，PyTorch/TensorFlow 扩展库与运行时依赖需按示例逐一核对。",
+  "alt": [
+   "ray-project/ray"
+  ]
+ },
+ {
+  "id": "safe-rlhf",
+  "name": "Safe RLHF",
+  "zh": "安全 RLHF 对齐",
+  "repo": "PKU-Alignment/safe-rlhf",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "北大 PKU-Alignment 约束对齐框架，支持 SFT、RLHF、Safe RLHF、奖励模型与安全约束评测。",
+  "tags": [
+   "RLHF",
+   "安全对齐",
+   "奖励模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏好数据与安全约束标注有专门口径，复现约束对齐实验要核对数据集版本与评测协议。",
+  "alt": [
+   "OpenRLHF/OpenRLHF"
+  ]
+ },
+ {
+  "id": "verl-agent",
+  "name": "verl-agent",
+  "zh": "Agent RL 扩展",
+  "repo": "langfengQ/verl-agent",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "veRL 的 Agentic RL 扩展，训练 LLM/VLM Agent，附分组策略优化论文代码。",
+  "tags": [
+   "Agentic RL",
+   "veRL",
+   "策略优化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖主 veRL 生态与任务 harness，奖励环境、工具调用和沙箱需要自行接入联调。",
+  "alt": [
+   "volcengine/verl"
+  ]
+ },
+ {
+  "id": "nemo-curator",
+  "name": "NeMo Curator",
+  "zh": "GPU 数据策展",
+  "repo": "NVIDIA-NeMo/Curator",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "GPU 加速训练数据流水线，对文本、图像、视频、音频做加载、过滤、去重与转换，可跑多节点 Ray 集群。",
+  "tags": [
+   "数据策展",
+   "去重过滤",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "数据清洗规则与质量阈值决定样本可用性，大规模多模态处理要预留磁盘与节点带宽。",
+  "alt": [
+   "argilla-io/distilabel"
+  ]
+ },
+ {
+  "id": "pyreft",
+  "name": "pyReFT",
+  "zh": "表示微调库",
+  "repo": "stanfordnlp/pyreft",
+  "type": "训练微调",
+  "sub": "微调框架",
+  "summary": "Stanford NLP 表示微调库，在 HF 预训练模型上训练 ReFT 方法，支持配置、分享与 FSDP 示例。",
+  "tags": [
+   "参数高效微调",
+   "ReFT",
+   "HF生态"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "ReFT 表示层改动与原有适配器方法不同，迁移到自研模型前要先跑通官方示例核对收敛效果。",
+  "alt": [
+   "huggingface/peft"
+  ]
  }
 ]

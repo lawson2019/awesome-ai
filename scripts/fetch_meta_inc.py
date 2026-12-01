@@ -19,13 +19,13 @@ def main() -> int:
             continue
         rows = json.loads(path.read_text(encoding="utf-8"))
         if isinstance(rows, list):
-            entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo"))
+            entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo") and r.get("source") != "hf")
     repos = sorted({e["repo"] for e in entries})
 
     meta_path = DATA / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     have = meta.get("repos", {})
-    missing = [r for r in repos if r not in have]
+    missing = [r for r in repos if r not in have or have[r].get("error")]
     print(f"repos={len(repos)} have={len(have)} missing={len(missing)}", file=sys.stderr)
     if not missing:
         return 0

@@ -1700,5 +1700,339 @@
    "ai-for-developers/awesome-ai-coding-tools",
    "mbzuai-oryx/Awesome-LLM-Post-training"
   ]
+ },
+ {
+  "id": "awesome-ai4med",
+  "name": "Awesome-AI4Med",
+  "zh": "医疗 AI 资源清单",
+  "repo": "FreedomIntelligence/Awesome-AI4Med",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "系统整理医疗领域的 LLM、多模态系统、数据集与评测基准等研究资源，按任务、模态与方向归类。",
+  "tags": [
+   "医疗",
+   "多模态",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "条目以研究模型与论文为主，落地医疗场景仍需核验合规与临床适用性，更新节奏需自行判断。",
+  "alt": []
+ },
+ {
+  "id": "awesome-llm-vuln-detection",
+  "name": "Awesome LLMs for Vulnerability Detection",
+  "zh": "漏洞检测资源清单",
+  "repo": "huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "汇总用 LLM 做函数级、仓库级与智能合约漏洞检测的论文、数据集、基准与 Agent 技能。",
+  "tags": [
+   "代码安全",
+   "漏洞检测",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "收录偏研究文献与基准，工程化工具占比有限，选型时要区分论文复现与可落地项目。",
+  "alt": [
+   "ottosulin/awesome-ai-security"
+  ]
+ },
+ {
+  "id": "awesome-model-quantization",
+  "name": "Awesome Model Quantization",
+  "zh": "模型量化清单",
+  "repo": "AI-Efficiency/Awesome-Model-Quantization",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "汇集低比特、LLM 与多模态模型量化的论文、基准、综述与工具，覆盖权重量化、KV 缓存与高效部署方法。",
+  "tags": [
+   "量化",
+   "高效推理",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "论文与工具混排，部分方法仅在特定模型族验证，实际压缩前需核对自身架构是否支持。",
+  "alt": [
+   "xlite-dev/Awesome-LLM-Inference"
+  ]
+ },
+ {
+  "id": "awesome-evals",
+  "name": "Awesome Agent Evals",
+  "zh": "Agent 评测清单",
+  "repo": "benchflow-ai/awesome-evals",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "精选构建与评测 AI Agent 所需的论文、博客、工具与基准，按评测环节与能力方向分类整理。",
+  "tags": [
+   "Agent 评测",
+   "基准",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "清单由维护者主观筛选，收录工具成熟度不一，接入前需确认项目仍在维护与许可条款。",
+  "alt": [
+   "tensorchord/Awesome-LLMOps"
+  ]
+ },
+ {
+  "id": "awesome-ai-memory",
+  "name": "Awesome-AI-Memory",
+  "zh": "AI 记忆清单",
+  "repo": "IAAR-Shanghai/Awesome-AI-Memory",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "持续更新的 LLM 与 Agent 记忆知识库，整理长期记忆、推理检索、记忆系统设计与评测实践。",
+  "tags": [
+   "Agent 记忆",
+   "RAG",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "中英文条目混排，研究论文与工程框架并存，生产选型需核对代码仓库的活跃度与依赖。",
+  "alt": []
+ },
+ {
+  "id": "awesome-chinese-nlp",
+  "name": "Awesome Chinese NLP",
+  "zh": "中文 NLP 清单",
+  "repo": "crownpku/Awesome-Chinese-NLP",
+  "type": "清单",
+  "sub": "中文清单",
+  "summary": "中文自然语言处理资源目录，收录工具包、语料、预训练模型、数据集与各任务方向上的中文社区开源项目。",
+  "tags": [
+   "中文",
+   "NLP",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "目录停更较早，部分链接与项目版本偏旧，引用前需逐个确认上游是否仍可获取。",
+  "alt": [
+   "fighting41love/funNLP"
+  ]
+ },
+ {
+  "id": "awesome-chinese-medical-nlp",
+  "name": "中文医学 NLP 资源",
+  "zh": "中文医学资源清单",
+  "repo": "GanjinZero/awesome_Chinese_medical_NLP",
+  "type": "清单",
+  "sub": "中文清单",
+  "summary": "中文医学 NLP 公开资源整理，含术语集、语料、预训练模型、知识图谱、NER 与问答评测等条目。",
+  "tags": [
+   "中文",
+   "医学 NLP",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "更新偏旧，语料与模型许可各异，医疗数据使用前需核对授权与合规要求。",
+  "alt": []
+ },
+ {
+  "id": "awesome-ai-engineering",
+  "name": "Awesome AI Engineering",
+  "zh": "AI 工程清单",
+  "repo": "dipakkr/awesome-ai-engineering",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "覆盖 LLM、RAG、Agent、MCP、微调与评测的 AI 工程资源、路线图、工具与项目汇总。",
+  "tags": [
+   "AI 工程",
+   "资源索引",
+   "路线图"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "清单偏学习与求职导向，工具与教程混排，生产落地选型需另查项目成熟度与维护状态。",
+  "alt": [
+   "mahseema/awesome-ai-tools"
+  ]
+ },
+ {
+  "id": "time-to-first-token",
+  "name": "Time to First Token",
+  "zh": "推理服务路线",
+  "repo": "patchy631/time-to-first-token",
+  "type": "清单",
+  "sub": "学习路线",
+  "summary": "十周每日半小时的路线图，围绕 vLLM、SGLang、量化与投机解码，动手跑通一个推理服务。",
+  "tags": [
+   "推理部署",
+   "学习路线",
+   "工程实践"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "课程式项目清单，知识点以推理服务为主，跟练需要具备基础 Python 与 GPU 环境。",
+  "alt": [
+   "mlabonne/llm-course"
+  ]
+ },
+ {
+  "id": "awesome-production-ml",
+  "name": "Awesome Production Machine Learning",
+  "zh": "生产 ML 清单",
+  "repo": "EthicalML/awesome-production-machine-learning",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "汇总可部署、监控、版本化与扩展机器学习系统的开源库与项目，按生产 ML 环节归类整理。",
+  "tags": [
+   "MLOps",
+   "生产部署",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "条目以通用 ML 生产工具为主，LLM 专属方案占比有限，落地前需核对项目活跃度。",
+  "alt": [
+   "tensorchord/Awesome-LLMOps"
+  ]
+ },
+ {
+  "id": "awesome-nlp",
+  "name": "Awesome NLP",
+  "zh": "NLP 资源清单",
+  "repo": "keon/awesome-nlp",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "自然语言处理资源目录，汇集 NLP 工具、数据集、模型与学习项目，供入门与工程实践检索。",
+  "tags": [
+   "NLP",
+   "资源索引",
+   "工具集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "目录更新较杂，部分早期 NLP 项目已过时，检索时要区分研究代码与仍可维护的工具。",
+  "alt": [
+   "fighting41love/funNLP"
+  ]
+ },
+ {
+  "id": "awesome-mlops",
+  "name": "Awesome MLOps",
+  "zh": "MLOps 清单",
+  "repo": "visenger/awesome-mlops",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "面向 MLOps 的参考文献清单，覆盖模型部署服务、特征平台、监控维护与数据工程等环节。",
+  "tags": [
+   "MLOps",
+   "工程实践",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "清单停更于 2024 年底，部分工具与链接偏旧，引用前需确认上游仍在维护。",
+  "alt": [
+   "tensorchord/Awesome-LLMOps"
+  ]
+ },
+ {
+  "id": "awesome-llms-in-china",
+  "name": "Awesome LLMs In China",
+  "zh": "中国大模型清单",
+  "repo": "wgwang/awesome-LLMs-In-China",
+  "type": "清单",
+  "sub": "中文清单",
+  "summary": "中国大模型大全，按机构与方向收录有明确来源的国产大模型、垂直微调与开源项目，持续更新线索。",
+  "tags": [
+   "中文",
+   "国产大模型",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "信息来自社区线索汇总，模型能力与版本变动快，条目需以官方最新公告为准。",
+  "alt": [
+   "HqWu-HITCS/Awesome-Chinese-LLM"
+  ]
+ },
+ {
+  "id": "awesome-prompt-engineering",
+  "name": "Awesome Prompt Engineering",
+  "zh": "提示词工程清单",
+  "repo": "promptslab/Awesome-Prompt-Engineering",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "提示词与上下文工程资源集，整理相关论文、工具、模型、API、基准与社区实践，按主题分类。",
+  "tags": [
+   "提示词",
+   "上下文工程",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "论文、工具与教程混排，课程与社区链接占比不低，按工具选型需自行甄别成熟度。",
+  "alt": [
+   "dair-ai/Prompt-Engineering-Guide"
+  ]
+ },
+ {
+  "id": "awesome-video-diffusion",
+  "name": "Awesome Video Diffusion",
+  "zh": "视频扩散清单",
+  "repo": "showlab/Awesome-Video-Diffusion",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "视频生成与编辑方向的扩散模型资源清单，收录近期模型、方法与应用案例，按任务类型归类。",
+  "tags": [
+   "视频生成",
+   "扩散模型",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "收录以模型与论文为主，工程化部署方案较少，复现需另找对应的推理框架与环境。",
+  "alt": [
+   "steven2358/awesome-generative-ai"
+  ]
+ },
+ {
+  "id": "awesome-ai-in-finance",
+  "name": "Awesome AI in Finance",
+  "zh": "金融 AI 清单",
+  "repo": "georgezouq/awesome-ai-in-finance",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "金融市场场景的 AI 资源目录，汇总大模型与深度学习在交易、风控、研报等方向的策略与工具。",
+  "tags": [
+   "金融",
+   "垂直领域",
+   "资源索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏策略与研究资源，金融场景合规与回测要求高，条目不能直接作为可交易建议。",
+  "alt": [
+   "RKiding/Awesome-finance-skills"
+  ]
+ },
+ {
+  "id": "llama-cookbook",
+  "name": "Llama Cookbook",
+  "zh": "Llama 官方指南",
+  "repo": "meta-llama/llama-cookbook",
+  "type": "清单",
+  "sub": "学习路线",
+  "summary": "Llama 官方指南，覆盖推理、微调与端到端用例，带可运行示例帮助开发者上手 Llama 系列模型。",
+  "tags": [
+   "官方教程",
+   "Llama",
+   "端到端用例"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "示例围绕 Llama 系列，部分功能依赖特定模型权重与本地环境，跨模型迁移需要改动配置。",
+  "alt": [
+   "openai/openai-cookbook"
+  ]
  }
 ]

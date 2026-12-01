@@ -67,12 +67,19 @@ def main() -> int:
         rows = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(rows, list):
             continue
-        entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo"))
+        entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo") and r.get("source") != "hf")
 
     repos = sorted({e["repo"] for e in entries})
     print(f"repos: {len(repos)}", file=sys.stderr)
 
     meta = {}
+    # 保留 HF 条目的元数据（由 fetch_hf.py 维护）
+    if (DATA / "meta.json").exists():
+        try:
+            old = json.loads((DATA / "meta.json").read_text(encoding="utf-8")).get("repos", {})
+            meta = {k: v for k, v in old.items() if v.get("source") == "hf"}
+        except Exception:
+            meta = {}
     with ThreadPoolExecutor(max_workers=4) as pool:
         for i, row in enumerate(pool.map(fetch_one, repos), 1):
             meta[row["repo"]] = row

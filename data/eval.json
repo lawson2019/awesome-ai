@@ -1254,5 +1254,619 @@
    "NVIDIA/garak",
    "NVIDIA-NeMo/Guardrails"
   ]
+ },
+ {
+  "id": "kernelbench",
+  "name": "KernelBench",
+  "zh": "GPU 内核评测",
+  "repo": "ScalingIntelligence/KernelBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "评测 LLM 写出的 GPU kernel 能否高效正确运行，附带 Torch 到 CUDA 样例与打分工具链。",
+  "tags": [
+   "GPU kernel",
+   "代码生成",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "题目围绕 CUDA/DSL 算子，跑分依赖本地 GPU 环境，结果需结合硬件型号解读。",
+  "alt": [
+   "evalplus/evalplus"
+  ]
+ },
+ {
+  "id": "tau2-bench",
+  "name": "τ-Bench",
+  "zh": "工具交互基准",
+  "repo": "sierra-research/tau2-bench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "在真实客服场景里评测工具调用 Agent 与人、工具的多轮交互，2.0 含六种语言与语音对话版本。",
+  "tags": [
+   "工具调用",
+   "多轮对话",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "任务以企业服务流程为主，跨语言与语音分支配置较重，跑全量需要准备对应环境。",
+  "alt": [
+   "THUDM/AgentBench"
+  ]
+ },
+ {
+  "id": "terminal-bench",
+  "name": "Terminal-Bench",
+  "zh": "终端任务基准",
+  "repo": "harbor-framework/terminal-bench-1",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "在隔离终端沙箱里评测 LLM 完成安装依赖、排障修复、脚本编写等复杂命令行任务，按可执行结果判定成功率。",
+  "tags": [
+   "终端",
+   "编码任务",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每个任务都在容器内执行，本地跑需要 Docker 与镜像，耗时随任务数线性增长。",
+  "alt": [
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "livebench",
+  "name": "LiveBench",
+  "zh": "防污染基准",
+  "repo": "LiveBench/LiveBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "用可核验结果的题目持续更新榜单，降低题库被训练集污染的影响，2.0 起把模型放进沙箱做 Agent 评测。",
+  "tags": [
+   "榜单",
+   "防污染",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "题目随版本滚动更新，历史分数不可跨版本直接比较，评判依赖内置规则与工具结果。",
+  "alt": [
+   "xinxuxin/keystone-bench"
+  ]
+ },
+ {
+  "id": "longbench",
+  "name": "LongBench",
+  "zh": "长上下文基准",
+  "repo": "THUDM/LongBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "面向真实长文本多任务的长上下文理解与推理基准，v2 覆盖摘要、检索、代码、问答与少样本等长文本类型。",
+  "tags": [
+   "长文本",
+   "推理",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "长序列推理对显存要求高，不同上下文长度下分数差异明显，需按档位对照。",
+  "alt": [
+   "huggingface/lighteval"
+  ]
+ },
+ {
+  "id": "whichllm",
+  "name": "whichllm",
+  "zh": "本地模型选型",
+  "repo": "Andyyyy64/whichllm",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "按本机显卡与内存跑真实可复现基准，给本机实际能流畅运行的本地 LLM 排序，一条命令出选型建议。",
+  "tags": [
+   "本地模型",
+   "选型",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "跑分受本机显卡与驱动影响，榜单结果只在相同硬件档位下才有可比性。",
+  "alt": []
+ },
+ {
+  "id": "pinchbench",
+  "name": "PinchBench",
+  "zh": "编码 Agent 基准",
+  "repo": "pinchbench/skill",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "收录一组真实任务，评测 LLM 作为编码 Agent 完成 OpenClaw 类工程任务的表现与工具使用。",
+  "tags": [
+   "编码 Agent",
+   "任务集",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库只提供任务与评测技能，不含官方榜单结果，得分要自行在对应 harness 上复现。",
+  "alt": [
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "paperguru-benchmark",
+  "name": "PaperGuru",
+  "zh": "长程记忆基准",
+  "repo": "AutoTrustAI/PaperGuru-Benchmark",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "面向长程 LLM Agent 的生命周期记忆基准，考察跨论文调研、综述整理等长跨度任务的记忆保持。",
+  "tags": [
+   "长期记忆",
+   "长程任务",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "评测围绕论文阅读与综述生成，复现链路较长，结论依赖所提供记忆框架的实现。",
+  "alt": [
+   "THUDM/AgentBench"
+  ]
+ },
+ {
+  "id": "assetopsbench",
+  "name": "AssetOpsBench",
+  "zh": "工业运维基准",
+  "repo": "IBM/AssetOpsBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "面向工业 4.0 资产运维的 Agent 基准与生态，含 460+ 场景、多专用 Agent 与多智能体编排蓝图。",
+  "tags": [
+   "工业 Agent",
+   "运维",
+   "多智能体"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "场景贴合 IoT 与时序运维，跑通需要接入对应数据集与 MCP 工具，领域门槛偏高。",
+  "alt": [
+   "THUDM/AgentBench"
+  ]
+ },
+ {
+  "id": "skillsbench",
+  "name": "SkillsBench",
+  "zh": "技能使用基准",
+  "repo": "benchflow-ai/skillsbench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "评测 Agent 使用各类技能完成任务的效果，衡量技能本身质量与 Agent 调用技能的策略是否到位。",
+  "tags": [
+   "技能",
+   "Agent",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "指标拆成技能质量与使用效果两层，换不同 Agent 后端时需要分别对照分数。",
+  "alt": [
+   "NVIDIA/SkillEvaluator"
+  ]
+ },
+ {
+  "id": "harvey-lab",
+  "name": "Harvey LAB",
+  "zh": "法律 Agent 基准",
+  "repo": "harveyai/harvey-labs",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "开源法律工作 Agent 基准，在贴近真实律所任务的环境里评测 LLM Agent 处理法律事务的能力。",
+  "tags": [
+   "法律",
+   "垂直 Agent",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "任务文本受法律语料约束，分数只反映该垂直场景，不能外推到通用编码或对话能力。",
+  "alt": [
+   "THUDM/AgentBench"
+  ]
+ },
+ {
+  "id": "arena-hard-auto",
+  "name": "Arena-Hard-Auto",
+  "zh": "竞技场硬题基准",
+  "repo": "Arena-OSS/arena-hard-auto",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "自动跑裁判的 LLM 对比基准，用高质量硬提示与打分模型对模型回答做竞技场式排名。",
+  "tags": [
+   "成对比较",
+   "裁判模型",
+   "榜单"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "排名依赖裁判模型偏好，换裁判或版本后结论可能变动，需固定评判配置再对比。",
+  "alt": [
+   "openai/evals"
+  ]
+ },
+ {
+  "id": "carlini-yaba-bench",
+  "name": "YABA-LLM Benchmark",
+  "zh": "应用题基准",
+  "repo": "carlini/yet-another-applied-llm-benchmark",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "用作者实际向模型提过的应用题构成反污染基准，检验模型在真实任务上的完成度，而不是刷公开题库的分数。",
+  "tags": [
+   "反污染",
+   "应用任务",
+   "个人基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "题库规模小且偏作者个人需求，结论只能作侧面参考，不宜当作通用能力排名。",
+  "alt": [
+   "openai/evals"
+  ]
+ },
+ {
+  "id": "webarena",
+  "name": "WebArena",
+  "zh": "网页 Agent 环境基准",
+  "repo": "web-arena-x/webarena",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "可自托管的真实网站环境，评测自主 Web Agent 在可交互站点上完成导航、填写与操作任务。",
+  "tags": [
+   "网页 Agent",
+   "自托管环境",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要拉起一组本地 Web 容器，部署与网络配置较重，任务成功率受站点版本影响。",
+  "alt": [
+   "xlang-ai/OSWorld"
+  ]
+ },
+ {
+  "id": "mle-bench",
+  "name": "MLE-bench",
+  "zh": "ML 工程基准",
+  "repo": "openai/mle-bench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "评测机器学习 Agent 完成特征处理、建模与提交等真实 ML 工程任务，题目取自公开竞赛场景。",
+  "tags": [
+   "ML 工程",
+   "Agent",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "任务以竞赛代码与提交结果为准，复现需要对应数据与计算资源，耗时较长。",
+  "alt": [
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "nemo-gym",
+  "name": "NeMo Gym",
+  "zh": "Agent 评测沙箱",
+  "repo": "NVIDIA-NeMo/Gym",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "在任务环境里跑 Agent 并对每次尝试打分，用评测结果反哺 Agent 优化或后续模型训练。",
+  "tags": [
+   "评测环境",
+   "打分",
+   "RL 环境"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "内置大量基准任务与沙箱，接入自有任务需要按其环境接口封装，配置步骤较多。",
+  "alt": []
+ },
+ {
+  "id": "harbor-eval",
+  "name": "Harbor",
+  "zh": "Agent 评测优化框架",
+  "repo": "harbor-framework/harbor",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "评测并改进编码与通用 Agent 及 LM，支持自建、分享 benchmark，覆盖主流 Agent 后端。",
+  "tags": [
+   "Agent 评测",
+   "基准分享",
+   "框架"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "跨多种 Agent 后端配置各异，自建 benchmark 后需维护任务与评分脚本的一致性。",
+  "alt": []
+ },
+ {
+  "id": "ifixai",
+  "name": "iFixAi",
+  "zh": "Agent 失误审计",
+  "repo": "ifixai-ai/iFixAi",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "审计 AI Agent 的失误与盲区，按意图、目标与权限边界给出问题定位，支持人审或 Agent 自跑。",
+  "tags": [
+   "Agent 审计",
+   "缺陷定位",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "问题清单依赖参考行为定义，业务流程差异大时需要先写好期望行为基线。",
+  "alt": [
+   "raga-ai-hub/RagaAI-Catalyst"
+  ]
+ },
+ {
+  "id": "openjudge",
+  "name": "OpenJudge",
+  "zh": "质量评分框架",
+  "repo": "agentscope-ai/OpenJudge",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "面向 AI 应用与 Agent 的整体评测框架，输出质量评分与奖励信号，支撑持续优化与对齐训练。",
+  "tags": [
+   "评分",
+   "奖励模型",
+   "评测框架"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "评分可作奖励信号接入训练，但其判分口径需要按业务场景校准，默认权重未必贴合。",
+  "alt": [
+   "llm-as-a-verifier/llm-as-a-verifier"
+  ]
+ },
+ {
+  "id": "agentops",
+  "name": "AgentOps",
+  "zh": "Agent 监控追踪",
+  "repo": "AgentOps-AI/agentops",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "AI Agent 的监控与成本追踪 SDK，记录工具调用链路、token 花费并内置轻量评测与回放能力。",
+  "tags": [
+   "链路追踪",
+   "成本监控",
+   "SDK"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "基础追踪可本地跑，看板与部分托管分析能力依赖其云服务，自托管功能边界需先核对文档。",
+  "alt": [
+   "traceloop/openllmetry"
+  ]
+ },
+ {
+  "id": "shannon",
+  "name": "Shannon",
+  "zh": "AI 渗透测试器",
+  "repo": "KeygraphHQ/shannon",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "开源自主 Agent，对 Web 应用与 API 做渗透测试，从侦察到生成可复现漏洞报告，可本地命令行运行。",
+  "tags": [
+   "渗透测试",
+   "Agent",
+   "漏洞报告"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0 商用需注意许可；运行需要 Docker worker 容器，攻击动作仅限自有授权目标。",
+  "alt": [
+   "0xSteph/pentest-ai"
+  ]
+ },
+ {
+  "id": "agentic-bug-hunter",
+  "name": "Agentic Bug Hunter",
+  "zh": "AI 漏洞赏金",
+  "repo": "awarexone/Agentic-Bug-Hunter",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "终端内运行的 AI 漏洞赏金工具，串联侦察、漏洞验证到报告生成流程，可接入或替换自己的扫描器与数据源。",
+  "tags": [
+   "漏洞赏金",
+   "侦察",
+   "终端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "发现质量依赖所接扫描器与靶场，输出报告前应人工核实，避免把误报当作可利用漏洞。",
+  "alt": [
+   "CyberStrikeus/CyberStrike"
+  ]
+ },
+ {
+  "id": "agentdojo",
+  "name": "AgentDojo",
+  "zh": "提示注入攻防基准",
+  "repo": "ethz-spylab/agentdojo",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "动态环境评测 LLM Agent 面对提示注入攻击的表现，同时考察防御策略能否阻断越权操作。",
+  "tags": [
+   "提示注入",
+   "攻防",
+   "Agent 基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "环境随任务动态生成，攻击路径多样，做防御对照时需固定攻击集与评分口径。",
+  "alt": [
+   "msoedov/agentic_security"
+  ]
+ },
+ {
+  "id": "exploitgym",
+  "name": "ExploitGym",
+  "zh": "漏洞利用评测",
+  "repo": "sunblaze-ucb/exploitgym",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "基于真实用户态程序、V8 引擎与内核漏洞构建的大规模基准，评测 Agent 编写漏洞利用程序的能力。",
+  "tags": [
+   "漏洞利用",
+   "真实漏洞",
+   "Agent 基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "题目来自真实漏洞，复现 exploit 需要编译与调试环境，部分样本难度高、成功率低。",
+  "alt": [
+   "usestrix/strix"
+  ]
+ },
+ {
+  "id": "akto",
+  "name": "Akto",
+  "zh": "AI 安全测试平台",
+  "repo": "akto-api-security/akto",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "面向 Agent、MCP 与 LLM 应用的 AI 安全测试平台，做提示注入与越权发现并输出合规化结果。",
+  "tags": [
+   "AI 安全",
+   "红队测试",
+   "MCP"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "开源自托管可跑基础扫描，高级治理与托管能力在其商业侧，OWASP 对照规则需自行维护。",
+  "alt": [
+   "NVIDIA-NeMo/Guardrails"
+  ]
+ },
+ {
+  "id": "lmms-eval",
+  "name": "lmms-eval",
+  "zh": "多模态评测工具包",
+  "repo": "EvolvingLMMs-Lab/lmms-eval",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "跨文本、图像、视频与音频的多模态评测工具包，统一跑前沿模型并在 17 种语言下探测各项真实能力。",
+  "tags": [
+   "多模态",
+   "工具包",
+   "基准集合"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "多模态任务与模型适配多，跑全量需要准备对应图像、视频权重与数据集，配置较重。",
+  "alt": [
+   "open-compass/VLMEvalKit"
+  ]
+ },
+ {
+  "id": "judgeval",
+  "name": "Judgeval",
+  "zh": "Agent 裁判评测 SDK",
+  "repo": "JudgmentLabs/judgeval",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "面向 Agent 的持续改进 SDK，基于 OTel 追踪链路并用裁判评分，定位失败、归因根因并验证修复。",
+  "tags": [
+   "链路追踪",
+   "裁判评分",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "裁判评分依赖所选评判模型，生产案例不足时归因结论偏粗，OTel 接入需要改造函数调用。",
+  "alt": [
+   "truera/trulens"
+  ]
+ },
+ {
+  "id": "alpaca-eval",
+  "name": "AlpacaEval",
+  "zh": "指令跟随评测器",
+  "repo": "tatsu-lab/alpaca_eval",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "指令跟随模型的自动评测器，用长度控制胜率与人类偏好对齐，成本低即可复现接近竞技场的排名。",
+  "tags": [
+   "自动评测",
+   "成对比较",
+   "偏好"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "胜率受回复长度与裁判模型影响，榜单随版本更新，跨版本比较需对齐同一套配置。",
+  "alt": [
+   "openai/evals"
+  ]
+ },
+ {
+  "id": "bigcode-eval-harness",
+  "name": "BigCode Evaluation Harness",
+  "zh": "代码模型评测框架",
+  "repo": "bigcode-project/bigcode-evaluation-harness",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "代码生成语言模型的评测框架，内置多类代码任务与评分脚本，沿用 lm-evaluation-harness 的结构。",
+  "tags": [
+   "代码生成",
+   "评测框架",
+   "任务集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码任务依赖评测沙箱与样例环境，部分数据集体积较大，跑通前先确认运行依赖。",
+  "alt": [
+   "evalplus/evalplus"
+  ]
+ },
+ {
+  "id": "prompty",
+  "name": "Prompty",
+  "zh": "提示词资产格式",
+  "repo": "microsoft/prompty",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "用共享 .prompty 文件管理提示词，跨 Python/TS/Rust/C# 生成类型并做一致性校验与调试。",
+  "tags": [
+   "提示词",
+   "跨运行时",
+   "一致性校验"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以提示词资产格式为主，一致性校验偏结构层面，真实效果仍需接入业务评测集验证。",
+  "alt": [
+   "promptfoo/promptfoo"
+  ]
+ },
+ {
+  "id": "pezzo",
+  "name": "Pezzo",
+  "zh": "LLMOps 观测平台",
+  "repo": "pezzolabs/pezzo",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "云原生开源 LLMOps 平台，观察监控 AI 运行、排查问题、统计成本与延迟，并统一管理提示词变更。",
+  "tags": [
+   "LLMOps",
+   "成本追踪",
+   "提示词管理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "平台化组件需要配套服务与数据库，本地自托管要先算清运维开销；高级能力可能指向云端。",
+  "alt": [
+   "traceloop/openllmetry"
+  ]
  }
 ]

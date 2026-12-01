@@ -1659,5 +1659,485 @@
   "alt": [
    "vitali87/code-graph-rag"
   ]
+ },
+ {
+  "id": "nono",
+  "name": "nono",
+  "zh": "代理运行时沙箱",
+  "repo": "nolabs-ai/nono",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "给 Claude Code、Codex 等代理套内核级沙箱，隔离工具、凭据与指令，配套校验、审计与回收流程。",
+  "tags": [
+   "内核沙箱",
+   "凭据隔离",
+   "审计回收"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "接入的代理与工具都要在其策略下白名单化，第一次配置权限与凭据规则会花上一些时间。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "opensandbox",
+  "name": "OpenSandbox",
+  "zh": "代理安全沙箱",
+  "repo": "opensandbox-group/OpenSandbox",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "面向代理工作负载的 K8s 安全沙箱运行时，按会话隔离文件系统与网络，可在自建集群上弹性调度。",
+  "tags": [
+   "K8s",
+   "会话隔离",
+   "弹性调度"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "属 AAIF 孵化项目，文档与接口仍在迭代，生产前先在测试集群验证隔离与回收。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "cube-sandbox",
+  "name": "CubeSandbox",
+  "zh": "并发代理沙箱",
+  "repo": "TencentCloud/CubeSandbox",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "面向 AI 代理的轻量并发沙箱服务，单机能起多个隔离实例，各自独立网络与资源池，支持高密度部署。",
+  "tags": [
+   "并发隔离",
+   "资源池",
+   "高密度"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "高密度调度依赖宿主机资源与网络配置，多云或跨机扩缩容需要自行补齐编排。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "smolvm",
+  "name": "smolvm",
+  "zh": "可分支微虚拟机",
+  "repo": "smol-machines/smolvm",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "可嵌入软件的轻量 microVM，自带内核与独立文件系统，秒级启动、内存弹性，OCI 镜像即可跑代理环境。",
+  "tags": [
+   "microVM",
+   "秒级启动",
+   "OCI 镜像"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "微虚拟机自带内核，启动与内存开销比容器重，轻量本地沙箱优先评估再决定。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "sandcastle",
+  "name": "Sandcastle",
+  "zh": "编码代理沙箱编排",
+  "repo": "mattpocock/sandcastle",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "TS 库把编码代理放进隔离沙箱并行跑，支持本地进程隔离、Docker/Podman 与多家云端后端。",
+  "tags": [
+   "并行代理",
+   "多后端",
+   "进程隔离"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "并行跑多个代理时代理本身与沙箱后端的成本叠加，云端后端按用量计费。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "sandstorm-sandbox",
+  "name": "Sandstorm",
+  "zh": "多沙箱自托管平台",
+  "repo": "deeplethe/sandstorm",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "单机承载上千个沙箱，空闲实例快照落盘再快速恢复，gVisor 容器与 Firecracker 微虚拟机双后端混部。",
+  "tags": [
+   "快照恢复",
+   "双后端",
+   "资源池"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "双后端混部需要分别准备 gVisor 与 Firecracker 环境，运维与排障复杂度高于单后端。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "k8s-agent-sandbox",
+  "name": "Agent Sandbox",
+  "zh": "K8s 代理沙箱编排",
+  "repo": "kubernetes-sigs/agent-sandbox",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "K8s SIG 的 CRD 与控制器，管理有状态、身份稳定的代理负载，底层接 gVisor/Kata 隔离。",
+  "tags": [
+   "CRD",
+   "有状态负载",
+   "稳定身份"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 K8s 声明式编排，脱离集群单用意义不大；底层隔离仍依赖 gVisor/Kata 运行时。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "agentos-runtime",
+  "name": "agentOS",
+  "zh": "轻量代理 VM 运行时",
+  "repo": "rivet-dev/agentos",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "Linux 兼容轻量 VM 运行时，隔离文件、进程、终端与网络负载，可作 Rust actor 或嵌入 Node。",
+  "tags": [
+   "VM 隔离",
+   "终端隔离",
+   "嵌入式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以 Rust actor 与嵌入式 TS API 两种形态交付，嵌入 Node 应用时注意运行时与版本对齐。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "devpod",
+  "name": "DevPod",
+  "zh": "可复现开发环境",
+  "repo": "loft-sh/devpod",
+  "type": "开发工具",
+  "sub": "ADE",
+  "summary": "按 devcontainer 标准在任意后端起一致开发环境，本地、K8s、远端或云端 VM 供给，跨 IDE 连接。",
+  "tags": [
+   "devcontainer",
+   "多后端",
+   "跨 IDE"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只供给开发环境容器，不含内置代理或模型能力；后端驱动与持久化目录需自行配置。",
+  "alt": [
+   "All-Hands-AI/OpenHands"
+  ]
+ },
+ {
+  "id": "opensumi",
+  "name": "OpenSumi",
+  "zh": "AI 原生 IDE 框架",
+  "repo": "opensumi/core",
+  "type": "开发工具",
+  "sub": "AI IDE",
+  "summary": "搭建 AI 原生 IDE 产品的框架，内置 MCP 客户端，编辑器、Electron 壳与模型接入可自行组装。",
+  "tags": [
+   "IDE 框架",
+   "MCP 客户端",
+   "可组装"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "是搭 IDE 的底座框架而非成品编辑器，要做出可用产品仍需自行实现界面与代理接入。",
+  "alt": [
+   "continuedev/continue"
+  ]
+ },
+ {
+  "id": "nezha",
+  "name": "Nezha",
+  "zh": "并发编码 IDE",
+  "repo": "hanshuaikang/nezha",
+  "type": "开发工具",
+  "sub": "AI IDE",
+  "summary": "面向 AI 编程的跨平台轻量 IDE，多项目切换多路代理会话，自带终端、Worktree 与 Skill 管理。",
+  "tags": [
+   "多会话",
+   "Worktree",
+   "终端集成"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "GPL-3.0 许可，二次开发分发需遵守开源义务；多会话并发吃终端与内存资源。",
+  "alt": [
+   "continuedev/continue"
+  ]
+ },
+ {
+  "id": "sidex",
+  "name": "SideX",
+  "zh": "去 Electron 编码 IDE",
+  "repo": "Sidenai/sidex",
+  "type": "开发工具",
+  "sub": "AI IDE",
+  "summary": "去 Electron 的 VS Code 工作台，内置编码代理与本地服务，可接 Ollama、vLLM 等本地模型。",
+  "tags": [
+   "轻量工作台",
+   "内置代理",
+   "本地模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代理服务作为子进程本机拉起，缺少本地模型服务时聊天面板会显示断开；凭证走环境变量。",
+  "alt": [
+   "voideditor/void"
+  ]
+ },
+ {
+  "id": "novel-editor",
+  "name": "Novel",
+  "zh": "Notion 风 AI 编辑器",
+  "repo": "steven-tey/novel",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "Notion 风格所见即所得编辑器，带 AI 自动补全，块级文档结构清晰；补全需自备模型接口 Key。",
+  "tags": [
+   "所见即所得",
+   "自动补全",
+   "块级文档"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "AI 补全需要自备 OpenAI 兼容 Key，编辑器本体与协作存储需另行对接后端。",
+  "alt": []
+ },
+ {
+  "id": "oleafly",
+  "name": "Oleafly",
+  "zh": "科研写作 IDE",
+  "repo": "Oleafly/Oleafly",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "开源科研写作 IDE，支持 LaTeX、Typst、Quarto 与 Markdown，实时协作并内置 AI 代理。",
+  "tags": [
+   "学术写作",
+   "实时协作",
+   "多格式"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "AGPL-3.0 许可，商用集成需关注开源义务；AI 代理能力仍需接入模型接口。",
+  "alt": []
+ },
+ {
+  "id": "smart-second-brain",
+  "name": "Smart Second Brain",
+  "zh": "笔记图谱助手",
+  "repo": "s2b-dev/smart-second-brain",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "Obsidian 插件，给笔记库加语义搜索、知识图谱与能查笔记的 AI 助手；搜索与图谱不接模型也能用。",
+  "tags": [
+   "Obsidian 插件",
+   "语义搜索",
+   "知识图谱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "图谱与搜索本地可跑，完整 AI 助手仍需接一个模型提供商；作为 Obsidian 插件受宿主能力约束。",
+  "alt": []
+ },
+ {
+  "id": "mini-swe-agent",
+  "name": "mini-swe-agent",
+  "zh": "极简软件工程代理",
+  "repo": "SWE-agent/mini-swe-agent",
+  "type": "开发工具",
+  "sub": "编码 Agent",
+  "summary": "百行级 Python 软件工程代理，读仓库、改代码、跑测试并提交修复，可接 Issue 或命令行任务，MIT 开源。",
+  "tags": [
+   "编码代理",
+   "Issue 修复",
+   "测试闭环"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码体量极小，复杂工程能力依赖外接模型与工具配置；作为轻量基线代理，大型重构需人工把关。",
+  "alt": [
+   "Aider-AI/aider"
+  ]
+ },
+ {
+  "id": "pi-desktop",
+  "name": "PI-Desktop",
+  "zh": "代理桌面工作区",
+  "repo": "vastsa/PI-Desktop",
+  "type": "开发工具",
+  "sub": "编码 Agent",
+  "summary": "本地优先的模块化代理桌面工作区，把项目、代理、模型、插件与流程收进同一持久环境，模型可替换、跨平台。",
+  "tags": [
+   "桌面工作区",
+   "模型无关",
+   "插件化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位是承载代理的桌面环境而非单一编码模型；插件与模型需自行接入，跨平台功能成熟度不一。",
+  "alt": [
+   "sst/opencode"
+  ]
+ },
+ {
+  "id": "sidekick-nvim",
+  "name": "sidekick.nvim",
+  "zh": "Neovim AI 副驾",
+  "repo": "folke/sidekick.nvim",
+  "type": "开发工具",
+  "sub": "AI IDE",
+  "summary": "Neovim 插件，接入 Copilot LSP 编辑建议，内置终端跑 AI CLI，可在编辑器内评审改动。",
+  "tags": [
+   "Neovim",
+   "编辑建议",
+   "终端集成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖 Neovim 与对应 Copilot LSP/AI CLI 配置；脱离编辑器环境后不独立提供编码能力。",
+  "alt": [
+   "continuedev/continue"
+  ]
+ },
+ {
+  "id": "note-gen",
+  "name": "NoteGen",
+  "zh": "本地优先 AI 笔记",
+  "repo": "codexu/note-gen",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "本地优先的 Markdown 应用，先随手收集零散信息，再由 AI 整理成清晰笔记，支持同步与自托管。",
+  "tags": [
+   "Markdown",
+   "AI 整理",
+   "本地优先"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "AI 整理与生成需接模型接口；同步与自托管为可选能力，纯本地使用时功能受限。",
+  "alt": []
+ },
+ {
+  "id": "blinko",
+  "name": "Blinko",
+  "zh": "AI 闪念卡片笔记",
+  "repo": "blinkospace/blinko",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "面向个人的 AI 卡片笔记项目，快速捕捉并整理转瞬想法，Docker 自托管，注重隐私与快速记录。",
+  "tags": [
+   "卡片笔记",
+   "自托管",
+   "隐私"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "定位个人轻量记录，多人协作与长文档编辑能力有限；AI 能力需另行配置模型。",
+  "alt": []
+ },
+ {
+  "id": "yank-note",
+  "name": "Yank Note",
+  "zh": "可扩展 Markdown 编辑器",
+  "repo": "purocean/yn",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "可扩展 Markdown 编辑器，本地存储，支持 AI 补全、生成与绘图，兼容 Ollama、OpenAI 模型。",
+  "tags": [
+   "Markdown",
+   "AI 补全",
+   "本地文件"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "编辑器本体本地运行，AI 补全与绘图需接模型接口；扩展以 Markdown 原语法实现，复杂排版受限。",
+  "alt": []
+ },
+ {
+  "id": "open-knowledge",
+  "name": "OpenKnowledge",
+  "zh": "AI 知识库编辑器",
+  "repo": "inkeep/open-knowledge",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "面向知识库与笔记的 Markdown 编辑器，私有本地存储，可侧栏接入 Claude、Codex 等代理协同编写。",
+  "tags": [
+   "知识库",
+   "WYSIWYG",
+   "本地私有"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AI 编写依赖外接代理或 CLI；图谱与多端同步能力仍在完善，团队协作需自行部署。",
+  "alt": []
+ },
+ {
+  "id": "presentation-ai",
+  "name": "Presentation AI",
+  "zh": "AI 演示文稿生成",
+  "repo": "allweonedev/presentation-ai",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "开源 AI 演示文稿生成器，Gamma 替代品，输入主题生成可定制幻灯片；可接本地 Ollama 或云端接口。",
+  "tags": [
+   "幻灯片",
+   "AI 生成",
+   "Gamma 替代"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "生成质量依赖所选模型；模板与版式定制空间有限，属 ALLWEONE 平台下的一个应用模块。",
+  "alt": []
+ },
+ {
+  "id": "openbidkit",
+  "name": "易标投标工具箱",
+  "zh": "AI 标书写作助手",
+  "repo": "FB208/OpenBidKit_Yibiao",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "AI 标书写作助手，内置知识库、查重与废标项检查，Electron 桌面端，可接 Ollama 或 OpenAI。",
+  "tags": [
+   "标书写作",
+   "知识库",
+   "查重"
+  ],
+  "host": "partial",
+  "doclang": "中文",
+  "notes": "垂直面向国内招投标场景，行业术语与模板需自行积累；AI 生成内容仍需人工核对合规与响应条款。",
+  "alt": []
+ },
+ {
+  "id": "cicada-notes",
+  "name": "Cicada 知了",
+  "zh": "会议纪要同传助手",
+  "repo": "wquguru/cicada",
+  "type": "开发工具",
+  "sub": "文档办公",
+  "summary": "跨平台会议与直播助手，实时双语字幕、转写与结构化纪要，苹果硅上语音识别本地运行，不把音频送出本机。",
+  "tags": [
+   "会议纪要",
+   "实时字幕",
+   "本地识别"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "核心能力依赖语音识别与翻译，跨平台本地识别支持不一；手机端受系统录音权限限制，需外放使用。",
+  "alt": []
  }
 ]

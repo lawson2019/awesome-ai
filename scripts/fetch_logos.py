@@ -28,6 +28,45 @@ def owners() -> list[str]:
     return sorted(seen)
 
 
+def hf_owners() -> dict[str, str]:
+    """HF 条目的 owner -> 仓库，用于取组织头像。"""
+    out: dict[str, str] = {}
+    for path in sorted(DATA.glob("*.json")):
+        if path.name in {"meta.json", "history.json"}:
+            continue
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e.get("source") == "hf":
+                out[e["repo"].split("/")[0].lower()] = e["repo"].split("/")[0]
+    return out
+
+
+def hf_avatar(owner: str, repo: str) -> tuple[str, bool]:
+    target = OUT / f"{owner.lower()}.png"
+    if target.exists() and target.stat().st_size > 120:
+        return owner, True
+    urls = [
+        f"https://huggingface.co/api/organizations/{owner}/avatar",
+        f"https://huggingface.co/api/users/{owner}/avatar",
+    ]
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                payload = json.loads(resp.read().decode("utf-8", "ignore"))
+            avatar = payload.get("avatarUrl")
+            if not avatar:
+                continue
+            req = urllib.request.Request(avatar, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = resp.read()
+            if len(data) > 120:
+                target.write_bytes(data)
+                return owner, True
+        except Exception:
+            pass
+    return owner, False
+
+
 def get(owner: str) -> tuple[str, bool]:
     target = OUT / f"{owner.lower()}.png"
     if target.exists() and target.stat().st_size > 120:
@@ -54,12 +93,19 @@ def get(owner: str) -> tuple[str, bool]:
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     names = owners()
+    hf = hf_owners()
     ok = 0
     with ThreadPoolExecutor(max_workers=8) as pool:
         for i, (owner, good) in enumerate(pool.map(get, names), 1):
             ok += good
             if not good:
                 print(f"! logo miss {owner}", file=sys.stderr)
+    hf_missing = [o for o in hf if not (OUT / f"{o.lower()}.png").exists()]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for owner, good in pool.map(lambda o: hf_avatar(o, hf[o]), hf_missing):
+            ok += good
+            if not good:
+                print(f"! hf logo miss {owner}", file=sys.stderr)
     print(f"logos: {ok}/{len(names)} -> .cache/logos", file=sys.stderr)
     return 0
 
