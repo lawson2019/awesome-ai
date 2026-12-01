@@ -1,1127 +1,1566 @@
 [
-  {
-    "id": "vllm",
-    "name": "vLLM",
-    "zh": "高吞吐推理引擎",
-    "repo": "vllm-project/vllm",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "生产环境默认选择，PagedAttention 把吞吐拉满，OpenAI 兼容接口开箱可用。",
-    "tags": [
-      "推理",
-      "GPU",
-      "高吞吐"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "新模型支持常滞后发布几天，急着上线要跟主干。",
-    "alt": [
-      "sgl-project/sglang"
-    ]
-  },
-  {
-    "id": "sglang",
-    "name": "SGLang",
-    "zh": "结构化生成引擎",
-    "repo": "sgl-project/sglang",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "前缀复用与结构化输出做得极好，RAG 与多轮对话场景优势明显。",
-    "tags": [
-      "推理",
-      "结构化输出",
-      "高吞吐"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "配置项多，调优需要读文档。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "llama-cpp",
-    "name": "llama.cpp",
-    "zh": "本地推理引擎",
-    "repo": "ggml-org/llama.cpp",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "把模型量化到能在笔记本和手机上跑，GGUF 生态的根。",
-    "tags": [
-      "推理",
-      "CPU",
-      "量化"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "极致优化在 CPU/Metal，大规模 GPU 服务别用它。",
-    "alt": [
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "ollama",
-    "name": "Ollama",
-    "zh": "一键本地跑模型",
-    "repo": "ollama/ollama",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "一条命令拉模型跑起来，本地开发和 demo 的最短路径。",
-    "tags": [
-      "推理",
-      "本地",
-      "易用"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "并发与多租户能力弱，生产服务换 vLLM。",
-    "alt": [
-      "llama.cpp"
-    ]
-  },
-  {
-    "id": "tgi",
-    "name": "Text Generation Inference",
-    "zh": "HF 推理服务",
-    "repo": "huggingface/text-generation-inference",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "Hugging Face 的推理服务，与 Hub 模型卡配合最顺。",
-    "tags": [
-      "推理",
-      "HF",
-      "服务化"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "更新节奏放缓，新架构支持不如 vLLM 快。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "tensorrt-llm",
-    "name": "TensorRT-LLM",
-    "zh": "NVIDIA 推理加速",
-    "repo": "NVIDIA/TensorRT-LLM",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "NVIDIA 官方加速库，把 kernel 压到极限，延迟敏感场景的首选。",
-    "tags": [
-      "推理",
-      "NVIDIA",
-      "低延迟"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "编译链复杂，换模型要重新构建 engine。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "mlx",
-    "name": "MLX",
-    "zh": "Apple 芯片推理",
-    "repo": "ml-explore/mlx",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "苹果官方的数组框架，Mac 上跑模型最顺的一条路。",
-    "tags": [
-      "推理",
-      "Apple",
-      "本地"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只服务 Apple Silicon，团队异构环境慎选。",
-    "alt": [
-      "llama.cpp"
-    ]
-  },
-  {
-    "id": "exo",
-    "name": "exo",
-    "zh": "家庭集群推理",
-    "repo": "exo-explore/exo",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "把多台日常设备拼成一个推理集群，跑大模型不用买卡。",
-    "tags": [
-      "分布式",
-      "本地",
-      "实验性"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "实验性质强，稳定性不适合生产。",
-    "alt": [
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "litellm",
-    "name": "LiteLLM",
-    "zh": "模型网关",
-    "repo": "berriai/litellm",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "一个 OpenAI 兼容层打通 100+ 供应商，成本统计与降级重试都内置。",
-    "tags": [
-      "网关",
-      "多供应商",
-      "成本"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "代理层自己也会成为故障点，要做健康检查。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "lmdeploy",
-    "name": "LMDeploy",
-    "zh": "部署工具箱",
-    "repo": "InternLM/lmdeploy",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "InternLM 出品的压缩、部署与服务工具箱，TurboMind 引擎在主流 GPU 上落地，国产模型适配快。",
-    "tags": [
-      "推理",
-      "国产框架",
-      "部署"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "TurboMind 加速内核主要面向 NVIDIA 显卡，未收录的模型架构只能走较慢的 PyTorch 后端。",
-    "alt": [
-      "sgl-project/sglang",
-      "ModelTC/lightllm"
-    ]
-  },
-  {
-    "id": "lightllm",
-    "name": "LightLLM",
-    "zh": "轻量高速引擎",
-    "repo": "ModelTC/lightllm",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "Python 写的轻量 LLM 推理服务框架，显存占用小、易扩展，适合单机与多卡自建服务。",
-    "tags": [
-      "推理",
-      "轻量",
-      "脚本"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型接入靠社区逐个补，新架构跟进常晚于 vLLM；英文文档为主，中文示例少。",
-    "alt": [
-      "InternLM/lmdeploy",
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "xorbits-inference",
-    "name": "Xorbits Inference",
-    "zh": "异构推理平台",
-    "repo": "xorbitsai/inference",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "覆盖语言、视觉、嵌入等模型的推理平台，多引擎接异构硬件，从笔记本到分布式集群都能部署。",
-    "tags": [
-      "推理",
-      "异构硬件",
-      "多引擎"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "平台层较厚，底层仍封装 vLLM、llama.cpp 等引擎，单机跑小模型场景用偏重。",
-    "alt": [
-      "triton-inference-server/server"
-    ]
-  },
-  {
-    "id": "openvino",
-    "name": "OpenVINO",
-    "zh": "英特尔推理包",
-    "repo": "openvinotoolkit/openvino",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "英特尔开源的模型优化与部署工具包，CPU、核显与 NPU 上跑推理的成熟后端。",
-    "tags": [
-      "NPU",
-      "CPU",
-      "英特尔"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "优化深度绑定 Intel CPU/iGPU/NPU，换到 NVIDIA 或 AMD 显卡上基本吃不到它的优化。",
-    "alt": [
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "triton-server",
-    "name": "Triton Inference Server",
-    "zh": "多模型服务端",
-    "repo": "triton-inference-server/server",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "NVIDIA 出品的多框架推理服务端，统一 HTTP/gRPC 接口，云侧与边缘都能部署。",
-    "tags": [
-      "服务化",
-      "多框架",
-      "GPU"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型仓库与 backend 配置流程重，纯 LLM 对话场景相比 vLLM 多一层服务抽象。",
-    "alt": [
-      "kserve/kserve",
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "kserve",
-    "name": "KServe",
-    "zh": "K8s 推理编排",
-    "repo": "kserve/kserve",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "Kubernetes 上的标准化推理服务平台，把多框架模型包装成可伸缩的在线服务。",
-    "tags": [
-      "K8s",
-      "服务化",
-      "编排"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "必须跑在 Kubernetes 集群上，单机裸机无法直接起服务；抽象层对小规模部署偏繁。",
-    "alt": [
-      "triton-inference-server/server"
-    ]
-  },
-  {
-    "id": "mnn",
-    "name": "MNN",
-    "zh": "端侧轻量引擎",
-    "repo": "alibaba/MNN",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "阿里开源的端侧轻量推理引擎，手机、IoT 上跑 LLM 与多模态模型，包体小、无依赖。",
-    "tags": [
-      "端侧",
-      "移动端",
-      "嵌入式"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "主线是手机与嵌入式端侧，服务器多卡高并发不是产品方向；LLM 支持的模型列表有限。",
-    "alt": [
-      "Tencent/ncnn",
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "ncnn",
-    "name": "ncnn",
-    "zh": "端侧推理框架",
-    "repo": "Tencent/ncnn",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "腾讯开源的移动端推理框架，无第三方依赖，CPU 与 Vulkan 后端覆盖手机、嵌入式与浏览器。",
-    "tags": [
-      "端侧",
-      "移动端",
-      "CV"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "起家于移动端 CV，LLM 推理支持较晚且模型覆盖少；不带 OpenAI 兼容接口，要自己包服务。",
-    "alt": [
-      "alibaba/MNN"
-    ]
-  },
-  {
-    "id": "powerinfer",
-    "name": "PowerInfer",
-    "zh": "本地混合推理",
-    "repo": "Tiiny-AI/PowerInfer",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "面向本地部署的高速 LLM 服务，CPU+GPU 混合调度稀疏激活，消费级显卡也能跑大模型。",
-    "tags": [
-      "本地",
-      "消费级",
-      "混合算力"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "靠 CPU+GPU 分层切分吃稀疏激活，硬件组合挑内存与显存；仓库转出原高校组织后 issue 响应不稳。",
-    "alt": [
-      "ollama/ollama",
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "llamafile",
-    "name": "llamafile",
-    "zh": "单文件跑模型",
-    "repo": "mozilla-ai/llamafile",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "把模型和运行时打成单个可执行文件，双击即跑，免装依赖分发 LLM 的最简方式。",
-    "tags": [
-      "单文件",
-      "本地",
-      "无依赖"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "底层基于 llama.cpp，新模型与量化格式跟进慢；主要支持 x86 桌面平台，ARM 手机端能力有限。",
-    "alt": [
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "mistral-rs",
-    "name": "mistral.rs",
-    "zh": "Rust 推理库",
-    "repo": "EricLBuehler/mistral.rs",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "Rust 实现的 LLM 推理库，无 Python 依赖，CPU 与 CUDA 后端都支持，便于嵌入生产二进制。",
-    "tags": [
-      "Rust",
-      "CPU",
-      "端侧"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "个人主导项目，新模型架构跟进比官方引擎慢；只提供推理库，服务化组件要自己补。",
-    "alt": [
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "dynamo",
-    "name": "Dynamo",
-    "zh": "数据中心推理",
-    "repo": "ai-dynamo/dynamo",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "面向数据中心的分布式推理服务框架，做前缀缓存复用与多模型调度，压低大规模部署成本。",
-    "tags": [
-      "分布式",
-      "高吞吐",
-      "调度"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "面向数据中心多节点部署，单机或小集群收益有限；调度与缓存配置链路复杂。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "llm-d",
-    "name": "llm-d",
-    "zh": "K8s 推理优化",
-    "repo": "llm-d/llm-d",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "Kubernetes 上的高性能推理项目，围绕现代加速卡做路由、调度与批处理优化。",
-    "tags": [
-      "K8s",
-      "调度",
-      "推理"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "项目较新，组件与 CRD 仍在快速变动；强依赖 Kubernetes 与 Gateway API Inference Extension。",
-    "alt": [
-      "kserve/kserve"
-    ]
-  },
-  {
-    "id": "gptcache",
-    "name": "GPTCache",
-    "zh": "语义缓存层",
-    "repo": "zilliztech/GPTCache",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "LLM 语义缓存层，按相似度命中历史问答，可挂到 LangChain、llama_index 链路上降本。",
-    "tags": [
-      "缓存",
-      "语义匹配",
-      "降本"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "语义命中阈值要自己调，阈值松了会把不相关答案当缓存返回；相似度检索依赖外接向量库。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "vllm-ascend",
-    "name": "vLLM Ascend",
-    "zh": "昇腾推理后端",
-    "repo": "vllm-project/vllm-ascend",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "vLLM 的昇腾 NPU 社区插件，补齐国产加速卡跑主流大模型的后端缺口。",
-    "tags": [
-      "昇腾",
-      "NPU",
-      "国产芯片"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "跟随 vLLM 主干版本节奏，版本错配要等插件适配；只支持昇腾 NPU，NVIDIA 卡用不上。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "omniroute",
-    "name": "OmniRoute",
-    "zh": "多供应商网关",
-    "repo": "cheaper-inference/OmniRoute",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "单端点接 395 家供应商，22 种路由策略加四级自动回退，兼容 OpenAI/Claude/Gemini。",
-    "tags": [
-      "网关",
-      "路由策略",
-      "回退"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "免费额度通道随时下线或限流，稳定性不如付费直连；部分供应商走 OAuth/逆向接入，有账号合规风险。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "cliproxyapi",
-    "name": "CLIProxyAPI",
-    "zh": "CLI 账号转 API",
-    "repo": "router-for-me/CLIProxyAPI",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "把各家 CLI 订阅账号转成 OpenAI/Claude/Gemini 兼容端点，多账号轮询负载均衡。",
-    "tags": [
-      "网关",
-      "协议转换",
-      "账号轮询"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "本质是 OAuth 订阅账号转发，多账号轮换与高并发易触发上游风控；非官方渠道，封号风险自担。",
-    "alt": [
-      "Calcium-Ion/new-api"
-    ]
-  },
-  {
-    "id": "bricksllm",
-    "name": "BricksLLM",
-    "zh": "生产级网关",
-    "repo": "bricks-cloud/BricksLLM",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "Go 写的生产网关，接 OpenAI、Anthropic、Azure、vLLM，按密钥限流并控成本。",
-    "tags": [
-      "网关",
-      "限流",
-      "成本控制"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自托管要随 Docker Compose 起 Postgres 和 Redis，单容器跑不起来。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "manifest-llm-gateway",
-    "name": "Manifest LLM Gateway",
-    "zh": "代理网关",
-    "repo": "mnfst/llm-gateway",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "把 API 密钥、订阅与本地模型收到一个 OpenAI 兼容端点，失败自动换模型并算成本限额。",
-    "tags": [
-      "网关",
-      "路由",
-      "成本限额"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "订阅类来源的可用性受上游账号条款约束，批量转发时注意各家限流差异。",
-    "alt": [
-      "Portkey-AI/gateway"
-    ]
-  },
-  {
-    "id": "kong",
-    "name": "Kong Gateway",
-    "zh": "云原生网关",
-    "repo": "Kong/kong",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "通用 API/LLM/MCP 网关，靠插件接多模型，带鉴权、路由、健康检查与 AI 流量分析。",
-    "tags": [
-      "网关",
-      "插件",
-      "MCP"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "LLM 能力靠插件拼装，模型路由与缓存策略要自己配，不是开箱的模型网关。",
-    "alt": [
-      "apache/apisix"
-    ]
-  },
-  {
-    "id": "gpt-load",
-    "name": "GPT-Load",
-    "zh": "多凭据 AI 网关",
-    "repo": "tbphp/gpt-load",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "自托管 AI 网关，统一接入多渠道 API Key 与订阅账号，做调度容错、日志与用量统计。",
-    "tags": [
-      "网关",
-      "密钥管理",
-      "调度"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "凭据本地加密存储，生产部署要自行做好访问控制；订阅账号接入受对应平台条款约束。",
-    "alt": [
-      "Portkey-AI/gateway"
-    ]
-  },
-  {
-    "id": "respan-gateway",
-    "name": "Respan Gateway",
-    "zh": "多模态网关",
-    "repo": "respanai/respan-gateway",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "单个 Rust 二进制统一聊天、语音、图像、视频、嵌入与工具调用，协议双向互转带回退。",
-    "tags": [
-      "网关",
-      "协议转换",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "新接入供应商的字段透传不一定完整，流式与工具调用回包要逐项自测。",
-    "alt": [
-      "maximhq/bifrost"
-    ]
-  },
-  {
-    "id": "bifrost",
-    "name": "Bifrost",
-    "zh": "多供应商网关",
-    "repo": "maximhq/bifrost",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "一个 OpenAI 兼容端点接入 23+ 供应商，自动故障切换、负载均衡与语义缓存。",
-    "tags": [
-      "网关",
-      "负载均衡",
-      "语义缓存"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "集群、护栏等企业能力在商业版，开源版功能有裁剪。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "apipark",
-    "name": "APIPark",
-    "zh": "AI 网关门户",
-    "repo": "APIParkLab/APIPark",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "接入 100+ 模型，把模型和提示词模板组装成 API，带团队门户与密钥管理。",
-    "tags": [
-      "网关",
-      "API 门户",
-      "密钥管理"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "偏重企业 API 门户与发布流程，纯做模型转发会觉得界面偏重。",
-    "alt": [
-      "songquanpeng/one-api"
-    ]
-  },
-  {
-    "id": "apisix",
-    "name": "Apache APISIX",
-    "zh": "开源网关",
-    "repo": "apache/apisix",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "通用网关加 AI 代理插件，多模型间负载均衡、重试回退与按令牌限流。",
-    "tags": [
-      "网关",
-      "限流",
-      "回退"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "AI 代理是插件层能力，供应商协议兼容度不如专用模型网关，需逐项验证。",
-    "alt": [
-      "Kong/kong"
-    ]
-  },
-  {
-    "id": "gomodel",
-    "name": "GoModel",
-    "zh": "Go 网关",
-    "repo": "ENTERPILOT/GoModel",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "Go 写的 AI 网关，带响应缓存、提示词压缩、智能路由与花费看板。",
-    "tags": [
-      "网关",
-      "缓存",
-      "路由"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "项目较新，供应商覆盖与协议边角字段要对照文档实测。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "tensorzero",
-    "name": "TensorZero",
-    "zh": "模型网关与观测",
-    "repo": "tensorzero/tensorzero",
-    "type": "推理与网关",
-    "sub": "AI 网关",
-    "summary": "统一 API 接入各家模型，内置回退、A/B 实验与推理反馈留存。",
-    "tags": [
-      "网关",
-      "回退",
-      "观测"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "观测与评测数据落自有数据库，自托管要备好 Postgres 类存储。",
-    "alt": [
-      "berriai/litellm"
-    ]
-  },
-  {
-    "id": "llm-compressor",
-    "name": "LLM Compressor",
-    "zh": "部署量化",
-    "repo": "vllm-project/llm-compressor",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "为 vLLM 部署做权重、激活、KV Cache 量化，导出 compressed-tensors 格式。",
-    "tags": [
-      "量化",
-      "vLLM",
-      "压缩"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "量化档位越激进掉点越多，离线要跑评测对比，别只看显存下降。",
-    "alt": [
-      "pytorch/ao"
-    ]
-  },
-  {
-    "id": "trnrt",
-    "name": "TrnRT",
-    "zh": "Trainium 引擎",
-    "repo": "RunanywhereAI/trnrt",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "面向 AWS Trainium 的开源推理引擎，OpenAI 兼容接口，解码走 NKI 大核并带前缀缓存。",
-    "tags": [
-      "推理",
-      "Trainium",
-      "NKI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "README 自陈仅 CPU 验证、Trainium2 实跑未验证，生产上要先压测。",
-    "alt": [
-      "NVIDIA/TensorRT-LLM"
-    ]
-  },
-  {
-    "id": "openset-llm",
-    "name": "OpenSet LLM",
-    "zh": "纯 CPU 引擎",
-    "repo": "opensetlabs/openset-llm",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "无 GPU 的 CPU 推理引擎，8 核 8GB 内存跑 27B，主打 x86 上的内存与调度优化。",
-    "tags": [
-      "推理",
-      "CPU",
-      "低内存"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仅支持 x86_64 的 AVX2/AVX-512，模型覆盖窄，速度也只在其自测口径内。",
-    "alt": [
-      "OpenNMT/CTranslate2"
-    ]
-  },
-  {
-    "id": "ctranslate2",
-    "name": "CTranslate2",
-    "zh": "轻量推理运行时",
-    "repo": "OpenNMT/CTranslate2",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "C++/Python 自定义运行时，权重量化、层融合与批次重排，CPU/GPU 上压内存提速。",
-    "tags": [
-      "推理",
-      "量化",
-      "CPU"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "解码器模型清单偏老，新出的架构常不在支持列表，先查模型类型。",
-    "alt": [
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "rtp-llm",
-    "name": "RTP-LLM",
-    "zh": "高吞吐引擎",
-    "repo": "alibaba/rtp-llm",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "C++ 重写调度与批处理的高吞吐 LLM 服务引擎，支持 Prefill/Decode 分离。",
-    "tags": [
-      "推理",
-      "高吞吐",
-      "PD 分离"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型适配面不如 vLLM/SGLang 广，选它前先确认目标架构已支持。",
-    "alt": [
-      "InternLM/lmdeploy"
-    ]
-  },
-  {
-    "id": "lmcache",
-    "name": "LMCache",
-    "zh": "KV 缓存层",
-    "repo": "LMCache/LMCache",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "为可扩展推理做 KV Cache 分层与跨实例复用，降低重复前缀的计算开销。",
-    "tags": [
-      "KV Cache",
-      "前缀复用",
-      "推理"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "缓存命中率低时反而多一层搬运开销，前缀重复少的短对话收益有限。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "vllm-omni",
-    "name": "vLLM-Omni",
-    "zh": "全模态服务",
-    "repo": "vllm-project/vllm-omni",
-    "type": "推理与网关",
-    "sub": "推理引擎",
-    "summary": "vLLM 生态的全模态运行时，统一服务文本、音频、图像、视频与语音生成。",
-    "tags": [
-      "多模态",
-      "推理",
-      "全双工"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "版本与 vLLM 主线绑定，跨节点 Ray 部署和新模态模型跟进有时滞。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "openllm",
-    "name": "OpenLLM",
-    "zh": "模型打包服务",
-    "repo": "bentoml/OpenLLM",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "一条命令把开源或自定义模型包成 OpenAI 兼容 API，带聊天 UI 与 Docker/K8s 部署流。",
-    "tags": [
-      "服务化",
-      "OpenAI 接口",
-      "部署"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "底层推理后端可换，但模型支持列表更新慢于一线引擎，自定义模型要自己接后端。",
-    "alt": [
-      "huggingface/text-generation-inference"
-    ]
-  },
-  {
-    "id": "gpustack",
-    "name": "GPUStack",
-    "zh": "GPU 集群调度",
-    "repo": "gpustack/gpustack",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "管 GPU 集群与实例发放，编排 vLLM、SGLang、TensorRT-LLM 等引擎并做切片分配。",
-    "tags": [
-      "集群",
-      "模型部署",
-      "GPU 调度"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自身不做推理优化，吞吐上限取决于接的引擎；多集群网络与存储要自备。",
-    "alt": [
-      "kserve/kserve"
-    ]
-  },
-  {
-    "id": "sie",
-    "name": "SIE",
-    "zh": "集群推理服务",
-    "repo": "superlinked/sie",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "一套自托管集群按 API 按需加载 100+ 模型，覆盖检索、结构化输出、转写与视觉调用。",
-    "tags": [
-      "服务化",
-      "集群",
-      "OpenAI 接口"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "按任务换模型的配置分散在模型目录里，初次梳理接入模型要花些功夫。",
-    "alt": [
-      "triton-inference-server/server"
-    ]
-  },
-  {
-    "id": "lemonade",
-    "name": "Lemonade",
-    "zh": "本地模型服务",
-    "repo": "lemonade-sdk/lemonade",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "本地 AI 服务器，在自有 NPU/GPU 跑聊天、编码、语音与图像，暴露三家兼容接口。",
-    "tags": [
-      "本地服务",
-      "NPU",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型与硬件适配跟随 AMD 生态，非 NPU 平台上的能力矩阵要查文档。",
-    "alt": [
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "lorax",
-    "name": "LoRAX",
-    "zh": "多 LoRA 服务",
-    "repo": "predibase/lorax",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "单卡服务上千个微调好的 LoRA 适配器，按请求热加载，省去每个适配器起一个实例。",
-    "tags": [
-      "服务化",
-      "LoRA",
-      "适配器"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只解决适配器并发挂载，基座推理性能仍取决于底层引擎；适配器多了显存要算清。",
-    "alt": [
-      "bentoml/OpenLLM"
-    ]
-  },
-  {
-    "id": "ramalama",
-    "name": "RamaLama",
-    "zh": "容器化模型",
-    "repo": "containers/ramalama",
-    "type": "推理与网关",
-    "sub": "服务化",
-    "summary": "按主机 GPU 自动拉对应 OCI 镜像，用容器方式本地拉取、运行与服务模型。",
-    "tags": [
-      "容器",
-      "本地服务",
-      "OCI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "定位开发机与轻量本地服务，生产高并发扩缩容不是它的场景。",
-    "alt": [
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "vllm-metal",
-    "name": "vLLM Metal",
-    "zh": "vLLM 苹果后端",
-    "repo": "vllm-project/vllm-metal",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "vLLM 的 MLX 后端插件，在 Apple Silicon 上跑，统一 MLX 与 PyTorch 路径。",
-    "tags": [
-      "端侧",
-      "Metal",
-      "vLLM"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "是后端插件而非独立服务，模型支持度跟随 vLLM 主线，Mac 显存上限仍在。",
-    "alt": [
-      "vllm-project/vllm"
-    ]
-  },
-  {
-    "id": "node-llama-cpp",
-    "name": "node-llama-cpp",
-    "zh": "Node 本地绑定",
-    "repo": "withcatai/node-llama-cpp",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "llama.cpp 的 Node 预编译绑定，Metal/CUDA/Vulkan 后端任选，带结构化输出能力。",
-    "tags": [
-      "端侧",
-      "Node.js",
-      "绑定"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "预编译包缺省时要本机 cmake 编译，Node 侧调底层算子仍受 llama.cpp 能力边界限制。",
-    "alt": [
-      "ggml-org/llama.cpp"
-    ]
-  },
-  {
-    "id": "vllm-mlx",
-    "name": "vllm-mlx",
-    "zh": "MLX 连续批处理",
-    "repo": "waybarrios/vllm-mlx",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "社区版 Apple Silicon 服务，连续批处理，同时出 OpenAI 与 Anthropic API。",
-    "tags": [
-      "端侧",
-      "MLX",
-      "连续批处理"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "社区维护，与官方 vLLM 不同步，模型和功能更新节奏要自己跟 release。",
-    "alt": [
-      "vllm-project/vllm-metal"
-    ]
-  },
-  {
-    "id": "splash",
-    "name": "Splash",
-    "zh": "Mac 本地引擎",
-    "repo": "incoai/splash",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "Apple Silicon 本地推理，投机解码加 Metal 核与自动内存规划，复用前缀并批量并发请求。",
-    "tags": [
-      "端侧",
-      "Metal",
-      "投机解码"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "要求 M3 以上与较新 macOS，老款芯片和未适配模型跑不起来。",
-    "alt": [
-      "ml-explore/mlx"
-    ]
-  },
-  {
-    "id": "omlx",
-    "name": "oMLX",
-    "zh": "菜单栏推理",
-    "repo": "jundot/omlx",
-    "type": "推理与网关",
-    "sub": "端侧推理",
-    "summary": "菜单栏管理的 Mac MLX 推理，连续批处理加分层 KV 缓存，常用模型驻留、重模型按需换入。",
-    "tags": [
-      "端侧",
-      "MLX",
-      "KV 缓存"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "个人项目，模型生态与工程化程度不如 Ollama/llama.cpp，生产慎用。",
-    "alt": [
-      "ollama/ollama"
-    ]
-  },
-  {
-    "id": "vllm-semantic-router",
-    "name": "vLLM Semantic Router",
-    "zh": "模型决策层",
-    "repo": "vllm-project/semantic-router",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "可编程决策层，按策略在本地、私有与云端模型间选择或组合后端，Agent 循环保持在外。",
-    "tags": [
-      "路由",
-      "策略",
-      "模型选型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "策略规则要自己写，路由效果依赖你给的评测信号和成本权重。",
-    "alt": [
-      "Continuum-AI-Corp/OrcaRouter-Lite"
-    ]
-  },
-  {
-    "id": "orcarouter-lite",
-    "name": "OrcaRouter Lite",
-    "zh": "预算路由",
-    "repo": "Continuum-AI-Corp/OrcaRouter-Lite",
-    "type": "推理与网关",
-    "sub": "调度与缓存",
-    "summary": "给每个编码 Agent 设日预算，本地拦截各客户端请求，跨供应商统计花费与健康度。",
-    "tags": [
-      "配额",
-      "路由",
-      "成本"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "面向编码客户端的本地/小队路由，不做复杂的模型语义选型。",
-    "alt": [
-      "vllm-project/semantic-router"
-    ]
-  }
+ {
+  "id": "vllm",
+  "name": "vLLM",
+  "zh": "高吞吐推理引擎",
+  "repo": "vllm-project/vllm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "生产环境默认选择，PagedAttention 把吞吐拉满，OpenAI 兼容接口开箱可用。",
+  "tags": [
+   "推理",
+   "GPU",
+   "高吞吐"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "新模型支持常滞后发布几天，急着上线要跟主干。",
+  "alt": [
+   "sgl-project/sglang"
+  ]
+ },
+ {
+  "id": "sglang",
+  "name": "SGLang",
+  "zh": "结构化生成引擎",
+  "repo": "sgl-project/sglang",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "前缀复用与结构化输出做得极好，RAG 与多轮对话场景优势明显。",
+  "tags": [
+   "推理",
+   "结构化输出",
+   "高吞吐"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "配置项多，调优需要读文档。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "llama-cpp",
+  "name": "llama.cpp",
+  "zh": "本地推理引擎",
+  "repo": "ggml-org/llama.cpp",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "把模型量化到能在笔记本和手机上跑，GGUF 生态的根。",
+  "tags": [
+   "推理",
+   "CPU",
+   "量化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "极致优化在 CPU/Metal，大规模 GPU 服务别用它。",
+  "alt": [
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "zh": "一键本地跑模型",
+  "repo": "ollama/ollama",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "一条命令拉模型跑起来，本地开发和 demo 的最短路径。",
+  "tags": [
+   "推理",
+   "本地",
+   "易用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "并发与多租户能力弱，生产服务换 vLLM。",
+  "alt": [
+   "llama.cpp"
+  ]
+ },
+ {
+  "id": "tgi",
+  "name": "Text Generation Inference",
+  "zh": "HF 推理服务",
+  "repo": "huggingface/text-generation-inference",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "Hugging Face 的推理服务，与 Hub 模型卡配合最顺。",
+  "tags": [
+   "推理",
+   "HF",
+   "服务化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "更新节奏放缓，新架构支持不如 vLLM 快。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "tensorrt-llm",
+  "name": "TensorRT-LLM",
+  "zh": "NVIDIA 推理加速",
+  "repo": "NVIDIA/TensorRT-LLM",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "NVIDIA 官方加速库，把 kernel 压到极限，延迟敏感场景的首选。",
+  "tags": [
+   "推理",
+   "NVIDIA",
+   "低延迟"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "编译链复杂，换模型要重新构建 engine。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "mlx",
+  "name": "MLX",
+  "zh": "Apple 芯片推理",
+  "repo": "ml-explore/mlx",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "苹果官方的数组框架，Mac 上跑模型最顺的一条路。",
+  "tags": [
+   "推理",
+   "Apple",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只服务 Apple Silicon，团队异构环境慎选。",
+  "alt": [
+   "llama.cpp"
+  ]
+ },
+ {
+  "id": "exo",
+  "name": "exo",
+  "zh": "家庭集群推理",
+  "repo": "exo-explore/exo",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "把多台日常设备拼成一个推理集群，跑大模型不用买卡。",
+  "tags": [
+   "分布式",
+   "本地",
+   "实验性"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "实验性质强，稳定性不适合生产。",
+  "alt": [
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "litellm",
+  "name": "LiteLLM",
+  "zh": "模型网关",
+  "repo": "berriai/litellm",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "一个 OpenAI 兼容层打通 100+ 供应商，成本统计与降级重试都内置。",
+  "tags": [
+   "网关",
+   "多供应商",
+   "成本"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代理层自己也会成为故障点，要做健康检查。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "lmdeploy",
+  "name": "LMDeploy",
+  "zh": "部署工具箱",
+  "repo": "InternLM/lmdeploy",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "InternLM 出品的压缩、部署与服务工具箱，TurboMind 引擎在主流 GPU 上落地，国产模型适配快。",
+  "tags": [
+   "推理",
+   "国产框架",
+   "部署"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "TurboMind 加速内核主要面向 NVIDIA 显卡，未收录的模型架构只能走较慢的 PyTorch 后端。",
+  "alt": [
+   "sgl-project/sglang",
+   "ModelTC/lightllm"
+  ]
+ },
+ {
+  "id": "lightllm",
+  "name": "LightLLM",
+  "zh": "轻量高速引擎",
+  "repo": "ModelTC/lightllm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "Python 写的轻量 LLM 推理服务框架，显存占用小、易扩展，适合单机与多卡自建服务。",
+  "tags": [
+   "推理",
+   "轻量",
+   "脚本"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型接入靠社区逐个补，新架构跟进常晚于 vLLM；英文文档为主，中文示例少。",
+  "alt": [
+   "InternLM/lmdeploy",
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "xorbits-inference",
+  "name": "Xorbits Inference",
+  "zh": "异构推理平台",
+  "repo": "xorbitsai/inference",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "覆盖语言、视觉、嵌入等模型的推理平台，多引擎接异构硬件，从笔记本到分布式集群都能部署。",
+  "tags": [
+   "推理",
+   "异构硬件",
+   "多引擎"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "平台层较厚，底层仍封装 vLLM、llama.cpp 等引擎，单机跑小模型场景用偏重。",
+  "alt": [
+   "triton-inference-server/server"
+  ]
+ },
+ {
+  "id": "openvino",
+  "name": "OpenVINO",
+  "zh": "英特尔推理包",
+  "repo": "openvinotoolkit/openvino",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "英特尔开源的模型优化与部署工具包，CPU、核显与 NPU 上跑推理的成熟后端。",
+  "tags": [
+   "NPU",
+   "CPU",
+   "英特尔"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "优化深度绑定 Intel CPU/iGPU/NPU，换到 NVIDIA 或 AMD 显卡上基本吃不到它的优化。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "triton-server",
+  "name": "Triton Inference Server",
+  "zh": "多模型服务端",
+  "repo": "triton-inference-server/server",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "NVIDIA 出品的多框架推理服务端，统一 HTTP/gRPC 接口，云侧与边缘都能部署。",
+  "tags": [
+   "服务化",
+   "多框架",
+   "GPU"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型仓库与 backend 配置流程重，纯 LLM 对话场景相比 vLLM 多一层服务抽象。",
+  "alt": [
+   "kserve/kserve",
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "kserve",
+  "name": "KServe",
+  "zh": "K8s 推理编排",
+  "repo": "kserve/kserve",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "Kubernetes 上的标准化推理服务平台，把多框架模型包装成可伸缩的在线服务。",
+  "tags": [
+   "K8s",
+   "服务化",
+   "编排"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "必须跑在 Kubernetes 集群上，单机裸机无法直接起服务；抽象层对小规模部署偏繁。",
+  "alt": [
+   "triton-inference-server/server"
+  ]
+ },
+ {
+  "id": "mnn",
+  "name": "MNN",
+  "zh": "端侧轻量引擎",
+  "repo": "alibaba/MNN",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "阿里开源的端侧轻量推理引擎，手机、IoT 上跑 LLM 与多模态模型，包体小、无依赖。",
+  "tags": [
+   "端侧",
+   "移动端",
+   "嵌入式"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "主线是手机与嵌入式端侧，服务器多卡高并发不是产品方向；LLM 支持的模型列表有限。",
+  "alt": [
+   "Tencent/ncnn",
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "ncnn",
+  "name": "ncnn",
+  "zh": "端侧推理框架",
+  "repo": "Tencent/ncnn",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "腾讯开源的移动端推理框架，无第三方依赖，CPU 与 Vulkan 后端覆盖手机、嵌入式与浏览器。",
+  "tags": [
+   "端侧",
+   "移动端",
+   "CV"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "起家于移动端 CV，LLM 推理支持较晚且模型覆盖少；不带 OpenAI 兼容接口，要自己包服务。",
+  "alt": [
+   "alibaba/MNN"
+  ]
+ },
+ {
+  "id": "powerinfer",
+  "name": "PowerInfer",
+  "zh": "本地混合推理",
+  "repo": "Tiiny-AI/PowerInfer",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "面向本地部署的高速 LLM 服务，CPU+GPU 混合调度稀疏激活，消费级显卡也能跑大模型。",
+  "tags": [
+   "本地",
+   "消费级",
+   "混合算力"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "靠 CPU+GPU 分层切分吃稀疏激活，硬件组合挑内存与显存；仓库转出原高校组织后 issue 响应不稳。",
+  "alt": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "llamafile",
+  "name": "llamafile",
+  "zh": "单文件跑模型",
+  "repo": "mozilla-ai/llamafile",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "把模型和运行时打成单个可执行文件，双击即跑，免装依赖分发 LLM 的最简方式。",
+  "tags": [
+   "单文件",
+   "本地",
+   "无依赖"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "底层基于 llama.cpp，新模型与量化格式跟进慢；主要支持 x86 桌面平台，ARM 手机端能力有限。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "mistral-rs",
+  "name": "mistral.rs",
+  "zh": "Rust 推理库",
+  "repo": "EricLBuehler/mistral.rs",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "Rust 实现的 LLM 推理库，无 Python 依赖，CPU 与 CUDA 后端都支持，便于嵌入生产二进制。",
+  "tags": [
+   "Rust",
+   "CPU",
+   "端侧"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "个人主导项目，新模型架构跟进比官方引擎慢；只提供推理库，服务化组件要自己补。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "dynamo",
+  "name": "Dynamo",
+  "zh": "数据中心推理",
+  "repo": "ai-dynamo/dynamo",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "面向数据中心的分布式推理服务框架，做前缀缓存复用与多模型调度，压低大规模部署成本。",
+  "tags": [
+   "分布式",
+   "高吞吐",
+   "调度"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向数据中心多节点部署，单机或小集群收益有限；调度与缓存配置链路复杂。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "llm-d",
+  "name": "llm-d",
+  "zh": "K8s 推理优化",
+  "repo": "llm-d/llm-d",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "Kubernetes 上的高性能推理项目，围绕现代加速卡做路由、调度与批处理优化。",
+  "tags": [
+   "K8s",
+   "调度",
+   "推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "项目较新，组件与 CRD 仍在快速变动；强依赖 Kubernetes 与 Gateway API Inference Extension。",
+  "alt": [
+   "kserve/kserve"
+  ]
+ },
+ {
+  "id": "gptcache",
+  "name": "GPTCache",
+  "zh": "语义缓存层",
+  "repo": "zilliztech/GPTCache",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "LLM 语义缓存层，按相似度命中历史问答，可挂到 LangChain、llama_index 链路上降本。",
+  "tags": [
+   "缓存",
+   "语义匹配",
+   "降本"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "语义命中阈值要自己调，阈值松了会把不相关答案当缓存返回；相似度检索依赖外接向量库。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "vllm-ascend",
+  "name": "vLLM Ascend",
+  "zh": "昇腾推理后端",
+  "repo": "vllm-project/vllm-ascend",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "vLLM 的昇腾 NPU 社区插件，补齐国产加速卡跑主流大模型的后端缺口。",
+  "tags": [
+   "昇腾",
+   "NPU",
+   "国产芯片"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "跟随 vLLM 主干版本节奏，版本错配要等插件适配；只支持昇腾 NPU，NVIDIA 卡用不上。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "omniroute",
+  "name": "OmniRoute",
+  "zh": "多供应商网关",
+  "repo": "cheaper-inference/OmniRoute",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "单端点接 395 家供应商，22 种路由策略加四级自动回退，兼容 OpenAI/Claude/Gemini。",
+  "tags": [
+   "网关",
+   "路由策略",
+   "回退"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "免费额度通道随时下线或限流，稳定性不如付费直连；部分供应商走 OAuth/逆向接入，有账号合规风险。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "cliproxyapi",
+  "name": "CLIProxyAPI",
+  "zh": "CLI 账号转 API",
+  "repo": "router-for-me/CLIProxyAPI",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "把各家 CLI 订阅账号转成 OpenAI/Claude/Gemini 兼容端点，多账号轮询负载均衡。",
+  "tags": [
+   "网关",
+   "协议转换",
+   "账号轮询"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本质是 OAuth 订阅账号转发，多账号轮换与高并发易触发上游风控；非官方渠道，封号风险自担。",
+  "alt": [
+   "Calcium-Ion/new-api"
+  ]
+ },
+ {
+  "id": "bricksllm",
+  "name": "BricksLLM",
+  "zh": "生产级网关",
+  "repo": "bricks-cloud/BricksLLM",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "Go 写的生产网关，接 OpenAI、Anthropic、Azure、vLLM，按密钥限流并控成本。",
+  "tags": [
+   "网关",
+   "限流",
+   "成本控制"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自托管要随 Docker Compose 起 Postgres 和 Redis，单容器跑不起来。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "manifest-llm-gateway",
+  "name": "Manifest LLM Gateway",
+  "zh": "代理网关",
+  "repo": "mnfst/llm-gateway",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "把 API 密钥、订阅与本地模型收到一个 OpenAI 兼容端点，失败自动换模型并算成本限额。",
+  "tags": [
+   "网关",
+   "路由",
+   "成本限额"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "订阅类来源的可用性受上游账号条款约束，批量转发时注意各家限流差异。",
+  "alt": [
+   "Portkey-AI/gateway"
+  ]
+ },
+ {
+  "id": "kong",
+  "name": "Kong Gateway",
+  "zh": "云原生网关",
+  "repo": "Kong/kong",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "通用 API/LLM/MCP 网关，靠插件接多模型，带鉴权、路由、健康检查与 AI 流量分析。",
+  "tags": [
+   "网关",
+   "插件",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "LLM 能力靠插件拼装，模型路由与缓存策略要自己配，不是开箱的模型网关。",
+  "alt": [
+   "apache/apisix"
+  ]
+ },
+ {
+  "id": "gpt-load",
+  "name": "GPT-Load",
+  "zh": "多凭据 AI 网关",
+  "repo": "tbphp/gpt-load",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "自托管 AI 网关，统一接入多渠道 API Key 与订阅账号，做调度容错、日志与用量统计。",
+  "tags": [
+   "网关",
+   "密钥管理",
+   "调度"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "凭据本地加密存储，生产部署要自行做好访问控制；订阅账号接入受对应平台条款约束。",
+  "alt": [
+   "Portkey-AI/gateway"
+  ]
+ },
+ {
+  "id": "respan-gateway",
+  "name": "Respan Gateway",
+  "zh": "多模态网关",
+  "repo": "respanai/respan-gateway",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "单个 Rust 二进制统一聊天、语音、图像、视频、嵌入与工具调用，协议双向互转带回退。",
+  "tags": [
+   "网关",
+   "协议转换",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "新接入供应商的字段透传不一定完整，流式与工具调用回包要逐项自测。",
+  "alt": [
+   "maximhq/bifrost"
+  ]
+ },
+ {
+  "id": "bifrost",
+  "name": "Bifrost",
+  "zh": "多供应商网关",
+  "repo": "maximhq/bifrost",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "一个 OpenAI 兼容端点接入 23+ 供应商，自动故障切换、负载均衡与语义缓存。",
+  "tags": [
+   "网关",
+   "负载均衡",
+   "语义缓存"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "集群、护栏等企业能力在商业版，开源版功能有裁剪。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "apipark",
+  "name": "APIPark",
+  "zh": "AI 网关门户",
+  "repo": "APIParkLab/APIPark",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "接入 100+ 模型，把模型和提示词模板组装成 API，带团队门户与密钥管理。",
+  "tags": [
+   "网关",
+   "API 门户",
+   "密钥管理"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "偏重企业 API 门户与发布流程，纯做模型转发会觉得界面偏重。",
+  "alt": [
+   "songquanpeng/one-api"
+  ]
+ },
+ {
+  "id": "apisix",
+  "name": "Apache APISIX",
+  "zh": "开源网关",
+  "repo": "apache/apisix",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "通用网关加 AI 代理插件，多模型间负载均衡、重试回退与按令牌限流。",
+  "tags": [
+   "网关",
+   "限流",
+   "回退"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AI 代理是插件层能力，供应商协议兼容度不如专用模型网关，需逐项验证。",
+  "alt": [
+   "Kong/kong"
+  ]
+ },
+ {
+  "id": "gomodel",
+  "name": "GoModel",
+  "zh": "Go 网关",
+  "repo": "ENTERPILOT/GoModel",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "Go 写的 AI 网关，带响应缓存、提示词压缩、智能路由与花费看板。",
+  "tags": [
+   "网关",
+   "缓存",
+   "路由"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "项目较新，供应商覆盖与协议边角字段要对照文档实测。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "tensorzero",
+  "name": "TensorZero",
+  "zh": "模型网关与观测",
+  "repo": "tensorzero/tensorzero",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "统一 API 接入各家模型，内置回退、A/B 实验与推理反馈留存。",
+  "tags": [
+   "网关",
+   "回退",
+   "观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "观测与评测数据落自有数据库，自托管要备好 Postgres 类存储。",
+  "alt": [
+   "berriai/litellm"
+  ]
+ },
+ {
+  "id": "llm-compressor",
+  "name": "LLM Compressor",
+  "zh": "部署量化",
+  "repo": "vllm-project/llm-compressor",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "为 vLLM 部署做权重、激活、KV Cache 量化，导出 compressed-tensors 格式。",
+  "tags": [
+   "量化",
+   "vLLM",
+   "压缩"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "量化档位越激进掉点越多，离线要跑评测对比，别只看显存下降。",
+  "alt": [
+   "pytorch/ao"
+  ]
+ },
+ {
+  "id": "trnrt",
+  "name": "TrnRT",
+  "zh": "Trainium 引擎",
+  "repo": "RunanywhereAI/trnrt",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "面向 AWS Trainium 的开源推理引擎，OpenAI 兼容接口，解码走 NKI 大核并带前缀缓存。",
+  "tags": [
+   "推理",
+   "Trainium",
+   "NKI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "README 自陈仅 CPU 验证、Trainium2 实跑未验证，生产上要先压测。",
+  "alt": [
+   "NVIDIA/TensorRT-LLM"
+  ]
+ },
+ {
+  "id": "openset-llm",
+  "name": "OpenSet LLM",
+  "zh": "纯 CPU 引擎",
+  "repo": "opensetlabs/openset-llm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "无 GPU 的 CPU 推理引擎，8 核 8GB 内存跑 27B，主打 x86 上的内存与调度优化。",
+  "tags": [
+   "推理",
+   "CPU",
+   "低内存"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持 x86_64 的 AVX2/AVX-512，模型覆盖窄，速度也只在其自测口径内。",
+  "alt": [
+   "OpenNMT/CTranslate2"
+  ]
+ },
+ {
+  "id": "ctranslate2",
+  "name": "CTranslate2",
+  "zh": "轻量推理运行时",
+  "repo": "OpenNMT/CTranslate2",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "C++/Python 自定义运行时，权重量化、层融合与批次重排，CPU/GPU 上压内存提速。",
+  "tags": [
+   "推理",
+   "量化",
+   "CPU"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "解码器模型清单偏老，新出的架构常不在支持列表，先查模型类型。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "rtp-llm",
+  "name": "RTP-LLM",
+  "zh": "高吞吐引擎",
+  "repo": "alibaba/rtp-llm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "C++ 重写调度与批处理的高吞吐 LLM 服务引擎，支持 Prefill/Decode 分离。",
+  "tags": [
+   "推理",
+   "高吞吐",
+   "PD 分离"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型适配面不如 vLLM/SGLang 广，选它前先确认目标架构已支持。",
+  "alt": [
+   "InternLM/lmdeploy"
+  ]
+ },
+ {
+  "id": "lmcache",
+  "name": "LMCache",
+  "zh": "KV 缓存层",
+  "repo": "LMCache/LMCache",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "为可扩展推理做 KV Cache 分层与跨实例复用，降低重复前缀的计算开销。",
+  "tags": [
+   "KV Cache",
+   "前缀复用",
+   "推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "缓存命中率低时反而多一层搬运开销，前缀重复少的短对话收益有限。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "vllm-omni",
+  "name": "vLLM-Omni",
+  "zh": "全模态服务",
+  "repo": "vllm-project/vllm-omni",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "vLLM 生态的全模态运行时，统一服务文本、音频、图像、视频与语音生成。",
+  "tags": [
+   "多模态",
+   "推理",
+   "全双工"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "版本与 vLLM 主线绑定，跨节点 Ray 部署和新模态模型跟进有时滞。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "openllm",
+  "name": "OpenLLM",
+  "zh": "模型打包服务",
+  "repo": "bentoml/OpenLLM",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "一条命令把开源或自定义模型包成 OpenAI 兼容 API，带聊天 UI 与 Docker/K8s 部署流。",
+  "tags": [
+   "服务化",
+   "OpenAI 接口",
+   "部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "底层推理后端可换，但模型支持列表更新慢于一线引擎，自定义模型要自己接后端。",
+  "alt": [
+   "huggingface/text-generation-inference"
+  ]
+ },
+ {
+  "id": "gpustack",
+  "name": "GPUStack",
+  "zh": "GPU 集群调度",
+  "repo": "gpustack/gpustack",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "管 GPU 集群与实例发放，编排 vLLM、SGLang、TensorRT-LLM 等引擎并做切片分配。",
+  "tags": [
+   "集群",
+   "模型部署",
+   "GPU 调度"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自身不做推理优化，吞吐上限取决于接的引擎；多集群网络与存储要自备。",
+  "alt": [
+   "kserve/kserve"
+  ]
+ },
+ {
+  "id": "sie",
+  "name": "SIE",
+  "zh": "集群推理服务",
+  "repo": "superlinked/sie",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "一套自托管集群按 API 按需加载 100+ 模型，覆盖检索、结构化输出、转写与视觉调用。",
+  "tags": [
+   "服务化",
+   "集群",
+   "OpenAI 接口"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "按任务换模型的配置分散在模型目录里，初次梳理接入模型要花些功夫。",
+  "alt": [
+   "triton-inference-server/server"
+  ]
+ },
+ {
+  "id": "lemonade",
+  "name": "Lemonade",
+  "zh": "本地模型服务",
+  "repo": "lemonade-sdk/lemonade",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "本地 AI 服务器，在自有 NPU/GPU 跑聊天、编码、语音与图像，暴露三家兼容接口。",
+  "tags": [
+   "本地服务",
+   "NPU",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型与硬件适配跟随 AMD 生态，非 NPU 平台上的能力矩阵要查文档。",
+  "alt": [
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "lorax",
+  "name": "LoRAX",
+  "zh": "多 LoRA 服务",
+  "repo": "predibase/lorax",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "单卡服务上千个微调好的 LoRA 适配器，按请求热加载，省去每个适配器起一个实例。",
+  "tags": [
+   "服务化",
+   "LoRA",
+   "适配器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只解决适配器并发挂载，基座推理性能仍取决于底层引擎；适配器多了显存要算清。",
+  "alt": [
+   "bentoml/OpenLLM"
+  ]
+ },
+ {
+  "id": "ramalama",
+  "name": "RamaLama",
+  "zh": "容器化模型",
+  "repo": "containers/ramalama",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "按主机 GPU 自动拉对应 OCI 镜像，用容器方式本地拉取、运行与服务模型。",
+  "tags": [
+   "容器",
+   "本地服务",
+   "OCI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位开发机与轻量本地服务，生产高并发扩缩容不是它的场景。",
+  "alt": [
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "vllm-metal",
+  "name": "vLLM Metal",
+  "zh": "vLLM 苹果后端",
+  "repo": "vllm-project/vllm-metal",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "vLLM 的 MLX 后端插件，在 Apple Silicon 上跑，统一 MLX 与 PyTorch 路径。",
+  "tags": [
+   "端侧",
+   "Metal",
+   "vLLM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是后端插件而非独立服务，模型支持度跟随 vLLM 主线，Mac 显存上限仍在。",
+  "alt": [
+   "vllm-project/vllm"
+  ]
+ },
+ {
+  "id": "node-llama-cpp",
+  "name": "node-llama-cpp",
+  "zh": "Node 本地绑定",
+  "repo": "withcatai/node-llama-cpp",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "llama.cpp 的 Node 预编译绑定，Metal/CUDA/Vulkan 后端任选，带结构化输出能力。",
+  "tags": [
+   "端侧",
+   "Node.js",
+   "绑定"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "预编译包缺省时要本机 cmake 编译，Node 侧调底层算子仍受 llama.cpp 能力边界限制。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ]
+ },
+ {
+  "id": "vllm-mlx",
+  "name": "vllm-mlx",
+  "zh": "MLX 连续批处理",
+  "repo": "waybarrios/vllm-mlx",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "社区版 Apple Silicon 服务，连续批处理，同时出 OpenAI 与 Anthropic API。",
+  "tags": [
+   "端侧",
+   "MLX",
+   "连续批处理"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "社区维护，与官方 vLLM 不同步，模型和功能更新节奏要自己跟 release。",
+  "alt": [
+   "vllm-project/vllm-metal"
+  ]
+ },
+ {
+  "id": "splash",
+  "name": "Splash",
+  "zh": "Mac 本地引擎",
+  "repo": "incoai/splash",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "Apple Silicon 本地推理，投机解码加 Metal 核与自动内存规划，复用前缀并批量并发请求。",
+  "tags": [
+   "端侧",
+   "Metal",
+   "投机解码"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "要求 M3 以上与较新 macOS，老款芯片和未适配模型跑不起来。",
+  "alt": [
+   "ml-explore/mlx"
+  ]
+ },
+ {
+  "id": "omlx",
+  "name": "oMLX",
+  "zh": "菜单栏推理",
+  "repo": "jundot/omlx",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "菜单栏管理的 Mac MLX 推理，连续批处理加分层 KV 缓存，常用模型驻留、重模型按需换入。",
+  "tags": [
+   "端侧",
+   "MLX",
+   "KV 缓存"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "个人项目，模型生态与工程化程度不如 Ollama/llama.cpp，生产慎用。",
+  "alt": [
+   "ollama/ollama"
+  ]
+ },
+ {
+  "id": "vllm-semantic-router",
+  "name": "vLLM Semantic Router",
+  "zh": "模型决策层",
+  "repo": "vllm-project/semantic-router",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "可编程决策层，按策略在本地、私有与云端模型间选择或组合后端，Agent 循环保持在外。",
+  "tags": [
+   "路由",
+   "策略",
+   "模型选型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "策略规则要自己写，路由效果依赖你给的评测信号和成本权重。",
+  "alt": [
+   "Continuum-AI-Corp/OrcaRouter-Lite"
+  ]
+ },
+ {
+  "id": "orcarouter-lite",
+  "name": "OrcaRouter Lite",
+  "zh": "预算路由",
+  "repo": "Continuum-AI-Corp/OrcaRouter-Lite",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "给每个编码 Agent 设日预算，本地拦截各客户端请求，跨供应商统计花费与健康度。",
+  "tags": [
+   "配额",
+   "路由",
+   "成本"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向编码客户端的本地/小队路由，不做复杂的模型语义选型。",
+  "alt": [
+   "vllm-project/semantic-router"
+  ]
+ },
+ {
+  "id": "gpt4all",
+  "name": "GPT4All",
+  "zh": "本地模型客户端",
+  "repo": "nomic-ai/gpt4all",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "在普通笔记本上离线跑量化模型，不联网也能对话和读本地文档。",
+  "tags": [
+   "离线",
+   "量化",
+   "桌面端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "内置模型多为 7B 级量化版，复杂推理明显弱于在线大模型，适合做隐私敏感的小任务。",
+  "alt": [
+   "ollama",
+   "llama-cpp"
+  ]
+ },
+ {
+  "id": "opencodex",
+  "name": "OpenCodex",
+  "zh": "编码工具模型代理",
+  "repo": "lidge-jun/opencodex",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "本地统一代理层，让 Codex、Claude Code、Cline 等编码工具接任意厂商模型，托管各家配置切换。",
+  "tags": [
+   "模型代理",
+   "编码工具",
+   "配置管理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本质是配置与请求转发层，不做模型加速；部分工具的专属能力在换后端模型后可能失效。",
+  "alt": [
+   "litellm",
+   "apipark"
+  ]
+ },
+ {
+  "id": "coai",
+  "name": "CoAI",
+  "zh": "多租户一站式网关",
+  "repo": "coaidev/coai",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "多租户一体化 LLM 平台，聚合 200+ 模型与 35+ 提供商，按优先级路由、负载均衡并带计费与聊天界面。",
+  "tags": [
+   "多租户",
+   "负载均衡",
+   "计费"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "自带聊天前端，想纯做网关要裁剪前端；支付与计费模块接第三方，自托管默认不带渠道 Key。",
+  "alt": [
+   "litellm",
+   "langbot"
+  ]
+ },
+ {
+  "id": "rtk",
+  "name": "RTK",
+  "zh": "Agent 成本压缩代理",
+  "repo": "rtk-ai/rtk",
+  "type": "推理与网关",
+  "sub": "AI 网关",
+  "summary": "面向编码 Agent 的成本压缩引擎，单 Rust 二进制压缩测试输出、日志与命令结果，减少喂给模型的 token。",
+  "tags": [
+   "Token压缩",
+   "CLI",
+   "成本优化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "压缩可能丢掉关键报错上下文，复杂排障要看原始日志；企业级统一管控与密钥层属于 Pro 付费版。",
+  "alt": [
+   "vllm-semantic-router",
+   "litellm"
+  ]
+ },
+ {
+  "id": "rocketride",
+  "name": "RocketRide",
+  "zh": "Agent 运行时",
+  "repo": "rocketride-org/rocketride-server",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "开源 AI 元框架运行时，C++ 内核编排、调试、观测并发布可长期运行的 Agent，MIT 协议无企业版锁定。",
+  "tags": [
+   "Agent运行时",
+   "编排",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向生产级持久 Agent，概念与组件偏多；C++ 内核在非 x86 平台的预编译支持要自行确认。",
+  "alt": [
+   "openllm",
+   "litellm"
+  ]
+ },
+ {
+  "id": "memori",
+  "name": "Memori",
+  "zh": "Agent 记忆基础设施",
+  "repo": "MemoriLabs/Memori",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "模型与数据存储无关的 Agent 记忆层，把执行过程与对话沉淀为结构化持久状态，供生产系统读取。",
+  "tags": [
+   "Agent记忆",
+   "状态持久化",
+   "跨框架"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "完整能力依赖 Memori Cloud 的 API Key，开源自托管程度有限；存储与框架绑定需看当前文档。",
+  "alt": [
+   "mem0",
+   "cognee"
+  ]
+ },
+ {
+  "id": "memvid",
+  "name": "Memvid",
+  "zh": "单文件记忆层",
+  "repo": "memvid/memvid",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "无数据库的 Agent 记忆层，把数据、嵌入、检索结构与元数据打成单个可移植文件，即取即检索。",
+  "tags": [
+   "记忆层",
+   "单文件",
+   "免数据库"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "单文件方案在超大记忆量下检索与版本管理有限，多人协作场景要另配存储同步。",
+  "alt": [
+   "mem0",
+   "cognee"
+  ]
+ },
+ {
+  "id": "metaflow",
+  "name": "Metaflow",
+  "zh": "ML 系统编排",
+  "repo": "Netflix/metaflow",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "Netflix 开源的 ML 系统构建与部署框架，Pythonic API 打通原型、依赖管理、扩缩容与生产上线。",
+  "tags": [
+   "MLOps",
+   "工作流",
+   "部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "传统 ML 工作流编排，并非 LLM 专属；生产调度与数据存储要对接云平台或内部基础设施。",
+  "alt": [
+   "mlflow"
+  ]
+ },
+ {
+  "id": "librechat",
+  "name": "LibreChat",
+  "zh": "自托管对话前端",
+  "repo": "LibreChat-AI/LibreChat",
+  "type": "推理与网关",
+  "sub": "服务化",
+  "summary": "自托管多模型对话前端，接 OpenAI、Gemini、DeepSeek 等后端，带 Agents 与会话检索。",
+  "tags": [
+   "对话前端",
+   "多模型",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "功能多意味着依赖与配置面较大，用户体系与向量检索要自备数据库；模型本身需另接后端。",
+  "alt": [
+   "langbot",
+   "chatchat"
+  ]
+ },
+ {
+  "id": "orcareplay",
+  "name": "OrcaReplay",
+  "zh": "Agent 运行回放",
+  "repo": "Continuum-AI-Corp/OrcaReplay",
+  "type": "推理与网关",
+  "sub": "调度与缓存",
+  "summary": "录制任意编码 Agent 的运行，离线逐字节复现、从任一步分叉换模型对比，回放时不再调用模型。",
+  "tags": [
+   "运行回放",
+   "调试",
+   "分叉对比"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "录制内容依赖运行时环境快照，跨机器复现要保证依赖一致；定位偏调试回放，不承担线上流量调度。",
+  "alt": [
+   "lmcache",
+   "gptcache"
+  ]
+ },
+ {
+  "id": "airllm",
+  "name": "AirLLM",
+  "zh": "超低显存推理",
+  "repo": "lyogavin/airllm",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "逐层卸载把 70B 大模型塞进单张 4GB 显卡推理，不靠量化蒸馏，以换时间为代价压低显存门槛。",
+  "tags": [
+   "显存优化",
+   "层卸载",
+   "大模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "显存换速度，生成吞吐明显低于常规推理框架；超长上下文与批量服务不适合用它扛线上流量。",
+  "alt": [
+   "llama-cpp",
+   "vllm"
+  ]
+ },
+ {
+  "id": "mooncake",
+  "name": "Mooncake",
+  "zh": "分离式推理服务",
+  "repo": "kvcache-ai/Mooncake",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "Kimi 背后的 KV Cache 中心化分离式 LLM 服务平台，拆解预填充与解码，提升大模型在线服务吞吐。",
+  "tags": [
+   "推理服务",
+   "KV缓存",
+   "分离式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向集群级生产部署，组件与调度复杂，单机个人使用偏重；对接的模型与硬件范围有限定。",
+  "alt": [
+   "sglang",
+   "vllm"
+  ]
+ },
+ {
+  "id": "flashinfer",
+  "name": "FlashInfer",
+  "zh": "推理 GPU 内核库",
+  "repo": "flashinfer-ai/flashinfer",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "面向 LLM 服务的高性能 GPU 内核库，封装注意力、采样与量化算子，供推理框架直接调用提速。",
+  "tags": [
+   "GPU内核",
+   "注意力",
+   "推理加速"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是底层算子库不是完整服务，要搭配 vLLM 等框架使用；新卡型与算子支持需等版本跟进。",
+  "alt": [
+   "vllm",
+   "lmdeploy"
+  ]
+ },
+ {
+  "id": "shimmy",
+  "name": "Shimmy",
+  "zh": "Rust WebGPU 推理",
+  "repo": "Michael-A-Kuykendall/shimmy",
+  "type": "推理与网关",
+  "sub": "推理引擎",
+  "summary": "纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。",
+  "tags": [
+   "本地推理",
+   "Rust",
+   "OpenAI兼容"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "WebGPU 后端在部分老显卡驱动上兼容性一般，支持的模型结构与量化格式不如成熟运行时全。",
+  "alt": [
+   "llama-cpp",
+   "mistral-rs"
+  ]
+ },
+ {
+  "id": "meetily",
+  "name": "Meetily",
+  "zh": "本地会议记录",
+  "repo": "Zackriya-Solutions/meetily",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "隐私优先的本地会议助手，设备端跑 Whisper/Parakeet 转写与说话人分离，不开会议机器人进会。",
+  "tags": [
+   "本地转写",
+   "说话人分离",
+   "会议纪要"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "端侧转写吃麦克风与机器性能，长会议分段与降噪效果有限；纪要整理仍需接模型或人工校对。",
+  "alt": [
+   "faster-whisper",
+   "whisper-cpp"
+  ]
+ },
+ {
+  "id": "chineseocr-lite",
+  "name": "ChineseOCR Lite",
+  "zh": "超轻量中文 OCR",
+  "repo": "DayBreak-u/chineseocr_lite",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "总模型约 4.7M 的超轻量中文 OCR，基于 ncnn/MNN/tnn 推理，提供 CLI、Web 与安卓等多端演示。",
+  "tags": [
+   "端侧OCR",
+   "轻量模型",
+   "多端"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "GPL-2.0 许可，商用闭源需留意；模型小所以复杂版面与生僻字识别率有限，主打端侧快速识别。",
+  "alt": [
+   "ncnn",
+   "mnn"
+  ]
+ },
+ {
+  "id": "digup",
+  "name": "DigUp",
+  "zh": "本地语义文件检索",
+  "repo": "ARahim3/DigUp",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "在电脑上按内容语义搜文件，本地跑 EmbeddingGemma 2 把图片、PDF、音视频归入同一向量空间跨类匹配。",
+  "tags": [
+   "本地检索",
+   "多模态嵌入",
+   "文件搜索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "740M 嵌入模型首跑与索引占用一定本地资源，视频音频只取片段特征；跨语种长尾描述召回一般。",
+  "alt": [
+   "mlx",
+   "exo"
+  ]
+ },
+ {
+  "id": "argmax-swift",
+  "name": "Argmax SDK Swift",
+  "zh": "苹果端语音框架",
+  "repo": "argmaxinc/argmax-oss-swift",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "苹果芯片端侧语音 SDK，含 WhisperKit 转写、SpeakerKit 分离与 TTSKit 合成。",
+  "tags": [
+   "端侧语音",
+   "Apple Silicon",
+   "SDK"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "Pro SDK 与部分高级模型闭源，开源版模型覆盖有限；仅面向苹果生态，其他平台不适用。",
+  "alt": [
+   "mlx",
+   "ncnn"
+  ]
+ },
+ {
+  "id": "neutts",
+  "name": "NeuTTS",
+  "zh": "端侧 TTS 模型",
+  "repo": "neuphonic/neutts",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "Neuphonic 开源端侧 TTS 模型，Air/Nano 多语种版本带 Q4/Q8 GGUF 权重，可本地部署合成语音。",
+  "tags": [
+   "端侧TTS",
+   "GGUF",
+   "多语种"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "开源版语种与情感控制有限，商用音色授权要看 Neuphonic 条款；长文本自然度不如云端大模型 TTS。",
+  "alt": [
+   "kokoro"
+  ]
+ },
+ {
+  "id": "porcupine",
+  "name": "Porcupine",
+  "zh": "端侧唤醒词",
+  "repo": "Picovoice/porcupine",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "深度学习驱动的端侧唤醒词检测，跨安卓、iOS、Web 与桌面多平台 SDK，离线识别自定义唤醒词。",
+  "tags": [
+   "唤醒词",
+   "离线",
+   "多平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "运行需申请 Picovoice AccessKey，部分语种与商用场景受协议限制；自定义词准确率依赖模型与录音环境。",
+  "alt": [
+   "ncnn",
+   "mnn"
+  ]
+ },
+ {
+  "id": "vieneu-tts",
+  "name": "VieNeu-TTS",
+  "zh": "越南语端侧 TTS",
+  "repo": "pnnbao97/VieNeu-TTS",
+  "type": "推理与网关",
+  "sub": "端侧推理",
+  "summary": "端侧实时 CPU 推理的越南语 TTS，万级小时双语训练，支持瞬时音色克隆与播客、会议音频生成。",
+  "tags": [
+   "端侧TTS",
+   "越南语",
+   "音色克隆"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "最新 v4 已闭源走官网 API，本仓库仅开源到 v3 Turbo；语种集中在越南语，克隆音色需参考授权规范。",
+  "alt": [
+   "kokoro",
+   "neutts"
+  ]
+ }
 ]

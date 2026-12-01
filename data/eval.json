@@ -1,860 +1,1028 @@
 [
-  {
-    "id": "langfuse",
-    "name": "Langfuse",
-    "zh": "LLM 可观测",
-    "repo": "langfuse/langfuse",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "追踪、成本、评测、提示词管理一体，自托管友好。",
-    "tags": [
-      "可观测",
-      "追踪",
-      "自托管"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "数据量大后存储成本要规划。",
-    "alt": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "id": "promptfoo",
-    "name": "promptfoo",
-    "zh": "提示词评测",
-    "repo": "promptfoo/promptfoo",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "把提示词测试塞进 CI，改一版跑一遍，红队测试也能做。",
-    "tags": [
-      "评测",
-      "CI",
-      "红队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "评测集要自己维护，否则只是自嗨。",
-    "alt": [
-      "confident-ai/deepeval"
-    ]
-  },
-  {
-    "id": "ragas",
-    "name": "Ragas",
-    "zh": "RAG 评测",
-    "repo": "explodinggradients/ragas",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "专门评 RAG 的指标集，忠实度、召回、上下文相关性都有现成实现。",
-    "tags": [
-      "评测",
-      "RAG",
-      "指标"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "指标依赖 LLM 打分，结果有波动。",
-    "alt": [
-      "confident-ai/deepeval"
-    ]
-  },
-  {
-    "id": "deepeval",
-    "name": "DeepEval",
-    "zh": "单元测试式评测",
-    "repo": "confident-ai/deepeval",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "像写 pytest 一样写 LLM 测试，断言、指标、报告一条龙。",
-    "tags": [
-      "评测",
-      "测试",
-      "CI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "内置指标偏通用，业务指标要自定义。",
-    "alt": [
-      "promptfoo/promptfoo"
-    ]
-  },
-  {
-    "id": "phoenix",
-    "name": "Phoenix",
-    "zh": "追踪与评测",
-    "repo": "Arize-ai/phoenix",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "开源的 LLM 追踪与实验分析，界面做得比多数同类好。",
-    "tags": [
-      "可观测",
-      "追踪",
-      "实验"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "生产部署文档不如 Langfuse 细。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "opik",
-    "name": "Opik",
-    "zh": "评测与监控",
-    "repo": "comet-ml/opik",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。",
-    "tags": [
-      "可观测",
-      "评测",
-      "平台"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "生态较新，集成数量还在追赶。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "lm-eval",
-    "name": "lm-evaluation-harness",
-    "zh": "模型评测基准",
-    "repo": "EleutherAI/lm-evaluation-harness",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "跑 benchmark 的事实标准，论文里的分数大多出自它。",
-    "tags": [
-      "评测",
-      "基准",
-      "研究"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "跑全量很慢，注意版本与提示模板差异。"
-  },
-  {
-    "id": "opencompass",
-    "name": "OpenCompass",
-    "zh": "模型评测平台",
-    "repo": "open-compass/opencompass",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "上海 AI Lab 出的大模型评测平台，100+ 数据集覆盖知识、推理、代码与中文任务。",
-    "tags": [
-      "评测框架",
-      "中文榜单",
-      "基准"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "内置数据集首次跑要下载几十 GB；部分老榜单存在训练数据污染，分数需谨慎解读。",
-    "alt": [
-      "modelscope/evalscope"
-    ]
-  },
-  {
-    "id": "evalscope",
-    "name": "EvalScope",
-    "zh": "魔搭评测框架",
-    "repo": "modelscope/evalscope",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "ModelScope 社区的一站式评测框架，LLM、VLM、Embedding、AIGC 都能跑基准对比。",
-    "tags": [
-      "评测框架",
-      "多模态",
-      "基准"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "评测数据走 ModelScope 拉取，海外网络下载不稳；内置榜单偏通用能力，业务场景要自建评测集。",
-    "alt": [
-      "open-compass/opencompass"
-    ]
-  },
-  {
-    "id": "helm",
-    "name": "HELM",
-    "zh": "全景评测框架",
-    "repo": "stanford-crfm/helm",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "斯坦福 CRFM 的全景评测框架，从准确率、公平性、鲁棒性等多维度横向比较模型。",
-    "tags": [
-      "评测套件",
-      "学术基准",
-      "英文"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "配置项极多、数据集体量大，跑全量评测成本高；题项以英文为主，中文覆盖很少。",
-    "alt": [
-      "huggingface/lighteval"
-    ]
-  },
-  {
-    "id": "lighteval",
-    "name": "LightEval",
-    "zh": "轻量评测工具",
-    "repo": "huggingface/lighteval",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "Hugging Face 出品的多后端评测工具，任务与模型解耦，方便批量跑基准出报告。",
-    "tags": [
-      "评测工具",
-      "HF生态",
-      "基准"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "深度绑定 HF 生态，接自研推理后端要自己写集成；任务配置沿用 HF dataset 格式。",
-    "alt": [
-      "UKGovernmentBEIS/inspect_ai"
-    ]
-  },
-  {
-    "id": "inspect-ai",
-    "name": "Inspect AI",
-    "zh": "规范评测框架",
-    "repo": "UKGovernmentBEIS/inspect_ai",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "英国政府 BEIS 主导的 LLM 评测框架，task/solver/scorer 分层清晰，强调可复现。",
-    "tags": [
-      "评测框架",
-      "可复现",
-      "学术"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "文档示例偏英文场景，自定义评测集要按其 task 与 solver 模型重写，上手有结构成本。",
-    "alt": [
-      "stanford-crfm/helm"
-    ]
-  },
-  {
-    "id": "agentbench",
-    "name": "AgentBench",
-    "zh": "智能体基准",
-    "repo": "THUDM/AgentBench",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "清华提出的 Agent 综合基准，考命令行、浏览器、代码、知识库等多类工具使用能力。",
-    "tags": [
-      "智能体基准",
-      "工具使用",
-      "沙箱"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "多个任务要搭浏览器、终端等沙箱环境，搭建繁琐；题项年代较早，部分能力已被新模型刷爆。",
-    "alt": [
-      "SWE-bench/SWE-bench"
-    ]
-  },
-  {
-    "id": "swe-bench",
-    "name": "SWE-bench",
-    "zh": "代码修复基准",
-    "repo": "SWE-bench/SWE-bench",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "真实 GitHub Issue 修复基准，考模型读代码、改代码、过测试的端到端工程能力。",
-    "tags": [
-      "代码基准",
-      "缺陷修复",
-      "沙箱"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "全套要在 Docker 沙箱里逐条编译跑测试，算力与时间成本高；样本基于早期 Python 仓库。",
-    "alt": [
-      "evalplus/evalplus"
-    ]
-  },
-  {
-    "id": "openai-evals",
-    "name": "OpenAI Evals",
-    "zh": "评测注册表",
-    "repo": "openai/evals",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "OpenAI 官方评测框架与基准注册表，可套内置 evals，也能按业务写私有评测。",
-    "tags": [
-      "评测注册表",
-      "提示词",
-      "基准"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "注册表数据走 Git-LFS，需先装 git-lfs 拉全量；内置 evals 多为 OpenAI 模型场景，仓库更新偏慢。",
-    "alt": [
-      "promptfoo/promptfoo"
-    ]
-  },
-  {
-    "id": "garak",
-    "name": "Garak",
-    "zh": "漏洞扫描器",
-    "repo": "NVIDIA/garak",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "NVIDIA 的 LLM 漏洞扫描器，用内置探测器批量跑越狱、注入、泄露等安全风险。",
-    "tags": [
-      "红队",
-      "漏洞扫描",
-      "越狱"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "扫描结果需人工判读误报，规则库偏越狱与注入类；业务合规题项要自己补探测器。",
-    "alt": [
-      "microsoft/PyRIT"
-    ]
-  },
-  {
-    "id": "pyrit",
-    "name": "PyRIT",
-    "zh": "红队攻击工具",
-    "repo": "microsoft/PyRIT",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "微软的生成式 AI 红队工具包，支持自动化扫描、多轮自适应攻击与攻击流程编排。",
-    "tags": [
-      "红队",
-      "多轮攻击",
-      "安全"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "不少流程示例依赖 Azure OpenAI 资源；本地跑要自备模型端点，攻击编排配置门槛不低。",
-    "alt": [
-      "NVIDIA/garak"
-    ]
-  },
-  {
-    "id": "giskard",
-    "name": "Giskard",
-    "zh": "智能体测试库",
-    "repo": "Giskard-AI/giskard",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "面向 LLM Agent 的评测与测试库，可自动生成测试用例并做安全扫描与 RAG 检查。",
-    "tags": [
-      "测试生成",
-      "安全扫描",
-      "Agent"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "v3 为全新重写，v2 的表格/ML 扫描已不再维护；用例生成依赖 LLM 打分，结果有波动。",
-    "alt": [
-      "confident-ai/deepeval"
-    ]
-  },
-  {
-    "id": "openllmetry",
-    "name": "OpenLLMetry",
-    "zh": "链路追踪",
-    "repo": "traceloop/openllmetry",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "基于 OpenTelemetry 的 GenAI 埋点库，为 LLM 调用与工具链自动打标准 span。",
-    "tags": [
-      "可观测",
-      "OTel",
-      "链路追踪"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只做埋点与 OTel 导出，界面、存储与告警要另接 Phoenix、Jaeger 或商业后端。",
-    "alt": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "id": "langwatch",
-    "name": "LangWatch",
-    "zh": "可观测平台",
-    "repo": "langwatch/langwatch",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "开源的 Agent 可观测与评测平台，trace、回归测试、路由与治理在一套界面里看。",
-    "tags": [
-      "可观测",
-      "追踪",
-      "评测"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "开源版可自托管，路由、治理等高级能力在云版；Agent 链路长时 trace 存储成本要提前规划。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "wandb",
-    "name": "Weights & Biases",
-    "zh": "实验追踪平台",
-    "repo": "wandb/wandb",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "AI 开发实验追踪事实标准，跑评测、记 prompt 版本、对比模型与指标都在同一项目里。",
-    "tags": [
-      "实验追踪",
-      "模型管理",
-      "可视化"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "主打 SaaS，开源核心自托管能力有限；私有数据默认上云，团队协作与私有化按席位收费。",
-    "alt": [
-      "mlflow/mlflow"
-    ]
-  },
-  {
-    "id": "mlflow",
-    "name": "MLflow",
-    "zh": "模型管理平台",
-    "repo": "mlflow/mlflow",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "开源 AI 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。",
-    "tags": [
-      "模型管理",
-      "实验追踪",
-      "评测"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "LLM 评测与 prompt 管理是后加模块，深度不及专用评测框架；实验对比 UI 偏传统 ML 习惯。",
-    "alt": [
-      "wandb/wandb"
-    ]
-  },
-  {
-    "id": "openlit",
-    "name": "OpenLIT",
-    "zh": "OTel AI 观测",
-    "repo": "openlit/openlit",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。",
-    "tags": [
-      "OTel",
-      "成本",
-      "护栏"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "埋点覆盖 70+ 集成，但深度分析与报表要接自己的 OTel 后端；成本按调用口径归集，口径需对齐。",
-    "alt": [
-      "traceloop/openllmetry"
-    ]
-  },
-  {
-    "id": "pandaprobe",
-    "name": "PandaProbe",
-    "zh": "Agent 工程平台",
-    "repo": "chirpz-ai/pandaprobe",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "开源 Agent 工程平台，用 trace、评测与指标定位失误，兼容 LangGraph、CrewAI 等。",
-    "tags": [
-      "可观测",
-      "评测",
-      "指标"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "社区版可 Docker 自托管，高级部署在云版；框架集成数量还在追赶主流观测平台。",
-    "alt": [
-      "comet-ml/opik"
-    ]
-  },
-  {
-    "id": "latitude",
-    "name": "Latitude",
-    "zh": "Agent 自愈观测",
-    "repo": "latitude-dev/latitude-llm",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "开源 Agent 可观测平台，定位失败环节后可派发编码 Agent 修复，再按真实 trace 复验。",
-    "tags": [
-      "可观测",
-      "追踪",
-      "自愈"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自托管要起整套后端服务；自动派 Agent 修复依赖其编排链路，误判时可能改错方向。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "openinference",
-    "name": "OpenInference",
-    "zh": "AI 观测埋点规范",
-    "repo": "Arize-ai/openinference",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "Arize 的 OTel AI 埋点规范与库，为 LLM 与 Agent 链路打标准可观测 span。",
-    "tags": [
-      "OTel",
-      "埋点",
-      "语义约定"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "只做埋点与导出，界面、存储与告警要另接 Phoenix 或其他 OTel 后端；新框架的 instrumentation 覆盖不全。",
-    "alt": [
-      "traceloop/openllmetry"
-    ]
-  },
-  {
-    "id": "failproofai",
-    "name": "Failproof",
-    "zh": "Agent 运行时策略",
-    "repo": "FailproofAI/failproofai",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "挂在 Agent 运行时监听每轮 prompt 与工具调用，违规动作可拦截，并从失败里沉淀策略。",
-    "tags": [
-      "运行时",
-      "策略",
-      "审计"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "守护进程在本地热路径，但审计与失败学习默认接 Failproof Cloud；Commons Clause 限制商用转售。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "logfire",
-    "name": "Pydantic Logfire",
-    "zh": "Python 可观测平台",
-    "repo": "pydantic/logfire",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "Pydantic 团队的可观测平台，Python 对象与链路展示清晰，支持导出 OTel 数据。",
-    "tags": [
-      "可观测",
-      "链路追踪",
-      "Python"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "SDK 开源可接任意 OTel 后端，但 UI 与后端闭源，自托管需要另购企业许可。",
-    "alt": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "id": "laminar",
-    "name": "Laminar",
-    "zh": "Agent 追踪平台",
-    "repo": "lmnr-ai/lmnr",
-    "type": "评测观测",
-    "sub": "可观测",
-    "summary": "面向 AI Agent 的开源可观测平台，自动追踪主流框架调用，支持信号告警与评测。",
-    "tags": [
-      "可观测",
-      "追踪",
-      "告警"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自托管用 Docker Compose 起多组件，生产部署官方推荐托管版；信号规则要自己用自然语言描述。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  },
-  {
-    "id": "pipelock",
-    "name": "Pipelock",
-    "zh": "Agent 出口防火墙",
-    "repo": "pipelab-org/pipelock",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "Agent 出口防火墙，中介 HTTP/MCP/A2A/WS 流量，防泄露、SSRF 与注入，出签名回执。",
-    "tags": [
-      "出口控制",
-      "审计回执",
-      "防火墙"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "核心 Apache 2.0，企业版能力走 ELv2 许可；只防护经过其中介的流量，旁路调用不在审计范围内。",
-    "alt": [
-      "invariantlabs-ai/mcp-scan"
-    ]
-  },
-  {
-    "id": "ai-infra-guard",
-    "name": "AI-Infra-Guard",
-    "zh": "AI 基础设施红队",
-    "repo": "Tencent/AI-Infra-Guard",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "腾讯全栈 AI 红队平台，扫描 Agent、Skills、MCP 与基础设施，并做 LLM 越狱评测。",
-    "tags": [
-      "红队",
-      "扫描",
-      "MCP 安全"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "扫描规则覆盖 Agent/MCP 面较新，误报需人工判读；部分评测场景依赖指定模型端点，私有部署要自备。",
-    "alt": [
-      "NVIDIA/garak"
-    ]
-  },
-  {
-    "id": "hol-guard",
-    "name": "HOL Guard",
-    "zh": "Agent 运行时护栏",
-    "repo": "hashgraph-online/hol-guard",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "Agent 的运行时杀毒与防火墙，拦截风险工具调用、密钥访问、提示注入、恶意包与可疑 MCP/插件。",
-    "tags": [
-      "护栏",
-      "运行时",
-      "插件扫描"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "静态扫描不能证明本地已装护栏或实时生效；规则库更新速度决定新型攻击的覆盖程度。",
-    "alt": [
-      "protectai/rebuff"
-    ]
-  },
-  {
-    "id": "agentic-security",
-    "name": "Agentic Security",
-    "zh": "Agent 漏洞扫描器",
-    "repo": "msoedov/agentic_security",
-    "type": "评测观测",
-    "sub": "安全红队",
-    "summary": "开源红队扫描工具，对着任意 HTTP 端点跑越狱、注入、泄露探针，可在构建流水线里判失败。",
-    "tags": [
-      "红队",
-      "注入探针",
-      "CI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "探针语料以公开攻击集为主，业务自定义攻击要自己补；多步混淆与多模态探针的检出率需用自有业务复测。",
-    "alt": [
-      "microsoft/PyRIT"
-    ]
-  },
-  {
-    "id": "superclue",
-    "name": "SuperCLUE",
-    "zh": "中文模型综合榜",
-    "repo": "CLUEbenchmark/SuperCLUE",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "中文通用大模型综合基准，覆盖语言、专业知识、Agent 与安全四象限，持续发月度与年度榜单。",
-    "tags": [
-      "中文榜单",
-      "综合能力",
-      "Agent"
-    ],
-    "host": "no",
-    "doclang": "中文",
-    "notes": "仓库以报告与官网榜单链接为主，可复现评测套件有限；送测模型与题目可能存在数据污染，分数需谨慎对照。",
-    "alt": [
-      "open-compass/opencompass"
-    ]
-  },
-  {
-    "id": "clawbench",
-    "name": "ClawBench",
-    "zh": "浏览器 Agent 基准",
-    "repo": "TIGER-AI-Lab/ClawBench",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "面向浏览器 Agent 的日常上网任务基准：订票、点餐、投递简历、处理邮件，带数据集与榜单。",
-    "tags": [
-      "浏览器 Agent",
-      "任务基准",
-      "榜单"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "任务跑在真实网站上，页面改版会让旧用例失效；轨迹打分要另配裁判模型，结果受其判断影响。",
-    "alt": [
-      "SWE-bench/SWE-bench"
-    ]
-  },
-  {
-    "id": "cot-hub",
-    "name": "Chain-of-Thought Hub",
-    "zh": "推理对比基准",
-    "repo": "FranxYao/chain-of-thought-hub",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "用思维链提示对比各 LLM 的复杂推理能力，汇集 GSM8K 等数学与推理题上的跑分脚本。",
-    "tags": [
-      "推理",
-      "数学",
-      "对比"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仓库停留在 2023–2024 年的模型与版本，跑分只作历史参考；新模型复现要自行更新依赖与提示模板。",
-    "alt": [
-      "EleutherAI/lm-evaluation-harness"
-    ]
-  },
-  {
-    "id": "osworld",
-    "name": "OSWorld",
-    "zh": "电脑操作基准",
-    "repo": "xlang-ai/OSWorld",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "在真实电脑环境里考多模态 Agent 完成开放任务，覆盖图形界面、命令行与应用操作。",
-    "tags": [
-      "Agent 基准",
-      "电脑操作",
-      "沙箱"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "整套任务要搭虚拟机/沙箱环境，部署繁琐；题项年代较早，部分常见操作已被新模型刷高分。",
-    "alt": [
-      "THUDM/AgentBench"
-    ]
-  },
-  {
-    "id": "chinese-llm-benchmark",
-    "name": "Chinese LLM Benchmark",
-    "zh": "中文大模型评测榜",
-    "repo": "jeinlee1991/chinese-llm-benchmark",
-    "type": "评测观测",
-    "sub": "评测基准",
-    "summary": "持续更新的中文大模型能力榜单，覆盖通用、教育、医疗等维度，聚合多家模型跑分。",
-    "tags": [
-      "榜单",
-      "中文评测",
-      "基准"
-    ],
-    "host": "no",
-    "doclang": "中文",
-    "notes": "分数随模型版本与供应商接口波动，复测口径与题目更新频率需看仓库说明；不宜直接当作横向选型依据。",
-    "alt": [
-      "open-compass/opencompass"
-    ]
-  },
-  {
-    "id": "llm-as-a-verifier",
-    "name": "LLM-as-a-Verifier",
-    "zh": "LLM 验证器框架",
-    "repo": "llm-as-a-verifier/llm-as-a-verifier",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "通用验证框架，不再训练额外模型，用 LLM 给 Agent 输出打细粒度反馈，跨编码/机器人/医疗基准。",
-    "tags": [
-      "LLM-as-judge",
-      "验证",
-      "Agent"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "打分质量依赖裁判模型本身，不同模型判分有波动；反馈粒度细，但仍需人工抽检对齐口径。",
-    "alt": [
-      "promptfoo/promptfoo"
-    ]
-  },
-  {
-    "id": "tracely",
-    "name": "Tracely",
-    "zh": "Trace 回归门禁",
-    "repo": "Jwuthri/Tracely-ai",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "Trace 原生的 Agent CI/CD，线上失败聚合成问题、冻结成可回放用例，作为门禁卡住 PR。",
-    "tags": [
-      "CI",
-      "回归测试",
-      "回放"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自托管要起 Postgres、ClickHouse、Redis、MinIO 一整套；回放用例依赖原始 trace 与外部依赖可复现。",
-    "alt": [
-      "promptfoo/promptfoo"
-    ]
-  },
-  {
-    "id": "ragaai-catalyst",
-    "name": "RagaAI Catalyst",
-    "zh": "评测观测 SDK",
-    "repo": "raga-ai-hub/RagaAI-Catalyst",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "Python SDK 管理 Agent/LLM 数据集、评测、追踪与护栏，结果上传仪表盘做分析。",
-    "tags": [
-      "评测",
-      "追踪",
-      "护栏",
-      "Agent"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "埋点 SDK 开源，仪表盘与高级分析多依赖其云服务，私有化部署文档有限；业务指标要自己定义。",
-    "alt": [
-      "Arize-ai/phoenix"
-    ]
-  },
-  {
-    "id": "evidently",
-    "name": "Evidently",
-    "zh": "ML/LLM 评测监控",
-    "repo": "evidentlyai/evidently",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "开源 Python 库评测、测试与监控 ML 和 LLM 系统，100+ 内置指标出数据与报告。",
-    "tags": [
-      "评测",
-      "指标",
-      "监控"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "内置指标偏表格与通用文本，业务打分要自定义；LLM 类指标依赖模型判断，结果会有波动。",
-    "alt": [
-      "confident-ai/deepeval"
-    ]
-  },
-  {
-    "id": "future-agi",
-    "name": "Future AGI",
-    "zh": "评测观测一体化平台",
-    "repo": "future-agi/future-agi",
-    "type": "评测观测",
-    "sub": "评测框架",
-    "summary": "开源端到端平台，追踪、评测、仿真、数据集、网关与护栏跑在同一反馈闭环里，可自托管。",
-    "tags": [
-      "评测",
-      "仿真",
-      "平台"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "功能面铺得广，单模块深度不及专用工具；默认单机 Docker 配 2 核 4G，数据量大要提前扩存储。",
-    "alt": [
-      "langfuse/langfuse"
-    ]
-  }
+ {
+  "id": "langfuse",
+  "name": "Langfuse",
+  "zh": "LLM 可观测",
+  "repo": "langfuse/langfuse",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "追踪、成本、评测、提示词管理一体，自托管友好。",
+  "tags": [
+   "可观测",
+   "追踪",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "数据量大后存储成本要规划。",
+  "alt": [
+   "Arize-ai/phoenix"
+  ]
+ },
+ {
+  "id": "promptfoo",
+  "name": "promptfoo",
+  "zh": "提示词评测",
+  "repo": "promptfoo/promptfoo",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "把提示词测试塞进 CI，改一版跑一遍，红队测试也能做。",
+  "tags": [
+   "评测",
+   "CI",
+   "红队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "评测集要自己维护，否则只是自嗨。",
+  "alt": [
+   "confident-ai/deepeval"
+  ]
+ },
+ {
+  "id": "ragas",
+  "name": "Ragas",
+  "zh": "RAG 评测",
+  "repo": "explodinggradients/ragas",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "专门评 RAG 的指标集，忠实度、召回、上下文相关性都有现成实现。",
+  "tags": [
+   "评测",
+   "RAG",
+   "指标"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "指标依赖 LLM 打分，结果有波动。",
+  "alt": [
+   "confident-ai/deepeval"
+  ]
+ },
+ {
+  "id": "deepeval",
+  "name": "DeepEval",
+  "zh": "单元测试式评测",
+  "repo": "confident-ai/deepeval",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "像写 pytest 一样写 LLM 测试，断言、指标、报告一条龙。",
+  "tags": [
+   "评测",
+   "测试",
+   "CI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "内置指标偏通用，业务指标要自定义。",
+  "alt": [
+   "promptfoo/promptfoo"
+  ]
+ },
+ {
+  "id": "phoenix",
+  "name": "Phoenix",
+  "zh": "追踪与评测",
+  "repo": "Arize-ai/phoenix",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "开源的 LLM 追踪与实验分析，界面做得比多数同类好。",
+  "tags": [
+   "可观测",
+   "追踪",
+   "实验"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "生产部署文档不如 Langfuse 细。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "opik",
+  "name": "Opik",
+  "zh": "评测与监控",
+  "repo": "comet-ml/opik",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。",
+  "tags": [
+   "可观测",
+   "评测",
+   "平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "生态较新，集成数量还在追赶。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "lm-eval",
+  "name": "lm-evaluation-harness",
+  "zh": "模型评测基准",
+  "repo": "EleutherAI/lm-evaluation-harness",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "跑 benchmark 的事实标准，论文里的分数大多出自它。",
+  "tags": [
+   "评测",
+   "基准",
+   "研究"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "跑全量很慢，注意版本与提示模板差异。"
+ },
+ {
+  "id": "opencompass",
+  "name": "OpenCompass",
+  "zh": "模型评测平台",
+  "repo": "open-compass/opencompass",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "上海 AI Lab 出的大模型评测平台，100+ 数据集覆盖知识、推理、代码与中文任务。",
+  "tags": [
+   "评测框架",
+   "中文榜单",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "内置数据集首次跑要下载几十 GB；部分老榜单存在训练数据污染，分数需谨慎解读。",
+  "alt": [
+   "modelscope/evalscope"
+  ]
+ },
+ {
+  "id": "evalscope",
+  "name": "EvalScope",
+  "zh": "魔搭评测框架",
+  "repo": "modelscope/evalscope",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "ModelScope 社区的一站式评测框架，LLM、VLM、Embedding、AIGC 都能跑基准对比。",
+  "tags": [
+   "评测框架",
+   "多模态",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "评测数据走 ModelScope 拉取，海外网络下载不稳；内置榜单偏通用能力，业务场景要自建评测集。",
+  "alt": [
+   "open-compass/opencompass"
+  ]
+ },
+ {
+  "id": "helm",
+  "name": "HELM",
+  "zh": "全景评测框架",
+  "repo": "stanford-crfm/helm",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "斯坦福 CRFM 的全景评测框架，从准确率、公平性、鲁棒性等多维度横向比较模型。",
+  "tags": [
+   "评测套件",
+   "学术基准",
+   "英文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "配置项极多、数据集体量大，跑全量评测成本高；题项以英文为主，中文覆盖很少。",
+  "alt": [
+   "huggingface/lighteval"
+  ]
+ },
+ {
+  "id": "lighteval",
+  "name": "LightEval",
+  "zh": "轻量评测工具",
+  "repo": "huggingface/lighteval",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "Hugging Face 出品的多后端评测工具，任务与模型解耦，方便批量跑基准出报告。",
+  "tags": [
+   "评测工具",
+   "HF生态",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "深度绑定 HF 生态，接自研推理后端要自己写集成；任务配置沿用 HF dataset 格式。",
+  "alt": [
+   "UKGovernmentBEIS/inspect_ai"
+  ]
+ },
+ {
+  "id": "inspect-ai",
+  "name": "Inspect AI",
+  "zh": "规范评测框架",
+  "repo": "UKGovernmentBEIS/inspect_ai",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "英国政府 BEIS 主导的 LLM 评测框架，task/solver/scorer 分层清晰，强调可复现。",
+  "tags": [
+   "评测框架",
+   "可复现",
+   "学术"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "文档示例偏英文场景，自定义评测集要按其 task 与 solver 模型重写，上手有结构成本。",
+  "alt": [
+   "stanford-crfm/helm"
+  ]
+ },
+ {
+  "id": "agentbench",
+  "name": "AgentBench",
+  "zh": "智能体基准",
+  "repo": "THUDM/AgentBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "清华提出的 Agent 综合基准，考命令行、浏览器、代码、知识库等多类工具使用能力。",
+  "tags": [
+   "智能体基准",
+   "工具使用",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "多个任务要搭浏览器、终端等沙箱环境，搭建繁琐；题项年代较早，部分能力已被新模型刷爆。",
+  "alt": [
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "swe-bench",
+  "name": "SWE-bench",
+  "zh": "代码修复基准",
+  "repo": "SWE-bench/SWE-bench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "真实 GitHub Issue 修复基准，考模型读代码、改代码、过测试的端到端工程能力。",
+  "tags": [
+   "代码基准",
+   "缺陷修复",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "全套要在 Docker 沙箱里逐条编译跑测试，算力与时间成本高；样本基于早期 Python 仓库。",
+  "alt": [
+   "evalplus/evalplus"
+  ]
+ },
+ {
+  "id": "openai-evals",
+  "name": "OpenAI Evals",
+  "zh": "评测注册表",
+  "repo": "openai/evals",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "OpenAI 官方评测框架与基准注册表，可套内置 evals，也能按业务写私有评测。",
+  "tags": [
+   "评测注册表",
+   "提示词",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "注册表数据走 Git-LFS，需先装 git-lfs 拉全量；内置 evals 多为 OpenAI 模型场景，仓库更新偏慢。",
+  "alt": [
+   "promptfoo/promptfoo"
+  ]
+ },
+ {
+  "id": "garak",
+  "name": "Garak",
+  "zh": "漏洞扫描器",
+  "repo": "NVIDIA/garak",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "NVIDIA 的 LLM 漏洞扫描器，用内置探测器批量跑越狱、注入、泄露等安全风险。",
+  "tags": [
+   "红队",
+   "漏洞扫描",
+   "越狱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "扫描结果需人工判读误报，规则库偏越狱与注入类；业务合规题项要自己补探测器。",
+  "alt": [
+   "microsoft/PyRIT"
+  ]
+ },
+ {
+  "id": "pyrit",
+  "name": "PyRIT",
+  "zh": "红队攻击工具",
+  "repo": "microsoft/PyRIT",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "微软的生成式 AI 红队工具包，支持自动化扫描、多轮自适应攻击与攻击流程编排。",
+  "tags": [
+   "红队",
+   "多轮攻击",
+   "安全"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不少流程示例依赖 Azure OpenAI 资源；本地跑要自备模型端点，攻击编排配置门槛不低。",
+  "alt": [
+   "NVIDIA/garak"
+  ]
+ },
+ {
+  "id": "giskard",
+  "name": "Giskard",
+  "zh": "智能体测试库",
+  "repo": "Giskard-AI/giskard",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "面向 LLM Agent 的评测与测试库，可自动生成测试用例并做安全扫描与 RAG 检查。",
+  "tags": [
+   "测试生成",
+   "安全扫描",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "v3 为全新重写，v2 的表格/ML 扫描已不再维护；用例生成依赖 LLM 打分，结果有波动。",
+  "alt": [
+   "confident-ai/deepeval"
+  ]
+ },
+ {
+  "id": "openllmetry",
+  "name": "OpenLLMetry",
+  "zh": "链路追踪",
+  "repo": "traceloop/openllmetry",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "基于 OpenTelemetry 的 GenAI 埋点库，为 LLM 调用与工具链自动打标准 span。",
+  "tags": [
+   "可观测",
+   "OTel",
+   "链路追踪"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做埋点与 OTel 导出，界面、存储与告警要另接 Phoenix、Jaeger 或商业后端。",
+  "alt": [
+   "Arize-ai/phoenix"
+  ]
+ },
+ {
+  "id": "langwatch",
+  "name": "LangWatch",
+  "zh": "可观测平台",
+  "repo": "langwatch/langwatch",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "开源的 Agent 可观测与评测平台，trace、回归测试、路由与治理在一套界面里看。",
+  "tags": [
+   "可观测",
+   "追踪",
+   "评测"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "开源版可自托管，路由、治理等高级能力在云版；Agent 链路长时 trace 存储成本要提前规划。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "wandb",
+  "name": "Weights & Biases",
+  "zh": "实验追踪平台",
+  "repo": "wandb/wandb",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "AI 开发实验追踪事实标准，跑评测、记 prompt 版本、对比模型与指标都在同一项目里。",
+  "tags": [
+   "实验追踪",
+   "模型管理",
+   "可视化"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "主打 SaaS，开源核心自托管能力有限；私有数据默认上云，团队协作与私有化按席位收费。",
+  "alt": [
+   "mlflow/mlflow"
+  ]
+ },
+ {
+  "id": "mlflow",
+  "name": "MLflow",
+  "zh": "模型管理平台",
+  "repo": "mlflow/mlflow",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "开源 AI 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。",
+  "tags": [
+   "模型管理",
+   "实验追踪",
+   "评测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "LLM 评测与 prompt 管理是后加模块，深度不及专用评测框架；实验对比 UI 偏传统 ML 习惯。",
+  "alt": [
+   "wandb/wandb"
+  ]
+ },
+ {
+  "id": "openlit",
+  "name": "OpenLIT",
+  "zh": "OTel AI 观测",
+  "repo": "openlit/openlit",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。",
+  "tags": [
+   "OTel",
+   "成本",
+   "护栏"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "埋点覆盖 70+ 集成，但深度分析与报表要接自己的 OTel 后端；成本按调用口径归集，口径需对齐。",
+  "alt": [
+   "traceloop/openllmetry"
+  ]
+ },
+ {
+  "id": "pandaprobe",
+  "name": "PandaProbe",
+  "zh": "Agent 工程平台",
+  "repo": "chirpz-ai/pandaprobe",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "开源 Agent 工程平台，用 trace、评测与指标定位失误，兼容 LangGraph、CrewAI 等。",
+  "tags": [
+   "可观测",
+   "评测",
+   "指标"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "社区版可 Docker 自托管，高级部署在云版；框架集成数量还在追赶主流观测平台。",
+  "alt": [
+   "comet-ml/opik"
+  ]
+ },
+ {
+  "id": "latitude",
+  "name": "Latitude",
+  "zh": "Agent 自愈观测",
+  "repo": "latitude-dev/latitude-llm",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "开源 Agent 可观测平台，定位失败环节后可派发编码 Agent 修复，再按真实 trace 复验。",
+  "tags": [
+   "可观测",
+   "追踪",
+   "自愈"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自托管要起整套后端服务；自动派 Agent 修复依赖其编排链路，误判时可能改错方向。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "openinference",
+  "name": "OpenInference",
+  "zh": "AI 观测埋点规范",
+  "repo": "Arize-ai/openinference",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "Arize 的 OTel AI 埋点规范与库，为 LLM 与 Agent 链路打标准可观测 span。",
+  "tags": [
+   "OTel",
+   "埋点",
+   "语义约定"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "只做埋点与导出，界面、存储与告警要另接 Phoenix 或其他 OTel 后端；新框架的 instrumentation 覆盖不全。",
+  "alt": [
+   "traceloop/openllmetry"
+  ]
+ },
+ {
+  "id": "failproofai",
+  "name": "Failproof",
+  "zh": "Agent 运行时策略",
+  "repo": "FailproofAI/failproofai",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "挂在 Agent 运行时监听每轮 prompt 与工具调用，违规动作可拦截，并从失败里沉淀策略。",
+  "tags": [
+   "运行时",
+   "策略",
+   "审计"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "守护进程在本地热路径，但审计与失败学习默认接 Failproof Cloud；Commons Clause 限制商用转售。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "logfire",
+  "name": "Pydantic Logfire",
+  "zh": "Python 可观测平台",
+  "repo": "pydantic/logfire",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "Pydantic 团队的可观测平台，Python 对象与链路展示清晰，支持导出 OTel 数据。",
+  "tags": [
+   "可观测",
+   "链路追踪",
+   "Python"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "SDK 开源可接任意 OTel 后端，但 UI 与后端闭源，自托管需要另购企业许可。",
+  "alt": [
+   "Arize-ai/phoenix"
+  ]
+ },
+ {
+  "id": "laminar",
+  "name": "Laminar",
+  "zh": "Agent 追踪平台",
+  "repo": "lmnr-ai/lmnr",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "面向 AI Agent 的开源可观测平台，自动追踪主流框架调用，支持信号告警与评测。",
+  "tags": [
+   "可观测",
+   "追踪",
+   "告警"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自托管用 Docker Compose 起多组件，生产部署官方推荐托管版；信号规则要自己用自然语言描述。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "pipelock",
+  "name": "Pipelock",
+  "zh": "Agent 出口防火墙",
+  "repo": "pipelab-org/pipelock",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "Agent 出口防火墙，中介 HTTP/MCP/A2A/WS 流量，防泄露、SSRF 与注入，出签名回执。",
+  "tags": [
+   "出口控制",
+   "审计回执",
+   "防火墙"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "核心 Apache 2.0，企业版能力走 ELv2 许可；只防护经过其中介的流量，旁路调用不在审计范围内。",
+  "alt": [
+   "invariantlabs-ai/mcp-scan"
+  ]
+ },
+ {
+  "id": "ai-infra-guard",
+  "name": "AI-Infra-Guard",
+  "zh": "AI 基础设施红队",
+  "repo": "Tencent/AI-Infra-Guard",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "腾讯全栈 AI 红队平台，扫描 Agent、Skills、MCP 与基础设施，并做 LLM 越狱评测。",
+  "tags": [
+   "红队",
+   "扫描",
+   "MCP 安全"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "扫描规则覆盖 Agent/MCP 面较新，误报需人工判读；部分评测场景依赖指定模型端点，私有部署要自备。",
+  "alt": [
+   "NVIDIA/garak"
+  ]
+ },
+ {
+  "id": "hol-guard",
+  "name": "HOL Guard",
+  "zh": "Agent 运行时护栏",
+  "repo": "hashgraph-online/hol-guard",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "Agent 的运行时杀毒与防火墙，拦截风险工具调用、密钥访问、提示注入、恶意包与可疑 MCP/插件。",
+  "tags": [
+   "护栏",
+   "运行时",
+   "插件扫描"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "静态扫描不能证明本地已装护栏或实时生效；规则库更新速度决定新型攻击的覆盖程度。",
+  "alt": [
+   "protectai/rebuff"
+  ]
+ },
+ {
+  "id": "agentic-security",
+  "name": "Agentic Security",
+  "zh": "Agent 漏洞扫描器",
+  "repo": "msoedov/agentic_security",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "开源红队扫描工具，对着任意 HTTP 端点跑越狱、注入、泄露探针，可在构建流水线里判失败。",
+  "tags": [
+   "红队",
+   "注入探针",
+   "CI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "探针语料以公开攻击集为主，业务自定义攻击要自己补；多步混淆与多模态探针的检出率需用自有业务复测。",
+  "alt": [
+   "microsoft/PyRIT"
+  ]
+ },
+ {
+  "id": "superclue",
+  "name": "SuperCLUE",
+  "zh": "中文模型综合榜",
+  "repo": "CLUEbenchmark/SuperCLUE",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "中文通用大模型综合基准，覆盖语言、专业知识、Agent 与安全四象限，持续发月度与年度榜单。",
+  "tags": [
+   "中文榜单",
+   "综合能力",
+   "Agent"
+  ],
+  "host": "no",
+  "doclang": "中文",
+  "notes": "仓库以报告与官网榜单链接为主，可复现评测套件有限；送测模型与题目可能存在数据污染，分数需谨慎对照。",
+  "alt": [
+   "open-compass/opencompass"
+  ]
+ },
+ {
+  "id": "clawbench",
+  "name": "ClawBench",
+  "zh": "浏览器 Agent 基准",
+  "repo": "TIGER-AI-Lab/ClawBench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "面向浏览器 Agent 的日常上网任务基准：订票、点餐、投递简历、处理邮件，带数据集与榜单。",
+  "tags": [
+   "浏览器 Agent",
+   "任务基准",
+   "榜单"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "任务跑在真实网站上，页面改版会让旧用例失效；轨迹打分要另配裁判模型，结果受其判断影响。",
+  "alt": [
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "cot-hub",
+  "name": "Chain-of-Thought Hub",
+  "zh": "推理对比基准",
+  "repo": "FranxYao/chain-of-thought-hub",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "用思维链提示对比各 LLM 的复杂推理能力，汇集 GSM8K 等数学与推理题上的跑分脚本。",
+  "tags": [
+   "推理",
+   "数学",
+   "对比"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库停留在 2023–2024 年的模型与版本，跑分只作历史参考；新模型复现要自行更新依赖与提示模板。",
+  "alt": [
+   "EleutherAI/lm-evaluation-harness"
+  ]
+ },
+ {
+  "id": "osworld",
+  "name": "OSWorld",
+  "zh": "电脑操作基准",
+  "repo": "xlang-ai/OSWorld",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "在真实电脑环境里考多模态 Agent 完成开放任务，覆盖图形界面、命令行与应用操作。",
+  "tags": [
+   "Agent 基准",
+   "电脑操作",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "整套任务要搭虚拟机/沙箱环境，部署繁琐；题项年代较早，部分常见操作已被新模型刷高分。",
+  "alt": [
+   "THUDM/AgentBench"
+  ]
+ },
+ {
+  "id": "chinese-llm-benchmark",
+  "name": "Chinese LLM Benchmark",
+  "zh": "中文大模型评测榜",
+  "repo": "jeinlee1991/chinese-llm-benchmark",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "持续更新的中文大模型能力榜单，覆盖通用、教育、医疗等维度，聚合多家模型跑分。",
+  "tags": [
+   "榜单",
+   "中文评测",
+   "基准"
+  ],
+  "host": "no",
+  "doclang": "中文",
+  "notes": "分数随模型版本与供应商接口波动，复测口径与题目更新频率需看仓库说明；不宜直接当作横向选型依据。",
+  "alt": [
+   "open-compass/opencompass"
+  ]
+ },
+ {
+  "id": "llm-as-a-verifier",
+  "name": "LLM-as-a-Verifier",
+  "zh": "LLM 验证器框架",
+  "repo": "llm-as-a-verifier/llm-as-a-verifier",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "通用验证框架，不再训练额外模型，用 LLM 给 Agent 输出打细粒度反馈，跨编码/机器人/医疗基准。",
+  "tags": [
+   "LLM-as-judge",
+   "验证",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "打分质量依赖裁判模型本身，不同模型判分有波动；反馈粒度细，但仍需人工抽检对齐口径。",
+  "alt": [
+   "promptfoo/promptfoo"
+  ]
+ },
+ {
+  "id": "tracely",
+  "name": "Tracely",
+  "zh": "Trace 回归门禁",
+  "repo": "Jwuthri/Tracely-ai",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "Trace 原生的 Agent CI/CD，线上失败聚合成问题、冻结成可回放用例，作为门禁卡住 PR。",
+  "tags": [
+   "CI",
+   "回归测试",
+   "回放"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自托管要起 Postgres、ClickHouse、Redis、MinIO 一整套；回放用例依赖原始 trace 与外部依赖可复现。",
+  "alt": [
+   "promptfoo/promptfoo"
+  ]
+ },
+ {
+  "id": "ragaai-catalyst",
+  "name": "RagaAI Catalyst",
+  "zh": "评测观测 SDK",
+  "repo": "raga-ai-hub/RagaAI-Catalyst",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "Python SDK 管理 Agent/LLM 数据集、评测、追踪与护栏，结果上传仪表盘做分析。",
+  "tags": [
+   "评测",
+   "追踪",
+   "护栏",
+   "Agent"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "埋点 SDK 开源，仪表盘与高级分析多依赖其云服务，私有化部署文档有限；业务指标要自己定义。",
+  "alt": [
+   "Arize-ai/phoenix"
+  ]
+ },
+ {
+  "id": "evidently",
+  "name": "Evidently",
+  "zh": "ML/LLM 评测监控",
+  "repo": "evidentlyai/evidently",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "开源 Python 库评测、测试与监控 ML 和 LLM 系统，100+ 内置指标出数据与报告。",
+  "tags": [
+   "评测",
+   "指标",
+   "监控"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "内置指标偏表格与通用文本，业务打分要自定义；LLM 类指标依赖模型判断，结果会有波动。",
+  "alt": [
+   "confident-ai/deepeval"
+  ]
+ },
+ {
+  "id": "future-agi",
+  "name": "Future AGI",
+  "zh": "评测观测一体化平台",
+  "repo": "future-agi/future-agi",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "开源端到端平台，追踪、评测、仿真、数据集、网关与护栏跑在同一反馈闭环里，可自托管。",
+  "tags": [
+   "评测",
+   "仿真",
+   "平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "功能面铺得广，单模块深度不及专用工具；默认单机 Docker 配 2 核 4G，数据量大要提前扩存储。",
+  "alt": [
+   "langfuse/langfuse"
+  ]
+ },
+ {
+  "id": "superagent-sdk",
+  "name": "Superagent SDK",
+  "zh": "应用安全防护 SDK",
+  "repo": "superagent-ai/superagent",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "运行时拦截提示注入与危险工具调用，自动脱敏 PII 密钥，并可跑红队场景用例。",
+  "tags": [
+   "注入防护",
+   "脱敏",
+   "红队"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "SDK 开源，但规则判定与红队扫描主要走 superagent.sh 云端 API，使用前需申请密钥。",
+  "alt": [
+   "agentic-security",
+   "ai-infra-guard"
+  ]
+ },
+ {
+  "id": "jailbreak-llms",
+  "name": "In-the-Wild Jailbreak Prompts",
+  "zh": "越狱提示数据集",
+  "repo": "verazuo/jailbreak_llms",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "采集 1.5 万条真实聊天提示并标注出 1405 条越狱样本，供红队评测与学术研究。",
+  "tags": [
+   "越狱样本",
+   "红队",
+   "数据集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "样本只覆盖 2022 至 2023 年的平台言论，不含新型攻击；仓库仅供研究，不得用于绕过防护。",
+  "alt": [
+   "garak",
+   "giskard"
+  ]
+ },
+ {
+  "id": "seed-tts-eval",
+  "name": "seed-tts-eval",
+  "zh": "TTS 语音评测集",
+  "repo": "BytedanceSpeech/seed-tts-eval",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "零样本 TTS 与语音转换的客观测试集和脚本，按词错率与说话人相似度打分。",
+  "tags": [
+   "TTS",
+   "语音评测",
+   "基准集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "评测要另配 Whisper/Paraformer 识别模型与说话人验证权重；测试集停留在 2024 年版本。",
+  "alt": [
+   "evalscope",
+   "lighteval"
+  ]
+ },
+ {
+  "id": "coze-loop",
+  "name": "Coze Loop",
+  "zh": "智能体评估监控平台",
+  "repo": "coze-dev/coze-loop",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "面向 AI Agent 的全链路工具，覆盖提示词调试、多维评估与部署后监控优化，开源版可 Docker 部署。",
+  "tags": [
+   "Agent 评估",
+   "监控",
+   "提示词管理"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "开源版只开放基础模块，部分分析与评测能力对应商业版；评测打分要接指定模型端点。",
+  "alt": [
+   "langfuse",
+   "phoenix"
+  ]
+ },
+ {
+  "id": "trulens",
+  "name": "TruLens",
+  "zh": "LLM 评估追踪库",
+  "repo": "truera/trulens",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "装饰器埋点记录每步输入输出与成本，用反馈函数和 LLM 裁判打分，跨版本对比 RAG 与 Agent。",
+  "tags": [
+   "评估",
+   "反馈函数",
+   "OTel"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "判定规则靠反馈函数自行编写；Snowflake Cortex 等云端看板为可选，OTel trace 可导出到自有后端。",
+  "alt": [
+   "ragas",
+   "deepeval"
+  ]
+ },
+ {
+  "id": "nemo-guardrails",
+  "name": "NeMo Guardrails",
+  "zh": "LLM 可编程护栏",
+  "repo": "NVIDIA-NeMo/Guardrails",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "用 Colang 规则为对话应用加输入输出护栏，限定话题、路径与风格，拦截越界请求与不当回应。",
+  "tags": [
+   "护栏",
+   "对话策略",
+   "可控生成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "规则需按业务逐条编写与回归；护栏主要约束对话流，工具调用与多模态风险要另配策略。",
+  "alt": [
+   "hol-guard",
+   "superagent-sdk"
+  ]
+ },
+ {
+  "id": "adversarial-robustness-toolbox",
+  "name": "ART",
+  "zh": "对抗鲁棒性库",
+  "repo": "Trusted-AI/adversarial-robustness-toolbox",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "覆盖逃逸、投毒、模型抽取与推断攻击的攻防工具，多框架多数据类型，供红蓝队做鲁棒性评估。",
+  "tags": [
+   "对抗攻击",
+   "鲁棒性",
+   "红队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "面向通用机器学习模型，LLM 专属越狱与提示注入探针覆盖有限；攻击成功不等于线上真实可利用。",
+  "alt": [
+   "garak",
+   "giskard"
+  ]
+ },
+ {
+  "id": "vlmevalkit",
+  "name": "VLMEvalKit",
+  "zh": "多模态评测工具包",
+  "repo": "open-compass/VLMEvalKit",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "一行命令评测视觉语言大模型，内置多基准数据集，支持精确匹配与 LLM 答案抽取两类打分。",
+  "tags": [
+   "多模态",
+   "基准评测",
+   "排行榜"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "评测显存与推理耗时随模型规模上升；榜单成绩受后端模型与打分脚本版本影响，跨榜对比需对齐口径。",
+  "alt": [
+   "evalscope",
+   "lighteval"
+  ]
+ }
 ]

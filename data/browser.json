@@ -1,926 +1,1409 @@
 [
-  {
-    "id": "browser-use",
-    "name": "Browser Use",
-    "zh": "浏览器 Agent 框架",
-    "repo": "browser-use/browser-use",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "用 LLM 直接操作真实浏览器，DOM 加视觉混合定位，Python 上手最快的一条路。",
-    "tags": [
-      "浏览器",
-      "自动化",
-      "Agent"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "页面结构一变就容易点错，生产要加断言和重试，别把关键流程裸交给它。",
-    "alt": [
-      "stagehand"
-    ]
-  },
-  {
-    "id": "stagehand",
-    "name": "Stagehand",
-    "zh": "AI 浏览器 SDK",
-    "repo": "browserbase/stagehand",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "在 Playwright 上加一层自然语言动作，代码仍可控，TypeScript 项目接得最顺。",
-    "tags": [
-      "浏览器",
-      "Playwright",
-      "SDK"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "复杂交互仍要手写 action，纯自然语言只覆盖常见路径，别指望全自动。"
-  },
-  {
-    "id": "skyvern",
-    "name": "Skyvern",
-    "zh": "视觉 RPA 平台",
-    "repo": "Skyvern-AI/skyvern",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。",
-    "tags": [
-      "RPA",
-      "视觉",
-      "自动化"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "每一步都调视觉模型，批量任务成本比写脚本高一个量级，先算账再上。"
-  },
-  {
-    "id": "crawl4ai",
-    "name": "Crawl4AI",
-    "zh": "LLM 友好爬虫",
-    "repo": "unclecode/crawl4ai",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "把网页转成干净 markdown，自带抽取、分块和并发，喂 RAG 最省事的一档。",
-    "tags": [
-      "爬虫",
-      "Markdown",
-      "RAG"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "反爬站点要自己配代理和指纹，默认配置跑不动大站，别拿它硬刚 Cloudflare。",
-    "alt": [
-      "firecrawl"
-    ]
-  },
-  {
-    "id": "firecrawl",
-    "name": "Firecrawl",
-    "zh": "网页抓取 API",
-    "repo": "firecrawl/firecrawl",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "整站抓取并输出 markdown 或结构化数据，云版和自托管都有，接工作流快。",
-    "tags": [
-      "抓取",
-      "API",
-      "结构化"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "自托管要 Redis 加 Playwright，机器开销不小；云版按页计费，抓大站先估算。"
-  },
-  {
-    "id": "jina-reader",
-    "name": "Jina Reader",
-    "zh": "网页转 Markdown",
-    "repo": "jina-ai/reader",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "给一个 URL 就返回干净 markdown，r.jina.ai 前缀直接用，不用自己部署。",
-    "tags": [
-      "解析",
-      "Markdown",
-      "Reader"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "云端服务有速率限制，开源版只是简化实现，复杂页面效果差一截。"
-  },
-  {
-    "id": "scrapegraph-ai",
-    "name": "ScrapeGraphAI",
-    "zh": "LLM 抓取管道",
-    "repo": "ScrapeGraphAI/Scrapegraph-ai",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "用图结构声明抓取流程，节点里让 LLM 抽字段，多页结构化采集写起来快。",
-    "tags": [
-      "抓取",
-      "抽取",
-      "图"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "每页都过一遍模型，页数一多账单比写 CSS 选择器贵得多。"
-  },
-  {
-    "id": "open-interpreter",
-    "name": "Open Interpreter",
-    "zh": "自然语言操作电脑",
-    "repo": "OpenInterpreter/open-interpreter",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "一句话让它在本地写代码、跑命令、改文件，相当于长出手的聊天框。",
-    "tags": [
-      "电脑操作",
-      "本地",
-      "代码执行"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "默认权限很大，必须放容器里跑；Windows 上体验明显弱于 macOS。"
-  },
-  {
-    "id": "mobile-agent",
-    "name": "Mobile-Agent",
-    "zh": "手机 GUI Agent",
-    "repo": "X-PLUG/MobileAgent",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "看屏幕截图操作安卓 App，跨应用完成订票、点外卖这类多步任务。",
-    "tags": [
-      "移动端",
-      "GUI",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "要真机或模拟器加 ADB，长链路任务成功率还不稳定，只能当实验。"
-  },
-  {
-    "id": "ui-tars-desktop",
-    "name": "UI-TARS Desktop",
-    "zh": "桌面 Agent",
-    "repo": "bytedance/UI-TARS-desktop",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "字节开源的多模态桌面 Agent 栈，模型与桌面端工具链配套交付。",
-    "tags": [
-      "桌面",
-      "GUI",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "桌面端与 UI-TARS 模型配套使用，跨应用操作的稳定性受屏幕分辨率与控件样式影响。",
-    "alt": [
-      "microsoft/OmniParser"
-    ]
-  },
-  {
-    "id": "omniparser",
-    "name": "OmniParser",
-    "zh": "屏幕解析",
-    "repo": "microsoft/OmniParser",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "把截图解析成带坐标的 UI 元素，给纯视觉 GUI Agent 当感知层。",
-    "tags": [
-      "屏幕解析",
-      "GUI",
-      "视觉"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "需下载视觉模型权重，本地推理建议带 GPU；只出元素框，动作执行要另配 Agent。",
-    "alt": [
-      "bytedance/UI-TARS-desktop"
-    ]
-  },
-  {
-    "id": "agent-zero",
-    "name": "Agent Zero",
-    "zh": "本地沙箱 Agent",
-    "repo": "agent0ai/agent-zero",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "自带 Linux 工作区的开源 Agent，终端、浏览器、桌面应用都能操作。",
-    "tags": [
-      "桌面",
-      "沙箱",
-      "本地执行"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "桌面组件跑在 Docker 沙箱里，挂载本机文件要手动授权；模型需自备 API key。",
-    "alt": [
-      "openinterpreter/openinterpreter"
-    ]
-  },
-  {
-    "id": "llm-scraper",
-    "name": "LLM Scraper",
-    "zh": "网页结构化抽取",
-    "repo": "mishushakov/llm-scraper",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "TS 库按 Zod/JSON Schema 定义字段，配合 Playwright 用 LLM 抽取结构化数据。",
-    "tags": [
-      "抽取",
-      "结构化",
-      "Playwright"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "每页都要过一遍模型，批量抓取的模型成本不低；字段名选错时抽取结果会静默缺失，需要加校验。",
-    "alt": [
-      "raznem/parsera"
-    ]
-  },
-  {
-    "id": "apify-mcp-server",
-    "name": "Apify MCP Server",
-    "zh": "Apify 采集桥",
-    "repo": "apify/apify-mcp-server",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "把 Apify 商店现成的爬虫和自动化 Actor 暴露给 MCP Agent，抓取社媒、地图、电商等站点。",
-    "tags": [
-      "MCP",
-      "爬虫市场",
-      "结构化"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "需要 Apify 账号和 Token，Actor 在云端按运行计费；自写抓取能力仍受平台配额与目标站点反爬限制。"
-  },
-  {
-    "id": "cyberscraper-2077",
-    "name": "CyberScraper 2077",
-    "zh": "LLM 网页抓取器",
-    "repo": "itsOwen/CyberScraper-2077",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "Streamlit 界面 LLM 爬虫，接 OpenAI/Gemini/Ollama，按提示词抽取网页数据。",
-    "tags": [
-      "爬虫",
-      "Streamlit",
-      "多模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "开源模型抽取效果依赖本机算力和提示词调优；带 GUI 适合轻量采集，大规模并发与反爬要另加代理和队列。"
-  },
-  {
-    "id": "crw",
-    "name": "fastCRW",
-    "zh": "Rust 抓取 API",
-    "repo": "fastcrw/crw",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "Rust 单二进制的抓取、爬取与搜索 API，输出 markdown 或 JSON，可自托管也可接托管服务。",
-    "tags": [
-      "爬虫",
-      "Markdown",
-      "Rust"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "本地二进制功能有限，完整渲染与反爬能力走托管 API 按额度计费；AGPL 许可，自托管前先确认条款。",
-    "alt": [
-      "firecrawl/firecrawl"
-    ]
-  },
-  {
-    "id": "parsera",
-    "name": "Parsera",
-    "zh": "轻量 LLM 抓取",
-    "repo": "raznem/parsera",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "轻量 Python 抓取库，声明要抽的元素字段，由 LLM 从网页产出结构化结果，支持 Docker 运行。",
-    "tags": [
-      "抽取",
-      "Python",
-      "LLM"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "GPL-2.0 许可，闭源商用需评估合规；动态渲染页面要自己接 Playwright 会话，抽取准确率依赖所选模型。"
-  },
-  {
-    "id": "fetcher-mcp",
-    "name": "Fetcher MCP",
-    "zh": "渲染取数 MCP",
-    "repo": "jae-jae/fetcher-mcp",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "用 Playwright 无头浏览器渲染页面后取正文内容的 MCP 服务，给 Agent 提供网页读取能力。",
-    "tags": [
-      "MCP",
-      "渲染",
-      "正文提取"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "只取页面内容，不保留登录态和交互流程；渲染等待时长需按页面调，SPA 慢加载内容可能抓不全。"
-  },
-  {
-    "id": "agentql",
-    "name": "AgentQL",
-    "zh": "网页元素查询语言",
-    "repo": "tinyfish-io/agentql",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "类查询语言描述页面元素，配合 Playwright 定位与抽取，提供 Python/JS SDK 和调试器。",
-    "tags": [
-      "查询语言",
-      "Playwright",
-      "抽取"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "云端查询接口按用量计费，本地 SDK 仍要自己跑浏览器；选择器靠查询语句维护，页面大改后需重新调试。",
-    "alt": [
-      "browserbase/stagehand"
-    ]
-  },
-  {
-    "id": "webclaw",
-    "name": "Webclaw",
-    "zh": "本地网页抽取引擎",
-    "repo": "0xMassi/webclaw",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "Rust 本地抽取工具，CLI/REST/MCP 三用，把站点转成 markdown、JSON 和上下文。",
-    "tags": [
-      "Markdown",
-      "Rust",
-      "MCP"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "AGPL-3.0 许可，商用集成要看条款；JS 重渲染页面仍需自带浏览器渲染链路，反爬站点要另配代理。",
-    "alt": [
-      "jina-ai/reader"
-    ]
-  },
-  {
-    "id": "douyin-tiktok-download-api",
-    "name": "Douyin TikTok Download API",
-    "zh": "短视频采集 API",
-    "repo": "Evil0ctal/Douyin_TikTok_Download_API",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "自托管的抖音、TikTok、B 站采集与无水印下载接口，附带 MCP 服务与控制台。",
-    "tags": [
-      "采集",
-      "无水印下载",
-      "MCP"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "平台接口与反爬随时变动，身份池需自行维护；抓取内容的版权与用途由使用者自行承担。",
-    "alt": [
-      "unclecode/crawl4ai"
-    ]
-  },
-  {
-    "id": "trendradar",
-    "name": "TrendRadar",
-    "zh": "热点舆情监控",
-    "repo": "sansan0/TrendRadar",
-    "type": "浏览器与操作",
-    "sub": "数据采集",
-    "summary": "聚合多平台热榜、RSS 与联网搜索，按关键词和 AI 筛选后推送简报与预警。",
-    "tags": [
-      "热点监控",
-      "RSS",
-      "简报"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "各平台数据源稳定性不一，失效需手动补源；AI 简报质量取决于所接模型，GPL-3.0 协议注意分发要求。"
-  },
-  {
-    "id": "moli",
-    "name": "Moli",
-    "zh": "Rust 浏览器内核",
-    "repo": "lexmount/moli",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "基于 Servo 内核的独立浏览器，非 Chromium 套壳，面向 Agent 自动化，主打高兼容与低占用。",
-    "tags": [
-      "浏览器内核",
-      "Servo",
-      "Rust"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "表格、公式等复杂页面的抽取质量仍落后 Chromium；兼容通过率随版本波动，关键流程需要自行复测。",
-    "alt": [
-      "lightpanda-io/browser"
-    ]
-  },
-  {
-    "id": "crawlee",
-    "name": "Crawlee",
-    "zh": "爬虫与自动化库",
-    "repo": "apify/crawlee",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "Node.js 爬虫与自动化库，接 Playwright/Puppeteer/裸 HTTP，队列和反爬自带。",
-    "tags": [
-      "爬虫",
-      "Playwright",
-      "Node.js"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "浏览器方案仍依赖 Chromium 与对应驱动版本；大站反爬要自己配代理池和指纹，默认配置过不了强风控。",
-    "alt": [
-      "unclecode/crawl4ai"
-    ]
-  },
-  {
-    "id": "browser-skill",
-    "name": "BrowserSkill",
-    "zh": "浏览器技能桥",
-    "repo": "Tencent/BrowserSkill",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "CLI 加扩展把带 shell 的 Agent 接到 Chrome/Edge，借用现有登录态在独立窗口操作。",
-    "tags": [
-      "CLI",
-      "扩展",
-      "登录态"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "操作走本机浏览器，任务标签可借可还；页面控件读不到时需要人工接管，任务回放仅存单段 MP4。"
-  },
-  {
-    "id": "playwriter",
-    "name": "Playwriter",
-    "zh": "常驻浏览器桥",
-    "repo": "remorses/playwriter",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "扩展加 CLI/MCP 连接常驻 Chrome，在有状态沙箱跑 Playwright 片段，保留登录与插件。",
-    "tags": [
-      "Playwright",
-      "MCP",
-      "扩展"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "连的是本机常驻 Chrome，杀进程或换 Profile 会话就丢；沙箱片段能力受 Playwright API 边界限制。"
-  },
-  {
-    "id": "obscura",
-    "name": "Obscura",
-    "zh": "反检测无头浏览器",
-    "repo": "h4ckf0r0day/obscura",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "Rust 写的隐身无头浏览器，自带 V8 渲染和 CDP 端点，给 Agent 自动化与反爬取数用。",
-    "tags": [
-      "无头浏览器",
-      "反检测",
-      "Rust"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "原生渲染对站点特性的覆盖按构建版本有差异，WebGL 等能力有限制；反检测指纹仍可能被新版风控识别。"
-  },
-  {
-    "id": "nanobrowser",
-    "name": "Nanobrowser",
-    "zh": "开源浏览器 Agent",
-    "repo": "nanobrowser/nanobrowser",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "装在 Chrome/Edge 里的开源 Agent，用你已登录的浏览器完成填表、下单等日常网页任务。",
-    "tags": [
-      "浏览器扩展",
-      "Chrome",
-      "Agent"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "扩展跑在真实浏览器里，登录态和 Cookie 都在本机；本地小模型上下文要留够 16k 以上，简单任务才稳。",
-    "alt": [
-      "browser-use/browser-use"
-    ]
-  },
-  {
-    "id": "stealth-browser-mcp",
-    "name": "Stealth Browser MCP",
-    "zh": "隐身浏览器 MCP",
-    "repo": "vibheksoni/stealth-browser-mcp",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "经 MCP 与 CDP 驱动隐身 Chrome 系浏览器，做导航、网络钩子、DOM 抽取和页面克隆。",
-    "tags": [
-      "MCP",
-      "CDP",
-      "反检测"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "基于 nodriver 绕风控，Cloudflare 等强验证仍可能弹验证码；坐标和 DOM 定位随页面改版容易失效。"
-  },
-  {
-    "id": "lightpanda",
-    "name": "Lightpanda",
-    "zh": "自研无头浏览器",
-    "repo": "lightpanda-io/browser",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "Zig 从零写的无头浏览器，不走 Chromium 进程，给 Agent 跑自动化和抓取更轻更快。",
-    "tags": [
-      "无头浏览器",
-      "Zig",
-      "CDP"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "不是 Chromium 分叉，部分现代 JS 框架和 WebGL 支持不全，复杂站点要先跑兼容性再上生产。",
-    "alt": [
-      "lexmount/moli"
-    ]
-  },
-  {
-    "id": "page-agent",
-    "name": "Page Agent",
-    "zh": "网页内 Agent",
-    "repo": "alibaba/page-agent",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "注入网页的 JS Agent，读 DOM 文本用自然语言填表单、走流程，无需截图或多模态模型。",
-    "tags": [
-      "DOM",
-      "网页内",
-      "表单"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "纯文本定位读不到 Canvas 或自绘控件；跨标签任务要装扩展，自带 MCP 服务仍处 Beta。",
-    "alt": [
-      "browserbase/stagehand"
-    ]
-  },
-  {
-    "id": "ai-goofish-monitor",
-    "name": "AI Goofish Monitor",
-    "zh": "闲鱼商品监控",
-    "repo": "Usagi-org/ai-goofish-monitor",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "Playwright 加大模型的闲鱼监控系统，定时扫商品、AI 研判并通知，自带后台管理界面。",
-    "tags": [
-      "闲鱼",
-      "监控",
-      "Playwright"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "依赖闲鱼登录态 Cookie，风控和验证码出现时流程会断；页面改版后选择器要跟着改，频繁操作易触发账号限制。"
-  },
-  {
-    "id": "ego-lite",
-    "name": "Ego Lite",
-    "zh": "共享浏览器空间",
-    "repo": "citrolabs/ego-lite",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "人和 Agent 共用一个浏览器，Agent 在隔离空间跑任务，直接复用你已登录的标签页。",
-    "tags": [
-      "共享会话",
-      "隔离空间",
-      "浏览器"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "Agent 能读到你的登录态和标签页，误操作会影响真实账号；客户端目前以 macOS 安装包为主。"
-  },
-  {
-    "id": "agent-browser",
-    "name": "Agent Browser",
-    "zh": "浏览器操作 CLI",
-    "repo": "vercel-labs/agent-browser",
-    "type": "浏览器与操作",
-    "sub": "浏览器自动化",
-    "summary": "给 AI Agent 的浏览器命令行：开页面、读无障碍树、按元素执行点击与输入。",
-    "tags": [
-      "CLI",
-      "无障碍树",
-      "浏览器"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只暴露无障碍树里读得到的控件，纯 Canvas 或自绘页面定位不到；下一步动作仍要 Agent 自己规划。",
-    "alt": [
-      "nanobrowser/nanobrowser"
-    ]
-  },
-  {
-    "id": "agent-desktop",
-    "name": "Agent Desktop",
-    "zh": "桌面操作 CLI",
-    "repo": "vercel-labs/agent-desktop",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "让 Agent 通过 OS 无障碍树查看并操作 macOS、Windows、Linux 桌面应用的命令行工具。",
-    "tags": [
-      "桌面",
-      "无障碍树",
-      "CLI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "靠无障碍树读控件，自绘界面和游戏读不到元素；跨平台覆盖程度不一，部分功能需手动开辅助权限。"
-  },
-  {
-    "id": "computer-use-ootb",
-    "name": "Computer Use OOTB",
-    "zh": "开箱桌面 Agent",
-    "repo": "showlab/computer_use_ootb",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "开箱即用的 Win/macOS 桌面 GUI Agent，可接 Claude 电脑用模型，也能跑本地视觉模型。",
-    "tags": [
-      "GUI Agent",
-      "桌面",
-      "开箱即用"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "演示任务偏研究场景，长流程稳定性一般；本地模型需要 GPU，接云端模型则要自备 API 额度。"
-  },
-  {
-    "id": "ghost-os",
-    "name": "Ghost OS",
-    "zh": "无障碍电脑操作",
-    "repo": "ghostwright/ghost-os",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "macOS 原生电脑操作方案，走无障碍接口读控件，不依赖截图，给 Agent 提供可调用的动作工具。",
-    "tags": [
-      "macOS",
-      "无障碍",
-      "MCP"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仅支持 macOS 14 以上，靠无障碍树识别控件；授权后 Agent 对桌面操作范围较大，需要自行限制边界。"
-  },
-  {
-    "id": "showui",
-    "name": "ShowUI",
-    "zh": "界面动作模型",
-    "repo": "showlab/ShowUI",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "轻量端到端视觉-语言-动作模型，识别截图控件并输出操作坐标，给 GUI Agent 当感知执行层。",
-    "tags": [
-      "VLA",
-      "屏幕解析",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "需下载模型权重，本地推理建议带 GPU；只出元素框和动作，任务规划与重试要另配上层 Agent。",
-    "alt": [
-      "microsoft/OmniParser"
-    ]
-  },
-  {
-    "id": "agent-s",
-    "name": "Agent S",
-    "zh": "开源桌面 Agent",
-    "repo": "simular-ai/Agent-S",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "开源电脑操作 Agent，可在本机沙箱配本地 Ollama 模型离线跑，也能接云端模型操作桌面。",
-    "tags": [
-      "CUA",
-      "本地模式",
-      "沙箱"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "本机模式要跑视觉模型，显存吃紧时速度很慢；跨应用长链路成功率受界面样式和分辨率影响。"
-  },
-  {
-    "id": "open-computer-use",
-    "name": "Open Computer Use",
-    "zh": "沙箱电脑操作",
-    "repo": "e2b-dev/open-computer-use",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "在 E2B 桌面沙箱里用开源 LLM 操控云端 Linux 电脑，键鼠加命令行，可随时暂停插话。",
-    "tags": [
-      "沙箱",
-      "CUA",
-      "云端桌面"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "桌面环境跑在 E2B 云端沙箱，实例按时计费；接本地模型要自备推理能力，沙箱外的本机文件默认访问不到。"
-  },
-  {
-    "id": "mai-ui",
-    "name": "MAI-UI",
-    "zh": "通义 GUI 模型",
-    "repo": "Tongyi-MAI/MAI-UI",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "通义的 GUI 基础模型，一套权重统一手机、电脑、浏览器和网页检索场景，8B/2B 已开放。",
-    "tags": [
-      "GUI 模型",
-      "通义",
-      "多平台"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型侧重界面感知与动作预测，工程化执行链路要自己搭；小尺寸模型在复杂页面上的定位准确率有限。"
-  },
-  {
-    "id": "windows-mcp",
-    "name": "Windows-MCP",
-    "zh": "Windows MCP",
-    "repo": "CursorTouch/Windows-MCP",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "给 MCP 客户端用的 Windows 电脑操作服务，读屏幕、点按输入、操控本机桌面程序。",
-    "tags": [
-      "Windows",
-      "MCP",
-      "桌面自动化"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "只覆盖 Windows，截图坐标系受 DPI 缩放影响容易点偏；需授予辅助功能权限，部分新版控件识别不全。"
-  },
-  {
-    "id": "longhorizon-harness",
-    "name": "LongHorizon Harness",
-    "zh": "长程任务外壳",
-    "repo": "AMAP-ML/LongHorizon-Harness",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "给编码 Agent 套的长程电脑操作外壳，跨桌面应用和终端长时间跑，存状态、可检查点恢复。",
-    "tags": [
-      "长程任务",
-      "检查点",
-      "CUA"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "外壳依赖 Claude Code、Codex 等宿主 Agent，自身不提供模型；长时间运行的状态校验和审计规则要自行配置。"
-  },
-  {
-    "id": "turix-cua",
-    "name": "TuriX CUA",
-    "zh": "桌面动作 Agent",
-    "repo": "TurixAI/TuriX-CUA",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "对话式桌面电脑操作 Agent，看屏幕理解界面后执行点击、输入等动作，支持视觉模型驱动。",
-    "tags": [
-      "CUA",
-      "GUI",
-      "视觉模型"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "视觉定位受屏幕分辨率与控件缩放影响，坐标偏移会连锁走错步；复杂跨应用流程仍需人工兜底。"
-  },
-  {
-    "id": "fara",
-    "name": "Fara",
-    "zh": "微软 CUA 模型",
-    "repo": "microsoft/fara",
-    "type": "浏览器与操作",
-    "sub": "电脑操作",
-    "summary": "微软的电脑操作模型家族，4B/9B/27B 权重开放，配套网页任务评测集与结果校验器。",
-    "tags": [
-      "CUA",
-      "开源权重",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "模型只出感知和动作建议，落地要另接执行环境；27B 本地推理建议带 GPU，评测成绩不等于真实任务成功率。",
-    "alt": [
-      "showlab/ShowUI"
-    ]
-  },
-  {
-    "id": "roubao",
-    "name": "Roubao",
-    "zh": "iOS 手机 Agent",
-    "repo": "Turbo1123/roubao",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "开源 iPhone Agent，看屏幕点按输入、跨 App 完成任务，运行时免 Wi-Fi、越狱和额外硬件。",
-    "tags": [
-      "iOS",
-      "Agent",
-      "开源"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "首次配置仍需 Mac 加 USB 授权，仅支持 iOS 26 以上；界面控制受系统授权范围约束，仓库为 AGPL 许可。"
-  },
-  {
-    "id": "andee",
-    "name": "Andee",
-    "zh": "免 Root 手机端",
-    "repo": "kuafuai/andee",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "住进手机或 Mac 的 Agent，不开 Root、不接集成，靠无障碍和悬浮窗像人一样操作任意 App。",
-    "tags": [
-      "移动端",
-      "无障碍",
-      "免 Root"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "需手动授予无障碍和悬浮窗权限，记忆与密钥留在本机；高版本系统对后台无障碍服务有限制，跨 App 操作可能被打断。"
-  },
-  {
-    "id": "mobile-mcp",
-    "name": "Mobile MCP",
-    "zh": "手机操作 MCP",
-    "repo": "mobile-next/mobile-mcp",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "MCP 服务让 Agent 驱动 iOS/安卓的模拟器、仿真器和真机，按无障碍快照或截图坐标点按输入。",
-    "tags": [
-      "移动端",
-      "MCP",
-      "真机"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "真机和模拟器要自己接 ADB 或 XCTest 环境；截图坐标受分辨率和缩放影响，跨机型适配需逐一验证。",
-    "alt": [
-      "software-mansion/argent"
-    ]
-  },
-  {
-    "id": "argent",
-    "name": "Argent",
-    "zh": "移动设备调试 MCP",
-    "repo": "software-mansion/argent",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "MCP 服务控制 iOS 模拟器、安卓模拟器、Mac 应用和电视，供 Agent 调试与驱动跨端界面。",
-    "tags": [
-      "MCP",
-      "模拟器",
-      "跨端"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "面向调试与自动化场景，真机能力有限；安卓 TV、Apple TV 等外设需要对应开发环境和签名配置。"
-  },
-  {
-    "id": "mobile-use",
-    "name": "Mobile Use",
-    "zh": "双端手机 Agent",
-    "repo": "minitap-ai/mobile-use",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "让 AI 像人一样操作真实安卓和 iOS App，基于 LangGraph 编排多步手机任务。",
-    "tags": [
-      "移动端",
-      "LangGraph",
-      "GUI"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "依赖视觉模型读屏，截图分辨率与字体缩放会影响点击定位；设备连接和模型 API 需自备，部分 App 有权限限制。"
-  },
-  {
-    "id": "mobilerun",
-    "name": "Mobilerun",
-    "zh": "真机移动框架",
-    "repo": "droidrun/mobilerun",
-    "type": "浏览器与操作",
-    "sub": "移动端 Agent",
-    "summary": "在真实安卓/iOS 设备上跑移动 Agent 的框架，提供读屏、点按、滑动、输入和规划工具。",
-    "tags": [
-      "真机",
-      "自动化",
-      "QA"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "需要真机或模拟器接入，设备集群和并发要自己搭；长链路任务在不同 App 间跳转时成功率波动较大。"
-  }
+ {
+  "id": "browser-use",
+  "name": "Browser Use",
+  "zh": "浏览器 Agent 框架",
+  "repo": "browser-use/browser-use",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "用 LLM 直接操作真实浏览器，DOM 加视觉混合定位，Python 上手最快的一条路。",
+  "tags": [
+   "浏览器",
+   "自动化",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "页面结构一变就容易点错，生产要加断言和重试，别把关键流程裸交给它。",
+  "alt": [
+   "stagehand"
+  ]
+ },
+ {
+  "id": "stagehand",
+  "name": "Stagehand",
+  "zh": "AI 浏览器 SDK",
+  "repo": "browserbase/stagehand",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "在 Playwright 上加一层自然语言动作，代码仍可控，TypeScript 项目接得最顺。",
+  "tags": [
+   "浏览器",
+   "Playwright",
+   "SDK"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "复杂交互仍要手写 action，纯自然语言只覆盖常见路径，别指望全自动。"
+ },
+ {
+  "id": "skyvern",
+  "name": "Skyvern",
+  "zh": "视觉 RPA 平台",
+  "repo": "Skyvern-AI/skyvern",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。",
+  "tags": [
+   "RPA",
+   "视觉",
+   "自动化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每一步都调视觉模型，批量任务成本比写脚本高一个量级，先算账再上。"
+ },
+ {
+  "id": "crawl4ai",
+  "name": "Crawl4AI",
+  "zh": "LLM 友好爬虫",
+  "repo": "unclecode/crawl4ai",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "把网页转成干净 markdown，自带抽取、分块和并发，喂 RAG 最省事的一档。",
+  "tags": [
+   "爬虫",
+   "Markdown",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "反爬站点要自己配代理和指纹，默认配置跑不动大站，别拿它硬刚 Cloudflare。",
+  "alt": [
+   "firecrawl"
+  ]
+ },
+ {
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "zh": "网页抓取 API",
+  "repo": "firecrawl/firecrawl",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "整站抓取并输出 markdown 或结构化数据，云版和自托管都有，接工作流快。",
+  "tags": [
+   "抓取",
+   "API",
+   "结构化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自托管要 Redis 加 Playwright，机器开销不小；云版按页计费，抓大站先估算。"
+ },
+ {
+  "id": "jina-reader",
+  "name": "Jina Reader",
+  "zh": "网页转 Markdown",
+  "repo": "jina-ai/reader",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "给一个 URL 就返回干净 markdown，r.jina.ai 前缀直接用，不用自己部署。",
+  "tags": [
+   "解析",
+   "Markdown",
+   "Reader"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "云端服务有速率限制，开源版只是简化实现，复杂页面效果差一截。"
+ },
+ {
+  "id": "scrapegraph-ai",
+  "name": "ScrapeGraphAI",
+  "zh": "LLM 抓取管道",
+  "repo": "ScrapeGraphAI/Scrapegraph-ai",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "用图结构声明抓取流程，节点里让 LLM 抽字段，多页结构化采集写起来快。",
+  "tags": [
+   "抓取",
+   "抽取",
+   "图"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每页都过一遍模型，页数一多账单比写 CSS 选择器贵得多。"
+ },
+ {
+  "id": "open-interpreter",
+  "name": "Open Interpreter",
+  "zh": "自然语言操作电脑",
+  "repo": "OpenInterpreter/open-interpreter",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "一句话让它在本地写代码、跑命令、改文件，相当于长出手的聊天框。",
+  "tags": [
+   "电脑操作",
+   "本地",
+   "代码执行"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "默认权限很大，必须放容器里跑；Windows 上体验明显弱于 macOS。"
+ },
+ {
+  "id": "mobile-agent",
+  "name": "Mobile-Agent",
+  "zh": "手机 GUI Agent",
+  "repo": "X-PLUG/MobileAgent",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "看屏幕截图操作安卓 App，跨应用完成订票、点外卖这类多步任务。",
+  "tags": [
+   "移动端",
+   "GUI",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "要真机或模拟器加 ADB，长链路任务成功率还不稳定，只能当实验。"
+ },
+ {
+  "id": "ui-tars-desktop",
+  "name": "UI-TARS Desktop",
+  "zh": "桌面 Agent",
+  "repo": "bytedance/UI-TARS-desktop",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "字节开源的多模态桌面 Agent 栈，模型与桌面端工具链配套交付。",
+  "tags": [
+   "桌面",
+   "GUI",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "桌面端与 UI-TARS 模型配套使用，跨应用操作的稳定性受屏幕分辨率与控件样式影响。",
+  "alt": [
+   "microsoft/OmniParser"
+  ]
+ },
+ {
+  "id": "omniparser",
+  "name": "OmniParser",
+  "zh": "屏幕解析",
+  "repo": "microsoft/OmniParser",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "把截图解析成带坐标的 UI 元素，给纯视觉 GUI Agent 当感知层。",
+  "tags": [
+   "屏幕解析",
+   "GUI",
+   "视觉"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需下载视觉模型权重，本地推理建议带 GPU；只出元素框，动作执行要另配 Agent。",
+  "alt": [
+   "bytedance/UI-TARS-desktop"
+  ]
+ },
+ {
+  "id": "agent-zero",
+  "name": "Agent Zero",
+  "zh": "本地沙箱 Agent",
+  "repo": "agent0ai/agent-zero",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "自带 Linux 工作区的开源 Agent，终端、浏览器、桌面应用都能操作。",
+  "tags": [
+   "桌面",
+   "沙箱",
+   "本地执行"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "桌面组件跑在 Docker 沙箱里，挂载本机文件要手动授权；模型需自备 API key。",
+  "alt": [
+   "openinterpreter/openinterpreter"
+  ]
+ },
+ {
+  "id": "llm-scraper",
+  "name": "LLM Scraper",
+  "zh": "网页结构化抽取",
+  "repo": "mishushakov/llm-scraper",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "TS 库按 Zod/JSON Schema 定义字段，配合 Playwright 用 LLM 抽取结构化数据。",
+  "tags": [
+   "抽取",
+   "结构化",
+   "Playwright"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每页都要过一遍模型，批量抓取的模型成本不低；字段名选错时抽取结果会静默缺失，需要加校验。",
+  "alt": [
+   "raznem/parsera"
+  ]
+ },
+ {
+  "id": "apify-mcp-server",
+  "name": "Apify MCP Server",
+  "zh": "Apify 采集桥",
+  "repo": "apify/apify-mcp-server",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "把 Apify 商店现成的爬虫和自动化 Actor 暴露给 MCP Agent，抓取社媒、地图、电商等站点。",
+  "tags": [
+   "MCP",
+   "爬虫市场",
+   "结构化"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "需要 Apify 账号和 Token，Actor 在云端按运行计费；自写抓取能力仍受平台配额与目标站点反爬限制。"
+ },
+ {
+  "id": "cyberscraper-2077",
+  "name": "CyberScraper 2077",
+  "zh": "LLM 网页抓取器",
+  "repo": "itsOwen/CyberScraper-2077",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "Streamlit 界面 LLM 爬虫，接 OpenAI/Gemini/Ollama，按提示词抽取网页数据。",
+  "tags": [
+   "爬虫",
+   "Streamlit",
+   "多模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "开源模型抽取效果依赖本机算力和提示词调优；带 GUI 适合轻量采集，大规模并发与反爬要另加代理和队列。"
+ },
+ {
+  "id": "crw",
+  "name": "fastCRW",
+  "zh": "Rust 抓取 API",
+  "repo": "fastcrw/crw",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "Rust 单二进制的抓取、爬取与搜索 API，输出 markdown 或 JSON，可自托管也可接托管服务。",
+  "tags": [
+   "爬虫",
+   "Markdown",
+   "Rust"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "本地二进制功能有限，完整渲染与反爬能力走托管 API 按额度计费；AGPL 许可，自托管前先确认条款。",
+  "alt": [
+   "firecrawl/firecrawl"
+  ]
+ },
+ {
+  "id": "parsera",
+  "name": "Parsera",
+  "zh": "轻量 LLM 抓取",
+  "repo": "raznem/parsera",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "轻量 Python 抓取库，声明要抽的元素字段，由 LLM 从网页产出结构化结果，支持 Docker 运行。",
+  "tags": [
+   "抽取",
+   "Python",
+   "LLM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "GPL-2.0 许可，闭源商用需评估合规；动态渲染页面要自己接 Playwright 会话，抽取准确率依赖所选模型。"
+ },
+ {
+  "id": "fetcher-mcp",
+  "name": "Fetcher MCP",
+  "zh": "渲染取数 MCP",
+  "repo": "jae-jae/fetcher-mcp",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "用 Playwright 无头浏览器渲染页面后取正文内容的 MCP 服务，给 Agent 提供网页读取能力。",
+  "tags": [
+   "MCP",
+   "渲染",
+   "正文提取"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "只取页面内容，不保留登录态和交互流程；渲染等待时长需按页面调，SPA 慢加载内容可能抓不全。"
+ },
+ {
+  "id": "agentql",
+  "name": "AgentQL",
+  "zh": "网页元素查询语言",
+  "repo": "tinyfish-io/agentql",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "类查询语言描述页面元素，配合 Playwright 定位与抽取，提供 Python/JS SDK 和调试器。",
+  "tags": [
+   "查询语言",
+   "Playwright",
+   "抽取"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "云端查询接口按用量计费，本地 SDK 仍要自己跑浏览器；选择器靠查询语句维护，页面大改后需重新调试。",
+  "alt": [
+   "browserbase/stagehand"
+  ]
+ },
+ {
+  "id": "webclaw",
+  "name": "Webclaw",
+  "zh": "本地网页抽取引擎",
+  "repo": "0xMassi/webclaw",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "Rust 本地抽取工具，CLI/REST/MCP 三用，把站点转成 markdown、JSON 和上下文。",
+  "tags": [
+   "Markdown",
+   "Rust",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0 许可，商用集成要看条款；JS 重渲染页面仍需自带浏览器渲染链路，反爬站点要另配代理。",
+  "alt": [
+   "jina-ai/reader"
+  ]
+ },
+ {
+  "id": "douyin-tiktok-download-api",
+  "name": "Douyin TikTok Download API",
+  "zh": "短视频采集 API",
+  "repo": "Evil0ctal/Douyin_TikTok_Download_API",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "自托管的抖音、TikTok、B 站采集与无水印下载接口，附带 MCP 服务与控制台。",
+  "tags": [
+   "采集",
+   "无水印下载",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "平台接口与反爬随时变动，身份池需自行维护；抓取内容的版权与用途由使用者自行承担。",
+  "alt": [
+   "unclecode/crawl4ai"
+  ]
+ },
+ {
+  "id": "trendradar",
+  "name": "TrendRadar",
+  "zh": "热点舆情监控",
+  "repo": "sansan0/TrendRadar",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "聚合多平台热榜、RSS 与联网搜索，按关键词和 AI 筛选后推送简报与预警。",
+  "tags": [
+   "热点监控",
+   "RSS",
+   "简报"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "各平台数据源稳定性不一，失效需手动补源；AI 简报质量取决于所接模型，GPL-3.0 协议注意分发要求。"
+ },
+ {
+  "id": "moli",
+  "name": "Moli",
+  "zh": "Rust 浏览器内核",
+  "repo": "lexmount/moli",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "基于 Servo 内核的独立浏览器，非 Chromium 套壳，面向 Agent 自动化，主打高兼容与低占用。",
+  "tags": [
+   "浏览器内核",
+   "Servo",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "表格、公式等复杂页面的抽取质量仍落后 Chromium；兼容通过率随版本波动，关键流程需要自行复测。",
+  "alt": [
+   "lightpanda-io/browser"
+  ]
+ },
+ {
+  "id": "crawlee",
+  "name": "Crawlee",
+  "zh": "爬虫与自动化库",
+  "repo": "apify/crawlee",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "Node.js 爬虫与自动化库，接 Playwright/Puppeteer/裸 HTTP，队列和反爬自带。",
+  "tags": [
+   "爬虫",
+   "Playwright",
+   "Node.js"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "浏览器方案仍依赖 Chromium 与对应驱动版本；大站反爬要自己配代理池和指纹，默认配置过不了强风控。",
+  "alt": [
+   "unclecode/crawl4ai"
+  ]
+ },
+ {
+  "id": "browser-skill",
+  "name": "BrowserSkill",
+  "zh": "浏览器技能桥",
+  "repo": "Tencent/BrowserSkill",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "CLI 加扩展把带 shell 的 Agent 接到 Chrome/Edge，借用现有登录态在独立窗口操作。",
+  "tags": [
+   "CLI",
+   "扩展",
+   "登录态"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "操作走本机浏览器，任务标签可借可还；页面控件读不到时需要人工接管，任务回放仅存单段 MP4。"
+ },
+ {
+  "id": "playwriter",
+  "name": "Playwriter",
+  "zh": "常驻浏览器桥",
+  "repo": "remorses/playwriter",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "扩展加 CLI/MCP 连接常驻 Chrome，在有状态沙箱跑 Playwright 片段，保留登录与插件。",
+  "tags": [
+   "Playwright",
+   "MCP",
+   "扩展"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "连的是本机常驻 Chrome，杀进程或换 Profile 会话就丢；沙箱片段能力受 Playwright API 边界限制。"
+ },
+ {
+  "id": "obscura",
+  "name": "Obscura",
+  "zh": "反检测无头浏览器",
+  "repo": "h4ckf0r0day/obscura",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "Rust 写的隐身无头浏览器，自带 V8 渲染和 CDP 端点，给 Agent 自动化与反爬取数用。",
+  "tags": [
+   "无头浏览器",
+   "反检测",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "原生渲染对站点特性的覆盖按构建版本有差异，WebGL 等能力有限制；反检测指纹仍可能被新版风控识别。"
+ },
+ {
+  "id": "nanobrowser",
+  "name": "Nanobrowser",
+  "zh": "开源浏览器 Agent",
+  "repo": "nanobrowser/nanobrowser",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "装在 Chrome/Edge 里的开源 Agent，用你已登录的浏览器完成填表、下单等日常网页任务。",
+  "tags": [
+   "浏览器扩展",
+   "Chrome",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "扩展跑在真实浏览器里，登录态和 Cookie 都在本机；本地小模型上下文要留够 16k 以上，简单任务才稳。",
+  "alt": [
+   "browser-use/browser-use"
+  ]
+ },
+ {
+  "id": "stealth-browser-mcp",
+  "name": "Stealth Browser MCP",
+  "zh": "隐身浏览器 MCP",
+  "repo": "vibheksoni/stealth-browser-mcp",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "经 MCP 与 CDP 驱动隐身 Chrome 系浏览器，做导航、网络钩子、DOM 抽取和页面克隆。",
+  "tags": [
+   "MCP",
+   "CDP",
+   "反检测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 nodriver 绕风控，Cloudflare 等强验证仍可能弹验证码；坐标和 DOM 定位随页面改版容易失效。"
+ },
+ {
+  "id": "lightpanda",
+  "name": "Lightpanda",
+  "zh": "自研无头浏览器",
+  "repo": "lightpanda-io/browser",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "Zig 从零写的无头浏览器，不走 Chromium 进程，给 Agent 跑自动化和抓取更轻更快。",
+  "tags": [
+   "无头浏览器",
+   "Zig",
+   "CDP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是 Chromium 分叉，部分现代 JS 框架和 WebGL 支持不全，复杂站点要先跑兼容性再上生产。",
+  "alt": [
+   "lexmount/moli"
+  ]
+ },
+ {
+  "id": "page-agent",
+  "name": "Page Agent",
+  "zh": "网页内 Agent",
+  "repo": "alibaba/page-agent",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "注入网页的 JS Agent，读 DOM 文本用自然语言填表单、走流程，无需截图或多模态模型。",
+  "tags": [
+   "DOM",
+   "网页内",
+   "表单"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "纯文本定位读不到 Canvas 或自绘控件；跨标签任务要装扩展，自带 MCP 服务仍处 Beta。",
+  "alt": [
+   "browserbase/stagehand"
+  ]
+ },
+ {
+  "id": "ai-goofish-monitor",
+  "name": "AI Goofish Monitor",
+  "zh": "闲鱼商品监控",
+  "repo": "Usagi-org/ai-goofish-monitor",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "Playwright 加大模型的闲鱼监控系统，定时扫商品、AI 研判并通知，自带后台管理界面。",
+  "tags": [
+   "闲鱼",
+   "监控",
+   "Playwright"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "依赖闲鱼登录态 Cookie，风控和验证码出现时流程会断；页面改版后选择器要跟着改，频繁操作易触发账号限制。"
+ },
+ {
+  "id": "ego-lite",
+  "name": "Ego Lite",
+  "zh": "共享浏览器空间",
+  "repo": "citrolabs/ego-lite",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "人和 Agent 共用一个浏览器，Agent 在隔离空间跑任务，直接复用你已登录的标签页。",
+  "tags": [
+   "共享会话",
+   "隔离空间",
+   "浏览器"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "Agent 能读到你的登录态和标签页，误操作会影响真实账号；客户端目前以 macOS 安装包为主。"
+ },
+ {
+  "id": "agent-browser",
+  "name": "Agent Browser",
+  "zh": "浏览器操作 CLI",
+  "repo": "vercel-labs/agent-browser",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "给 AI Agent 的浏览器命令行：开页面、读无障碍树、按元素执行点击与输入。",
+  "tags": [
+   "CLI",
+   "无障碍树",
+   "浏览器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只暴露无障碍树里读得到的控件，纯 Canvas 或自绘页面定位不到；下一步动作仍要 Agent 自己规划。",
+  "alt": [
+   "nanobrowser/nanobrowser"
+  ]
+ },
+ {
+  "id": "agent-desktop",
+  "name": "Agent Desktop",
+  "zh": "桌面操作 CLI",
+  "repo": "vercel-labs/agent-desktop",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "让 Agent 通过 OS 无障碍树查看并操作 macOS、Windows、Linux 桌面应用的命令行工具。",
+  "tags": [
+   "桌面",
+   "无障碍树",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "靠无障碍树读控件，自绘界面和游戏读不到元素；跨平台覆盖程度不一，部分功能需手动开辅助权限。"
+ },
+ {
+  "id": "computer-use-ootb",
+  "name": "Computer Use OOTB",
+  "zh": "开箱桌面 Agent",
+  "repo": "showlab/computer_use_ootb",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "开箱即用的 Win/macOS 桌面 GUI Agent，可接 Claude 电脑用模型，也能跑本地视觉模型。",
+  "tags": [
+   "GUI Agent",
+   "桌面",
+   "开箱即用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "演示任务偏研究场景，长流程稳定性一般；本地模型需要 GPU，接云端模型则要自备 API 额度。"
+ },
+ {
+  "id": "ghost-os",
+  "name": "Ghost OS",
+  "zh": "无障碍电脑操作",
+  "repo": "ghostwright/ghost-os",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "macOS 原生电脑操作方案，走无障碍接口读控件，不依赖截图，给 Agent 提供可调用的动作工具。",
+  "tags": [
+   "macOS",
+   "无障碍",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持 macOS 14 以上，靠无障碍树识别控件；授权后 Agent 对桌面操作范围较大，需要自行限制边界。"
+ },
+ {
+  "id": "showui",
+  "name": "ShowUI",
+  "zh": "界面动作模型",
+  "repo": "showlab/ShowUI",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "轻量端到端视觉-语言-动作模型，识别截图控件并输出操作坐标，给 GUI Agent 当感知执行层。",
+  "tags": [
+   "VLA",
+   "屏幕解析",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "需下载模型权重，本地推理建议带 GPU；只出元素框和动作，任务规划与重试要另配上层 Agent。",
+  "alt": [
+   "microsoft/OmniParser"
+  ]
+ },
+ {
+  "id": "agent-s",
+  "name": "Agent S",
+  "zh": "开源桌面 Agent",
+  "repo": "simular-ai/Agent-S",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "开源电脑操作 Agent，可在本机沙箱配本地 Ollama 模型离线跑，也能接云端模型操作桌面。",
+  "tags": [
+   "CUA",
+   "本地模式",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本机模式要跑视觉模型，显存吃紧时速度很慢；跨应用长链路成功率受界面样式和分辨率影响。"
+ },
+ {
+  "id": "open-computer-use",
+  "name": "Open Computer Use",
+  "zh": "沙箱电脑操作",
+  "repo": "e2b-dev/open-computer-use",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "在 E2B 桌面沙箱里用开源 LLM 操控云端 Linux 电脑，键鼠加命令行，可随时暂停插话。",
+  "tags": [
+   "沙箱",
+   "CUA",
+   "云端桌面"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "桌面环境跑在 E2B 云端沙箱，实例按时计费；接本地模型要自备推理能力，沙箱外的本机文件默认访问不到。"
+ },
+ {
+  "id": "mai-ui",
+  "name": "MAI-UI",
+  "zh": "通义 GUI 模型",
+  "repo": "Tongyi-MAI/MAI-UI",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "通义的 GUI 基础模型，一套权重统一手机、电脑、浏览器和网页检索场景，8B/2B 已开放。",
+  "tags": [
+   "GUI 模型",
+   "通义",
+   "多平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型侧重界面感知与动作预测，工程化执行链路要自己搭；小尺寸模型在复杂页面上的定位准确率有限。"
+ },
+ {
+  "id": "windows-mcp",
+  "name": "Windows-MCP",
+  "zh": "Windows MCP",
+  "repo": "CursorTouch/Windows-MCP",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "给 MCP 客户端用的 Windows 电脑操作服务，读屏幕、点按输入、操控本机桌面程序。",
+  "tags": [
+   "Windows",
+   "MCP",
+   "桌面自动化"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "只覆盖 Windows，截图坐标系受 DPI 缩放影响容易点偏；需授予辅助功能权限，部分新版控件识别不全。"
+ },
+ {
+  "id": "longhorizon-harness",
+  "name": "LongHorizon Harness",
+  "zh": "长程任务外壳",
+  "repo": "AMAP-ML/LongHorizon-Harness",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "给编码 Agent 套的长程电脑操作外壳，跨桌面应用和终端长时间跑，存状态、可检查点恢复。",
+  "tags": [
+   "长程任务",
+   "检查点",
+   "CUA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "外壳依赖 Claude Code、Codex 等宿主 Agent，自身不提供模型；长时间运行的状态校验和审计规则要自行配置。"
+ },
+ {
+  "id": "turix-cua",
+  "name": "TuriX CUA",
+  "zh": "桌面动作 Agent",
+  "repo": "TurixAI/TuriX-CUA",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "对话式桌面电脑操作 Agent，看屏幕理解界面后执行点击、输入等动作，支持视觉模型驱动。",
+  "tags": [
+   "CUA",
+   "GUI",
+   "视觉模型"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "视觉定位受屏幕分辨率与控件缩放影响，坐标偏移会连锁走错步；复杂跨应用流程仍需人工兜底。"
+ },
+ {
+  "id": "fara",
+  "name": "Fara",
+  "zh": "微软 CUA 模型",
+  "repo": "microsoft/fara",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "微软的电脑操作模型家族，4B/9B/27B 权重开放，配套网页任务评测集与结果校验器。",
+  "tags": [
+   "CUA",
+   "开源权重",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型只出感知和动作建议，落地要另接执行环境；27B 本地推理建议带 GPU，评测成绩不等于真实任务成功率。",
+  "alt": [
+   "showlab/ShowUI"
+  ]
+ },
+ {
+  "id": "roubao",
+  "name": "Roubao",
+  "zh": "iOS 手机 Agent",
+  "repo": "Turbo1123/roubao",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "开源 iPhone Agent，看屏幕点按输入、跨 App 完成任务，运行时免 Wi-Fi、越狱和额外硬件。",
+  "tags": [
+   "iOS",
+   "Agent",
+   "开源"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "首次配置仍需 Mac 加 USB 授权，仅支持 iOS 26 以上；界面控制受系统授权范围约束，仓库为 AGPL 许可。"
+ },
+ {
+  "id": "andee",
+  "name": "Andee",
+  "zh": "免 Root 手机端",
+  "repo": "kuafuai/andee",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "住进手机或 Mac 的 Agent，不开 Root、不接集成，靠无障碍和悬浮窗像人一样操作任意 App。",
+  "tags": [
+   "移动端",
+   "无障碍",
+   "免 Root"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "需手动授予无障碍和悬浮窗权限，记忆与密钥留在本机；高版本系统对后台无障碍服务有限制，跨 App 操作可能被打断。"
+ },
+ {
+  "id": "mobile-mcp",
+  "name": "Mobile MCP",
+  "zh": "手机操作 MCP",
+  "repo": "mobile-next/mobile-mcp",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "MCP 服务让 Agent 驱动 iOS/安卓的模拟器、仿真器和真机，按无障碍快照或截图坐标点按输入。",
+  "tags": [
+   "移动端",
+   "MCP",
+   "真机"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "真机和模拟器要自己接 ADB 或 XCTest 环境；截图坐标受分辨率和缩放影响，跨机型适配需逐一验证。",
+  "alt": [
+   "software-mansion/argent"
+  ]
+ },
+ {
+  "id": "argent",
+  "name": "Argent",
+  "zh": "移动设备调试 MCP",
+  "repo": "software-mansion/argent",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "MCP 服务控制 iOS 模拟器、安卓模拟器、Mac 应用和电视，供 Agent 调试与驱动跨端界面。",
+  "tags": [
+   "MCP",
+   "模拟器",
+   "跨端"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "面向调试与自动化场景，真机能力有限；安卓 TV、Apple TV 等外设需要对应开发环境和签名配置。"
+ },
+ {
+  "id": "mobile-use",
+  "name": "Mobile Use",
+  "zh": "双端手机 Agent",
+  "repo": "minitap-ai/mobile-use",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "让 AI 像人一样操作真实安卓和 iOS App，基于 LangGraph 编排多步手机任务。",
+  "tags": [
+   "移动端",
+   "LangGraph",
+   "GUI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖视觉模型读屏，截图分辨率与字体缩放会影响点击定位；设备连接和模型 API 需自备，部分 App 有权限限制。"
+ },
+ {
+  "id": "mobilerun",
+  "name": "Mobilerun",
+  "zh": "真机移动框架",
+  "repo": "droidrun/mobilerun",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "在真实安卓/iOS 设备上跑移动 Agent 的框架，提供读屏、点按、滑动、输入和规划工具。",
+  "tags": [
+   "真机",
+   "自动化",
+   "QA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要真机或模拟器接入，设备集群和并发要自己搭；长链路任务在不同 App 间跳转时成功率波动较大。"
+ },
+ {
+  "id": "scrapling",
+  "name": "Scrapling",
+  "zh": "自愈爬虫框架",
+  "repo": "D4Vinci/Scrapling",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "自修复选择器的 Python 爬虫框架，页面改版后元素能自动重定位，另带 LLM 抽取与 Agent Skill。",
+  "tags": [
+   "爬虫",
+   "自愈选择器",
+   "结构化抽取"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "重度反爬站点仍需自行配代理与浏览器上下文，AI 抽取能力依赖外接模型 Key。",
+  "alt": [
+   "crawl4ai",
+   "scrapegraph-ai"
+  ]
+ },
+ {
+  "id": "maxun",
+  "name": "Maxun",
+  "zh": "可视化数据抽取",
+  "repo": "getmaxun/maxun",
+  "type": "浏览器与操作",
+  "sub": "数据采集",
+  "summary": "把任意网站变成结构化 API，可视化圈选字段后定时采集与监控，抽取环节接入 AI 理解页面。",
+  "tags": [
+   "可视化",
+   "定时监控",
+   "结构化抽取"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0 许可，商用二次分发需留意开源传染；云端托管版另有额度限制。",
+  "alt": [
+   "firecrawl",
+   "llm-scraper"
+  ]
+ },
+ {
+  "id": "pinchtab",
+  "name": "PinchTab",
+  "zh": "Agent 浏览器桥",
+  "repo": "pinchtab/pinchtab",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "给 AI Agent 用的浏览器控制桥，单个 Go 二进制暴露 HTTP API，按 token 精简页面上下文再下发动作。",
+  "tags": [
+   "浏览器控制",
+   "HTTP API",
+   "轻量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只提供浏览器操控接口，页面理解与决策要由上层 Agent 模型完成。",
+  "alt": [
+   "browser-use",
+   "stagehand"
+  ]
+ },
+ {
+  "id": "browserless",
+  "name": "Browserless",
+  "zh": "无头浏览器托管",
+  "repo": "browserless/browserless",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "把无头浏览器打包进 Docker 按需拉起，供爬虫与浏览 Agent 复用会话、截图和脚本执行环境。",
+  "tags": [
+   "无头浏览器",
+   "Docker",
+   "会话复用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "开源免费版限非商用，自托管多实例吃内存，云端套餐按并发计费。",
+  "alt": [
+   "agent-browser",
+   "browser-use"
+  ]
+ },
+ {
+  "id": "playwright",
+  "name": "Playwright",
+  "zh": "浏览器自动化库",
+  "repo": "microsoft/playwright",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "一套 API 驱动 Chromium、Firefox、WebKit，脚本与测试共用，常作为浏览 Agent 底层驱动。",
+  "tags": [
+   "跨内核",
+   "自动化",
+   "浏览器驱动"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本身是测试自动化框架，不做页面理解；AI 决策需另接 Agent 层或其 MCP 服务。",
+  "alt": [
+   "browser-use",
+   "agent-browser"
+  ]
+ },
+ {
+  "id": "cc-haha",
+  "name": "cc-haha",
+  "zh": "Agent 桌面工作台",
+  "repo": "NanmiCoder/cc-haha",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "本地 Claude Code 工作台，管多会话 Worktree、审 Diff、自选模型，内置 Computer Use。",
+  "tags": [
+   "桌面工作台",
+   "多Agent",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本质是编码 Agent 的图形外壳，能力依赖接入的 CLI 与模型，部分远程通道走第三方应用。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "automate-assistant",
+  "name": "autoMate",
+  "zh": "本地 AI 工具桥",
+  "repo": "yuruotong1/autoMate",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "本地记忆与工具仓库，把笔记、文件、Shell、浏览器和 SaaS 接口整理成 MCP/HTTP 工具供 Agent 调用。",
+  "tags": [
+   "本地记忆",
+   "工具桥",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "自身不做任务决策，动作要靠外接的 Claude Desktop、Cursor 等 Agent 客户端驱动。",
+  "alt": [
+   "agent-desktop",
+   "mem0"
+  ]
+ },
+ {
+  "id": "robotgo",
+  "name": "RobotGo",
+  "zh": "Go 桌面 RPA",
+  "repo": "go-vgo/robotgo",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "Go 原生跨平台桌面自动化库，控制键鼠、读屏、取窗口与位图，可作为 Computer Use 的底层操作层。",
+  "tags": [
+   "RPA",
+   "键鼠控制",
+   "跨平台"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "只发操作指令不内置模型，屏幕理解与动作规划要另外接 AI，各平台 API 覆盖有差异。",
+  "alt": [
+   "open-computer-use",
+   "omniparser"
+  ]
+ },
+ {
+  "id": "lamda",
+  "name": "FIRERPA",
+  "zh": "安卓设备控制平台",
+  "repo": "firerpa/lamda",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "安卓整机控制平台，设备端起服务提供 UI 选择器、远程桌面、抓包与 Hook，并开放 MCP/Agent 调用。",
+  "tags": [
+   "安卓控制",
+   "远程桌面",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "集成了抓包、Hook 与代理能力，合规使用边界要自己把握；多设备集群运维成本不低。",
+  "alt": [
+   "mobile-use",
+   "mobile-agent"
+  ]
+ },
+ {
+  "id": "appium",
+  "name": "Appium",
+  "zh": "跨端应用自动化",
+  "repo": "appium/appium",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "基于 W3C WebDriver 的跨平台应用自动化框架，驱动原生、混合与移动网页应用做 UI 操作与校验。",
+  "tags": [
+   "应用自动化",
+   "WebDriver",
+   "跨平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向测试自动化，本身没有 LLM 决策；跑真机或模拟器还要配各平台驱动与环境。",
+  "alt": [
+   "mobile-mcp",
+   "mobilerun"
+  ]
+ },
+ {
+  "id": "cua",
+  "name": "Cua",
+  "zh": "开源电脑操作栈",
+  "repo": "trycua/cua",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "开源 Computer Use 套件，含桌面驱动、本地 VM、决策模型与评测基准，把多机并入 Agent 操作空间。",
+  "tags": [
+   "电脑操作",
+   "沙箱",
+   "决策模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Spaces 团队协作版走云端，本地 Driver 与 VM 可自托管；CUA-S1 模型能力和各系统驱动覆盖要按文档确认。",
+  "alt": [
+   "open-computer-use",
+   "computer-use-ootb"
+  ]
+ },
+ {
+  "id": "gemini-computer-use",
+  "name": "Gemini Computer Use Preview",
+  "zh": "谷歌电脑操作示例",
+  "repo": "google-gemini/computer-use-preview",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "谷歌官方 Computer Use 参考实现，接 Gemini 或 Vertex，看屏幕并执行桌面与网页操作。",
+  "tags": [
+   "电脑操作",
+   "官方示例",
+   "视觉操作"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "决策依赖 Gemini Developer 或 Vertex API，需自备 Key；仓库是演示代码，生产级容错与多机编排要自己补。",
+  "alt": [
+   "open-computer-use",
+   "computer-use-ootb"
+  ]
+ },
+ {
+  "id": "everywhere-assistant",
+  "name": "Everywhere",
+  "zh": "屏幕感知桌面助手",
+  "repo": "Sylinko/Everywhere",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "快捷键唤起的桌面助手，就地读取当前窗口与屏幕上下文，接多个 LLM 做排错、摘要、翻译与查证。",
+  "tags": [
+   "桌面助手",
+   "屏幕感知",
+   "快捷键"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0 且另附商业许可，闭源商用需授权；界面为 .NET 桌面端，模型调用仍要外接 LLM Key。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "openagent",
+  "name": "OpenAgent",
+  "zh": "自托管个人 Agent",
+  "repo": "the-open-agent/openagent",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "单二进制自托管个人助手，接任意模型厂商，带本地知识库与 Agent 循环，可浏览网页、跑代码、调 MCP 工具。",
+  "tags": [
+   "个人助手",
+   "自托管",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "能力覆盖浏览器、文件与命令，但决策质量取决于外接模型；RAG 与监控组件需自备依赖，首跑要看部署文档。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "skill-recorder",
+  "name": "Skill Recorder",
+  "zh": "操作录制转技能",
+  "repo": "microsoft/skill-recorder",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "录一遍屏幕上的操作，再用 Copilot CLI 把点击、切窗与命令还原成意图加步骤，沉淀为 Agent 可复用技能。",
+  "tags": [
+   "操作录制",
+   "技能生成",
+   "RPA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "步骤重建依赖 GitHub Copilot CLI，录制产物偏流程定义；优先复用原生命令而非回放点击，跨应用泛化有限。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "screenpipe",
+  "name": "Screenpipe",
+  "zh": "本地录屏工作流挖掘",
+  "repo": "screenpipe/screenpipe",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "本地持续录制电脑屏幕与操作，归纳重复出现的工作流，校对后交给已有 Agent 去执行，形成捕捉到运行闭环。",
+  "tags": [
+   "录屏",
+   "工作流挖掘",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "长期录屏占用大量本地存储，转写与索引吃内存算力；跨设备同步与模型额度属于付费云端套餐。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "atomic-agent",
+  "name": "Atomic Agent",
+  "zh": "本地优先桌面 Agent",
+  "repo": "AtomicBot-ai/atomic-agent",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "本地优先的桌面 Agent，控制循环与状态留在本机，可驱动浏览器、改文件、跑审批过的命令并跨会话记忆。",
+  "tags": [
+   "本地优先",
+   "命令执行",
+   "跨会话记忆"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "小模型靠自带量化 llama.cpp 适配长任务，本地模型能力有限；安装走脚本拉取发行包，其他平台支持需自查。",
+  "alt": [
+   "agent-desktop",
+   "open-computer-use"
+  ]
+ },
+ {
+  "id": "desktop-companion-b",
+  "name": "B",
+  "zh": "桌面陪伴 Agent",
+  "repo": "AhmadHassan-BTed/B",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "PyQt 桌面陪伴 Agent，经 UIA 树与 OCR 感知当前窗口，事件总线驱动认知、语音与悬浮层主动回应。",
+  "tags": [
+   "桌面陪伴",
+   "UIA感知",
+   "事件总线"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "个人原型项目，主动干预与任务完成能力有限；认知层依赖外接 LLM Key，Qt 桌面端在非英文环境适配要自测。",
+  "alt": [
+   "agent-desktop",
+   "computer-use-ootb"
+  ]
+ },
+ {
+  "id": "lavague",
+  "name": "LaVague",
+  "zh": "Web Agent 框架",
+  "repo": "lavague-ai/LaVague",
+  "type": "浏览器与操作",
+  "sub": "浏览器自动化",
+  "summary": "大动作模型 Web Agent 框架，世界模型出指令，动作引擎编译成 Playwright/Selenium 代码执行。",
+  "tags": [
+   "Web Agent",
+   "动作模型",
+   "浏览器驱动"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "页面理解依赖外接模型，动作执行走 Selenium/Playwright；框架偏研究原型，复杂多步流程稳定性要自行验证。",
+  "alt": [
+   "browser-use",
+   "stagehand"
+  ]
+ },
+ {
+  "id": "artemis",
+  "name": "ARTEMIS",
+  "zh": "安卓跨应用自动化",
+  "repo": "google/artemis",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "自然语言驱动的安卓跨应用自动化，元素索引优先、坐标与视觉定位兜底，经 MCP 接入 IDE 跑长链路测试流程。",
+  "tags": [
+   "安卓自动化",
+   "跨应用",
+   "MCP"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "执行框架开源，任务决策由外接 AI IDE 与模型完成；需接开启 USB 调试的真机或模拟器，自动装 ADB、scrcpy 等依赖。",
+  "alt": [
+   "mobile-use",
+   "mobile-agent"
+  ]
+ },
+ {
+  "id": "mika-android",
+  "name": "Mika",
+  "zh": "后台安卓 Agent",
+  "repo": "wangzan101/Mika",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "住在手机里的安卓 Agent，独立后台屏读屏点按操作任意应用、浏览网页与跑代码，不碰前台界面也不需 Root。",
+  "tags": [
+   "安卓Agent",
+   "后台运行",
+   "免Root"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "自身不带模型，对话接用户自选的模型服务；后台悬浮与读数据能力受安卓权限限制，部分机型兼容性要自测。",
+  "alt": [
+   "mobile-use",
+   "mobile-agent"
+  ]
+ },
+ {
+  "id": "mobile-agent-testers",
+  "name": "mobile-agent-testers",
+  "zh": "多机并行测试 Agent",
+  "repo": "pierridotite/mobile-agent-testers",
+  "type": "浏览器与操作",
+  "sub": "移动端 Agent",
+  "summary": "模板化并行移动端测试舰队，每台模拟器跑一个带人设 Agent，操作应用并产出带截图缺陷报告。",
+  "tags": [
+   "移动端测试",
+   "多Agent",
+   "CI"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "从模板仓创建后跑在 GitHub Actions 上，需自备 Claude 订阅或 API Key，每台手机按用量计费；只做测试探查不替代真机回归。",
+  "alt": [
+   "mobile-use",
+   "mobile-agent"
+  ]
+ },
+ {
+  "id": "dsh-windows-mcp",
+  "name": "dsh-windows-mcp",
+  "zh": "Windows 桌面 MCP 桥",
+  "repo": "helloHub1212/dsh-windows-mcp",
+  "type": "浏览器与操作",
+  "sub": "电脑操作",
+  "summary": "DeepSeek Harness 的 Windows 桌面桥，经 UIA 树、输入与截屏向 Agent 暴露点击、键入工具。",
+  "tags": [
+   "Windows自动化",
+   "MCP",
+   "UIA"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "本体是薄插件包，协议客户端复用内嵌 windows-mcp；仅 Windows，应用启动等工具在非英文系统上可靠性下降。",
+  "alt": [
+   "mobile-mcp",
+   "agent-desktop"
+  ]
+ }
 ]

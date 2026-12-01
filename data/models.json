@@ -1,2150 +1,2744 @@
 [
-  {
-    "id": "qwen3",
-    "name": "Qwen3",
-    "zh": "通义千问 3",
-    "repo": "QwenLM/Qwen3",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "阿里开源的中文强项模型家族，从端侧到旗舰多个尺寸，工具调用与多语能力均衡。",
-    "tags": [
-      "中文团队",
-      "开源权重",
-      "MoE"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "各尺寸许可不同，商用前逐个确认。",
-    "alt": [
-      "deepseek-ai/DeepSeek-V3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Qwen/Qwen3-8B"
-      },
-      {
-        "k": "ms",
-        "u": "https://modelscope.cn/models/Qwen/Qwen3-8B"
-      }
-    ]
-  },
-  {
-    "id": "deepseek-v3",
-    "name": "DeepSeek-V3",
-    "zh": "深度求索 V3",
-    "repo": "deepseek-ai/DeepSeek-V3",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "671B MoE 开源权重，训练成本与推理效率是它最大的话题点。",
-    "tags": [
-      "中文团队",
-      "开源权重",
-      "MoE"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "权重巨大，个人基本只能跑量化版或走 API。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
-      },
-      {
-        "k": "ms",
-        "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3"
-      }
-    ]
-  },
-  {
-    "id": "deepseek-r1",
-    "name": "DeepSeek-R1",
-    "zh": "深度求索 R1",
-    "repo": "deepseek-ai/DeepSeek-R1",
-    "type": "模型",
-    "sub": "推理模型",
-    "summary": "把长链推理做成开源权重，蒸馏小模型才是多数人的实际选择。",
-    "tags": [
-      "中文团队",
-      "推理模型",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "满血版 671B，日常用 7B / 32B 蒸馏版更现实。",
-    "alt": [
-      "deepseek-ai/DeepSeek-V3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-      },
-      {
-        "k": "ms",
-        "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1"
-      }
-    ]
-  },
-  {
-    "id": "llama",
-    "name": "Llama",
-    "zh": "Llama 系列",
-    "repo": "meta-llama/llama-models",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "Meta 的开源权重基线，生态适配最广，几乎所有推理框架都先支持它。",
-    "tags": [
-      "开源权重",
-      "生态最广"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "社区许可不是 OSI 认证，商用有额外条款。",
-    "alt": [
-      "mistralai/mistral-inference"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
-      }
-    ]
-  },
-  {
-    "id": "mistral",
-    "name": "Mistral",
-    "zh": "Mistral 官方推理",
-    "repo": "mistralai/mistral-inference",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "Mistral 官方推理示例仓库，代码干净，适合读懂模型结构。",
-    "tags": [
-      "开源权重",
-      "欧洲团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "偏示例代码，生产推理请用 vLLM 或 SGLang。",
-    "alt": [
-      "llama.cpp"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
-      }
-    ]
-  },
-  {
-    "id": "glm4",
-    "name": "GLM-4",
-    "zh": "智谱 GLM-4",
-    "repo": "THUDM/GLM-4",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "智谱 GLM 系列开源权重，中文对话与工具调用表现稳定。",
-    "tags": [
-      "中文团队",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "许可是自定义条款，商用前读原文。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/THUDM/glm-4-9b-chat"
-      },
-      {
-        "k": "ms",
-        "u": "https://modelscope.cn/models/ZhipuAI/glm-4-9b-chat"
-      }
-    ]
-  },
-  {
-    "id": "kimi-k2",
-    "name": "Kimi-K2",
-    "zh": "月之暗面 K2",
-    "repo": "MoonshotAI/Kimi-K2",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "万亿参数 MoE，主打 Agent 与工具调用，长上下文是标配。",
-    "tags": [
-      "中文团队",
-      "MoE",
-      "Agent 向"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "1T 规模，自托管基本不现实，多数人只能走 API。",
-    "alt": [
-      "deepseek-ai/DeepSeek-V3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/moonshotai/Kimi-K2-Instruct"
-      }
-    ]
-  },
-  {
-    "id": "minimax-01",
-    "name": "MiniMax-01",
-    "zh": "MiniMax 01",
-    "repo": "MiniMax-AI/MiniMax-01",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "线性注意力 MoE，长上下文推理成本优势明显。",
-    "tags": [
-      "中文团队",
-      "长上下文",
-      "MoE"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "社区工具链支持不如 Qwen / Llama 完整。",
-    "alt": [
-      "qwen3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01"
-      }
-    ]
-  },
-  {
-    "id": "qwen-vl",
-    "name": "Qwen2.5-VL",
-    "zh": "通义千问视觉版",
-    "repo": "QwenLM/Qwen2.5-VL",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "Qwen 的视觉语言模型，文档解析、GUI 理解、视频抽帧都能用。",
-    "tags": [
-      "中文团队",
-      "多模态",
-      "VLM"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "分辨率和显存强相关，量化后细粒度识别会掉点。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
-      }
-    ]
-  },
-  {
-    "id": "internvl",
-    "name": "InternVL",
-    "zh": "书生视觉语言",
-    "repo": "OpenGVLab/InternVL",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "上海 AI Lab 的视觉语言系列，开源榜单上长期靠前。",
-    "tags": [
-      "中文团队",
-      "多模态",
-      "VLM"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "权重版本多，务必用与代码匹配的 checkpoint。",
-    "alt": [
-      "QwenLM/Qwen2.5-VL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/OpenGVLab/InternVL3-8B"
-      }
-    ]
-  },
-  {
-    "id": "flux",
-    "name": "FLUX.1",
-    "zh": "FLUX 图像生成",
-    "repo": "black-forest-labs/flux",
-    "type": "生成媒体",
-    "sub": "图像生成",
-    "summary": "目前开源文生图的质量上限之一，LoRA 与工作流生态非常成熟。",
-    "tags": [
-      "图像生成",
-      "开源权重"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "dev 版是非商用许可，商用要选 schnell 或单独授权。",
-    "alt": [
-      "comfyanonymous/ComfyUI"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
-      }
-    ]
-  },
-  {
-    "id": "sam2",
-    "name": "SAM 2",
-    "zh": "可提示分割",
-    "repo": "facebookresearch/sam2",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "Meta 的可提示分割模型，图像视频通吃，标注流水线常客。",
-    "tags": [
-      "视觉",
-      "分割"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "官方仓库更新放缓，社区分支更活跃；上新项目前先确认权重许可。",
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/facebook/sam2-hiera-large"
-      }
-    ]
-  },
-  {
-    "id": "whisper",
-    "name": "Whisper",
-    "zh": "语音转写",
-    "repo": "openai/whisper",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "语音转写的事实标准，多语种、时间戳稳定，工程封装遍地都是。",
-    "tags": [
-      "语音",
-      "ASR"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "长音频要自己切段，静音段容易产生幻觉文本。",
-    "alt": [
-      "hexgrad/kokoro"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/openai/whisper-large-v3"
-      }
-    ]
-  },
-  {
-    "id": "kokoro",
-    "name": "Kokoro",
-    "zh": "轻量 TTS",
-    "repo": "hexgrad/kokoro",
-    "type": "生成媒体",
-    "sub": "语音音频",
-    "summary": "82M 参数的轻量 TTS，音质在同等体量里很突出。",
-    "tags": [
-      "语音",
-      "TTS",
-      "轻量"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "中文音色少，情感与韵律控制有限。",
-    "alt": [
-      "fishaudio/fish-speech"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/hexgrad/Kokoro-82M"
-      }
-    ]
-  },
-  {
-    "id": "bge",
-    "name": "FlagEmbedding",
-    "zh": "BGE 嵌入模型",
-    "repo": "FlagOpen/FlagEmbedding",
-    "type": "模型",
-    "sub": "嵌入与重排",
-    "summary": "BGE 系列嵌入与重排模型，中文检索最常见的起点。",
-    "tags": [
-      "中文团队",
-      "向量",
-      "检索"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "不同版本维度不同，换模型必须重建索引。",
-    "alt": [
-      "qdrant/qdrant"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/BAAI/bge-m3"
-      },
-      {
-        "k": "ms",
-        "u": "https://modelscope.cn/models/BAAI/bge-m3"
-      }
-    ]
-  },
-  {
-    "id": "qwen3-coder",
-    "name": "Qwen3-Coder",
-    "zh": "千问代码版",
-    "repo": "QwenLM/Qwen3-Coder",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "阿里 Qwen3 家族的代码专用模型，长仓库理解与工具调用是主打方向。",
-    "tags": [
-      "代码模型",
-      "中文团队",
-      "MoE"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "满血 480B 级权重个人跑不动，日常用小尺寸蒸馏版更现实。",
-    "alt": [
-      "deepseek-ai/DeepSeek-Coder-V2"
-    ]
-  },
-  {
-    "id": "minicpm",
-    "name": "MiniCPM",
-    "zh": "面壁小模型",
-    "repo": "OpenBMB/MiniCPM",
-    "type": "模型",
-    "sub": "端侧小模型",
-    "summary": "面壁智能的端侧小模型家族，2B 级尺寸可在手机与边缘设备跑起来。",
-    "tags": [
-      "端侧小模型",
-      "中文团队",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "2B 级端侧尺寸，长上下文与复杂推理相比旗舰模型明显掉点。",
-    "alt": [
-      "huggingface/smollm"
-    ]
-  },
-  {
-    "id": "minicpm-v",
-    "name": "MiniCPM-V",
-    "zh": "面壁视觉版",
-    "repo": "OpenBMB/MiniCPM-V",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "端侧视觉语言模型，覆盖图像、视频与文档理解，1B 到 35B 多尺寸。",
-    "tags": [
-      "端侧小模型",
-      "VLM",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "35B-A3B 版显存随图像分辨率上涨，1B 版细粒度文档识别会弱。",
-    "alt": [
-      "deepseek-ai/DeepSeek-VL2"
-    ]
-  },
-  {
-    "id": "qwen3-vl",
-    "name": "Qwen3-VL",
-    "zh": "千问视觉三",
-    "repo": "QwenLM/Qwen3-VL",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "阿里新一代视觉语言模型系列，文档、GUI 与视频理解统一支持。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "多模态"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "高分辨率与视频输入吃显存，量化后小字表格识别容易掉点。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ]
-  },
-  {
-    "id": "glm-5",
-    "name": "GLM-5",
-    "zh": "GLM-5",
-    "repo": "zai-org/GLM-5",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "智谱 GLM-5 家族旗舰权重，面向长周期 Agent 任务与复杂系统编码。",
-    "tags": [
-      "中文团队",
-      "智能体向",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "满血 744B（激活 40B），自托管多卡门槛高，多数场景只能走 API。",
-    "alt": [
-      "MoonshotAI/Kimi-K2"
-    ]
-  },
-  {
-    "id": "glm-45",
-    "name": "GLM-4.5",
-    "zh": "GLM4.5",
-    "repo": "zai-org/GLM-4.5",
-    "type": "模型",
-    "sub": "推理模型",
-    "summary": "智谱 ARC 方向底座，推理、编码与 Agent 能力合一，MoE 结构。",
-    "tags": [
-      "中文团队",
-      "MoE",
-      "推理模型"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "满血 355B（激活 32B），Air 版才是单机可尝试的尺寸。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ]
-  },
-  {
-    "id": "yi",
-    "name": "Yi",
-    "zh": "零一 Yi",
-    "repo": "01-ai/Yi",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "零一万物早期中英双语底座，6B/34B 尺寸曾是国产开源的常用基线。",
-    "tags": [
-      "中文团队",
-      "开源权重",
-      "双语"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "仓库停更近两年，后续版本在 Yi-1.5 独立仓库，新生态适配滞后。",
-    "alt": [
-      "internlm/InternLM"
-    ]
-  },
-  {
-    "id": "internlm",
-    "name": "InternLM",
-    "zh": "书生通用模型",
-    "repo": "internlm/InternLM",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "上海 AI Lab 书生通用模型系列，从对话到工具调用一条线覆盖。",
-    "tags": [
-      "中文团队",
-      "开源权重",
-      "通用底座"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "中文资料不少，但社区工具链热度不如 Qwen，新框架适配常晚一步。",
-    "alt": [
-      "01-ai/Yi"
-    ]
-  },
-  {
-    "id": "gemma",
-    "name": "Gemma",
-    "zh": "Gemma",
-    "repo": "google-deepmind/gemma",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "Google DeepMind 基于 Gemini 技术的开源权重家族，仓库提供 JAX 调用与微调库。",
-    "tags": [
-      "开源权重",
-      "谷歌",
-      "小模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仓库是 JAX 使用与微调库，权重在 Hugging Face，非 JAX 生态要自己转格式。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ]
-  },
-  {
-    "id": "deepseek-coder-v2",
-    "name": "DeepSeek-Coder-V2",
-    "zh": "求索代码二代",
-    "repo": "deepseek-ai/DeepSeek-Coder-V2",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "DeepSeek 的 MoE 代码模型，代码智能对齐闭源商用模型。",
-    "tags": [
-      "代码模型",
-      "MoE",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "236B 满血版需多卡，16B 版代码深度与长仓库理解有限。",
-    "alt": [
-      "QwenLM/Qwen3-Coder"
-    ]
-  },
-  {
-    "id": "minimax-m2",
-    "name": "MiniMax-M2",
-    "zh": "MiniMax M2",
-    "repo": "MiniMax-AI/MiniMax-M2",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "MiniMax 的紧凑型 MoE，230B 总参 10B 激活，主打编码与 Agent。",
-    "tags": [
-      "代码模型",
-      "MoE",
-      "智能体向"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "总参 230B，即使只激活 10B，加载全量权重仍需多卡。",
-    "alt": [
-      "MoonshotAI/Kimi-K2"
-    ]
-  },
-  {
-    "id": "mimo",
-    "name": "MiMo",
-    "zh": "小米推理模型",
-    "repo": "XiaomiMiMo/MiMo",
-    "type": "模型",
-    "sub": "推理模型",
-    "summary": "小米从零训练的 7B 推理模型系列，数学与代码 RL 对齐 o1-mini 级别。",
-    "tags": [
-      "推理模型",
-      "中文团队",
-      "7B"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "7B 小尺寸，数学代码推理强，通用对话与中文写作能力一般。",
-    "alt": [
-      "deepseek-ai/DeepSeek-R1"
-    ]
-  },
-  {
-    "id": "codegeex4",
-    "name": "CodeGeeX4",
-    "zh": "智谱代码四",
-    "repo": "THUDM/CodeGeeX4",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "智谱 9B 多语言代码模型，补全、解释器、函数调用与仓库问答一体。",
-    "tags": [
-      "代码模型",
-      "中文团队",
-      "9B"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "基于 GLM-4-9B 继续训练，仓库权重在 HF，IDE 插件是另外的产品。",
-    "alt": [
-      "deepseek-ai/DeepSeek-Coder-V2"
-    ]
-  },
-  {
-    "id": "deepseek-vl2",
-    "name": "DeepSeek-VL2",
-    "zh": "求索视觉版",
-    "repo": "deepseek-ai/DeepSeek-VL2",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "DeepSeek 的 MoE 视觉语言模型，面向复杂多模态理解场景。",
-    "tags": [
-      "VLM",
-      "MoE",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "MoE 结构，中文文档解析与新版 Qwen-VL 相比细粒度识别偏弱。",
-    "alt": [
-      "OpenBMB/MiniCPM-V"
-    ]
-  },
-  {
-    "id": "cogvlm2",
-    "name": "CogVLM2",
-    "zh": "视觉二代",
-    "repo": "zai-org/CogVLM2",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "智基于 Llama3-8B 的开源 VLM，另含视频理解版本。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "外文基座"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "基座是 Llama3-8B，沿用 Llama 社区许可条款，商用前需核对。",
-    "alt": [
-      "deepseek-ai/DeepSeek-VL2"
-    ]
-  },
-  {
-    "id": "hy-mt2",
-    "name": "Hy-MT2",
-    "zh": "混元翻译模型",
-    "repo": "Tencent-Hunyuan/Hy-MT2",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "腾讯混元多语言翻译模型家族，1.8B/7B/30B-A3B 三档，覆盖 33 语种。",
-    "tags": [
-      "翻译模型",
-      "MoE",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "翻译专用模型，通用对话、写作与 Agent 能力不是它的设计目标。",
-    "alt": []
-  },
-  {
-    "id": "starcoder2",
-    "name": "StarCoder2",
-    "zh": "代码二代",
-    "repo": "bigcode-project/starcoder2",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "BigCode 的开源代码模型家族，3B/7B/15B，训练自 600 多种编程语言。",
-    "tags": [
-      "代码模型",
-      "补全模型",
-      "英文社区"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "定位代码补全而非指令跟随，直接下指令写函数效果差。",
-    "alt": [
-      "THUDM/CodeGeeX4"
-    ]
-  },
-  {
-    "id": "smollm",
-    "name": "SmolLM",
-    "zh": "轻量模型",
-    "repo": "huggingface/smollm",
-    "type": "模型",
-    "sub": "端侧小模型",
-    "summary": "Hugging Face 轻量模型家族，3B 级文本与小尺寸 VLM，主打端侧可跑。",
-    "tags": [
-      "端侧小模型",
-      "英文社区",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "多语只覆盖英法西德意葡 6 种，中文不在官方支持语言内。",
-    "alt": [
-      "OpenBMB/MiniCPM"
-    ]
-  },
-  {
-    "id": "olmo",
-    "name": "OLMo",
-    "zh": "OLMo",
-    "repo": "allenai/OLMo",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "Ai2 全开源研究模型，权重、数据与训练代码公开，可追溯复现。",
-    "tags": [
-      "全开源",
-      "英文社区",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "本仓库已声明停更，新版训练代码与权重迁到 allenai/OLMo-core。",
-    "alt": [
-      "allenai/OLMoE"
-    ]
-  },
-  {
-    "id": "olmoe",
-    "name": "OLMoE",
-    "zh": "OLMoE",
-    "repo": "allenai/OLMoE",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "Ai2 开源 MoE，1.3B 激活 / 6.9B 总参，数据、代码与日志全部公开。",
-    "tags": [
-      "MoE",
-      "全开源",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "小尺寸 MoE，评测以英文为主，中文表现缺官方数据。",
-    "alt": [
-      "allenai/OLMo"
-    ]
-  },
-  {
-    "id": "kimi-vl",
-    "name": "Kimi-VL",
-    "zh": "KimiVL",
-    "repo": "moonshotai/Kimi-VL",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "月之暗面高效 MoE 视觉语言模型，解码器仅激活 2.8B，偏多模态推理。",
-    "tags": [
-      "VLM",
-      "MoE",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仓库偏模型卡与技术报告，推理服务示例要自己接 vLLM 等框架。",
-    "alt": [
-      "zai-org/CogVLM2"
-    ]
-  },
-  {
-    "id": "pythia",
-    "name": "Pythia",
-    "zh": "Pythia",
-    "repo": "EleutherAI/pythia",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "EleutherAI 的研究模型套件，配套可解释性与学习动力学分析工具。",
-    "tags": [
-      "研究模型",
-      "可解释性",
-      "英文社区"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "面向可解释性与训练研究，开箱对话体验差，不适合直接做产品后端。",
-    "alt": [
-      "allenai/OLMo"
-    ]
-  },
-  {
-    "id": "grok-1",
-    "name": "Grok-1",
-    "zh": "Grok-1",
-    "repo": "xai-org/grok-1",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "xAI 开放的 314B MoE 权重与 JAX 示例代码，研究 MoE 架构的经典样本。",
-    "tags": [
-      "MoE",
-      "开源权重",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "314B 权重需大显存多卡机器，示例 MoE 层未用自定义内核、效率低。",
-    "alt": [
-      "deepseek-ai/DeepSeek-V3"
-    ]
-  },
-  {
-    "id": "chatglm3",
-    "name": "ChatGLM3",
-    "zh": "智谱对话三代",
-    "repo": "zai-org/ChatGLM3",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "智谱早期双语对话模型，6B 级尺寸曾是中文开源对话的代表作。",
-    "tags": [
-      "对话模型",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "早期 6B 级对话模板，新工具链适配少，中文能力已被新版 GLM 超越。",
-    "alt": [
-      "zai-org/GLM-130B"
-    ]
-  },
-  {
-    "id": "glm-130b",
-    "name": "GLM-130B",
-    "zh": "百亿底座",
-    "repo": "zai-org/GLM-130B",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "早期 130B 双语预训练底座，ICLR 2023 论文的开源权重参考。",
-    "tags": [
-      "通用底座",
-      "双语",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "130B 参数需多卡推理，2022 年架构在效率与中文上均落后新一代。",
-    "alt": [
-      "zai-org/ChatGLM3"
-    ]
-  },
-  {
-    "id": "baichuan2",
-    "name": "Baichuan2",
-    "zh": "百川二代",
-    "repo": "baichuan-inc/Baichuan2",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "百川智能早期 7B/13B 对话模型，国产第二代开源 LLM 的代表之一。",
-    "tags": [
-      "对话模型",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "仓库停更超两年，权重不再迭代，社区微调衍生版比原版更常用。",
-    "alt": [
-      "01-ai/Yi"
-    ]
-  },
-  {
-    "id": "gpt-2",
-    "name": "GPT-2",
-    "zh": "GPT-2",
-    "repo": "openai/gpt-2",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "OpenAI 初代开源权重与参考实现，理解 LLM 发展脉络的经典样本。",
-    "tags": [
-      "经典权重",
-      "研究参考",
-      "英文社区"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仅作架构与权重的历史参考，文本生成能力远落后当代几 B 小模型。",
-    "alt": []
-  },
-  {
-    "id": "emollm",
-    "name": "EmoLLM",
-    "zh": "心理健康大模型",
-    "repo": "SmartFlowAI/EmoLLM",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "面向心理健康陪伴的中文大模型，基于 InternLM/Qwen 等基座做预训练、SFT 与评测全套。",
-    "tags": [
-      "垂直领域",
-      "中文团队",
-      "心理健康"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "权重托管在 ModelScope 与社区 HF，版本分散；心理危机场景不能替代专业医疗干预。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ]
-  },
-  {
-    "id": "fingpt",
-    "name": "FinGPT",
-    "zh": "金融大模型",
-    "repo": "AI4Finance-Foundation/FinGPT",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "面向金融场景的开源 LLM 项目，发布情感分析、行情预测等 Llama2 基座 LoRA 适配器。",
-    "tags": [
-      "金融领域",
-      "LoRA",
-      "英文社区"
-    ],
-    "host": "partial",
-    "doclang": "英文",
-    "notes": "发布的多是基座上的 LoRA 适配器而非全量权重；金融语料偏美股，中文行情效果需自测。",
-    "alt": [
-      "QwenLM/Qwen3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/FinGPT/fingpt-sentiment_llama2-13b_lora"
-      }
-    ]
-  },
-  {
-    "id": "fengshenbang",
-    "name": "Fengshenbang-LM",
-    "zh": "封神榜模型体系",
-    "repo": "IDEA-CCNL/Fengshenbang-LM",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "IDEA 研究院开源大模型体系，覆盖中文 Bert、T5、LLaMA 系与多模态多个权重。",
-    "tags": [
-      "中文团队",
-      "模型体系",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "仓库是模型 zoo 加训练代码，各模型尺寸与许可不一，选权重要进 HF 组织逐个核对。",
-    "alt": [
-      "internlm/InternLM"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/IDEA-CCNL/Ziya-LLaMA-13B-Pretrain-v1"
-      }
-    ]
-  },
-  {
-    "id": "yayi",
-    "name": "YAYI",
-    "zh": "中科闻歌雅意",
-    "repo": "wenge-research/YAYI",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "中科闻歌开源中文大模型，基于 Llama2/BLOOM 在政务、金融等领域指令数据上微调。",
-    "tags": [
-      "中文团队",
-      "领域模型",
-      "指令微调"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "模型许可为自定义 YAYI 条款、训练数据 CC BY-NC；偏向政务舆情风控，通用写作一般。",
-    "alt": [
-      "01-ai/Yi"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/wenge-research/yayi-13b-llama2"
-      }
-    ]
-  },
-  {
-    "id": "belle",
-    "name": "BELLE",
-    "zh": "贝儿中文对话",
-    "repo": "LianjiaTech/BELLE",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "贝壳开源中文对话大模型引擎，基于 Llama2 等基座做中文指令微调，含对话与语音模型。",
-    "tags": [
-      "中文团队",
-      "对话模型",
-      "指令微调"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "主体是中文 SFT 方案与衍生权重，基座沿用 Llama2 许可；通用对话已被新一代开源模型超越。",
-    "alt": [
-      "internlm/InternLM"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/BELLE-2/BELLE-Llama2-13B-chat-0.4M"
-      }
-    ]
-  },
-  {
-    "id": "chinese-llama-alpaca",
-    "name": "Chinese-LLaMA-Alpaca",
-    "zh": "中文 LLaMA 微调",
-    "repo": "ymcui/Chinese-LLaMA-Alpaca",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "早期 LLaMA/Alpaca 中文微调项目，提供词表扩充、SFT 流程与中文权重。",
-    "tags": [
-      "中文模型",
-      "SFT",
-      "复现"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "仓库声明仅供学术研究、严禁商用；基于老旧 LLaMA 底座，对话能力已被新一代中文模型超越。",
-    "alt": [
-      "LianjiaTech/BELLE"
-    ]
-  },
-  {
-    "id": "chatglm2-6b",
-    "name": "ChatGLM2-6B",
-    "zh": "智谱对话二代",
-    "repo": "zai-org/ChatGLM2-6B",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "智谱 6B 级双语对话模型，GLM 架构第二代，长上下文与推理速度是当年卖点。",
-    "tags": [
-      "对话模型",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "6B 早期模板，新工具链适配少；中文能力已被新版 GLM 与 Qwen3 超越。",
-    "alt": [
-      "zai-org/ChatGLM3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/THUDM/chatglm2-6b"
-      }
-    ]
-  },
-  {
-    "id": "huginn-0125",
-    "name": "Huginn-0125",
-    "zh": "循环深度推理模型",
-    "repo": "seal-rg/recurrent-pretraining",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "深度循环架构的长程推理语言模型，用递归深度换测试时计算量，4096 卡预训练。",
-    "tags": [
-      "研究模型",
-      "循环架构",
-      "推理向"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "研究性质模型，生态与对话工具链不完善；推理脚本基于 litgpt 改造，上手要读技术报告。",
-    "alt": [
-      "deepseek-ai/DeepSeek-R1"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/tomg-group-umd/huginn-0125"
-      }
-    ]
-  },
-  {
-    "id": "moss",
-    "name": "MOSS (复旦)",
-    "zh": "复旦 MOSS",
-    "repo": "OpenMOSS/MOSS",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "复旦开源的工具增强对话大模型，国内早期类 ChatGPT 开源对话系统之一。",
-    "tags": [
-      "对话模型",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "模型权重 AGPL-3.0、训练数据 CC BY-NC 非商用；6B 早期能力，工程参考价值大于实用。",
-    "alt": [
-      "zai-org/ChatGLM3"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/OpenMOSS-Team/moss-moon-003-sft"
-      }
-    ]
-  },
-  {
-    "id": "baichuan-13b",
-    "name": "Baichuan-13B",
-    "zh": "百川 13B 初代",
-    "repo": "baichuan-inc/Baichuan-13B",
-    "type": "模型",
-    "sub": "LLM",
-    "summary": "百川智能初代 13B 中英对话与基座模型，国产早期开源 13B 级代表之一。",
-    "tags": [
-      "对话模型",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "初代 13B，仓库停更多年，权重不再迭代；新应用建议看 Baichuan2 或更新系列。",
-    "alt": [
-      "baichuan-inc/Baichuan2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/baichuan-inc/Baichuan-13B-Chat"
-      }
-    ]
-  },
-  {
-    "id": "kimi-dev",
-    "name": "Kimi-Dev",
-    "zh": "Kimi 代码模型",
-    "repo": "MoonshotAI/Kimi-Dev",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "月之暗面 72B 编码模型，RL 阶段在 Docker 内真实改仓库跑通测试，主打 Issue 修复。",
-    "tags": [
-      "代码模型",
-      "中文团队",
-      "智能体向"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "72B 满血需多卡张量并行；许可为自定义条款，商用前务必读 HF 模型卡原文。",
-    "alt": [
-      "QwenLM/Qwen3-Coder"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/moonshotai/Kimi-Dev-72B"
-      }
-    ]
-  },
-  {
-    "id": "codet5",
-    "name": "CodeT5",
-    "zh": "代码生成模型",
-    "repo": "salesforce/CodeT5",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "Salesforce 开源代码理解与生成模型家族，编码器-解码器结构，含 CodeT5+ 多尺寸权重。",
-    "tags": [
-      "代码模型",
-      "英文社区",
-      "代码理解"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "偏代码理解与补全的 T5 系模型，指令跟随与长仓库能力弱于新一代代码 LLM。",
-    "alt": [
-      "bigcode-project/starcoder2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Salesforce/codet5p-6b"
-      }
-    ]
-  },
-  {
-    "id": "opencoder",
-    "name": "OpenCoder",
-    "zh": "开放代码模型",
-    "repo": "OpenCoder-llm/OpenCoder-llm",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "从零训练的中英代码模型家族，1.5B/8B 基座与指令版，数据与清洗流程一并公开。",
-    "tags": [
-      "代码模型",
-      "中文团队",
-      "全开源"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "8B 版上下文仅 8K，跨多文件的长仓库理解弱于新一代长上下文代码模型。",
-    "alt": [
-      "QwenLM/Qwen3-Coder"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/infly/OpenCoder-8B-Instruct"
-      }
-    ]
-  },
-  {
-    "id": "llm4decompile",
-    "name": "LLM4Decompile",
-    "zh": "二进制反编译模型",
-    "repo": "albertan017/LLM4Decompile",
-    "type": "模型",
-    "sub": "代码模型",
-    "summary": "把二进制函数反编译成可读源码，6.7B/22B 代码 LLM，配套反编译评测集。",
-    "tags": [
-      "代码模型",
-      "二进制",
-      "逆向"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只做 C/C++ 二进制反编译，不是通用写代码模型；小尺寸对优化和混淆代码还原有限。",
-    "alt": [
-      "OpenCoder-llm/OpenCoder-llm"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/LLM4Binary/llm4decompile-6.7b-v2"
-      }
-    ]
-  },
-  {
-    "id": "docowl",
-    "name": "mPLUG-DocOwl",
-    "zh": "文档理解模型",
-    "repo": "X-PLUG/mPLUG-DocOwl",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "阿里 mPLUG 文档理解 MLLM 家族，OCR-free 读版式文档图表票据，含 DocOwl2 权重。",
-    "tags": [
-      "VLM",
-      "文档理解",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "主打文档图表理解，自然图像对话不是强项；OCR-free 路线对超小字体还原有限。",
-    "alt": [
-      "QwenLM/Qwen2.5-VL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/mPLUG/DocOwl2"
-      }
-    ]
-  },
-  {
-    "id": "glm-v",
-    "name": "GLM-V",
-    "zh": "智谱视觉系列",
-    "repo": "zai-org/GLM-V",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "智谱视觉语言模型系列，含 4.1V/4.5V/4.6V 与 Thinking 推理版，覆盖通用图文理解。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "推理版"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "各代版本基座与许可不同，Thinking 版与普通版权重分开；商用前逐个读模型卡条款。",
-    "alt": [
-      "zai-org/CogVLM2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking"
-      }
-    ]
-  },
-  {
-    "id": "janus-multimodal",
-    "name": "Janus (多模态)",
-    "zh": "深度求索 Janus",
-    "repo": "deepseek-ai/Janus",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "DeepSeek 统一多模态模型，理解与生成共用一套架构，Janus-Pro 提供 1B/7B 权重。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "理解生成一体"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "理解与生成统一在单模型，图像生成质量不及专用文生图模型；早期版本生态适配有限。",
-    "alt": [
-      "deepseek-ai/DeepSeek-VL2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/deepseek-ai/Janus-Pro-7B"
-      }
-    ]
-  },
-  {
-    "id": "mplug-owl",
-    "name": "mPLUG-Owl",
-    "zh": "mPLUG 猫头鹰",
-    "repo": "X-PLUG/mPLUG-Owl",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "阿里模块化 MLLM 家族，v1 到 v3 迭代长图序列理解，Owl3 为 7B 长图像版本。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "长图像"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "三代权重架构不同，老教程与 Owl3 代码不通用；长图分辨率拉高后显存增长明显。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/mPLUG/mPLUG-Owl3-7B-240728"
-      }
-    ]
-  },
-  {
-    "id": "deepseek-vl",
-    "name": "DeepSeek-VL",
-    "zh": "求索视觉初代",
-    "repo": "deepseek-ai/DeepSeek-VL",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "DeepSeek 初代视觉语言模型，面向真实场景图文理解，1.3B/7B 基座与对话版权重。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "经典权重"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "初代 VL，文档 OCR 与细粒度识别弱于 VL2 及新版 Qwen-VL；仓库更新放缓。",
-    "alt": [
-      "deepseek-ai/DeepSeek-VL2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/deepseek-ai/deepseek-vl-7b-chat"
-      }
-    ]
-  },
-  {
-    "id": "nextgpt",
-    "name": "NExT-GPT",
-    "zh": "任意模态对话",
-    "repo": "NExT-GPT/NExT-GPT",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "文、图、视频、音频任意组合输入输出的 any-to-any 多模态模型，NUS 团队出品。",
-    "tags": [
-      "多模态",
-      "VLM",
-      "新加坡团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "基于 Vicuna-7B 外挂模态适配器，生成音质画质受外挂模块限制，代码分新旧两套。",
-    "alt": [
-      "QwenLM/Qwen3-VL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/ChocoWu/nextgpt_7b_tiva_v0"
-      }
-    ]
-  },
-  {
-    "id": "internvideo",
-    "name": "InternVideo",
-    "zh": "书生视频基座",
-    "repo": "OpenGVLab/InternVideo",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "上海 AI Lab 视频基础模型系列，从判别/生成预训练到视频 MLLM，覆盖长视频理解。",
-    "tags": [
-      "视频理解",
-      "中文团队",
-      "基础模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "跨多代子目录权重分散，务必对齐代码与 checkpoint；视频输入随帧数上涨显存。",
-    "alt": [
-      "QwenLM/Qwen3-VL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/OpenGVLab/InternVideo2-Chat-8B"
-      }
-    ]
-  },
-  {
-    "id": "lisa",
-    "name": "LISA",
-    "zh": "推理分割助手",
-    "repo": "JIA-Lab-research/LISA",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "大语言模型驱动的推理分割助手，用自然语言指令定位并分割图像目标，含 Plus 7B 权重。",
-    "tags": [
-      "视觉分割",
-      "VLM",
-      "指令跟随"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "面向分割任务，纯图文对话能力有限；Plus 版与初代 13B 权重基座不同，别混用。",
-    "alt": [
-      "facebookresearch/sam2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Senqiao/LISA_Plus_7b"
-      }
-    ]
-  },
-  {
-    "id": "ovis",
-    "name": "Ovis",
-    "zh": "Ovis 视觉模型",
-    "repo": "ATH-MaaS/Ovis",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "阿里 AIDC 视觉语言模型家族，2B 到 34B 多档，主打原生分辨率感知与反思推理。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "多尺寸"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "不同版本基座不同（Gemma2/Llama3.2），沿用对应基座许可；高分辨率输入吃显存。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/AIDC-AI/Ovis2.5-9B"
-      }
-    ]
-  },
-  {
-    "id": "show-o",
-    "name": "Show-o",
-    "zh": "单塔多模态",
-    "repo": "showlab/Show-o",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "单一 Transformer 统一多模态理解与生成，文/图/视频输入输出共用一套权重。",
-    "tags": [
-      "多模态",
-      "理解生成一体",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "研究型统一模型，生成画质与专用文生图模型有差距；推理对显存要求偏高。",
-    "alt": [
-      "deepseek-ai/Janus"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/showlab/show-o"
-      }
-    ]
-  },
-  {
-    "id": "llava-cot",
-    "name": "LLaVA-CoT",
-    "zh": "视觉链式推理",
-    "repo": "PKU-YuanGroup/LLaVA-CoT",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "让视觉语言模型分步推理的 VLM，11B 权重，把 CoT 思路用到图文问答与定位上。",
-    "tags": [
-      "VLM",
-      "推理模型",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "基于 Llama-3.2-V 改造，研究向分步推理；开箱通用对话与文档识别不是主打。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Xkev/Llama-3.2V-11B-cot"
-      }
-    ]
-  },
-  {
-    "id": "star-vector",
-    "name": "StarVector",
-    "zh": "图像转 SVG",
-    "repo": "joanrod/star-vector",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "把图片与文本转成 SVG 矢量代码，视觉语言架构，提供 1B/8B 两档开源权重。",
-    "tags": [
-      "VLM",
-      "SVG",
-      "代码生成"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "只产出 SVG 矢量图形，复杂位图细节还原有限；训练数据以图标和示意图为主。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/starvector/starvector-8b-im2svg"
-      }
-    ]
-  },
-  {
-    "id": "llava-onevision-25",
-    "name": "LLaVA-OneVision-2.5",
-    "zh": "OneVision",
-    "repo": "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "开放的多模态训练框架与 4B 指令权重，面向图文视频理解，配套全套复现实验代码。",
-    "tags": [
-      "VLM",
-      "开源权重",
-      "训练框架"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仓库框架与权重一体，自己训练要配齐数据；4B 尺寸复杂长视频理解有限。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct"
-      }
-    ]
-  },
-  {
-    "id": "segment-anything",
-    "name": "Segment Anything",
-    "zh": "SAM 分割初代",
-    "repo": "facebookresearch/segment-anything",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "Meta 初代可提示分割模型，点或框提示即可分出目标轮廓，图像标注流水线起点。",
-    "tags": [
-      "视觉",
-      "分割",
-      "开源权重"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "仅支持图像，视频分割要看 SAM2；权重在 Meta CDN，商用前核对许可条款。",
-    "alt": [
-      "facebookresearch/sam2"
-    ]
-  },
-  {
-    "id": "skywork-r1v",
-    "name": "Skywork-R1V3",
-    "zh": "天工视觉推理",
-    "repo": "SkyworkAI/Skywork-R1V",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "昆仑万维 38B 多模态推理模型，强化微调做视觉语言推理，开源权重与推理代码。",
-    "tags": [
-      "VLM",
-      "推理模型",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "38B 体量需多卡或量化运行；视觉推理偏研究评测，通用对话产品化案例不多。",
-    "alt": [
-      "zai-org/GLM-V"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/Skywork/Skywork-R1V-38B"
-      }
-    ]
-  },
-  {
-    "id": "lance",
-    "name": "Lance",
-    "zh": "字节统一多模态",
-    "repo": "bytedance/Lance",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "字节 3B 激活参数统一多模态模型，图像视频的理解、生成与编辑共用一套权重。",
-    "tags": [
-      "多模态",
-      "中文团队",
-      "统一架构"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "定位研究产物，生成上限 768 图与 480p/12fps 视频，长视频与复杂编辑掉点明显。",
-    "alt": [
-      "QwenLM/Qwen3-VL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/bytedance-research/Lance"
-      }
-    ]
-  },
-  {
-    "id": "tribev2",
-    "name": "TRIBE v2",
-    "zh": "脑响应预测模型",
-    "repo": "facebookresearch/tribev2",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "面向脑科学的多模态基础模型，按视频、音频、文本预测对应的 fMRI 脑响应。",
-    "tags": [
-      "神经科学",
-      "多模态",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "CC BY-NC 4.0 非商用许可；输出是脑信号预测，不能当通用对话或图像生成模型用。",
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/facebook/tribev2"
-      }
-    ]
-  },
-  {
-    "id": "3dllm",
-    "name": "3D-LLM",
-    "zh": "三维世界 LLM",
-    "repo": "UMass-Embodied-AGI/3D-LLM",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "把三维场景注入 LLM，支持 3D 场景问答、定位与具身推理的学术研究模型。",
-    "tags": [
-      "具身智能",
-      "VLM",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "权重在 Google Drive，依赖 ScanNet/Objaverse 离线特征，复现链路重；HF 自动加载尚未完成。"
-  },
-  {
-    "id": "vlm-r1",
-    "name": "VLM-R1",
-    "zh": "R1 风格视觉推理",
-    "repo": "om-ai-lab/VLM-R1",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "R1 式强化学习训练的视觉语言模型，面向视觉定位、检测与数学等视觉推理任务。",
-    "tags": [
-      "VLM",
-      "推理模型",
-      "视觉定位"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "基于 Qwen2.5-VL 做 RL 的任务专用权重，分 REC/OVD/Math 多版，选模型要对上任务。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/omlab/VLM-R1-Qwen2.5VL-3B-Math-0305"
-      }
-    ]
-  },
-  {
-    "id": "mgm",
-    "name": "MGM",
-    "zh": "Mini-Gemini",
-    "repo": "JIA-Lab-research/MGM",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "高分分辨率多模态模型，挖掘视觉编码器潜力做高清图文理解，7B/13B 权重。",
-    "tags": [
-      "VLM",
-      "高分辨率",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "2024 年研究模型，基于 Vicuna 等旧基座；高清切块策略吃显存，生态热度已下降。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/YanweiLi/MGM-13B"
-      }
-    ]
-  },
-  {
-    "id": "xcomposer",
-    "name": "InternLM-XComposer",
-    "zh": "书生作曲家",
-    "repo": "InternLM/InternLM-XComposer",
-    "type": "模型",
-    "sub": "多模态模型",
-    "summary": "书生多模态系列，2.5 版支持长时流式视频与音频交互，图文到全模态对话。",
-    "tags": [
-      "VLM",
-      "中文团队",
-      "流式音视频"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "OmniLive 流式音视频对显存与推流链路要求高；早期版本与 2.5 权重不要混用。",
-    "alt": [
-      "OpenGVLab/InternVL"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/internlm/internlm-xcomposer2d5-7b"
-      }
-    ]
-  },
-  {
-    "id": "bce-embedding",
-    "name": "BCEmbedding",
-    "zh": "有道双语嵌入重排",
-    "repo": "netease-youdao/BCEmbedding",
-    "type": "模型",
-    "sub": "嵌入与重排",
-    "summary": "有道开源中英双语嵌入与重排模型对，面向 RAG 检索，sentence-transformers 可直接接。",
-    "tags": [
-      "向量",
-      "重排",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "嵌入与重排是两个独立权重，上线检索要分别加载；纯英文场景未必优于 BGE。",
-    "alt": [
-      "FlagOpen/FlagEmbedding"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/maidalun1020/bce-embedding-base_v1"
-      }
-    ]
-  },
-  {
-    "id": "text2vec",
-    "name": "text2vec",
-    "zh": "中文文本向量工具",
-    "repo": "shibing624/text2vec",
-    "type": "模型",
-    "sub": "嵌入与重排",
-    "summary": "文本转向量工具集，封装 Word2Vec、SBERT、CoSENT 等表征与相似度模型。",
-    "tags": [
-      "向量",
-      "中文表征",
-      "相似度"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "主打中文句向量与传统表征，生产级检索通常还要接重排模型；模型下载依赖外部权重源。",
-    "alt": [
-      "FlagOpen/FlagEmbedding"
-    ]
-  },
-  {
-    "id": "llm2vec",
-    "name": "LLM2Vec",
-    "zh": "大模型文本编码器",
-    "repo": "McGill-NLP/llm2vec",
-    "type": "模型",
-    "sub": "嵌入与重排",
-    "summary": "把解码器 LLM 改造成文本编码器，双向注意力加对比学习，产出可检索句向量。",
-    "tags": [
-      "向量",
-      "文本编码",
-      "研究模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "基于 Llama 基座改造，中文与短文本检索表现需自测；模型体积比传统 BGE 编码器大。",
-    "alt": [
-      "FlagOpen/FlagEmbedding"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised"
-      }
-    ]
-  },
-  {
-    "id": "wemm-embedding",
-    "name": "WeMM-Embedding",
-    "zh": "微信多模态嵌入",
-    "repo": "Tencent/WeMM-Embedding",
-    "type": "模型",
-    "sub": "嵌入与重排",
-    "summary": "微信视觉团队通用多模态嵌入，文本、图像、视频与图文混排进同一向量空间检索。",
-    "tags": [
-      "多模态",
-      "向量",
-      "中文团队"
-    ],
-    "host": "yes",
-    "doclang": "双语",
-    "notes": "支持 Matryoshka 多维截断，但换维度后需重建索引；2B 版本地部署有一定显存门槛。",
-    "alt": [
-      "FlagOpen/FlagEmbedding"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/collections/tencent/wemm-embedding"
-      }
-    ]
-  },
-  {
-    "id": "minimax-m1",
-    "name": "MiniMax-M1",
-    "zh": "MiniMax 推理",
-    "repo": "MiniMax-AI/MiniMax-M1",
-    "type": "模型",
-    "sub": "推理模型",
-    "summary": "MiniMax 开源混合注意力推理模型，长思考链解数学与代码，提供 40k/80k 两档权重。",
-    "tags": [
-      "推理模型",
-      "中文团队",
-      "混合注意力"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "混合注意力架构，长上下文显存占用不低；M2 已是更新一代，社区适配优先 M2。",
-    "alt": [
-      "deepseek-ai/DeepSeek-R1"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k"
-      }
-    ]
-  },
-  {
-    "id": "tora",
-    "name": "ToRA",
-    "zh": "工具推理模型",
-    "repo": "microsoft/ToRA",
-    "type": "模型",
-    "sub": "推理模型",
-    "summary": "微软工具集成推理模型，数学题中调用计算器、代码解释器等工具，7B 到 70B 多档。",
-    "tags": [
-      "推理模型",
-      "数学",
-      "工具调用"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "主打数学推理与工具调用，通用对话与中文写作不是目标；另有 tora-code 代码版本分支。",
-    "alt": [
-      "deepseek-ai/DeepSeek-R1"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/llm-agents/tora-7b-v1.0"
-      }
-    ]
-  },
-  {
-    "id": "edgetam",
-    "name": "EdgeTAM",
-    "zh": "端侧追踪模型",
-    "repo": "facebookresearch/EdgeTAM",
-    "type": "模型",
-    "sub": "端侧小模型",
-    "summary": "SAM2 的端侧可执行变体，提示式视频分割与追踪，iPhone 15 Pro Max 不量化跑 16 FPS。",
-    "tags": [
-      "端侧小模型",
-      "视频追踪",
-      "视觉分割"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "Apache-2.0；训练复现需 nvcc 编译自定义 CUDA 内核，端侧推理仍随长视频帧数上涨显存。",
-    "alt": [
-      "facebookresearch/sam2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/facebook/EdgeTAM"
-      }
-    ]
-  },
-  {
-    "id": "edgesam",
-    "name": "EdgeSAM",
-    "zh": "端侧分割模型",
-    "repo": "chongzhou96/EdgeSAM",
-    "type": "模型",
-    "sub": "端侧小模型",
-    "summary": "把 SAM 图像编码器蒸馏成纯 CNN 小模型，配提示编码器与解码器，手机端可跑分割。",
-    "tags": [
-      "端侧小模型",
-      "视觉分割",
-      "蒸馏模型"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "权重为 S-Lab License 1.0，仅限非商用，商用需联系作者；细粒度分割精度低于大 SAM，部署要导出 ONNX/CoreML。",
-    "alt": [
-      "facebookresearch/sam2"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/chongzhou/EdgeSAM"
-      }
-    ]
-  },
-  {
-    "id": "wenet",
-    "name": "WeNet",
-    "zh": "生产级端到端识别",
-    "repo": "wenet-e2e/wenet",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "生产就绪端到端 ASR 工具链，含训练、模型导出与 x86/安卓 runtime，预训练模型可直接下载。",
-    "tags": [
-      "ASR",
-      "端到端",
-      "部署"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "预训练模型许可跟随对应数据集；全栈含 runtime，二次开发要同时理解训练与部署链路。",
-    "alt": [
-      "FunAudioLLM/SenseVoice"
-    ]
-  },
-  {
-    "id": "tfasr",
-    "name": "TensorFlowASR",
-    "zh": "TF2 语音识别",
-    "repo": "TensorSpeech/TensorFlowASR",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "TF2 实现多种 ASR 架构，可转 TFLite 端侧部署，含 Conformer 与 RNNT。",
-    "tags": [
-      "ASR",
-      "TFLite",
-      "端侧部署"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "预训练权重挂在 Kaggle Models 而非 HF；TF2 生态，新推理框架适配不如 PyTorch 系齐全。",
-    "alt": [
-      "wenet-e2e/wenet"
-    ]
-  },
-  {
-    "id": "esp-sr",
-    "name": "ESP-SR",
-    "zh": "乐鑫端侧语音",
-    "repo": "espressif/esp-sr",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "乐鑫 ESP32 单片机语音方案，含唤醒词、VAD、命令词识别与合成组件，模型固化进固件。",
-    "tags": [
-      "端侧小模型",
-      "语音",
-      "单片机"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "面向 MCU 命令词与唤醒词，不是通用大词汇流式转写；算子需对应乐鑫芯片型号。"
-  },
-  {
-    "id": "asrt",
-    "name": "ASRT",
-    "zh": "中文深度学习识别",
-    "repo": "nl8590687/ASRT_SpeechRecognition",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "深度学习中文普通话识别系统，CNN+CTC 结构，自带数据处理、训练与推理全流程。",
-    "tags": [
-      "ASR",
-      "中文团队",
-      "经典项目"
-    ],
-    "host": "yes",
-    "doclang": "中文",
-    "notes": "GPL-3.0 有传染条款；权重从项目 wiki 下载，只覆盖普通话，方言与英文支持弱。",
-    "alt": [
-      "FunAudioLLM/SenseVoice"
-    ]
-  },
-  {
-    "id": "gigaam",
-    "name": "GigaAM",
-    "zh": "GigaAM 语音基座",
-    "repo": "salute-developers/GigaAM",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "Sber 开源语音基座家族，覆盖俄语及多语种 ASR、情感识别，含流式与多语版本。",
-    "tags": [
-      "ASR",
-      "开源权重",
-      "多语种"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "俄语与独联体语种为主，中文不在强项；多语版 220M/600M，英文能力对照 Whisper 需自测。",
-    "alt": [
-      "openai/whisper"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/collections/ai-sage/gigaam"
-      }
-    ]
-  },
-  {
-    "id": "streamspeech",
-    "name": "StreamSpeech",
-    "zh": "流式语音全能模型",
-    "repo": "ictnlp/StreamSpeech",
-    "type": "模型",
-    "sub": "语音识别",
-    "summary": "一体化语音模型，离线与流式的识别、翻译、合成共用一套权重，可出低延迟中间结果。",
-    "tags": [
-      "ASR",
-      "语音翻译",
-      "流式"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "识别翻译合成耦合在一个模型里，只想要转写时偏重；语种以中英为主，覆盖有限。",
-    "alt": [
-      "FunAudioLLM/CosyVoice"
-    ],
-    "hubs": [
-      {
-        "k": "hf",
-        "u": "https://huggingface.co/ICTNLP/StreamSpeech_Models"
-      }
-    ]
-  }
+ {
+  "id": "qwen3",
+  "name": "Qwen3",
+  "zh": "通义千问 3",
+  "repo": "QwenLM/Qwen3",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "阿里开源的中文强项模型家族，从端侧到旗舰多个尺寸，工具调用与多语能力均衡。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "各尺寸许可不同，商用前逐个确认。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Qwen/Qwen3-8B"
+   },
+   {
+    "k": "ms",
+    "u": "https://modelscope.cn/models/Qwen/Qwen3-8B"
+   }
+  ]
+ },
+ {
+  "id": "deepseek-v3",
+  "name": "DeepSeek-V3",
+  "zh": "深度求索 V3",
+  "repo": "deepseek-ai/DeepSeek-V3",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "671B MoE 开源权重，训练成本与推理效率是它最大的话题点。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "权重巨大，个人基本只能跑量化版或走 API。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+   },
+   {
+    "k": "ms",
+    "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3"
+   }
+  ]
+ },
+ {
+  "id": "deepseek-r1",
+  "name": "DeepSeek-R1",
+  "zh": "深度求索 R1",
+  "repo": "deepseek-ai/DeepSeek-R1",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "把长链推理做成开源权重，蒸馏小模型才是多数人的实际选择。",
+  "tags": [
+   "中文团队",
+   "推理模型",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "满血版 671B，日常用 7B / 32B 蒸馏版更现实。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+   },
+   {
+    "k": "ms",
+    "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1"
+   }
+  ]
+ },
+ {
+  "id": "llama",
+  "name": "Llama",
+  "zh": "Llama 系列",
+  "repo": "meta-llama/llama-models",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Meta 的开源权重基线，生态适配最广，几乎所有推理框架都先支持它。",
+  "tags": [
+   "开源权重",
+   "生态最广"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "社区许可不是 OSI 认证，商用有额外条款。",
+  "alt": [
+   "mistralai/mistral-inference"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+   }
+  ]
+ },
+ {
+  "id": "mistral",
+  "name": "Mistral",
+  "zh": "Mistral 官方推理",
+  "repo": "mistralai/mistral-inference",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Mistral 官方推理示例仓库，代码干净，适合读懂模型结构。",
+  "tags": [
+   "开源权重",
+   "欧洲团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏示例代码，生产推理请用 vLLM 或 SGLang。",
+  "alt": [
+   "llama.cpp"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+   }
+  ]
+ },
+ {
+  "id": "glm4",
+  "name": "GLM-4",
+  "zh": "智谱 GLM-4",
+  "repo": "THUDM/GLM-4",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "智谱 GLM 系列开源权重，中文对话与工具调用表现稳定。",
+  "tags": [
+   "中文团队",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "许可是自定义条款，商用前读原文。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/THUDM/glm-4-9b-chat"
+   },
+   {
+    "k": "ms",
+    "u": "https://modelscope.cn/models/ZhipuAI/glm-4-9b-chat"
+   }
+  ]
+ },
+ {
+  "id": "kimi-k2",
+  "name": "Kimi-K2",
+  "zh": "月之暗面 K2",
+  "repo": "MoonshotAI/Kimi-K2",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "万亿参数 MoE，主打 Agent 与工具调用，长上下文是标配。",
+  "tags": [
+   "中文团队",
+   "MoE",
+   "Agent 向"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "1T 规模，自托管基本不现实，多数人只能走 API。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/moonshotai/Kimi-K2-Instruct"
+   }
+  ]
+ },
+ {
+  "id": "minimax-01",
+  "name": "MiniMax-01",
+  "zh": "MiniMax 01",
+  "repo": "MiniMax-AI/MiniMax-01",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "线性注意力 MoE，长上下文推理成本优势明显。",
+  "tags": [
+   "中文团队",
+   "长上下文",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "社区工具链支持不如 Qwen / Llama 完整。",
+  "alt": [
+   "qwen3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01"
+   }
+  ]
+ },
+ {
+  "id": "qwen-vl",
+  "name": "Qwen2.5-VL",
+  "zh": "通义千问视觉版",
+  "repo": "QwenLM/Qwen2.5-VL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Qwen 的视觉语言模型，文档解析、GUI 理解、视频抽帧都能用。",
+  "tags": [
+   "中文团队",
+   "多模态",
+   "VLM"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "分辨率和显存强相关，量化后细粒度识别会掉点。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
+   }
+  ]
+ },
+ {
+  "id": "internvl",
+  "name": "InternVL",
+  "zh": "书生视觉语言",
+  "repo": "OpenGVLab/InternVL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "上海 AI Lab 的视觉语言系列，开源榜单上长期靠前。",
+  "tags": [
+   "中文团队",
+   "多模态",
+   "VLM"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "权重版本多，务必用与代码匹配的 checkpoint。",
+  "alt": [
+   "QwenLM/Qwen2.5-VL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/OpenGVLab/InternVL3-8B"
+   }
+  ]
+ },
+ {
+  "id": "flux",
+  "name": "FLUX.1",
+  "zh": "FLUX 图像生成",
+  "repo": "black-forest-labs/flux",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "目前开源文生图的质量上限之一，LoRA 与工作流生态非常成熟。",
+  "tags": [
+   "图像生成",
+   "开源权重"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "dev 版是非商用许可，商用要选 schnell 或单独授权。",
+  "alt": [
+   "comfyanonymous/ComfyUI"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+   }
+  ]
+ },
+ {
+  "id": "sam2",
+  "name": "SAM 2",
+  "zh": "可提示分割",
+  "repo": "facebookresearch/sam2",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Meta 的可提示分割模型，图像视频通吃，标注流水线常客。",
+  "tags": [
+   "视觉",
+   "分割"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方仓库更新放缓，社区分支更活跃；上新项目前先确认权重许可。",
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/facebook/sam2-hiera-large"
+   }
+  ]
+ },
+ {
+  "id": "whisper",
+  "name": "Whisper",
+  "zh": "语音转写",
+  "repo": "openai/whisper",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "语音转写的事实标准，多语种、时间戳稳定，工程封装遍地都是。",
+  "tags": [
+   "语音",
+   "ASR"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "长音频要自己切段，静音段容易产生幻觉文本。",
+  "alt": [
+   "hexgrad/kokoro"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/openai/whisper-large-v3"
+   }
+  ]
+ },
+ {
+  "id": "kokoro",
+  "name": "Kokoro",
+  "zh": "轻量 TTS",
+  "repo": "hexgrad/kokoro",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "82M 参数的轻量 TTS，音质在同等体量里很突出。",
+  "tags": [
+   "语音",
+   "TTS",
+   "轻量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "中文音色少，情感与韵律控制有限。",
+  "alt": [
+   "fishaudio/fish-speech"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/hexgrad/Kokoro-82M"
+   }
+  ]
+ },
+ {
+  "id": "bge",
+  "name": "FlagEmbedding",
+  "zh": "BGE 嵌入模型",
+  "repo": "FlagOpen/FlagEmbedding",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "BGE 系列嵌入与重排模型，中文检索最常见的起点。",
+  "tags": [
+   "中文团队",
+   "向量",
+   "检索"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "不同版本维度不同，换模型必须重建索引。",
+  "alt": [
+   "qdrant/qdrant"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/BAAI/bge-m3"
+   },
+   {
+    "k": "ms",
+    "u": "https://modelscope.cn/models/BAAI/bge-m3"
+   }
+  ]
+ },
+ {
+  "id": "qwen3-coder",
+  "name": "Qwen3-Coder",
+  "zh": "千问代码版",
+  "repo": "QwenLM/Qwen3-Coder",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "阿里 Qwen3 家族的代码专用模型，长仓库理解与工具调用是主打方向。",
+  "tags": [
+   "代码模型",
+   "中文团队",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "满血 480B 级权重个人跑不动，日常用小尺寸蒸馏版更现实。",
+  "alt": [
+   "deepseek-ai/DeepSeek-Coder-V2"
+  ]
+ },
+ {
+  "id": "minicpm",
+  "name": "MiniCPM",
+  "zh": "面壁小模型",
+  "repo": "OpenBMB/MiniCPM",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "面壁智能的端侧小模型家族，2B 级尺寸可在手机与边缘设备跑起来。",
+  "tags": [
+   "端侧小模型",
+   "中文团队",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "2B 级端侧尺寸，长上下文与复杂推理相比旗舰模型明显掉点。",
+  "alt": [
+   "huggingface/smollm"
+  ]
+ },
+ {
+  "id": "minicpm-v",
+  "name": "MiniCPM-V",
+  "zh": "面壁视觉版",
+  "repo": "OpenBMB/MiniCPM-V",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "端侧视觉语言模型，覆盖图像、视频与文档理解，1B 到 35B 多尺寸。",
+  "tags": [
+   "端侧小模型",
+   "VLM",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "35B-A3B 版显存随图像分辨率上涨，1B 版细粒度文档识别会弱。",
+  "alt": [
+   "deepseek-ai/DeepSeek-VL2"
+  ]
+ },
+ {
+  "id": "qwen3-vl",
+  "name": "Qwen3-VL",
+  "zh": "千问视觉三",
+  "repo": "QwenLM/Qwen3-VL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "阿里新一代视觉语言模型系列，文档、GUI 与视频理解统一支持。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "高分辨率与视频输入吃显存，量化后小字表格识别容易掉点。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ]
+ },
+ {
+  "id": "glm-5",
+  "name": "GLM-5",
+  "zh": "GLM-5",
+  "repo": "zai-org/GLM-5",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "智谱 GLM-5 家族旗舰权重，面向长周期 Agent 任务与复杂系统编码。",
+  "tags": [
+   "中文团队",
+   "智能体向",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "满血 744B（激活 40B），自托管多卡门槛高，多数场景只能走 API。",
+  "alt": [
+   "MoonshotAI/Kimi-K2"
+  ]
+ },
+ {
+  "id": "glm-45",
+  "name": "GLM-4.5",
+  "zh": "GLM4.5",
+  "repo": "zai-org/GLM-4.5",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "智谱 ARC 方向底座，推理、编码与 Agent 能力合一，MoE 结构。",
+  "tags": [
+   "中文团队",
+   "MoE",
+   "推理模型"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "满血 355B（激活 32B），Air 版才是单机可尝试的尺寸。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ]
+ },
+ {
+  "id": "yi",
+  "name": "Yi",
+  "zh": "零一 Yi",
+  "repo": "01-ai/Yi",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "零一万物早期中英双语底座，6B/34B 尺寸曾是国产开源的常用基线。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "双语"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仓库停更近两年，后续版本在 Yi-1.5 独立仓库，新生态适配滞后。",
+  "alt": [
+   "internlm/InternLM"
+  ]
+ },
+ {
+  "id": "internlm",
+  "name": "InternLM",
+  "zh": "书生通用模型",
+  "repo": "internlm/InternLM",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "上海 AI Lab 书生通用模型系列，从对话到工具调用一条线覆盖。",
+  "tags": [
+   "中文团队",
+   "开源权重",
+   "通用底座"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "中文资料不少，但社区工具链热度不如 Qwen，新框架适配常晚一步。",
+  "alt": [
+   "01-ai/Yi"
+  ]
+ },
+ {
+  "id": "gemma",
+  "name": "Gemma",
+  "zh": "Gemma",
+  "repo": "google-deepmind/gemma",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Google DeepMind 基于 Gemini 技术的开源权重家族，仓库提供 JAX 调用与微调库。",
+  "tags": [
+   "开源权重",
+   "谷歌",
+   "小模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库是 JAX 使用与微调库，权重在 Hugging Face，非 JAX 生态要自己转格式。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ]
+ },
+ {
+  "id": "deepseek-coder-v2",
+  "name": "DeepSeek-Coder-V2",
+  "zh": "求索代码二代",
+  "repo": "deepseek-ai/DeepSeek-Coder-V2",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "DeepSeek 的 MoE 代码模型，代码智能对齐闭源商用模型。",
+  "tags": [
+   "代码模型",
+   "MoE",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "236B 满血版需多卡，16B 版代码深度与长仓库理解有限。",
+  "alt": [
+   "QwenLM/Qwen3-Coder"
+  ]
+ },
+ {
+  "id": "minimax-m2",
+  "name": "MiniMax-M2",
+  "zh": "MiniMax M2",
+  "repo": "MiniMax-AI/MiniMax-M2",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "MiniMax 的紧凑型 MoE，230B 总参 10B 激活，主打编码与 Agent。",
+  "tags": [
+   "代码模型",
+   "MoE",
+   "智能体向"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "总参 230B，即使只激活 10B，加载全量权重仍需多卡。",
+  "alt": [
+   "MoonshotAI/Kimi-K2"
+  ]
+ },
+ {
+  "id": "mimo",
+  "name": "MiMo",
+  "zh": "小米推理模型",
+  "repo": "XiaomiMiMo/MiMo",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "小米从零训练的 7B 推理模型系列，数学与代码 RL 对齐 o1-mini 级别。",
+  "tags": [
+   "推理模型",
+   "中文团队",
+   "7B"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "7B 小尺寸，数学代码推理强，通用对话与中文写作能力一般。",
+  "alt": [
+   "deepseek-ai/DeepSeek-R1"
+  ]
+ },
+ {
+  "id": "codegeex4",
+  "name": "CodeGeeX4",
+  "zh": "智谱代码四",
+  "repo": "THUDM/CodeGeeX4",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "智谱 9B 多语言代码模型，补全、解释器、函数调用与仓库问答一体。",
+  "tags": [
+   "代码模型",
+   "中文团队",
+   "9B"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "基于 GLM-4-9B 继续训练，仓库权重在 HF，IDE 插件是另外的产品。",
+  "alt": [
+   "deepseek-ai/DeepSeek-Coder-V2"
+  ]
+ },
+ {
+  "id": "deepseek-vl2",
+  "name": "DeepSeek-VL2",
+  "zh": "求索视觉版",
+  "repo": "deepseek-ai/DeepSeek-VL2",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "DeepSeek 的 MoE 视觉语言模型，面向复杂多模态理解场景。",
+  "tags": [
+   "VLM",
+   "MoE",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MoE 结构，中文文档解析与新版 Qwen-VL 相比细粒度识别偏弱。",
+  "alt": [
+   "OpenBMB/MiniCPM-V"
+  ]
+ },
+ {
+  "id": "cogvlm2",
+  "name": "CogVLM2",
+  "zh": "视觉二代",
+  "repo": "zai-org/CogVLM2",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "智基于 Llama3-8B 的开源 VLM，另含视频理解版本。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "外文基座"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "基座是 Llama3-8B，沿用 Llama 社区许可条款，商用前需核对。",
+  "alt": [
+   "deepseek-ai/DeepSeek-VL2"
+  ]
+ },
+ {
+  "id": "hy-mt2",
+  "name": "Hy-MT2",
+  "zh": "混元翻译模型",
+  "repo": "Tencent-Hunyuan/Hy-MT2",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "腾讯混元多语言翻译模型家族，1.8B/7B/30B-A3B 三档，覆盖 33 语种。",
+  "tags": [
+   "翻译模型",
+   "MoE",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "翻译专用模型，通用对话、写作与 Agent 能力不是它的设计目标。",
+  "alt": []
+ },
+ {
+  "id": "starcoder2",
+  "name": "StarCoder2",
+  "zh": "代码二代",
+  "repo": "bigcode-project/starcoder2",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "BigCode 的开源代码模型家族，3B/7B/15B，训练自 600 多种编程语言。",
+  "tags": [
+   "代码模型",
+   "补全模型",
+   "英文社区"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位代码补全而非指令跟随，直接下指令写函数效果差。",
+  "alt": [
+   "THUDM/CodeGeeX4"
+  ]
+ },
+ {
+  "id": "smollm",
+  "name": "SmolLM",
+  "zh": "轻量模型",
+  "repo": "huggingface/smollm",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "Hugging Face 轻量模型家族，3B 级文本与小尺寸 VLM，主打端侧可跑。",
+  "tags": [
+   "端侧小模型",
+   "英文社区",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "多语只覆盖英法西德意葡 6 种，中文不在官方支持语言内。",
+  "alt": [
+   "OpenBMB/MiniCPM"
+  ]
+ },
+ {
+  "id": "olmo",
+  "name": "OLMo",
+  "zh": "OLMo",
+  "repo": "allenai/OLMo",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Ai2 全开源研究模型，权重、数据与训练代码公开，可追溯复现。",
+  "tags": [
+   "全开源",
+   "英文社区",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本仓库已声明停更，新版训练代码与权重迁到 allenai/OLMo-core。",
+  "alt": [
+   "allenai/OLMoE"
+  ]
+ },
+ {
+  "id": "olmoe",
+  "name": "OLMoE",
+  "zh": "OLMoE",
+  "repo": "allenai/OLMoE",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Ai2 开源 MoE，1.3B 激活 / 6.9B 总参，数据、代码与日志全部公开。",
+  "tags": [
+   "MoE",
+   "全开源",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "小尺寸 MoE，评测以英文为主，中文表现缺官方数据。",
+  "alt": [
+   "allenai/OLMo"
+  ]
+ },
+ {
+  "id": "kimi-vl",
+  "name": "Kimi-VL",
+  "zh": "KimiVL",
+  "repo": "moonshotai/Kimi-VL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "月之暗面高效 MoE 视觉语言模型，解码器仅激活 2.8B，偏多模态推理。",
+  "tags": [
+   "VLM",
+   "MoE",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库偏模型卡与技术报告，推理服务示例要自己接 vLLM 等框架。",
+  "alt": [
+   "zai-org/CogVLM2"
+  ]
+ },
+ {
+  "id": "pythia",
+  "name": "Pythia",
+  "zh": "Pythia",
+  "repo": "EleutherAI/pythia",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "EleutherAI 的研究模型套件，配套可解释性与学习动力学分析工具。",
+  "tags": [
+   "研究模型",
+   "可解释性",
+   "英文社区"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向可解释性与训练研究，开箱对话体验差，不适合直接做产品后端。",
+  "alt": [
+   "allenai/OLMo"
+  ]
+ },
+ {
+  "id": "grok-1",
+  "name": "Grok-1",
+  "zh": "Grok-1",
+  "repo": "xai-org/grok-1",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "xAI 开放的 314B MoE 权重与 JAX 示例代码，研究 MoE 架构的经典样本。",
+  "tags": [
+   "MoE",
+   "开源权重",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "314B 权重需大显存多卡机器，示例 MoE 层未用自定义内核、效率低。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V3"
+  ]
+ },
+ {
+  "id": "chatglm3",
+  "name": "ChatGLM3",
+  "zh": "智谱对话三代",
+  "repo": "zai-org/ChatGLM3",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "智谱早期双语对话模型，6B 级尺寸曾是中文开源对话的代表作。",
+  "tags": [
+   "对话模型",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "早期 6B 级对话模板，新工具链适配少，中文能力已被新版 GLM 超越。",
+  "alt": [
+   "zai-org/GLM-130B"
+  ]
+ },
+ {
+  "id": "glm-130b",
+  "name": "GLM-130B",
+  "zh": "百亿底座",
+  "repo": "zai-org/GLM-130B",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "早期 130B 双语预训练底座，ICLR 2023 论文的开源权重参考。",
+  "tags": [
+   "通用底座",
+   "双语",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "130B 参数需多卡推理，2022 年架构在效率与中文上均落后新一代。",
+  "alt": [
+   "zai-org/ChatGLM3"
+  ]
+ },
+ {
+  "id": "baichuan2",
+  "name": "Baichuan2",
+  "zh": "百川二代",
+  "repo": "baichuan-inc/Baichuan2",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "百川智能早期 7B/13B 对话模型，国产第二代开源 LLM 的代表之一。",
+  "tags": [
+   "对话模型",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "仓库停更超两年，权重不再迭代，社区微调衍生版比原版更常用。",
+  "alt": [
+   "01-ai/Yi"
+  ]
+ },
+ {
+  "id": "gpt-2",
+  "name": "GPT-2",
+  "zh": "GPT-2",
+  "repo": "openai/gpt-2",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "OpenAI 初代开源权重与参考实现，理解 LLM 发展脉络的经典样本。",
+  "tags": [
+   "经典权重",
+   "研究参考",
+   "英文社区"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅作架构与权重的历史参考，文本生成能力远落后当代几 B 小模型。",
+  "alt": []
+ },
+ {
+  "id": "emollm",
+  "name": "EmoLLM",
+  "zh": "心理健康大模型",
+  "repo": "SmartFlowAI/EmoLLM",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "面向心理健康陪伴的中文大模型，基于 InternLM/Qwen 等基座做预训练、SFT 与评测全套。",
+  "tags": [
+   "垂直领域",
+   "中文团队",
+   "心理健康"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "权重托管在 ModelScope 与社区 HF，版本分散；心理危机场景不能替代专业医疗干预。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ]
+ },
+ {
+  "id": "fingpt",
+  "name": "FinGPT",
+  "zh": "金融大模型",
+  "repo": "AI4Finance-Foundation/FinGPT",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "面向金融场景的开源 LLM 项目，发布情感分析、行情预测等 Llama2 基座 LoRA 适配器。",
+  "tags": [
+   "金融领域",
+   "LoRA",
+   "英文社区"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "发布的多是基座上的 LoRA 适配器而非全量权重；金融语料偏美股，中文行情效果需自测。",
+  "alt": [
+   "QwenLM/Qwen3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/FinGPT/fingpt-sentiment_llama2-13b_lora"
+   }
+  ]
+ },
+ {
+  "id": "fengshenbang",
+  "name": "Fengshenbang-LM",
+  "zh": "封神榜模型体系",
+  "repo": "IDEA-CCNL/Fengshenbang-LM",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "IDEA 研究院开源大模型体系，覆盖中文 Bert、T5、LLaMA 系与多模态多个权重。",
+  "tags": [
+   "中文团队",
+   "模型体系",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仓库是模型 zoo 加训练代码，各模型尺寸与许可不一，选权重要进 HF 组织逐个核对。",
+  "alt": [
+   "internlm/InternLM"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/IDEA-CCNL/Ziya-LLaMA-13B-Pretrain-v1"
+   }
+  ]
+ },
+ {
+  "id": "yayi",
+  "name": "YAYI",
+  "zh": "中科闻歌雅意",
+  "repo": "wenge-research/YAYI",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "中科闻歌开源中文大模型，基于 Llama2/BLOOM 在政务、金融等领域指令数据上微调。",
+  "tags": [
+   "中文团队",
+   "领域模型",
+   "指令微调"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "模型许可为自定义 YAYI 条款、训练数据 CC BY-NC；偏向政务舆情风控，通用写作一般。",
+  "alt": [
+   "01-ai/Yi"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/wenge-research/yayi-13b-llama2"
+   }
+  ]
+ },
+ {
+  "id": "belle",
+  "name": "BELLE",
+  "zh": "贝儿中文对话",
+  "repo": "LianjiaTech/BELLE",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "贝壳开源中文对话大模型引擎，基于 Llama2 等基座做中文指令微调，含对话与语音模型。",
+  "tags": [
+   "中文团队",
+   "对话模型",
+   "指令微调"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "主体是中文 SFT 方案与衍生权重，基座沿用 Llama2 许可；通用对话已被新一代开源模型超越。",
+  "alt": [
+   "internlm/InternLM"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/BELLE-2/BELLE-Llama2-13B-chat-0.4M"
+   }
+  ]
+ },
+ {
+  "id": "chinese-llama-alpaca",
+  "name": "Chinese-LLaMA-Alpaca",
+  "zh": "中文 LLaMA 微调",
+  "repo": "ymcui/Chinese-LLaMA-Alpaca",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "早期 LLaMA/Alpaca 中文微调项目，提供词表扩充、SFT 流程与中文权重。",
+  "tags": [
+   "中文模型",
+   "SFT",
+   "复现"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仓库声明仅供学术研究、严禁商用；基于老旧 LLaMA 底座，对话能力已被新一代中文模型超越。",
+  "alt": [
+   "LianjiaTech/BELLE"
+  ]
+ },
+ {
+  "id": "chatglm2-6b",
+  "name": "ChatGLM2-6B",
+  "zh": "智谱对话二代",
+  "repo": "zai-org/ChatGLM2-6B",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "智谱 6B 级双语对话模型，GLM 架构第二代，长上下文与推理速度是当年卖点。",
+  "tags": [
+   "对话模型",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "6B 早期模板，新工具链适配少；中文能力已被新版 GLM 与 Qwen3 超越。",
+  "alt": [
+   "zai-org/ChatGLM3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/THUDM/chatglm2-6b"
+   }
+  ]
+ },
+ {
+  "id": "huginn-0125",
+  "name": "Huginn-0125",
+  "zh": "循环深度推理模型",
+  "repo": "seal-rg/recurrent-pretraining",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "深度循环架构的长程推理语言模型，用递归深度换测试时计算量，4096 卡预训练。",
+  "tags": [
+   "研究模型",
+   "循环架构",
+   "推理向"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究性质模型，生态与对话工具链不完善；推理脚本基于 litgpt 改造，上手要读技术报告。",
+  "alt": [
+   "deepseek-ai/DeepSeek-R1"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/tomg-group-umd/huginn-0125"
+   }
+  ]
+ },
+ {
+  "id": "moss",
+  "name": "MOSS (复旦)",
+  "zh": "复旦 MOSS",
+  "repo": "OpenMOSS/MOSS",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "复旦开源的工具增强对话大模型，国内早期类 ChatGPT 开源对话系统之一。",
+  "tags": [
+   "对话模型",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "模型权重 AGPL-3.0、训练数据 CC BY-NC 非商用；6B 早期能力，工程参考价值大于实用。",
+  "alt": [
+   "zai-org/ChatGLM3"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/OpenMOSS-Team/moss-moon-003-sft"
+   }
+  ]
+ },
+ {
+  "id": "baichuan-13b",
+  "name": "Baichuan-13B",
+  "zh": "百川 13B 初代",
+  "repo": "baichuan-inc/Baichuan-13B",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "百川智能初代 13B 中英对话与基座模型，国产早期开源 13B 级代表之一。",
+  "tags": [
+   "对话模型",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "初代 13B，仓库停更多年，权重不再迭代；新应用建议看 Baichuan2 或更新系列。",
+  "alt": [
+   "baichuan-inc/Baichuan2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/baichuan-inc/Baichuan-13B-Chat"
+   }
+  ]
+ },
+ {
+  "id": "kimi-dev",
+  "name": "Kimi-Dev",
+  "zh": "Kimi 代码模型",
+  "repo": "MoonshotAI/Kimi-Dev",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "月之暗面 72B 编码模型，RL 阶段在 Docker 内真实改仓库跑通测试，主打 Issue 修复。",
+  "tags": [
+   "代码模型",
+   "中文团队",
+   "智能体向"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "72B 满血需多卡张量并行；许可为自定义条款，商用前务必读 HF 模型卡原文。",
+  "alt": [
+   "QwenLM/Qwen3-Coder"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/moonshotai/Kimi-Dev-72B"
+   }
+  ]
+ },
+ {
+  "id": "codet5",
+  "name": "CodeT5",
+  "zh": "代码生成模型",
+  "repo": "salesforce/CodeT5",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "Salesforce 开源代码理解与生成模型家族，编码器-解码器结构，含 CodeT5+ 多尺寸权重。",
+  "tags": [
+   "代码模型",
+   "英文社区",
+   "代码理解"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏代码理解与补全的 T5 系模型，指令跟随与长仓库能力弱于新一代代码 LLM。",
+  "alt": [
+   "bigcode-project/starcoder2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Salesforce/codet5p-6b"
+   }
+  ]
+ },
+ {
+  "id": "opencoder",
+  "name": "OpenCoder",
+  "zh": "开放代码模型",
+  "repo": "OpenCoder-llm/OpenCoder-llm",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "从零训练的中英代码模型家族，1.5B/8B 基座与指令版，数据与清洗流程一并公开。",
+  "tags": [
+   "代码模型",
+   "中文团队",
+   "全开源"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "8B 版上下文仅 8K，跨多文件的长仓库理解弱于新一代长上下文代码模型。",
+  "alt": [
+   "QwenLM/Qwen3-Coder"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/infly/OpenCoder-8B-Instruct"
+   }
+  ]
+ },
+ {
+  "id": "llm4decompile",
+  "name": "LLM4Decompile",
+  "zh": "二进制反编译模型",
+  "repo": "albertan017/LLM4Decompile",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "把二进制函数反编译成可读源码，6.7B/22B 代码 LLM，配套反编译评测集。",
+  "tags": [
+   "代码模型",
+   "二进制",
+   "逆向"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做 C/C++ 二进制反编译，不是通用写代码模型；小尺寸对优化和混淆代码还原有限。",
+  "alt": [
+   "OpenCoder-llm/OpenCoder-llm"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/LLM4Binary/llm4decompile-6.7b-v2"
+   }
+  ]
+ },
+ {
+  "id": "docowl",
+  "name": "mPLUG-DocOwl",
+  "zh": "文档理解模型",
+  "repo": "X-PLUG/mPLUG-DocOwl",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "阿里 mPLUG 文档理解 MLLM 家族，OCR-free 读版式文档图表票据，含 DocOwl2 权重。",
+  "tags": [
+   "VLM",
+   "文档理解",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主打文档图表理解，自然图像对话不是强项；OCR-free 路线对超小字体还原有限。",
+  "alt": [
+   "QwenLM/Qwen2.5-VL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/mPLUG/DocOwl2"
+   }
+  ]
+ },
+ {
+  "id": "glm-v",
+  "name": "GLM-V",
+  "zh": "智谱视觉系列",
+  "repo": "zai-org/GLM-V",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "智谱视觉语言模型系列，含 4.1V/4.5V/4.6V 与 Thinking 推理版，覆盖通用图文理解。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "推理版"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "各代版本基座与许可不同，Thinking 版与普通版权重分开；商用前逐个读模型卡条款。",
+  "alt": [
+   "zai-org/CogVLM2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking"
+   }
+  ]
+ },
+ {
+  "id": "janus-multimodal",
+  "name": "Janus (多模态)",
+  "zh": "深度求索 Janus",
+  "repo": "deepseek-ai/Janus",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "DeepSeek 统一多模态模型，理解与生成共用一套架构，Janus-Pro 提供 1B/7B 权重。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "理解生成一体"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "理解与生成统一在单模型，图像生成质量不及专用文生图模型；早期版本生态适配有限。",
+  "alt": [
+   "deepseek-ai/DeepSeek-VL2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/deepseek-ai/Janus-Pro-7B"
+   }
+  ]
+ },
+ {
+  "id": "mplug-owl",
+  "name": "mPLUG-Owl",
+  "zh": "mPLUG 猫头鹰",
+  "repo": "X-PLUG/mPLUG-Owl",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "阿里模块化 MLLM 家族，v1 到 v3 迭代长图序列理解，Owl3 为 7B 长图像版本。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "长图像"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "三代权重架构不同，老教程与 Owl3 代码不通用；长图分辨率拉高后显存增长明显。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/mPLUG/mPLUG-Owl3-7B-240728"
+   }
+  ]
+ },
+ {
+  "id": "deepseek-vl",
+  "name": "DeepSeek-VL",
+  "zh": "求索视觉初代",
+  "repo": "deepseek-ai/DeepSeek-VL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "DeepSeek 初代视觉语言模型，面向真实场景图文理解，1.3B/7B 基座与对话版权重。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "经典权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "初代 VL，文档 OCR 与细粒度识别弱于 VL2 及新版 Qwen-VL；仓库更新放缓。",
+  "alt": [
+   "deepseek-ai/DeepSeek-VL2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/deepseek-ai/deepseek-vl-7b-chat"
+   }
+  ]
+ },
+ {
+  "id": "nextgpt",
+  "name": "NExT-GPT",
+  "zh": "任意模态对话",
+  "repo": "NExT-GPT/NExT-GPT",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "文、图、视频、音频任意组合输入输出的 any-to-any 多模态模型，NUS 团队出品。",
+  "tags": [
+   "多模态",
+   "VLM",
+   "新加坡团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 Vicuna-7B 外挂模态适配器，生成音质画质受外挂模块限制，代码分新旧两套。",
+  "alt": [
+   "QwenLM/Qwen3-VL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/ChocoWu/nextgpt_7b_tiva_v0"
+   }
+  ]
+ },
+ {
+  "id": "internvideo",
+  "name": "InternVideo",
+  "zh": "书生视频基座",
+  "repo": "OpenGVLab/InternVideo",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "上海 AI Lab 视频基础模型系列，从判别/生成预训练到视频 MLLM，覆盖长视频理解。",
+  "tags": [
+   "视频理解",
+   "中文团队",
+   "基础模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "跨多代子目录权重分散，务必对齐代码与 checkpoint；视频输入随帧数上涨显存。",
+  "alt": [
+   "QwenLM/Qwen3-VL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/OpenGVLab/InternVideo2-Chat-8B"
+   }
+  ]
+ },
+ {
+  "id": "lisa",
+  "name": "LISA",
+  "zh": "推理分割助手",
+  "repo": "JIA-Lab-research/LISA",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "大语言模型驱动的推理分割助手，用自然语言指令定位并分割图像目标，含 Plus 7B 权重。",
+  "tags": [
+   "视觉分割",
+   "VLM",
+   "指令跟随"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向分割任务，纯图文对话能力有限；Plus 版与初代 13B 权重基座不同，别混用。",
+  "alt": [
+   "facebookresearch/sam2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Senqiao/LISA_Plus_7b"
+   }
+  ]
+ },
+ {
+  "id": "ovis",
+  "name": "Ovis",
+  "zh": "Ovis 视觉模型",
+  "repo": "ATH-MaaS/Ovis",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "阿里 AIDC 视觉语言模型家族，2B 到 34B 多档，主打原生分辨率感知与反思推理。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "多尺寸"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不同版本基座不同（Gemma2/Llama3.2），沿用对应基座许可；高分辨率输入吃显存。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/AIDC-AI/Ovis2.5-9B"
+   }
+  ]
+ },
+ {
+  "id": "show-o",
+  "name": "Show-o",
+  "zh": "单塔多模态",
+  "repo": "showlab/Show-o",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "单一 Transformer 统一多模态理解与生成，文/图/视频输入输出共用一套权重。",
+  "tags": [
+   "多模态",
+   "理解生成一体",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究型统一模型，生成画质与专用文生图模型有差距；推理对显存要求偏高。",
+  "alt": [
+   "deepseek-ai/Janus"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/showlab/show-o"
+   }
+  ]
+ },
+ {
+  "id": "llava-cot",
+  "name": "LLaVA-CoT",
+  "zh": "视觉链式推理",
+  "repo": "PKU-YuanGroup/LLaVA-CoT",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "让视觉语言模型分步推理的 VLM，11B 权重，把 CoT 思路用到图文问答与定位上。",
+  "tags": [
+   "VLM",
+   "推理模型",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 Llama-3.2-V 改造，研究向分步推理；开箱通用对话与文档识别不是主打。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Xkev/Llama-3.2V-11B-cot"
+   }
+  ]
+ },
+ {
+  "id": "star-vector",
+  "name": "StarVector",
+  "zh": "图像转 SVG",
+  "repo": "joanrod/star-vector",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "把图片与文本转成 SVG 矢量代码，视觉语言架构，提供 1B/8B 两档开源权重。",
+  "tags": [
+   "VLM",
+   "SVG",
+   "代码生成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只产出 SVG 矢量图形，复杂位图细节还原有限；训练数据以图标和示意图为主。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/starvector/starvector-8b-im2svg"
+   }
+  ]
+ },
+ {
+  "id": "llava-onevision-25",
+  "name": "LLaVA-OneVision-2.5",
+  "zh": "OneVision",
+  "repo": "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "开放的多模态训练框架与 4B 指令权重，面向图文视频理解，配套全套复现实验代码。",
+  "tags": [
+   "VLM",
+   "开源权重",
+   "训练框架"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库框架与权重一体，自己训练要配齐数据；4B 尺寸复杂长视频理解有限。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct"
+   }
+  ]
+ },
+ {
+  "id": "segment-anything",
+  "name": "Segment Anything",
+  "zh": "SAM 分割初代",
+  "repo": "facebookresearch/segment-anything",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Meta 初代可提示分割模型，点或框提示即可分出目标轮廓，图像标注流水线起点。",
+  "tags": [
+   "视觉",
+   "分割",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持图像，视频分割要看 SAM2；权重在 Meta CDN，商用前核对许可条款。",
+  "alt": [
+   "facebookresearch/sam2"
+  ]
+ },
+ {
+  "id": "skywork-r1v",
+  "name": "Skywork-R1V3",
+  "zh": "天工视觉推理",
+  "repo": "SkyworkAI/Skywork-R1V",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "昆仑万维 38B 多模态推理模型，强化微调做视觉语言推理，开源权重与推理代码。",
+  "tags": [
+   "VLM",
+   "推理模型",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "38B 体量需多卡或量化运行；视觉推理偏研究评测，通用对话产品化案例不多。",
+  "alt": [
+   "zai-org/GLM-V"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Skywork/Skywork-R1V-38B"
+   }
+  ]
+ },
+ {
+  "id": "lance",
+  "name": "Lance",
+  "zh": "字节统一多模态",
+  "repo": "bytedance/Lance",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "字节 3B 激活参数统一多模态模型，图像视频的理解、生成与编辑共用一套权重。",
+  "tags": [
+   "多模态",
+   "中文团队",
+   "统一架构"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "定位研究产物，生成上限 768 图与 480p/12fps 视频，长视频与复杂编辑掉点明显。",
+  "alt": [
+   "QwenLM/Qwen3-VL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/bytedance-research/Lance"
+   }
+  ]
+ },
+ {
+  "id": "tribev2",
+  "name": "TRIBE v2",
+  "zh": "脑响应预测模型",
+  "repo": "facebookresearch/tribev2",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "面向脑科学的多模态基础模型，按视频、音频、文本预测对应的 fMRI 脑响应。",
+  "tags": [
+   "神经科学",
+   "多模态",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "CC BY-NC 4.0 非商用许可；输出是脑信号预测，不能当通用对话或图像生成模型用。",
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/facebook/tribev2"
+   }
+  ]
+ },
+ {
+  "id": "3dllm",
+  "name": "3D-LLM",
+  "zh": "三维世界 LLM",
+  "repo": "UMass-Embodied-AGI/3D-LLM",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "把三维场景注入 LLM，支持 3D 场景问答、定位与具身推理的学术研究模型。",
+  "tags": [
+   "具身智能",
+   "VLM",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重在 Google Drive，依赖 ScanNet/Objaverse 离线特征，复现链路重；HF 自动加载尚未完成。"
+ },
+ {
+  "id": "vlm-r1",
+  "name": "VLM-R1",
+  "zh": "R1 风格视觉推理",
+  "repo": "om-ai-lab/VLM-R1",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "R1 式强化学习训练的视觉语言模型，面向视觉定位、检测与数学等视觉推理任务。",
+  "tags": [
+   "VLM",
+   "推理模型",
+   "视觉定位"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 Qwen2.5-VL 做 RL 的任务专用权重，分 REC/OVD/Math 多版，选模型要对上任务。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/omlab/VLM-R1-Qwen2.5VL-3B-Math-0305"
+   }
+  ]
+ },
+ {
+  "id": "mgm",
+  "name": "MGM",
+  "zh": "Mini-Gemini",
+  "repo": "JIA-Lab-research/MGM",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "高分分辨率多模态模型，挖掘视觉编码器潜力做高清图文理解，7B/13B 权重。",
+  "tags": [
+   "VLM",
+   "高分辨率",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "2024 年研究模型，基于 Vicuna 等旧基座；高清切块策略吃显存，生态热度已下降。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/YanweiLi/MGM-13B"
+   }
+  ]
+ },
+ {
+  "id": "xcomposer",
+  "name": "InternLM-XComposer",
+  "zh": "书生作曲家",
+  "repo": "InternLM/InternLM-XComposer",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "书生多模态系列，2.5 版支持长时流式视频与音频交互，图文到全模态对话。",
+  "tags": [
+   "VLM",
+   "中文团队",
+   "流式音视频"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "OmniLive 流式音视频对显存与推流链路要求高；早期版本与 2.5 权重不要混用。",
+  "alt": [
+   "OpenGVLab/InternVL"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/internlm/internlm-xcomposer2d5-7b"
+   }
+  ]
+ },
+ {
+  "id": "bce-embedding",
+  "name": "BCEmbedding",
+  "zh": "有道双语嵌入重排",
+  "repo": "netease-youdao/BCEmbedding",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "有道开源中英双语嵌入与重排模型对，面向 RAG 检索，sentence-transformers 可直接接。",
+  "tags": [
+   "向量",
+   "重排",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "嵌入与重排是两个独立权重，上线检索要分别加载；纯英文场景未必优于 BGE。",
+  "alt": [
+   "FlagOpen/FlagEmbedding"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/maidalun1020/bce-embedding-base_v1"
+   }
+  ]
+ },
+ {
+  "id": "text2vec",
+  "name": "text2vec",
+  "zh": "中文文本向量工具",
+  "repo": "shibing624/text2vec",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "文本转向量工具集，封装 Word2Vec、SBERT、CoSENT 等表征与相似度模型。",
+  "tags": [
+   "向量",
+   "中文表征",
+   "相似度"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "主打中文句向量与传统表征，生产级检索通常还要接重排模型；模型下载依赖外部权重源。",
+  "alt": [
+   "FlagOpen/FlagEmbedding"
+  ]
+ },
+ {
+  "id": "llm2vec",
+  "name": "LLM2Vec",
+  "zh": "大模型文本编码器",
+  "repo": "McGill-NLP/llm2vec",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "把解码器 LLM 改造成文本编码器，双向注意力加对比学习，产出可检索句向量。",
+  "tags": [
+   "向量",
+   "文本编码",
+   "研究模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 Llama 基座改造，中文与短文本检索表现需自测；模型体积比传统 BGE 编码器大。",
+  "alt": [
+   "FlagOpen/FlagEmbedding"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised"
+   }
+  ]
+ },
+ {
+  "id": "wemm-embedding",
+  "name": "WeMM-Embedding",
+  "zh": "微信多模态嵌入",
+  "repo": "Tencent/WeMM-Embedding",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "微信视觉团队通用多模态嵌入，文本、图像、视频与图文混排进同一向量空间检索。",
+  "tags": [
+   "多模态",
+   "向量",
+   "中文团队"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "支持 Matryoshka 多维截断，但换维度后需重建索引；2B 版本地部署有一定显存门槛。",
+  "alt": [
+   "FlagOpen/FlagEmbedding"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/collections/tencent/wemm-embedding"
+   }
+  ]
+ },
+ {
+  "id": "minimax-m1",
+  "name": "MiniMax-M1",
+  "zh": "MiniMax 推理",
+  "repo": "MiniMax-AI/MiniMax-M1",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "MiniMax 开源混合注意力推理模型，长思考链解数学与代码，提供 40k/80k 两档权重。",
+  "tags": [
+   "推理模型",
+   "中文团队",
+   "混合注意力"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "混合注意力架构，长上下文显存占用不低；M2 已是更新一代，社区适配优先 M2。",
+  "alt": [
+   "deepseek-ai/DeepSeek-R1"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k"
+   }
+  ]
+ },
+ {
+  "id": "tora",
+  "name": "ToRA",
+  "zh": "工具推理模型",
+  "repo": "microsoft/ToRA",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "微软工具集成推理模型，数学题中调用计算器、代码解释器等工具，7B 到 70B 多档。",
+  "tags": [
+   "推理模型",
+   "数学",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主打数学推理与工具调用，通用对话与中文写作不是目标；另有 tora-code 代码版本分支。",
+  "alt": [
+   "deepseek-ai/DeepSeek-R1"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/llm-agents/tora-7b-v1.0"
+   }
+  ]
+ },
+ {
+  "id": "edgetam",
+  "name": "EdgeTAM",
+  "zh": "端侧追踪模型",
+  "repo": "facebookresearch/EdgeTAM",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "SAM2 的端侧可执行变体，提示式视频分割与追踪，iPhone 15 Pro Max 不量化跑 16 FPS。",
+  "tags": [
+   "端侧小模型",
+   "视频追踪",
+   "视觉分割"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；训练复现需 nvcc 编译自定义 CUDA 内核，端侧推理仍随长视频帧数上涨显存。",
+  "alt": [
+   "facebookresearch/sam2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/facebook/EdgeTAM"
+   }
+  ]
+ },
+ {
+  "id": "edgesam",
+  "name": "EdgeSAM",
+  "zh": "端侧分割模型",
+  "repo": "chongzhou96/EdgeSAM",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "把 SAM 图像编码器蒸馏成纯 CNN 小模型，配提示编码器与解码器，手机端可跑分割。",
+  "tags": [
+   "端侧小模型",
+   "视觉分割",
+   "蒸馏模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重为 S-Lab License 1.0，仅限非商用，商用需联系作者；细粒度分割精度低于大 SAM，部署要导出 ONNX/CoreML。",
+  "alt": [
+   "facebookresearch/sam2"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/chongzhou/EdgeSAM"
+   }
+  ]
+ },
+ {
+  "id": "wenet",
+  "name": "WeNet",
+  "zh": "生产级端到端识别",
+  "repo": "wenet-e2e/wenet",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "生产就绪端到端 ASR 工具链，含训练、模型导出与 x86/安卓 runtime，预训练模型可直接下载。",
+  "tags": [
+   "ASR",
+   "端到端",
+   "部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "预训练模型许可跟随对应数据集；全栈含 runtime，二次开发要同时理解训练与部署链路。",
+  "alt": [
+   "FunAudioLLM/SenseVoice"
+  ]
+ },
+ {
+  "id": "tfasr",
+  "name": "TensorFlowASR",
+  "zh": "TF2 语音识别",
+  "repo": "TensorSpeech/TensorFlowASR",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "TF2 实现多种 ASR 架构，可转 TFLite 端侧部署，含 Conformer 与 RNNT。",
+  "tags": [
+   "ASR",
+   "TFLite",
+   "端侧部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "预训练权重挂在 Kaggle Models 而非 HF；TF2 生态，新推理框架适配不如 PyTorch 系齐全。",
+  "alt": [
+   "wenet-e2e/wenet"
+  ]
+ },
+ {
+  "id": "esp-sr",
+  "name": "ESP-SR",
+  "zh": "乐鑫端侧语音",
+  "repo": "espressif/esp-sr",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "乐鑫 ESP32 单片机语音方案，含唤醒词、VAD、命令词识别与合成组件，模型固化进固件。",
+  "tags": [
+   "端侧小模型",
+   "语音",
+   "单片机"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 MCU 命令词与唤醒词，不是通用大词汇流式转写；算子需对应乐鑫芯片型号。"
+ },
+ {
+  "id": "asrt",
+  "name": "ASRT",
+  "zh": "中文深度学习识别",
+  "repo": "nl8590687/ASRT_SpeechRecognition",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "深度学习中文普通话识别系统，CNN+CTC 结构，自带数据处理、训练与推理全流程。",
+  "tags": [
+   "ASR",
+   "中文团队",
+   "经典项目"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "GPL-3.0 有传染条款；权重从项目 wiki 下载，只覆盖普通话，方言与英文支持弱。",
+  "alt": [
+   "FunAudioLLM/SenseVoice"
+  ]
+ },
+ {
+  "id": "gigaam",
+  "name": "GigaAM",
+  "zh": "GigaAM 语音基座",
+  "repo": "salute-developers/GigaAM",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "Sber 开源语音基座家族，覆盖俄语及多语种 ASR、情感识别，含流式与多语版本。",
+  "tags": [
+   "ASR",
+   "开源权重",
+   "多语种"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "俄语与独联体语种为主，中文不在强项；多语版 220M/600M，英文能力对照 Whisper 需自测。",
+  "alt": [
+   "openai/whisper"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/collections/ai-sage/gigaam"
+   }
+  ]
+ },
+ {
+  "id": "streamspeech",
+  "name": "StreamSpeech",
+  "zh": "流式语音全能模型",
+  "repo": "ictnlp/StreamSpeech",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "一体化语音模型，离线与流式的识别、翻译、合成共用一套权重，可出低延迟中间结果。",
+  "tags": [
+   "ASR",
+   "语音翻译",
+   "流式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "识别翻译合成耦合在一个模型里，只想要转写时偏重；语种以中英为主，覆盖有限。",
+  "alt": [
+   "FunAudioLLM/CosyVoice"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/ICTNLP/StreamSpeech_Models"
+   }
+  ]
+ },
+ {
+  "id": "transformers",
+  "name": "Transformers",
+  "zh": "模型加载层",
+  "repo": "huggingface/transformers",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "统一的模型定义与加载层，几行代码把上万份预训练权重跑起来。",
+  "tags": [
+   "权重兼容",
+   "多框架",
+   "生态标准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "大版本升级常带破坏性 API 改动，生产环境务必锁小版本。",
+  "alt": [
+   "vllm",
+   "llama-cpp"
+  ]
+ },
+ {
+  "id": "paddlenlp",
+  "name": "PaddleNLP",
+  "zh": "飞桨 NLP 套件",
+  "repo": "PaddlePaddle/PaddleNLP",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "飞桨生态的大模型开发套件，内置模型库覆盖 LLM/SLM，含训练、量化与推理部署。",
+  "tags": [
+   "飞桨",
+   "模型库",
+   "推理部署"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "绑定飞桨框架与自研算子，脱离 PaddlePaddle 生态迁移成本高，低资源训练依赖其并行策略。",
+  "alt": []
+ },
+ {
+  "id": "hrm",
+  "name": "HRM",
+  "zh": "分层推理模型",
+  "repo": "sapientinc/HRM",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "双模块循环架构做分层规划与细粒度计算，2700 万参数在数独迷宫等推理任务上对标大模型。",
+  "tags": [
+   "循环架构",
+   "小参数",
+   "推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只在数独、迷宫、ARC 等合成任务上验证，通用对话与代码能力未覆盖；需自行编译 CUDA 扩展。",
+  "alt": [
+   "marco-o1"
+  ]
+ },
+ {
+  "id": "marco-o1",
+  "name": "Marco-o1",
+  "zh": "马可推理模型",
+  "repo": "ATH-MaaS/Marco-o1",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "阿里国际出品的开源 o1 式推理模型，RL 训练强化长链推理，权重与数据流程一并公开。",
+  "tags": [
+   "开源权重",
+   "RL",
+   "长链推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向数学与代码推理优化，通用闲聊与多模态能力有限；v1/v2 权重分栏，部署前先核对版本。",
+  "alt": [
+   "hrm"
+  ]
+ },
+ {
+  "id": "webthinker",
+  "name": "WebThinker",
+  "zh": "网页深思模型",
+  "repo": "RUC-NLPIR/WebThinker",
+  "type": "模型",
+  "sub": "推理模型",
+  "summary": "给开源推理模型接上联网检索与浏览流程，按不确定性动态查资料再作答，放出多尺寸权重。",
+  "tags": [
+   "深度研究",
+   "联网检索",
+   "开源权重"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "联网环节要自备 Bing/Serper/Jina 搜索 Key，离线跑只能用基座模型本身的知识。",
+  "alt": [
+   "deepseek-r1"
+  ]
+ },
+ {
+  "id": "codegeex",
+  "name": "CodeGeeX",
+  "zh": "代码生成模型一代",
+  "repo": "zai-org/CodeGeeX",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "智谱初代多语言代码模型 13B，覆盖补全、翻译与生成，配套 HumanEval-X 多语评测集。",
+  "tags": [
+   "多语言",
+   "代码补全",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "代码 Apache-2.0，模型权重另签 MODEL_LICENSE，商用前需核对授权；一代能力已被 CodeGeeX2/4 超越。",
+  "alt": [
+   "codegeex4",
+   "starcoder2"
+  ]
+ },
+ {
+  "id": "codegeex2",
+  "name": "CodeGeeX2",
+  "zh": "代码模型二代",
+  "repo": "zai-org/CodeGeeX2",
+  "type": "模型",
+  "sub": "代码模型",
+  "summary": "基于 ChatGLM2 架构加代码预训练的 6B 模型，六语种代码生成，量化后约 6GB 显存可跑。",
+  "tags": [
+   "6B",
+   "中英双语",
+   "轻量部署"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "权重对学术开放，商用需填表申请；上下文 8192，长仓库理解弱于新一代代码模型。",
+  "alt": [
+   "codegeex4",
+   "deepseek-coder-v2"
+  ]
+ },
+ {
+  "id": "llava",
+  "name": "LLaVA",
+  "zh": "视觉指令模型",
+  "repo": "haotian-liu/LLaVA",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "视觉指令微调的开山 VLM 之一，图文对话、推理与描述一套权重，模型动物园含多尺寸版本。",
+  "tags": [
+   "图文对话",
+   "指令微调",
+   "模型动物园"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "初代架构偏老，高分辨率与文档理解已落后新 VLM；训练推理脚本依赖旧版 transformers 接口。",
+  "alt": [
+   "llava-onevision-25",
+   "xcomposer"
+  ]
+ },
+ {
+  "id": "mm-cot",
+  "name": "MM-CoT",
+  "zh": "多模态思维链",
+  "repo": "amazon-science/mm-cot",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "解耦两阶段训练，先让模型生成视觉理由再作答，ScienceQA 上验证多模态思维链效果。",
+  "tags": [
+   "科学问答",
+   "思维链",
+   "两阶段训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "评测与权重都围绕 ScienceQA 科学问答，换其他图文任务需自行微调；基座为 Flan-Alpaca-Large。",
+  "alt": [
+   "llava-cot"
+  ]
+ },
+ {
+  "id": "minimind-v",
+  "name": "MiniMind-V",
+  "zh": "迷你多模态模型",
+  "repo": "jingyaogong/minimind-v",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "65M 参数超小 VLM，从数据清洗到 Pretrain/SFT 全流程代码开放，单张 3090 两小时可复现训练。",
+  "tags": [
+   "超小模型",
+   "教学复现",
+   "VLM"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "定位教学示例，权重能力仅限演示规模，复杂图文问答与长上下文不可与正式 VLM 相比。",
+  "alt": [
+   "minicpm-v"
+  ]
+ },
+ {
+  "id": "qwen-vl-v1",
+  "name": "Qwen-VL",
+  "zh": "通义千问 VL 初代",
+  "repo": "QwenLM/Qwen-VL",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "通义初代视觉语言模型，支持图文对话、文档与图表理解，含 Chat 指令版与 Int4 量化权重。",
+  "tags": [
+   "阿里",
+   "图文理解",
+   "量化版"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "初代分辨率与 OCR 能力弱于后续 Qwen2.5-VL/Qwen3-VL，新功能建议直接看新一代仓库。",
+  "alt": [
+   "qwen3-vl",
+   "llava-onevision-25"
+  ]
+ },
+ {
+  "id": "timm",
+  "name": "PyTorch Image Models",
+  "zh": "视觉骨干模型库",
+  "repo": "huggingface/pytorch-image-models",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "PyTorch 视觉骨干集合，ResNet、ViT、EfficientNet 等预训练权重齐全。",
+  "tags": [
+   "视觉骨干",
+   "预训练权重",
+   "模型库"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只提供图像编码器与骨干，不含生成式头；换 backbone 时注意各模型预处理与权重维度差异。",
+  "alt": [
+   "sam2"
+  ]
+ },
+ {
+  "id": "yolov3",
+  "name": "YOLOv3",
+  "zh": "实时检测模型",
+  "repo": "ultralytics/yolov3",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "经典单阶段目标检测模型，含 v3/SPP/tiny 三版权重，训练验证推理与多格式导出工具齐备。",
+  "tags": [
+   "目标检测",
+   "实时",
+   "端侧部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库代码 AGPL-3.0，商用需另购 Ultralytics 企业授权；精度在新一代 YOLO 面前已明显落后。",
+  "alt": []
+ },
+ {
+  "id": "whisperx",
+  "name": "WhisperX",
+  "zh": "带时间戳转写",
+  "repo": "m-bain/whisperX",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "在 Whisper 转写之上做词级对齐与说话人分离，输出带时间戳和角色标注的字幕稿。",
+  "tags": [
+   "词级时间戳",
+   "说话人分离",
+   "字幕"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "说话人分离依赖 pyannote 模型并要 Hugging Face 授权；长音频对齐质量受 Whisper 基座限制。",
+  "alt": [
+   "whisper",
+   "faster-whisper"
+  ]
+ },
+ {
+  "id": "nemo-speech",
+  "name": "NeMo Speech",
+  "zh": "英伟达语音模型库",
+  "repo": "NVIDIA-NeMo/Speech",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "NeMo 拆分出的语音仓库，开放 ASR/TTS 检查点，含多语种转写大模型与流式语音组件。",
+  "tags": [
+   "英伟达",
+   "开源权重",
+   "流式语音"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型与配置绑定 NeMo 工具链，单独抽模型推理要带上其数据处理依赖；旧版 monolith 已迁到本仓。",
+  "alt": [
+   "nemo",
+   "wenet"
+  ]
+ },
+ {
+  "id": "vosk-api",
+  "name": "Vosk",
+  "zh": "离线识别工具包",
+  "repo": "alphacep/vosk-api",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "离线开源 ASR 工具包，20 多语种小模型约 50MB，提供 Python/Java/JS/C# 等多语言绑定。",
+  "tags": [
+   "离线",
+   "多语种",
+   "嵌入式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型体积小但准确率不及大参数 Whisper 系；语种模型需单独下载，方言与口音覆盖有限。",
+  "alt": [
+   "whisper-cpp",
+   "wenet"
+  ]
+ },
+ {
+  "id": "whisper-live-kit",
+  "name": "WhisperLiveKit",
+  "zh": "流式实时转写",
+  "repo": "QuentinFuxa/WhisperLiveKit",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "超低延迟本地流式 STT 管线，集成说话人分离、翻译与 OpenAI/Deepgram 兼容接口，自带 ASR 权重。",
+  "tags": [
+   "流式",
+   "低延迟",
+   "兼容接口"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "实时效果受麦克风采样与断句策略影响；内置 0.6B 流式模型，高精度场景仍需换更大基座。",
+  "alt": [
+   "faster-whisper",
+   "whisper-cpp"
+  ]
+ },
+ {
+  "id": "kaldi",
+  "name": "Kaldi",
+  "zh": "传统语音识别工具箱",
+  "repo": "kaldi-asr/kaldi",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "经典 C++ 语音识别工具链，含 GMM/链模型与端到端 Recipe，研究复现与传统 ASR 基线常用。",
+  "tags": [
+   "C++",
+   "基线复现",
+   "传统ASR"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "编译链路古老、依赖系统级工具链，新手上手成本高；现代多语种识别生态已基本转向流式深度模型。",
+  "alt": [
+   "wenet",
+   "tfasr"
+  ]
+ },
+ {
+  "id": "coreml-models",
+  "name": "CoreML-Models",
+  "zh": "苹果端侧模型库",
+  "repo": "john-rocky/CoreML-Models",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "个人维护的苹果端侧模型集，PyTorch 转成 .mlpackage，附转换脚本与 SwiftUI 样例工程。",
+  "tags": [
+   "苹果端侧",
+   "Core ML",
+   "样例工程"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重多放 Google Drive 外链，模型来自三方转换、授权各异；仓库为目录汇编，更新节奏不固定。",
+  "alt": [
+   "edgesam",
+   "minicpm"
+  ]
+ },
+ {
+  "id": "vibethinker",
+  "name": "VibeThinker",
+  "zh": "微博小推理模型",
+  "repo": "WeiboAI/VibeThinker",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "微博开源 1.5B/3B 小参数模型，靠多样性数据优化在小尺寸上引出推理能力，权重上 HF 与 ModelScope。",
+  "tags": [
+   "小参数",
+   "推理",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "尺寸偏小，长上下文与复杂代码推理弱于 32B 级模型；报告侧重评测集表现，生产部署需自测。",
+  "alt": [
+   "smollm",
+   "minicpm"
+  ]
+ },
+ {
+  "id": "minimind",
+  "name": "MiniMind",
+  "zh": "迷你语言模型",
+  "repo": "jingyaogong/minimind",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "64M 超小语言模型从零训练全流程代码，放出 Dense 与 MoE 权重，单张消费级 GPU 可复现 SFT 与 DPO。",
+  "tags": [
+   "超小模型",
+   "教学复现",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "教学定位，64M/198M 规模能力有限，长上下文与复杂推理不可对标正式 LLM；训练数据与流程偏演示。",
+  "alt": [
+   "minimind-v"
+  ]
+ },
+ {
+  "id": "unilm",
+  "name": "UniLM",
+  "zh": "微软预训练模型库",
+  "repo": "microsoft/unilm",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "微软自监督预训练模型库，汇集 KOSMOS、BEiT、LayoutLM、BEiT-3 等跨语言视觉文档模型。",
+  "tags": [
+   "模型动物园",
+   "自监督",
+   "文档AI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "各子目录年代与框架不一，部分老模型依赖旧版 PyTorch；新模型建议直接看对应子仓的权重说明。",
+  "alt": [
+   "llava-onevision-25",
+   "minicpm-v"
+  ]
+ },
+ {
+  "id": "surya-ocr",
+  "name": "Surya",
+  "zh": "文档理解模型",
+  "repo": "datalab-to/surya",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "689M 文档理解 VLM，做 90 多语种 OCR、版面分析、阅读顺序与表格识别，权重开放下载。",
+  "tags": [
+   "文档OCR",
+   "版面分析",
+   "多语种"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码 Apache-2.0，模型权重 OpenRAIL-M，融资或收入超 500 万美元的商用主体需另谈授权；推理要接 vllm/llama.cpp/mlx 服务。",
+  "alt": [
+   "olmocr",
+   "mineru"
+  ]
+ },
+ {
+  "id": "ultralytics-yolo",
+  "name": "Ultralytics YOLO",
+  "zh": "YOLO 检测家族",
+  "repo": "ultralytics/ultralytics",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Ultralytics YOLO 家族工具库，覆盖检测、分割、分类、姿态估计与跟踪，各版本预训练权重随包提供。",
+  "tags": [
+   "目标检测",
+   "实例分割",
+   "姿态估计"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码 AGPL-3.0，闭源商用需购买 Ultralytics 企业授权；库内默认拉取最新权重，旧版复现需锁定版本。",
+  "alt": [
+   "yolov3"
+  ]
+ },
+ {
+  "id": "openpose",
+  "name": "OpenPose",
+  "zh": "多人关键点检测",
+  "repo": "CMU-Perceptual-Computing-Lab/openpose",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "2017 年开源实时多人关键点检测库，联合估计身体、手部、面部与足部共 135 个关键点，附带模型权重。",
+  "tags": [
+   "关键点",
+   "姿态估计",
+   "传统CV"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅限非商业免费使用，商用须走 FlintBox 授权；基于 Caffe 与老 C++ 栈，新项目建议换 RTMPose/MediaPipe。",
+  "alt": [
+   "edgesam"
+  ]
+ },
+ {
+  "id": "whisper-diarization",
+  "name": "Whisper Diarization",
+  "zh": "转写加分离",
+  "repo": "MahmoudAshraf97/whisper-diarization",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "Whisper 转写叠加 pyannote 说话人分离，输出带角色与时间戳的字幕，提供 WebUI 与脚本两条用法。",
+  "tags": [
+   "说话人分离",
+   "词级时间戳",
+   "字幕"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "分离模型需 pyannote 权重并接受 Hugging Face 用户协议；重叠语音与远场录音分离质量会下降。",
+  "alt": [
+   "whisperx",
+   "faster-whisper"
+  ]
+ },
+ {
+  "id": "whisper-jax",
+  "name": "Whisper JAX",
+  "zh": "JAX 加速 Whisper",
+  "repo": "sanchit-gandhi/whisper-jax",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "JAX 重写 Whisper，较 PyTorch 版最高快 70 倍，CPU/GPU/TPU 均可跑，复用 HF 权重。",
+  "tags": [
+   "JAX",
+   "TPU加速",
+   "Whisper"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 JAX 生态，不能直接套用 PyTorch 推理链路；README 测试环境为 Python 3.9 与旧版 JAX，新版兼容需自测。",
+  "alt": [
+   "whisper",
+   "faster-whisper"
+  ]
+ },
+ {
+  "id": "paddlespeech",
+  "name": "PaddleSpeech",
+  "zh": "飞桨语音工具包",
+  "repo": "PaddlePaddle/PaddleSpeech",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "飞桨语音工具包，含自监督模型、流式 ASR 标点、流式 TTS、说话人验证、语音翻译与关键词检出。",
+  "tags": [
+   "飞桨",
+   "ASR/TTS",
+   "流式"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "模型与推理绑定飞桨框架，转纯 PyTorch 成本高；部分上游模型年代较早，新语种效果不如近期开源模型。",
+  "alt": [
+   "funasr",
+   "whisperx"
+  ]
+ },
+ {
+  "id": "moonshine-voice",
+  "name": "Moonshine",
+  "zh": "端侧语音工具包",
+  "repo": "moonshine-ai/moonshine",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "端侧实时语音工具包，从零训练的 STT 模型最小约 1MB，另配 TTS，十语种识别、十六语种合成，跨平台绑定。",
+  "tags": [
+   "端侧",
+   "低延迟",
+   "STT/TTS"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码与多数模型 MIT；英语之外的旧版非流式模型为非商用社区许可，商用前逐条核对 LICENSE。",
+  "alt": [
+   "funasr",
+   "whisper-cpp"
+  ]
+ }
 ]
