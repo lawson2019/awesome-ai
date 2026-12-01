@@ -154,8 +154,8 @@
   "doclang": "中文",
   "notes": "14B 权重对显存要求高，单卡 24G 只能跑量化版，画质会掉一档。",
   "alt": [
-   "wan21",
-   "hunyuanvideo"
+   "Wan-Video/Wan2.1",
+   "Tencent-Hunyuan/HunyuanVideo"
   ]
  },
  {
@@ -175,7 +175,7 @@
   "doclang": "英文",
   "notes": "时长和一致性弱于头部闭源模型，长镜头容易崩，适合短素材。",
   "alt": [
-   "wan22"
+   "Wan-Video/Wan2.2"
   ]
  },
  {
@@ -193,7 +193,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "训练成本很高，官方权重和闭源差距仍明显，适合研究不适合直接做产品。"
+  "notes": "训练成本很高，官方权重和闭源差距仍明显，适合研究不适合直接做产品。",
+  "alt": []
  },
  {
   "id": "cosyvoice",
@@ -452,9 +453,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只对齐唇形，需先准备好正面人像视频与音频，侧脸、遮挡或低头时掉点明显。",
-  "alt": [
-   "KwaiVGI/LivePortrait"
-  ]
+  "alt": []
  },
  {
   "id": "stableavatar",
@@ -791,7 +790,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "智能分段与重裁切依赖所接视觉/语音模型；桌面端仅支持 macOS 与 Windows，Linux 需 Docker 自建。"
+  "notes": "智能分段与重裁切依赖所接视觉/语音模型；桌面端仅支持 macOS 与 Windows，Linux 需 Docker 自建。",
+  "alt": []
  },
  {
   "id": "arcreel",
@@ -1251,8 +1251,8 @@
   "doclang": "双语",
   "notes": "开源版 AGPL-3.0，Pro 功能闭源需账号；默认 OmniVoice 权重为非商用协议，接商业项目先核对各引擎授权。",
   "alt": [
-   "cosyvoice",
-   "gpt-sovits"
+   "FunAudioLLM/CosyVoice",
+   "bilibili/GPT-SoVITS"
   ]
  },
  {
@@ -1272,8 +1272,8 @@
   "doclang": "英文",
   "notes": "原公司已停止投入，仓库靠社区维护，新模型跟进放缓；多语种克隆质量 XTTSv2 较强，CPU 合成偏慢。",
   "alt": [
-   "kokoro",
-   "fish-speech"
+   "hexgrad/kokoro",
+   "fishaudio/fish-speech"
   ]
  },
  {
@@ -1293,8 +1293,8 @@
   "doclang": "英文",
   "notes": "音色由独立音色模型生成，语言合成仍需配对应 TTS 基座；跨语克隆的口音自然度随语种波动。",
   "alt": [
-   "cosyvoice",
-   "zonos"
+   "FunAudioLLM/CosyVoice",
+   "Zyphra/Zonos"
   ]
  },
  {
@@ -1314,7 +1314,7 @@
   "doclang": "英文",
   "notes": "本身不带模型，语种与音色效果取决于所选引擎；现代 TTS 在 CPU 上很慢，长篇朗读建议上 GPU。",
   "alt": [
-   "videolingo"
+   "Huanshere/VideoLingo"
   ]
  },
  {
@@ -1334,8 +1334,8 @@
   "doclang": "英文",
   "notes": "目前只支持英语生成；长对话一致性与多人角色区分仍需调参考音频，权重在 Hugging Face 下载。",
   "alt": [
-   "orpheus-tts",
-   "chattts"
+   "canopyai/Orpheus-TTS",
+   "2noise/ChatTTS"
   ]
  },
  {
@@ -1355,8 +1355,8 @@
   "doclang": "英文",
   "notes": "低资源语种自然度不及主流大语种；歌声与情感控制能力有限，商用前核对权重许可条款。",
   "alt": [
-   "cosyvoice",
-   "index-tts"
+   "FunAudioLLM/CosyVoice",
+   "index-tts/index-tts"
   ]
  },
  {
@@ -1366,7 +1366,7 @@
   "repo": "KittenML/KittenTTS",
   "type": "生成媒体",
   "sub": "语音音频",
-  "summary": "4MB 到 1.7B 的 TTS 模型家族，最小版单线程 CPU 实时合成，覆盖 8 语种，面向手机与消费级 GPU。",
+  "summary": "4MB 到 1.7B 的 TTS 模型家族，最小版单线程 CPU 实时合成，覆盖 8 语种。",
   "tags": [
    "超轻量",
    "CPU 可跑",
@@ -1376,8 +1376,8 @@
   "doclang": "英文",
   "notes": "小模型自然度与克隆相似度弱于大参数 TTS；官方另有托管 API，开源权重能力以模型卡说明为准。",
   "alt": [
-   "kokoro",
-   "f5-tts"
+   "hexgrad/kokoro",
+   "SWivid/F5-TTS"
   ]
  },
  {
@@ -1397,8 +1397,8 @@
   "doclang": "英文",
   "notes": "各语种模型需按文档单独下载；TTS 音色数量与自然度不及专用大模型，跨平台移植要配对应运行时。",
   "alt": [
-   "funasr",
-   "whisper-cpp"
+   "modelscope/FunASR",
+   "ggml-org/whisper.cpp"
   ]
  },
  {
@@ -1418,8 +1418,8 @@
   "doclang": "英文",
   "notes": "合成速度慢、吃显存，CPU 基本不可用；部分音色偶有幻觉发音，长句稳定性需要多次采样挑选。",
   "alt": [
-   "coqui-tts",
-   "gpt-sovits"
+   "coqui-ai/TTS",
+   "bilibili/GPT-SoVITS"
   ]
  },
  {
@@ -1439,7 +1439,7 @@
   "doclang": "英文",
   "notes": "翻唱需先转写旋律谱；音乐版权与商用授权需单独确认，长曲生成对显存和时长裁剪有要求。",
   "alt": [
-   "diffsinger"
+   "MoonInTheRiver/DiffSinger"
   ]
  },
  {
@@ -1459,8 +1459,8 @@
   "doclang": "双语",
   "notes": "仓库本身不带模型，效果取决于外接引擎；Edge-TTS 走微软在线接口，离线场景要换本地引擎。",
   "alt": [
-   "rvc-webui",
-   "videolingo"
+   "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+   "Huanshere/VideoLingo"
   ]
  },
  {
@@ -1498,8 +1498,8 @@
   "doclang": "英文",
   "notes": "v1 仅维护修 Bug，v2 重写尚在规划；形象表情与语音效果取决于外接模型，安装依赖偏多。",
   "alt": [
-   "duix-avatar",
-   "dreamtalk"
+   "duixcom/Duix-Avatar",
+   "ali-vilab/dreamtalk"
   ]
  },
  {
@@ -1519,7 +1519,7 @@
   "doclang": "英文",
   "notes": "最大 2B 权重，单物体效果好于复杂场景；网格纹理与背面细节有缺失，局部编辑能力有限。",
   "alt": [
-   "hunyuan3d-2"
+   "Tencent-Hunyuan/Hunyuan3D-2"
   ]
  },
  {
@@ -1539,8 +1539,8 @@
   "doclang": "英文",
   "notes": "侧脸与遮挡人脸效果下降，长视频身份一致性一般；推理链路依赖多个预训练组件，显存占用不低。",
   "alt": [
-   "wav2lip",
-   "musetalk"
+   "Rudrabha/Wav2Lip",
+   "TMElyralab/MuseTalk"
   ]
  },
  {
@@ -1560,7 +1560,7 @@
   "doclang": "双语",
   "notes": "高分辨率输出对显存要求高，细碎结构易出现拓扑瑕疵；商用授权需查阅腾讯模型条款。",
   "alt": [
-   "trellis"
+   "microsoft/TRELLIS"
   ]
  },
  {
@@ -1580,8 +1580,8 @@
   "doclang": "英文",
   "notes": "只改口型不改表情头部动作；二阶段训练约需 20GB 显存，推理对人脸检测质量敏感。",
   "alt": [
-   "wav2lip",
-   "musetalk"
+   "Rudrabha/Wav2Lip",
+   "TMElyralab/MuseTalk"
   ]
  },
  {
@@ -1601,8 +1601,8 @@
   "doclang": "双语",
   "notes": "长视频运动一致性一般，生成时长偏短；推理显存占用高，消费级显卡需量化或降分辨率。",
   "alt": [
-   "hunyuanvideo",
-   "wan21"
+   "Tencent-Hunyuan/HunyuanVideo",
+   "Wan-Video/Wan2.1"
   ]
  },
  {
@@ -1622,8 +1622,8 @@
   "doclang": "英文",
   "notes": "模型本体仍要各自下载，首次拉取体积大；界面功能跟随各上游模型，参数兼容度需以文档为准。",
   "alt": [
-   "comfyui",
-   "sd-webui"
+   "comfyanonymous/ComfyUI",
+   "AUTOMATIC1111/stable-diffusion-webui"
   ]
  },
  {
@@ -1643,8 +1643,8 @@
   "doclang": "双语",
   "notes": "轻量版在长镜头复杂运动上弱于满血大模型；低显存需配合量化或加速框架，出片时长有限。",
   "alt": [
-   "hunyuanvideo",
-   "wan22"
+   "Tencent-Hunyuan/HunyuanVideo",
+   "Wan-Video/Wan2.2"
   ]
  },
  {
@@ -1664,8 +1664,8 @@
   "doclang": "英文",
   "notes": "基于 2023 年 Stable Diffusion 1.4 体系，画质与时长大幅落后新视频模型；每段素材都要单独微调。",
   "alt": [
-   "animatediff",
-   "motion-director"
+   "guoyww/AnimateDiff",
+   "showlab/MotionDirector"
   ]
  },
  {
@@ -1685,8 +1685,8 @@
   "doclang": "英文",
   "notes": "自回归方案长序列推理成本不低；量化版质量有损，版本选择需在显存与画质间权衡。",
   "alt": [
-   "open-sora",
-   "videocrafter"
+   "hpcaitech/Open-Sora",
+   "AILab-CVC/VideoCrafter"
   ]
  },
  {
@@ -1706,8 +1706,8 @@
   "doclang": "英文",
   "notes": "官方权重分 miniFLUX 与 SD3 两支，底模不同效果有差异；高清长视频显存需求随分辨率快速上升。",
   "alt": [
-   "ltx-video",
-   "fastvideo"
+   "Lightricks/LTX-Video",
+   "hao-ai-lab/FastVideo"
   ]
  },
  {
@@ -1727,8 +1727,8 @@
   "doclang": "英文",
   "notes": "功能模块多，首次配置模型与依赖较重；部分高级节点依赖特定底模，离线使用需提前下好权重。",
   "alt": [
-   "sd-webui",
-   "comfyui"
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "comfyanonymous/ComfyUI"
   ]
  },
  {
@@ -1748,8 +1748,8 @@
   "doclang": "英文",
   "notes": "主打分类式生成与研究复现，开放式文生图可控性不及主流扩散模型；训练采样配置偏研究向。",
   "alt": [
-   "qwen-image",
-   "kandinsky-2"
+   "QwenLM/Qwen-Image",
+   "ai-forever/Kandinsky-2"
   ]
  },
  {
@@ -1759,7 +1759,7 @@
   "repo": "carson-katri/dream-textures",
   "type": "生成媒体",
   "sub": "图像生成",
-  "summary": "内置进 Blender 的 Stable Diffusion 插件，文本提示出材质贴图，支持无缝平铺与深度投影上材质。",
+  "summary": "内置进 Blender 的 Stable Diffusion 插件，文本提示出材质贴图。",
   "tags": [
    "Blender",
    "材质贴图",
@@ -1769,8 +1769,8 @@
   "doclang": "英文",
   "notes": "GPL-3.0 协议，与 Blender 版本绑定较紧；本地跑模型仍需显卡，复杂场景投影精度依赖深度图质量。",
   "alt": [
-   "comfyui",
-   "diffusers"
+   "comfyanonymous/ComfyUI",
+   "huggingface/diffusers"
   ]
  },
  {
@@ -1790,8 +1790,8 @@
   "doclang": "英文",
   "notes": "接口与参数迭代频繁，新模型适配滞后于 Python 生态；训练与高阶采样功能不在本仓范围。",
   "alt": [
-   "sd-webui",
-   "diffusers"
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "huggingface/diffusers"
   ]
  },
  {
@@ -1811,8 +1811,8 @@
   "doclang": "双语",
   "notes": "部分案例停留在早期 PaddlePaddle 版本，新模型跟进少；想复现论文需注意框架版本与算子兼容。",
   "alt": [
-   "mmagic",
-   "brushnet"
+   "open-mmlab/mmagic",
+   "TencentARC/BrushNet"
   ]
  },
  {
@@ -1832,8 +1832,8 @@
   "doclang": "双语",
   "notes": "作者已转向托管产品、仓库停更，依赖旧版 PyTorch 1.9；内置演示 CLI 需自备合成器权重，开箱流程不完整。",
   "alt": [
-   "gpt-sovits",
-   "cosyvoice"
+   "bilibili/GPT-SoVITS",
+   "FunAudioLLM/CosyVoice"
   ]
  },
  {
@@ -1853,8 +1853,8 @@
   "doclang": "英文",
   "notes": "2018 年论文代码，环境停留在旧 TensorFlow/PyTorch 组合；以英语为主，音色自然度与稳定性不及新一代克隆模型。",
   "alt": [
-   "gpt-sovits",
-   "tortoise-tts"
+   "bilibili/GPT-SoVITS",
+   "neonbjb/tortoise-tts"
   ]
  },
  {
@@ -1864,7 +1864,7 @@
   "repo": "kyutai-labs/pocket-tts",
   "type": "生成媒体",
   "sub": "语音音频",
-  "summary": "Kyutai 出品 CPU 可跑的轻量 TTS，免 GPU 与在线接口，pip 安装函数调用即可合成，权重在 HF 开放。",
+  "summary": "Kyutai 出品 CPU 可跑的轻量 TTS，免 GPU 与在线接口，pip 安装函数调用即可合成。",
   "tags": [
    "CPU",
    "轻量TTS",
@@ -1874,8 +1874,8 @@
   "doclang": "英文",
   "notes": "需 PyTorch 2.5+；预置音色为预计算嵌入，自定义克隆要自备参考音频，各音色授权以 HF 模型卡为准。",
   "alt": [
-   "kokoro",
-   "kitten-tts"
+   "hexgrad/kokoro",
+   "KittenML/KittenTTS"
   ]
  },
  {
@@ -1895,8 +1895,8 @@
   "doclang": "双语",
   "notes": "翻译环节可接 OpenAI/Anthropic/Gemini 协议模型，离线需自备本地 LLM；重型推理按需拉起子进程，显存用完即释放。",
   "alt": [
-   "videolingo",
-   "rvc-webui"
+   "Huanshere/VideoLingo",
+   "RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
   ]
  },
  {
@@ -1916,8 +1916,758 @@
   "doclang": "英文",
   "notes": "长镜头与高分辨率出片仍吃显存；LoRA 训练与推理依赖配套包，音频同步效果随镜头复杂度波动。",
   "alt": [
-   "ltx-video",
-   "wan22"
+   "Lightricks/LTX-Video",
+   "Wan-Video/Wan2.2"
+  ]
+ },
+ {
+  "id": "krita-ai-diffusion",
+  "name": "Krita AI Diffusion",
+  "zh": "Krita 绘画 AI 插件",
+  "repo": "Acly/krita-ai-diffusion",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "嵌入 Krita 的生成式绘画插件，可选区出图、按强度重绘局部，对接本地或远程扩散模型后端。",
+  "tags": [
+   "绘画插件",
+   "局部重绘",
+   "本地后端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "插件本身不含生成权重，需另装 ComfyUI 等后端；GPL-3.0 许可，商用前需核对条款。",
+  "alt": [
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "comfyanonymous/ComfyUI"
+  ]
+ },
+ {
+  "id": "swarmui",
+  "name": "SwarmUI",
+  "zh": "模块化 AI 绘图工作台",
+  "repo": "mcmonkeyprojects/SwarmUI",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "后端可换的模块化 Web 绘图界面，接 SD、Flux 等图像模型，也支持部分视频与音频模型调用。",
+  "tags": [
+   "绘图界面",
+   "多后端",
+   "批处理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位是前端调度台，生成权重与算力仍要自备；模型接入格式随后端差异需要单独配置。",
+  "alt": [
+   "AUTOMATIC1111/stable-diffusion-webui",
+   "comfyanonymous/ComfyUI"
+  ]
+ },
+ {
+  "id": "omnigen",
+  "name": "OmniGen",
+  "zh": "统一图像生成模型",
+  "repo": "VectorSpaceLab/OmniGen",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "单一模型覆盖文生图、图文编辑、多图组合等任务，统一条件输入后直接输出目标图像。",
+  "tags": [
+   "统一生成",
+   "图文编辑",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "单模型兼顾多任务，复杂多图编辑的细节一致性不及专用模型，显存占用随分辨率上升。",
+  "alt": [
+   "QwenLM/Qwen-Image",
+   "FoundationVision/VAR"
+  ]
+ },
+ {
+  "id": "local-dream",
+  "name": "Local Dream",
+  "zh": "安卓端本地绘图",
+  "repo": "xororz/local-dream",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "基于骁龙 NPU 加速的安卓端 Stable Diffusion 应用，也兼容 CPU/GPU，图在手机本地生成。",
+  "tags": [
+   "端侧绘图",
+   "安卓",
+   "NPU 加速"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "受手机内存与 NPU 兼容限制，可用模型与出图分辨率低于桌面端，部分老芯片只能走 CPU。",
+  "alt": [
+   "leejet/stable-diffusion.cpp",
+   "AUTOMATIC1111/stable-diffusion-webui"
+  ]
+ },
+ {
+  "id": "amazing-qr",
+  "name": "Amazing-QR",
+  "zh": "艺术二维码生成",
+  "repo": "x-hw/amazing-qr",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "用扩散模型把普通二维码渲染成带画面的艺术二维码，同时保留可扫码识别的结构信息。",
+  "tags": [
+   "二维码",
+   "风格化",
+   "扩散"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "画面越复杂越容易降低扫码成功率，需在美观度与可扫描性之间反复调参。",
+  "alt": [
+   "zhouxiaoka/autoclip",
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "ddpm-pytorch",
+  "name": "Denoising Diffusion",
+  "zh": "DDPM 扩散模型实现",
+  "repo": "lucidrains/denoising-diffusion-pytorch",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "DDPM 去噪扩散模型的 PyTorch 参考实现，演示分数匹配加 Langevin 采样的完整训练与推理链路。",
+  "tags": [
+   "扩散模型",
+   "复现",
+   "教学实现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "论文级教学实现，不附带成熟生成权重，出可用图像需自行训练并调通采样流程。",
+  "alt": [
+   "lucidrains/imagen-pytorch",
+   "lucidrains/DALLE2-pytorch"
+  ]
+ },
+ {
+  "id": "dalle-pytorch",
+  "name": "DALL-E-pytorch",
+  "zh": "DALL-E 初代复现",
+  "repo": "lucidrains/DALLE-pytorch",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "初代 DALL-E 的 PyTorch 复现，含训练与推理代码，可外接公开 released 模型权重做文生图。",
+  "tags": [
+   "文生图",
+   "复现",
+   "Transformer"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "对应模型年代较早，画质与文字渲染弱于现代扩散模型，权重需从第三方仓库获取。",
+  "alt": [
+   "lucidrains/DALLE2-pytorch",
+   "lucidrains/imagen-pytorch"
+  ]
+ },
+ {
+  "id": "deep-daze",
+  "name": "Deep Daze",
+  "zh": "深度梦境文生图",
+  "repo": "lucidrains/deep-daze",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "用 CLIP 引导优化噪声图像的文本可视化实现，从文字描述逐步长出超现实梦境画面。",
+  "tags": [
+   "文生图",
+   "CLIP 引导",
+   "复现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "属于早期 CLIP 引导路线，出图慢且分辨率有限，不适合作为生产绘图管线。",
+  "alt": [
+   "lucidrains/imagen-pytorch"
+  ]
+ },
+ {
+  "id": "discoart",
+  "name": "Discoart",
+  "zh": "Disco Diffusion 一行调用",
+  "repo": "jina-ai/discoart",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "一行命令跑 Disco Diffusion 艺术图的 Python 封装，把提示词、动画与采样参数收进简洁接口。",
+  "tags": [
+   "扩散艺术",
+   "Python 封装",
+   "动画帧"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "底层仍是早期 Disco Diffusion 路线，出图风格偏梦境艺术，人物与写实结构能力有限。",
+  "alt": [
+   "lucidrains/imagen-pytorch"
+  ]
+ },
+ {
+  "id": "nunchaku",
+  "name": "Nunchaku",
+  "zh": "扩散模型 4 比特加速",
+  "repo": "nunchux-ai/nunchaku",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "SVDQuant 量化的扩散模型推理栈，把图像生成模型压到 4 比特并提供配套量化权重与加速内核。",
+  "tags": [
+   "模型量化",
+   "推理加速",
+   "扩散"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做压缩与加速，不提供独立生成能力；量化后细节有损失，适配模型清单以外架构需自行转换。",
+  "alt": [
+   "leejet/stable-diffusion.cpp",
+   "thu-ml/TurboDiffusion"
+  ]
+ },
+ {
+  "id": "tiled-diffusion-upscaler",
+  "name": "Tiled Diffusion",
+  "zh": "分块扩散放大插件",
+  "repo": "pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "SD WebUI 的分块扩散放大扩展，tiled 采样在高分辨率下控显存并补细节。",
+  "tags": [
+   "高清放大",
+   "WebUI 插件",
+   "分块采样"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "采用 CC BY-NC-SA 许可，代码不得商用转售；脱离 WebUI 后需自行改造接入流程。",
+  "alt": [
+   "omerbt/MultiDiffusion",
+   "TencentARC/BrushNet"
+  ]
+ },
+ {
+  "id": "musev",
+  "name": "MuseV",
+  "zh": "无限长度数字人视频生成",
+  "repo": "TMElyralab/MuseV",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "视觉条件并行去噪的虚拟人视频生成方案，可生成高保真、近乎无限时长的人物说话视频。",
+  "tags": [
+   "数字人",
+   "长视频",
+   "扩散"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "依赖参考图像与姿态条件，长视频一致性需要按文档分段控制，显存占用随时长增长。",
+  "alt": [
+   "TMElyralab/MuseTalk",
+   "showlab/Tune-A-Video"
+  ]
+ },
+ {
+  "id": "mimicmotion",
+  "name": "MimicMotion",
+  "zh": "姿态引导人体动作视频",
+  "repo": "Tencent/MimicMotion",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "置信感知姿态引导的人体动作视频生成模型，按参考姿态让静态人物图生成对应运动片段。",
+  "tags": [
+   "人体动作",
+   "姿态驱动",
+   "视频生成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "动作效果受姿态序列质量影响，复杂肢体交互与快速运动容易出现形变。",
+  "alt": [
+   "guoyww/AnimateDiff",
+   "TMElyralab/MuseTalk"
+  ]
+ },
+ {
+  "id": "code2video",
+  "name": "Code2Video",
+  "zh": "代码驱动教学视频生成",
+  "repo": "showlab/Code2Video",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "以代码为中心的教学视频生成范式，用程序化描述编排画面元素，再合成讲解型短视频。",
+  "tags": [
+   "教学视频",
+   "代码编排",
+   "研究实现"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "研究原型，画面风格局限于代码可描述的图形元素，不适合写实真人镜头生成。",
+  "alt": [
+   "zai-org/CogVideo",
+   "AILab-CVC/VideoCrafter"
+  ]
+ },
+ {
+  "id": "vgen",
+  "name": "VGen",
+  "zh": "通义视频生成代码库",
+  "repo": "ali-vilab/VGen",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "阿里通义的视频合成代码库，集成文生图生视频、运动可控与指令编辑等多个扩散方法与权重。",
+  "tags": [
+   "视频合成",
+   "方法集合",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "多论文方法合集，各模型依赖与权重版本不一，跑通单个 demo 前需逐项核对环境。",
+  "alt": [
+   "zai-org/CogVideo",
+   "AILab-CVC/VideoCrafter"
+  ]
+ },
+ {
+  "id": "champ",
+  "name": "Champ",
+  "zh": "3D 参数引导人物动画",
+  "repo": "fudan-generative-vision/champ",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "用 3D 参数化引导做可控一致的人物图像动画，让参考人像跟随姿态序列生成连贯动作视频。",
+  "tags": [
+   "人物动画",
+   "3D 引导",
+   "ECCV"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基于 Stable Diffusion V1.5 初始化，推理需下载多份 UNet 与引导编码器权重，装配步骤较多。",
+  "alt": [
+   "TMElyralab/MuseTalk",
+   "OpenTalker/SadTalker"
+  ]
+ },
+ {
+  "id": "text2video-zero",
+  "name": "Text2Video-Zero",
+  "zh": "零样本文生视频",
+  "repo": "Picsart-AI-Research/Text2Video-Zero",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "把文生图扩散模型零样本迁移到视频生成，不训练专用视频模型即可由文本生成短镜头。",
+  "tags": [
+   "零样本",
+   "文生视频",
+   "研究实现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "零样本路线画面时序一致性有限，镜头时长与运动幅度都较短，质量不及专用视频模型。",
+  "alt": [
+   "showlab/Tune-A-Video",
+   "zai-org/CogVideo"
+  ]
+ },
+ {
+  "id": "lightx2v",
+  "name": "LightX2V",
+  "zh": "视觉模型轻量推理框架",
+  "repo": "ModelTC/LightX2V",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "面向图像视频多模态模型的高性能推理框架，靠少步采样、量化、缓存与卸载降低部署显存。",
+  "tags": [
+   "推理加速",
+   "视频部署",
+   "量化"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "是加速部署层而非生成模型本身，出片效果取决于所接底模，支持模型清单需对照官方列表。",
+  "alt": [
+   "hao-ai-lab/FastVideo",
+   "thu-ml/TurboDiffusion"
+  ]
+ },
+ {
+  "id": "amphion",
+  "name": "Amphion",
+  "zh": "语音音乐生成工具包",
+  "repo": "open-mmlab/Amphion",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "开放音频、音乐与语音合成工具包，集成 TTS、歌声合成、声音转换等多类模型与公开权重。",
+  "tags": [
+   "语音合成",
+   "歌声转换",
+   "模型合集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "子模型分散在各 egs 目录，依赖版本随模型不同，逐条安装容易出现环境冲突。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "myshell-ai/OpenVoice"
+  ]
+ },
+ {
+  "id": "nerfstudio",
+  "name": "Nerfstudio",
+  "zh": "NeRF 训练渲染框架",
+  "repo": "nerfstudio-project/nerfstudio",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "模块化 NeRF 训练与可视化框架，输入多视角照片即可拟合场景并实时渲染新视角画面。",
+  "tags": [
+   "NeRF",
+   "新视角合成",
+   "训练框架"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要环绕拍摄的多视角数据集，纯漫反射或遮挡严重的场景重建质量下降，显卡显存要求较高。",
+  "alt": [
+   "microsoft/TRELLIS",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "live-talking",
+  "name": "LiveTalking",
+  "zh": "实时数字人对话",
+  "repo": "lipku/LiveTalking",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "低延迟的实时口型驱动数字人方案，音频或文本输入即可让肖像画面同步嘴型与表情。",
+  "tags": [
+   "数字人",
+   "口型同步",
+   "实时"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "主要驱动头部口型与表情，上身肢体动作有限；实时性依赖显卡，长音频需注意显存累积。",
+  "alt": [
+   "TMElyralab/MuseTalk",
+   "OpenTalker/SadTalker"
+  ]
+ },
+ {
+  "id": "instant-ngp",
+  "name": "Instant NGP",
+  "zh": "瞬时神经辐射场",
+  "repo": "NVlabs/instant-ngp",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "多分辨率哈希编码的神经图形基元实现，几秒到几分钟内训练 NeRF、SDF 并实时渲染场景。",
+  "tags": [
+   "NeRF",
+   "哈希编码",
+   "实时渲染"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究代码库，依赖 tiny-cuda-nn 与 CUDA 编译环境，非 NVIDIA 显卡上构建成本较高。",
+  "alt": [
+   "microsoft/TRELLIS",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "wonder3d",
+  "name": "Wonder3D",
+  "zh": "单图三维重建",
+  "repo": "xxlong0/Wonder3D",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "跨域扩散从单张图像生成一致多视角法线与彩色图，再融合重建出带纹理的三维网格模型。",
+  "tags": [
+   "单图重建",
+   "三维网格",
+   "扩散"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "依赖单视图先验，背面与被遮挡部分为推测补全，细节准确度随原图角度受限。",
+  "alt": [
+   "Tencent-Hunyuan/Hunyuan3D-2",
+   "microsoft/TRELLIS"
+  ]
+ },
+ {
+  "id": "min-dalle",
+  "name": "min(DALL·E)",
+  "zh": "轻量 DALL·E Mini 复现",
+  "repo": "kuprel/min-dalle",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "DALL·E Mini 的精简 PyTorch 移植，模型结构小、推理快，可从文字描述生成低分辨率位图图像。",
+  "tags": [
+   "文生图",
+   "轻量模型",
+   "复现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "对应早期 DALL·E Mini 路线，分辨率与写实细节有限，文字渲染和复杂构图不如现代扩散模型。",
+  "alt": [
+   "lucidrains/DALLE2-pytorch",
+   "lucidrains/imagen-pytorch"
+  ]
+ },
+ {
+  "id": "big-sleep",
+  "name": "Big Sleep",
+  "zh": "CLIP 引导文生图",
+  "repo": "lucidrains/big-sleep",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "命令行文生图工具，用 CLIP 评分持续优化生成噪声图，从文本提示长出超现实风格画面。",
+  "tags": [
+   "文生图",
+   "CLIP 引导",
+   "命令行"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "早期 CLIP 优化路线，单张出图迭代慢、分辨率受限，不适合作为批量生产绘图管线。",
+  "alt": [
+   "lucidrains/imagen-pytorch"
+  ]
+ },
+ {
+  "id": "step1x-edit",
+  "name": "Step1X-Edit",
+  "zh": "步幅图像编辑模型",
+  "repo": "stepfun-ai/Step1X-Edit",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "开放权重的图像编辑模型，按自然语言指令对参考图做物体增减、替换与局部修改，另有推理增强版本。",
+  "tags": [
+   "图像编辑",
+   "指令编辑",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "编辑效果依赖参考图质量与指令清晰度，复杂多步改图需分轮操作；新旧版权重推理链路存在差异。",
+  "alt": [
+   "QwenLM/Qwen-Image"
+  ]
+ },
+ {
+  "id": "helios-video",
+  "name": "Helios",
+  "zh": "实时长视频生成模型",
+  "repo": "PKU-YuanGroup/Helios",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "14B 量级实时长视频生成模型，主打更低算力下连续生成较长镜头，开放多份权重与在线演示。",
+  "tags": [
+   "长视频",
+   "实时生成",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "14B 权重对显存要求不低，长视频一致性与镜头运动仍受采样步数与算力约束。",
+  "alt": [
+   "zai-org/CogVideo",
+   "AILab-CVC/VideoCrafter"
+  ]
+ },
+ {
+  "id": "phantom-video",
+  "name": "Phantom",
+  "zh": "主体一致视频生成",
+  "repo": "Phantom-video/Phantom",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "主体一致的图生视频模型，围绕参考主体跨帧保持外观一致，提供 1.3B 与 14B 等 Wan 系检查点。",
+  "tags": [
+   "图生视频",
+   "主体一致性",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "一致性主要围绕给定主体，多人或复杂交互镜头易漂移；14B 检查点显存占用与耗时明显上升。",
+  "alt": [
+   "guoyww/AnimateDiff",
+   "TMElyralab/MuseTalk"
+  ]
+ },
+ {
+  "id": "hunyuanworld-voyager",
+  "name": "HunyuanWorld-Voyager",
+  "zh": "世界一致视角视频生成",
+  "repo": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "由单图加相机轨迹生成 RGBD 世界一致序列视频，输出 RGB 与深度点云，支撑三维场景漫游视角推演。",
+  "tags": [
+   "世界模型",
+   "相机轨迹",
+   "RGBD"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "视角与结构由给定轨迹驱动，未拍摄到的背面为模型推测；深度与几何细节依赖输入参考图质量。",
+  "alt": [
+   "AILab-CVC/VideoCrafter",
+   "microsoft/TRELLIS"
+  ]
+ },
+ {
+  "id": "dreamcraft3d",
+  "name": "DreamCraft3D",
+  "zh": "分层三维内容生成",
+  "repo": "deepseek-ai/DreamCraft3D",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "分层优化的三维内容生成方案，先出粗粒度 NeRF 再精修几何与纹理，由文本或参考图生成三维资产。",
+  "tags": [
+   "三维生成",
+   "NeRF",
+   "分层优化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "流程串联多个先验模型，需下载零一二三与深度法线等外部权重；训练渲染步骤多，显存占用较高。",
+  "alt": [
+   "microsoft/TRELLIS"
+  ]
+ },
+ {
+  "id": "worldgen-3d",
+  "name": "WorldGen",
+  "zh": "秒级三维场景生成",
+  "repo": "ZiYang-xie/WorldGen",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "由文本提示或参考图在数秒内生成完整三维场景，面向游戏、仿真与机器人等可漫游环境建模需求。",
+  "tags": [
+   "场景生成",
+   "三维资产",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "场景为快速生成结果，结构与材质精细度低于手工建模；复杂室内遮挡与细碎道具需二次修补。",
+  "alt": [
+   "microsoft/TRELLIS",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "triposg",
+  "name": "TripoSG",
+  "zh": "整流流三维形状合成",
+  "repo": "VAST-AI-Research/TripoSG",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "大规模整流流模型做高保真三维形状合成，从单图或文本生成规整几何网格，权重开放可本地推理。",
+  "tags": [
+   "三维形状",
+   "整流流",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "侧重几何形状生成，纹理与材质需后续环节补齐；背面与被遮挡结构由先验推测，细节随原图受限。",
+  "alt": [
+   "Tencent-Hunyuan/Hunyuan3D-2",
+   "microsoft/TRELLIS"
+  ]
+ },
+ {
+  "id": "parler-tts",
+  "name": "Parler-TTS",
+  "zh": "自然语言描述 TTS 模型",
+  "repo": "huggingface/parler-tts",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "轻量开放 TTS 模型，用性别、音高、说话风格等自然语言描述控制音色，数据、训练代码与权重全部开放。",
+  "tags": [
+   "语音合成",
+   "音色控制",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "英文为主，多语种表现力有限；描述到音色的映射粒度有限，极端风格或情感需训练数据配合。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "myshell-ai/OpenVoice"
+  ]
+ },
+ {
+  "id": "moss-tts",
+  "name": "MOSS-TTS",
+  "zh": "复旦 MOSS 语音合成家族",
+  "repo": "OpenMOSS/MOSS-TTS",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "多版本开放 TTS 家族，覆盖声音克隆、声音设计与音效，含 4B Transformer 检查点与浏览器版。",
+  "tags": [
+   "语音合成",
+   "声音克隆",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "家族内多模型与分词器版本需配套下载，长语音流式输出依赖后端组件；许可按各检查点说明核对。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "myshell-ai/OpenVoice"
+  ]
+ },
+ {
+  "id": "gpa-speech",
+  "name": "GPA",
+  "zh": "统一语音识别合成模型",
+  "repo": "AutoArk/GPA",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "单一模型同时承担语音识别、语音合成与声音转换，开放 v1.5 权重并提供 ONNX 量化的端侧推理路径。",
+  "tags": [
+   "语音识别",
+   "语音合成",
+   "统一模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "三任务共用单一骨干，单项极致音质或准确率不及专用模型；量化端侧版本与完整版依赖需分别核对。",
+  "alt": [
+   "k2-fsa/OmniVoice",
+   "openai/whisper"
+  ]
+ },
+ {
+  "id": "heartmula-music",
+  "name": "HeartMuLa",
+  "zh": "开源音乐基座模型家族",
+  "repo": "HeartMuLa/heartlib",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "开放音乐基座模型家族，含按歌词标签生成乐曲的音乐语言模型、编解码器、歌词转写与音频文本对齐模型。",
+  "tags": [
+   "音乐生成",
+   "编解码",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "3B 音乐模型与编解码器需配套使用，多语种歌词与复杂编曲覆盖有限；音频显存占用随曲目长度上升。",
+  "alt": [
+   "FunAudioLLM/CosyVoice"
   ]
  }
 ]

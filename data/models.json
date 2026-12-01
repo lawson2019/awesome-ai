@@ -130,7 +130,7 @@
   "doclang": "英文",
   "notes": "偏示例代码，生产推理请用 vLLM 或 SGLang。",
   "alt": [
-   "llama.cpp"
+   "ggml-org/llama.cpp"
   ],
   "hubs": [
    {
@@ -211,7 +211,7 @@
   "doclang": "中文",
   "notes": "社区工具链支持不如 Qwen / Llama 完整。",
   "alt": [
-   "qwen3"
+   "QwenLM/Qwen3"
   ],
   "hubs": [
    {
@@ -317,7 +317,8 @@
     "k": "hf",
     "u": "https://huggingface.co/facebook/sam2-hiera-large"
    }
-  ]
+  ],
+  "alt": []
  },
  {
   "id": "whisper",
@@ -1719,7 +1720,8 @@
     "k": "hf",
     "u": "https://huggingface.co/facebook/tribev2"
    }
-  ]
+  ],
+  "alt": []
  },
  {
   "id": "3dllm",
@@ -1736,7 +1738,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "权重在 Google Drive，依赖 ScanNet/Objaverse 离线特征，复现链路重；HF 自动加载尚未完成。"
+  "notes": "权重在 Google Drive，依赖 ScanNet/Objaverse 离线特征，复现链路重；HF 自动加载尚未完成。",
+  "alt": []
  },
  {
   "id": "vlm-r1",
@@ -2073,7 +2076,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "面向 MCU 命令词与唤醒词，不是通用大词汇流式转写；算子需对应乐鑫芯片型号。"
+  "notes": "面向 MCU 命令词与唤醒词，不是通用大词汇流式转写；算子需对应乐鑫芯片型号。",
+  "alt": []
  },
  {
   "id": "asrt",
@@ -2164,8 +2168,8 @@
   "doclang": "英文",
   "notes": "大版本升级常带破坏性 API 改动，生产环境务必锁小版本。",
   "alt": [
-   "vllm",
-   "llama-cpp"
+   "vllm-project/vllm",
+   "ggml-org/llama.cpp"
   ]
  },
  {
@@ -2203,7 +2207,7 @@
   "doclang": "英文",
   "notes": "只在数独、迷宫、ARC 等合成任务上验证，通用对话与代码能力未覆盖；需自行编译 CUDA 扩展。",
   "alt": [
-   "marco-o1"
+   "ATH-MaaS/Marco-o1"
   ]
  },
  {
@@ -2223,7 +2227,7 @@
   "doclang": "英文",
   "notes": "面向数学与代码推理优化，通用闲聊与多模态能力有限；v1/v2 权重分栏，部署前先核对版本。",
   "alt": [
-   "hrm"
+   "sapientinc/HRM"
   ]
  },
  {
@@ -2243,7 +2247,7 @@
   "doclang": "英文",
   "notes": "联网环节要自备 Bing/Serper/Jina 搜索 Key，离线跑只能用基座模型本身的知识。",
   "alt": [
-   "deepseek-r1"
+   "deepseek-ai/DeepSeek-R1"
   ]
  },
  {
@@ -2263,8 +2267,8 @@
   "doclang": "双语",
   "notes": "代码 Apache-2.0，模型权重另签 MODEL_LICENSE，商用前需核对授权；一代能力已被 CodeGeeX2/4 超越。",
   "alt": [
-   "codegeex4",
-   "starcoder2"
+   "THUDM/CodeGeeX4",
+   "bigcode-project/starcoder2"
   ]
  },
  {
@@ -2284,8 +2288,8 @@
   "doclang": "双语",
   "notes": "权重对学术开放，商用需填表申请；上下文 8192，长仓库理解弱于新一代代码模型。",
   "alt": [
-   "codegeex4",
-   "deepseek-coder-v2"
+   "THUDM/CodeGeeX4",
+   "deepseek-ai/DeepSeek-Coder-V2"
   ]
  },
  {
@@ -2305,8 +2309,8 @@
   "doclang": "英文",
   "notes": "初代架构偏老，高分辨率与文档理解已落后新 VLM；训练推理脚本依赖旧版 transformers 接口。",
   "alt": [
-   "llava-onevision-25",
-   "xcomposer"
+   "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+   "InternLM/InternLM-XComposer"
   ]
  },
  {
@@ -2326,7 +2330,7 @@
   "doclang": "英文",
   "notes": "评测与权重都围绕 ScienceQA 科学问答，换其他图文任务需自行微调；基座为 Flan-Alpaca-Large。",
   "alt": [
-   "llava-cot"
+   "PKU-YuanGroup/LLaVA-CoT"
   ]
  },
  {
@@ -2346,7 +2350,7 @@
   "doclang": "双语",
   "notes": "定位教学示例，权重能力仅限演示规模，复杂图文问答与长上下文不可与正式 VLM 相比。",
   "alt": [
-   "minicpm-v"
+   "OpenBMB/MiniCPM-V"
   ]
  },
  {
@@ -2366,8 +2370,8 @@
   "doclang": "双语",
   "notes": "初代分辨率与 OCR 能力弱于后续 Qwen2.5-VL/Qwen3-VL，新功能建议直接看新一代仓库。",
   "alt": [
-   "qwen3-vl",
-   "llava-onevision-25"
+   "QwenLM/Qwen3-VL",
+   "EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
   ]
  },
  {
@@ -2387,7 +2391,7 @@
   "doclang": "英文",
   "notes": "只提供图像编码器与骨干，不含生成式头；换 backbone 时注意各模型预处理与权重维度差异。",
   "alt": [
-   "sam2"
+   "facebookresearch/sam2"
   ]
  },
  {
@@ -2425,8 +2429,8 @@
   "doclang": "英文",
   "notes": "说话人分离依赖 pyannote 模型并要 Hugging Face 授权；长音频对齐质量受 Whisper 基座限制。",
   "alt": [
-   "whisper",
-   "faster-whisper"
+   "openai/whisper",
+   "SYSTRAN/faster-whisper"
   ]
  },
  {
@@ -2446,8 +2450,8 @@
   "doclang": "英文",
   "notes": "模型与配置绑定 NeMo 工具链，单独抽模型推理要带上其数据处理依赖；旧版 monolith 已迁到本仓。",
   "alt": [
-   "nemo",
-   "wenet"
+   "NVIDIA/NeMo",
+   "wenet-e2e/wenet"
   ]
  },
  {
@@ -2467,8 +2471,8 @@
   "doclang": "英文",
   "notes": "模型体积小但准确率不及大参数 Whisper 系；语种模型需单独下载，方言与口音覆盖有限。",
   "alt": [
-   "whisper-cpp",
-   "wenet"
+   "ggml-org/whisper.cpp",
+   "wenet-e2e/wenet"
   ]
  },
  {
@@ -2478,7 +2482,7 @@
   "repo": "QuentinFuxa/WhisperLiveKit",
   "type": "模型",
   "sub": "语音识别",
-  "summary": "超低延迟本地流式 STT 管线，集成说话人分离、翻译与 OpenAI/Deepgram 兼容接口，自带 ASR 权重。",
+  "summary": "超低延迟本地流式 STT 管线，集成说话人分离、翻译与 OpenAI/Deepgram 兼容接口。",
   "tags": [
    "流式",
    "低延迟",
@@ -2488,8 +2492,8 @@
   "doclang": "英文",
   "notes": "实时效果受麦克风采样与断句策略影响；内置 0.6B 流式模型，高精度场景仍需换更大基座。",
   "alt": [
-   "faster-whisper",
-   "whisper-cpp"
+   "SYSTRAN/faster-whisper",
+   "ggml-org/whisper.cpp"
   ]
  },
  {
@@ -2509,8 +2513,8 @@
   "doclang": "英文",
   "notes": "编译链路古老、依赖系统级工具链，新手上手成本高；现代多语种识别生态已基本转向流式深度模型。",
   "alt": [
-   "wenet",
-   "tfasr"
+   "wenet-e2e/wenet",
+   "TensorSpeech/TensorFlowASR"
   ]
  },
  {
@@ -2530,8 +2534,8 @@
   "doclang": "英文",
   "notes": "权重多放 Google Drive 外链，模型来自三方转换、授权各异；仓库为目录汇编，更新节奏不固定。",
   "alt": [
-   "edgesam",
-   "minicpm"
+   "chongzhou96/EdgeSAM",
+   "OpenBMB/MiniCPM"
   ]
  },
  {
@@ -2541,7 +2545,7 @@
   "repo": "WeiboAI/VibeThinker",
   "type": "模型",
   "sub": "端侧小模型",
-  "summary": "微博开源 1.5B/3B 小参数模型，靠多样性数据优化在小尺寸上引出推理能力，权重上 HF 与 ModelScope。",
+  "summary": "微博开源 1.5B/3B 小参数模型，靠多样性数据优化在小尺寸上引出推理能力。",
   "tags": [
    "小参数",
    "推理",
@@ -2551,8 +2555,8 @@
   "doclang": "英文",
   "notes": "尺寸偏小，长上下文与复杂代码推理弱于 32B 级模型；报告侧重评测集表现，生产部署需自测。",
   "alt": [
-   "smollm",
-   "minicpm"
+   "huggingface/smollm",
+   "OpenBMB/MiniCPM"
   ]
  },
  {
@@ -2562,7 +2566,7 @@
   "repo": "jingyaogong/minimind",
   "type": "模型",
   "sub": "LLM",
-  "summary": "64M 超小语言模型从零训练全流程代码，放出 Dense 与 MoE 权重，单张消费级 GPU 可复现 SFT 与 DPO。",
+  "summary": "64M 超小语言模型从零训练全流程代码，放出 Dense 与 MoE 权重。",
   "tags": [
    "超小模型",
    "教学复现",
@@ -2572,7 +2576,7 @@
   "doclang": "双语",
   "notes": "教学定位，64M/198M 规模能力有限，长上下文与复杂推理不可对标正式 LLM；训练数据与流程偏演示。",
   "alt": [
-   "minimind-v"
+   "jingyaogong/minimind-v"
   ]
  },
  {
@@ -2592,8 +2596,8 @@
   "doclang": "英文",
   "notes": "各子目录年代与框架不一，部分老模型依赖旧版 PyTorch；新模型建议直接看对应子仓的权重说明。",
   "alt": [
-   "llava-onevision-25",
-   "minicpm-v"
+   "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+   "OpenBMB/MiniCPM-V"
   ]
  },
  {
@@ -2613,8 +2617,8 @@
   "doclang": "英文",
   "notes": "代码 Apache-2.0，模型权重 OpenRAIL-M，融资或收入超 500 万美元的商用主体需另谈授权；推理要接 vllm/llama.cpp/mlx 服务。",
   "alt": [
-   "olmocr",
-   "mineru"
+   "allenai/olmocr",
+   "opendatalab/MinerU"
   ]
  },
  {
@@ -2634,7 +2638,7 @@
   "doclang": "英文",
   "notes": "代码 AGPL-3.0，闭源商用需购买 Ultralytics 企业授权；库内默认拉取最新权重，旧版复现需锁定版本。",
   "alt": [
-   "yolov3"
+   "ultralytics/yolov3"
   ]
  },
  {
@@ -2654,7 +2658,7 @@
   "doclang": "英文",
   "notes": "仅限非商业免费使用，商用须走 FlintBox 授权；基于 Caffe 与老 C++ 栈，新项目建议换 RTMPose/MediaPipe。",
   "alt": [
-   "edgesam"
+   "chongzhou96/EdgeSAM"
   ]
  },
  {
@@ -2674,8 +2678,8 @@
   "doclang": "英文",
   "notes": "分离模型需 pyannote 权重并接受 Hugging Face 用户协议；重叠语音与远场录音分离质量会下降。",
   "alt": [
-   "whisperx",
-   "faster-whisper"
+   "m-bain/whisperX",
+   "SYSTRAN/faster-whisper"
   ]
  },
  {
@@ -2685,7 +2689,7 @@
   "repo": "sanchit-gandhi/whisper-jax",
   "type": "模型",
   "sub": "语音识别",
-  "summary": "JAX 重写 Whisper，较 PyTorch 版最高快 70 倍，CPU/GPU/TPU 均可跑，复用 HF 权重。",
+  "summary": "JAX 重写 Whisper，较 PyTorch 版最高快 70 倍，CPU/GPU/TPU 均可跑。",
   "tags": [
    "JAX",
    "TPU加速",
@@ -2695,8 +2699,8 @@
   "doclang": "英文",
   "notes": "绑定 JAX 生态，不能直接套用 PyTorch 推理链路；README 测试环境为 Python 3.9 与旧版 JAX，新版兼容需自测。",
   "alt": [
-   "whisper",
-   "faster-whisper"
+   "openai/whisper",
+   "SYSTRAN/faster-whisper"
   ]
  },
  {
@@ -2716,8 +2720,8 @@
   "doclang": "双语",
   "notes": "模型与推理绑定飞桨框架，转纯 PyTorch 成本高；部分上游模型年代较早，新语种效果不如近期开源模型。",
   "alt": [
-   "funasr",
-   "whisperx"
+   "modelscope/FunASR",
+   "m-bain/whisperX"
   ]
  },
  {
@@ -2737,8 +2741,302 @@
   "doclang": "英文",
   "notes": "代码与多数模型 MIT；英语之外的旧版非流式模型为非商用社区许可，商用前逐条核对 LICENSE。",
   "alt": [
-   "funasr",
-   "whisper-cpp"
+   "modelscope/FunASR",
+   "ggml-org/whisper.cpp"
+  ]
+ },
+ {
+  "id": "model2vec-static-embed",
+  "name": "Model2Vec",
+  "zh": "静态向量压缩模型",
+  "repo": "MinishLab/model2vec",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "把句向量蒸馏成小而快的静态词袋嵌入，体积降数十倍、推理提速，精度只小幅下降。",
+  "tags": [
+   "嵌入模型",
+   "静态向量",
+   "蒸馏"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "静态嵌入失去上下文动态建模，长文本与复杂语义检索效果不如原句向量模型。",
+  "alt": [
+   "FlagOpen/FlagEmbedding",
+   "shibing624/text2vec"
+  ]
+ },
+ {
+  "id": "chinese-clip",
+  "name": "Chinese-CLIP",
+  "zh": "中文图文 CLIP",
+  "repo": "OFA-Sys/Chinese-CLIP",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "用约两亿中文图文对训练的 CLIP，支撑中文图文相似度、跨模态检索与零样本图片分类。",
+  "tags": [
+   "图文对齐",
+   "中文",
+   "零样本分类"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "基于 open_clip 改造，英文图文对齐能力弱于原版 CLIP，部署需另装中文预训练权重。",
+  "alt": [
+   "rom1504/clip-retrieval",
+   "QwenLM/Qwen2.5-VL"
+  ]
+ },
+ {
+  "id": "ultravox-voice-llm",
+  "name": "Ultravox",
+  "zh": "实时语音多模态大模型",
+  "repo": "fixie-ai/ultravox",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "面向实时语音交互的多模态 LLM，音频编码器接入 LLM，可边听边出语音与文本回复。",
+  "tags": [
+   "语音对话",
+   "多模态",
+   "流式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重与推理链路偏音频对话场景，纯文本或纯视觉任务不是它的设计目标。",
+  "alt": [
+   "vllm-project/vllm-omni",
+   "QwenLM/Qwen3-VL"
+  ]
+ },
+ {
+  "id": "qwen3-omni",
+  "name": "Qwen3-Omni",
+  "zh": "千问全模态模型",
+  "repo": "QwenLM/Qwen3-Omni",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "端到端多语种全模态基座模型，可吃文本、图像、音频、视频，流式输出文本与自然语音。",
+  "tags": [
+   "全模态",
+   "开源权重",
+   "流式语音"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "多模态推理显存需求高，本地部署需 GPU 放量，语音输出链路还依赖配套流式组件。",
+  "alt": [
+   "QwenLM/Qwen3-VL",
+   "vllm-project/vllm-omni"
+  ]
+ },
+ {
+  "id": "open-flamingo",
+  "name": "OpenFlamingo",
+  "zh": "开放 Flamingo 视觉语言模型",
+  "repo": "mlfoundations/open_flamingo",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "DeepMind Flamingo 的开源 PyTorch 复现，含训练与评测代码，可加载开放权重做图文对话。",
+  "tags": [
+   "视觉语言",
+   "复现",
+   "长序列图文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究向复现仓库，开箱体验弱于成品模型，多数任务需自行准备数据并微调。",
+  "alt": [
+   "OpenGVLab/InternVL",
+   "zai-org/CogVLM2"
+  ]
+ },
+ {
+  "id": "qwen2-5-omni",
+  "name": "Qwen2.5-Omni",
+  "zh": "千问 2.5 全模态",
+  "repo": "QwenLM/Qwen2.5-Omni",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "通义千问端到端多模态旗舰，融合文本图像音频视频输入，实时流式生成文本与语音回复。",
+  "tags": [
+   "全模态",
+   "开源权重",
+   "语音合成"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "7B 量级在普通消费卡上跑流式对话仍紧张，音频编码器与 TTS 需按文档配齐依赖。",
+  "alt": [
+   "QwenLM/Qwen2.5-VL",
+   "k2-fsa/OmniVoice"
+  ]
+ },
+ {
+  "id": "vit-pytorch",
+  "name": "vit-pytorch",
+  "zh": "ViT 视觉主干实现库",
+  "repo": "lucidrains/vit-pytorch",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "视觉 Transformer 及其多种变体的 PyTorch 实现合集，可作图像分类与下游任务的主干网络。",
+  "tags": [
+   "视觉主干",
+   "Transformer",
+   "复现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库只给网络结构与训练代码，不随附成熟预训练权重，权重需自行训练或另接。",
+  "alt": [
+   "huggingface/pytorch-image-models",
+   "ultralytics/ultralytics"
+  ]
+ },
+ {
+  "id": "audio-gpt",
+  "name": "AudioGPT",
+  "zh": "音频理解生成大模型",
+  "repo": "AIGC-Audio/AudioGPT",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "面向语音、音乐、音效与数字人头部的多模态系统，串联音频理解与生成模型并开放预训练权重。",
+  "tags": [
+   "音频理解",
+   "多模态",
+   "预训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "论文原型级工程，模型拼装链路长，各音频子模型版本与环境对齐成本较高。",
+  "alt": [
+   "microsoft/OmniParser",
+   "UMass-Embodied-AGI/3D-LLM"
+  ]
+ },
+ {
+  "id": "mmf",
+  "name": "MMF",
+  "zh": "脸书多模态研究框架",
+  "repo": "facebookresearch/mmf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "FAIR 的视觉语言多模态研究框架，内置多个 VL 模型参考实现与数据集挑战基线流程。",
+  "tags": [
+   "多模态研究",
+   "训练框架",
+   "VL"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏研究脚手架而非成品模型，复现实验要按文档配数据集与分布式训练环境。",
+  "alt": [
+   "OpenGVLab/InternVL",
+   "zai-org/CogVLM2"
+  ]
+ },
+ {
+  "id": "distil-whisper",
+  "name": "Distil-Whisper",
+  "zh": "蒸馏 Whisper 语音模型",
+  "repo": "huggingface/distil-whisper",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "Whisper 的英文蒸馏版本，体积小约一半、推理快数倍，常见语音识别词错率仅略高于原版。",
+  "tags": [
+   "语音识别",
+   "蒸馏",
+   "英文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持英文语音，多语种与长音频场景仍需回到原版 Whisper，速度优势依赖对应推理后端。",
+  "alt": [
+   "openai/whisper",
+   "SYSTRAN/faster-whisper"
+  ]
+ },
+ {
+  "id": "moe-llava",
+  "name": "MoE-LLaVA",
+  "zh": "混合专家视觉语言模型",
+  "repo": "PKU-YuanGroup/MoE-LLaVA",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "用混合专家结构做视觉语言模型，稀疏激活参数更小，图文对话与多任务表现对标更大尺寸 LLaVA。",
+  "tags": [
+   "视觉语言",
+   "MoE",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究向 VLM，多份变体分别基于不同小 LLM 骨干，显存与依赖需按所选版本核对。",
+  "alt": [
+   "OpenGVLab/InternVL",
+   "zai-org/CogVLM2"
+  ]
+ },
+ {
+  "id": "ofa-unified",
+  "name": "OFA",
+  "zh": "统一多模态预训练模型",
+  "repo": "OFA-Sys/OFA",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "一套统一架构预训练的多模态模型，用同一序列到序列框架覆盖图文理解、生成与跨模态任务。",
+  "tags": [
+   "统一建模",
+   "序列到序列",
+   "预训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库自 2023 年后维护放缓，工程链路偏旧，下游部署需自行对齐依赖与权重版本。",
+  "alt": [
+   "rom1504/clip-retrieval",
+   "QwenLM/Qwen2.5-VL"
+  ]
+ },
+ {
+  "id": "imgclsmob-vision-zoo",
+  "name": "imgclsmob",
+  "zh": "视觉网络模型库",
+  "repo": "osmr/imgclsmob",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "汇集分类、分割、检测与姿态估计等视觉网络的多框架实现，各模型附预训练权重可直接评测迁移。",
+  "tags": [
+   "视觉分类",
+   "模型库",
+   "预训练权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "覆盖 MXNet、TF、Chainer 等旧框架，部分实现年代较早；新任务优先对照 PyTorch 分支与权重有效期。",
+  "alt": [
+   "huggingface/pytorch-image-models",
+   "ultralytics/ultralytics"
+  ]
+ },
+ {
+  "id": "mano-p-edge-vla",
+  "name": "Mano-P",
+  "zh": "边缘 GUI 智能体模型",
+  "repo": "Mininglamp-AI/Mano-P",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "面向边缘设备的 GUI 感知智能体模型，4B 量级在手机与本地环境解析界面并执行图形界面操作。",
+  "tags": [
+   "端侧模型",
+   "GUI 操作",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "面向桌面与移动端界面操作场景，纯对话或生成任务不适用；端侧推理链路需按文档配齐 SDK。",
+  "alt": [
+   "QwenLM/Qwen3-VL",
+   "OpenGVLab/InternVL"
   ]
  }
 ]

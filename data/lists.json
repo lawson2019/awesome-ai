@@ -54,7 +54,8 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "分数只是相对排序，不代表适合你的场景。"
+  "notes": "分数只是相对排序，不代表适合你的场景。",
+  "alt": []
  },
  {
   "id": "awesome-ai-agents",
@@ -550,9 +551,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "为教学做了极简取舍，不含分布式训练与生产服务化，不能直接当框架用。",
-  "alt": [
-   "karpathy/llm.c"
-  ]
+  "alt": []
  },
  {
   "id": "nn-zero-to-hero",
@@ -649,7 +648,8 @@
   ],
   "host": "no",
   "doclang": "中文",
-  "notes": "以角色扮演提示词蒸馏为主，工程可复用性低；条目多为个人整理，版权与肖像风险需自行评估。"
+  "notes": "以角色扮演提示词蒸馏为主，工程可复用性低；条目多为个人整理，版权与肖像风险需自行评估。",
+  "alt": []
  },
  {
   "id": "llama-chinese",
@@ -746,7 +746,8 @@
   ],
   "host": "no",
   "doclang": "中文",
-  "notes": "笔记按主题堆叠，部分配套代码与线上框架版本脱节；深读需对照当前新版文档。"
+  "notes": "笔记按主题堆叠，部分配套代码与线上框架版本脱节；深读需对照当前新版文档。",
+  "alt": []
  },
  {
   "id": "ai-interview-questions",
@@ -783,7 +784,8 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "小方向资源总量有限，部分教程绑定特定模型版本；榜单更新不频繁，新结构化生成方法覆盖滞后。"
+  "notes": "小方向资源总量有限，部分教程绑定特定模型版本；榜单更新不频繁，新结构化生成方法覆盖滞后。",
+  "alt": []
  },
  {
   "id": "awesome-llm-reasoning",
@@ -800,7 +802,8 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "论文链接为主，缺少方法间效果与代价对比；推理技术迭代快，早期 CoT 工作结论已被后续模型刷新。"
+  "notes": "论文链接为主，缺少方法间效果与代价对比；推理技术迭代快，早期 CoT 工作结论已被后续模型刷新。",
+  "alt": []
  },
  {
   "id": "awesome-agent-skills",
@@ -857,7 +860,8 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "纯论文清单，不提供可运行方案；车载落地涉及数据与仿真，论文方法距工程部署差距较大。"
+  "notes": "纯论文清单，不提供可运行方案；车载落地涉及数据与仿真，论文方法距工程部署差距较大。",
+  "alt": []
  },
  {
   "id": "awesome-llm-inference",
@@ -914,7 +918,8 @@
   ],
   "host": "no",
   "doclang": "双语",
-  "notes": "小众方向，项目成熟度差异大；虽然声称逐条读码并扫恶意依赖，合规与隐私风险仍需自行复核。"
+  "notes": "小众方向，项目成熟度差异大；虽然声称逐条读码并扫恶意依赖，合规与隐私风险仍需自行复核。",
+  "alt": []
  },
  {
   "id": "awesome-llm-robotics",
@@ -931,7 +936,8 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "偏学术论文罗列，复现依赖各自仿真环境；条目按时间倒序新增，早期工作工程参考价值有限。"
+  "notes": "偏学术论文罗列，复现依赖各自仿真环境；条目按时间倒序新增，早期工作工程参考价值有限。",
+  "alt": []
  },
  {
   "id": "awesome-coding-tools",
@@ -1088,7 +1094,8 @@
   ],
   "host": "no",
   "doclang": "中文",
-  "notes": "书稿持续写作中，章节完成度不一；案例多基于特定框架，直接复现要核对版本。"
+  "notes": "书稿持续写作中，章节完成度不一；案例多基于特定框架，直接复现要核对版本。",
+  "alt": []
  },
  {
   "id": "d2l-zh",
@@ -1187,8 +1194,8 @@
   "doclang": "双语",
   "notes": "路线按阶段分流，资源更新节奏跟随社区；部分示例链接指向外部课程，可用性需自行核对。",
   "alt": [
-   "genai-roadmap",
-   "ai-agents-beginners"
+   "genieincodebottle/generative-ai",
+   "microsoft/ai-agents-for-beginners"
   ]
  },
  {
@@ -1208,8 +1215,8 @@
   "doclang": "英文",
   "notes": "收录的是设计说明文档而非可运行项目；不同品牌规范粒度不一，落地前需对照自家组件库。",
   "alt": [
-   "awesome-agent-skills",
-   "huashu-design"
+   "VoltAgent/awesome-agent-skills",
+   "alchaincyf/huashu-design"
   ]
  },
  {
@@ -1229,8 +1236,8 @@
   "doclang": "英文",
   "notes": "条目偏产品与服务导航，开源可复现程度不一；新条目靠社区 PR，收录质量未逐一核验。",
   "alt": [
-   "awesome-llm-apps",
-   "awesome-multimodal-llm"
+   "Shubhamsaboo/awesome-llm-apps",
+   "BradyFU/Awesome-Multimodal-Large-Language-Models"
   ]
  },
  {
@@ -1250,8 +1257,8 @@
   "doclang": "英文",
   "notes": "条目为社区收录，维护状态与许可证需点开仓库自行甄别；部分子仓库偏面试与论文，不是可运行工具。",
   "alt": [
-   "awesome-llm",
-   "awesome-llm-apps"
+   "Hannibal046/Awesome-LLM",
+   "Shubhamsaboo/awesome-llm-apps"
   ]
  },
  {
@@ -1271,8 +1278,8 @@
   "doclang": "英文",
   "notes": "规则与具体框架、CLI 版本绑定，换工具后需改写；条目质量来自社区贡献，未做统一验证。",
   "alt": [
-   "awesome-agent-skills",
-   "awesome-design-md"
+   "VoltAgent/awesome-agent-skills",
+   "VoltAgent/awesome-design-md"
   ]
  },
  {
@@ -1292,8 +1299,406 @@
   "doclang": "英文",
   "notes": "路线图内容停留在 2022 年前后技术栈，新模型与 Agent 方向需另找资料补充；条目为图表导航，不含完整教程。",
   "alt": [
-   "genai-roadmap",
-   "llm-course"
+   "genieincodebottle/generative-ai",
+   "mlabonne/llm-course"
+  ]
+ },
+ {
+  "id": "awesome-opensource-ai",
+  "name": "awesome-opensource-ai",
+  "zh": "开源 AI 项目索引",
+  "repo": "alvinreal/awesome-opensource-ai",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "精选真正开源的 AI 项目、模型、工具与基础设施条目，每日更新，按类别导航可直接上手。",
+  "tags": [
+   "开源项目",
+   "模型工具",
+   "目录索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "收录门槛以可获取源码为准，许可证与可商用性需逐条点开核实。",
+  "alt": [
+   "mahseema/awesome-ai-tools",
+   "steven2358/awesome-generative-ai"
+  ]
+ },
+ {
+  "id": "awesome-ai-tools-weekly",
+  "name": "Awesome AI Tools",
+  "zh": "AI 工具合集",
+  "repo": "ikaijua/Awesome-AITools",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "收录各类 AI 工具并持续补充新条目，README 中英双语，支持按发布与 RSS 追踪更新。",
+  "tags": [
+   "AI 工具",
+   "双语",
+   "更新追踪"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "以工具链接收录为主，质量参差，落地前需自行核对功能与授权。",
+  "alt": [
+   "mahseema/awesome-ai-tools",
+   "Hannibal046/Awesome-LLM"
+  ]
+ },
+ {
+  "id": "awesome-copilot",
+  "name": "Awesome GitHub Copilot",
+  "zh": "Copilot 资源合集",
+  "repo": "github/awesome-copilot",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "Copilot 社区维护的自定义 agents、指令、skills、hooks、工作流与插件合集，配网站浏览。",
+  "tags": [
+   "Copilot",
+   "技能插件",
+   "社区目录"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "条目面向 Copilot 生态，跨到其他编码 Agent 需自行适配指令与 hook 格式。",
+  "alt": [
+   "PatrickJS/awesome-cursorrules",
+   "ai-for-developers/awesome-ai-coding-tools"
+  ]
+ },
+ {
+  "id": "awesome-codex-skills",
+  "name": "Awesome Codex Skills",
+  "zh": "Codex 技能清单",
+  "repo": "composio-community/awesome-codex-skills",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "面向 Codex CLI 与 API 的实用 skills 清单，覆盖自动化工作流，附 MCP 网关接入说明。",
+  "tags": [
+   "Codex",
+   "技能目录",
+   "工作流"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "由 Composio 社区维护，部分条目带其 MCP 网关推广倾向，选型需独立评估。",
+  "alt": [
+   "VoltAgent/awesome-agent-skills",
+   "momozi1996/awesome-ai-persona-skills"
+  ]
+ },
+ {
+  "id": "awesome-ai-apps",
+  "name": "Awesome AI Apps",
+  "zh": "LLM 应用合集",
+  "repo": "Arindam200/awesome-ai-apps",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "145 个可运行的 LLM 应用与 Agent，从五分钟起步脚手架到生产级多智能体系统，附项目入口。",
+  "tags": [
+   "LLM 应用",
+   "Agent 案例",
+   "可运行"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "案例覆盖框架跨度大，部分为演示脚手架，生产可用性与维护状态需逐个确认。",
+  "alt": [
+   "Shubhamsaboo/awesome-llm-apps",
+   "steven2358/awesome-generative-ai"
+  ]
+ },
+ {
+  "id": "awesome-langchain",
+  "name": "Awesome LangChain",
+  "zh": "LangChain 生态清单",
+  "repo": "kyrolabs/awesome-langchain",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "汇集使用 LangChain 构建的工具与项目清单，按场景分类，便于找可复用的链与集成示例。",
+  "tags": [
+   "LangChain",
+   "集成示例",
+   "生态目录"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 LangChain 版本演进较快，旧条目可能随框架 API 变更而失效。",
+  "alt": [
+   "e2b-dev/awesome-ai-agents",
+   "Shubhamsaboo/awesome-llm-apps"
+  ]
+ },
+ {
+  "id": "awesome-harness-engineering",
+  "name": "Awesome Harness Engineering",
+  "zh": "Agent 工程清单",
+  "repo": "ai-boost/awesome-harness-engineering",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "Agent harness 工程目录，收录工具、模式、评测、记忆、MCP、权限、可观测与编排相关资源。",
+  "tags": [
+   "Agent 工程",
+   "编排",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以链接索引为主，深度与活跃度不一，落地前需确认对应项目是否仍在维护。",
+  "alt": [
+   "VoltAgent/awesome-agent-skills",
+   "e2b-dev/awesome-ai-agents"
+  ]
+ },
+ {
+  "id": "rag-hub",
+  "name": "RAGHub",
+  "zh": "RAG 生态目录",
+  "repo": "Andrew-Jang/RAGHub",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "RAG 生态活目录，汇集新兴框架、项目与资源，按检索增强场景分类导航。",
+  "tags": [
+   "RAG",
+   "框架目录",
+   "资源导航"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "收录偏早期新项目，成熟度差异大，生产选型需另做评测与稳定性验证。",
+  "alt": [
+   "currentslab/awesome-vector-search",
+   "NirDiamant/RAG_Techniques"
+  ]
+ },
+ {
+  "id": "awesome-pytorch-list",
+  "name": "Awesome PyTorch List",
+  "zh": "PyTorch 生态清单",
+  "repo": "bharathgs/Awesome-pytorch-list",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "PyTorch 生态资源目录，覆盖 NLP、语音、CV、概率与生成式库及论文实现、教程与会议资料。",
+  "tags": [
+   "PyTorch",
+   "生态索引",
+   "生成式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "收录横跨研究库与教程，部分论文实现已停更，复现前要看最后提交时间。",
+  "alt": [
+   "lukasmasuch/best-of-ml-python",
+   "Hannibal046/Awesome-LLM"
+  ]
+ },
+ {
+  "id": "awesome-hermes-agent",
+  "name": "Awesome Hermes Agent",
+  "zh": "Hermes Agent 目录",
+  "repo": "0xNyk/awesome-hermes-agent",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "Nous Hermes Agent 的第三方 skills、工具、集成与资源目录，附品牌资料与社区链接。",
+  "tags": [
+   "Hermes Agent",
+   "技能集成",
+   "第三方目录"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "非官方维护，跟随 Hermes Agent 版本更新，部分集成可能未被上游兼容。",
+  "alt": [
+   "deepseek-ai/awesome-deepseek-integration",
+   "punkpeye/awesome-mcp-servers"
+  ]
+ },
+ {
+  "id": "gamedev-agent-skills",
+  "name": "Awesome Gamedev Agent Skills",
+  "zh": "游戏开发技能集",
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "79 个游戏开发 Agent 技能，带引擎路由器，按 Godot、Unity、Unreal 等 12 个引擎加载。",
+  "tags": [
+   "游戏开发",
+   "技能路由",
+   "多引擎"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "技能依赖对应引擎与版本，跨引擎复用有限，需在目标工程内逐个验证效果。",
+  "alt": [
+   "Owl-Listener/designer-skills",
+   "momozi1996/awesome-ai-persona-skills"
+  ]
+ },
+ {
+  "id": "claude-video-skills",
+  "name": "Awesome Claude Video Skills",
+  "zh": "视频生成技能目录",
+  "repo": "zhuyansen/awesome-claude-video-skills",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "让编码 Agent 做视频的开源 skills 与工具包目录，覆盖动效、剪辑、解说与数字人，582 仓分级。",
+  "tags": [
+   "视频制作",
+   "技能包",
+   "安全分级"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "条目经安全分级但质量不一，部分工具需自备生成模型或付费额度。",
+  "alt": [
+   "yoloytang/Awesome-LLMs-for-Video-Understanding",
+   "steven2358/awesome-generative-ai"
+  ]
+ },
+ {
+  "id": "awesome-zh-nlp-models",
+  "name": "Pretrained Chinese NLP Models",
+  "zh": "中文预训练模型集",
+  "repo": "lonePatient/awesome-pretrained-chinese-nlp-models",
+  "type": "清单",
+  "sub": "中文清单",
+  "summary": "汇集公开的高质量中文预训练、中文多模态与中文大语言模型，附下载与论文线索，持续更新。",
+  "tags": [
+   "中文模型",
+   "预训练",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "以模型链接与论文收录为主，许可与可商用范围需到对应模型页逐条确认。",
+  "alt": [
+   "HqWu-HITCS/Awesome-Chinese-LLM",
+   "LlamaChinese/Llama-Chinese"
+  ]
+ },
+ {
+  "id": "awesome-chatgpt-zh",
+  "name": "awesome-chatgpt-zh",
+  "zh": "ChatGPT 中文指南",
+  "repo": "EmbraceAGI/awesome-chatgpt-zh",
+  "type": "清单",
+  "sub": "中文清单",
+  "summary": "面向中文用户的 ChatGPT 与前沿 AI 指南，收录资源、应用开发与生产力工具，带网站检索导航。",
+  "tags": [
+   "中文指南",
+   "AI 应用",
+   "生产力"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "含教程与工具混合条目，部分第三方服务时效不定，收录内容不代表官方立场。",
+  "alt": [
+   "datawhalechina/self-llm",
+   "datawhalechina/llm-cookbook"
+  ]
+ },
+ {
+  "id": "awesome-chatgpt-repos",
+  "name": "awesome-ChatGPT-repositories",
+  "zh": "ChatGPT 仓库索引",
+  "repo": "taishi-i/awesome-ChatGPT-repositories",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "汇集 ChatGPT、OpenAI API、Codex 相关开源仓库，可被编码 Agent 技能检索调用。",
+  "tags": [
+   "ChatGPT",
+   "开源仓库",
+   "项目索引"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以仓库链接收录为主，质量与维护状态需逐个核实，部分条目随 API 版本失效。",
+  "alt": [
+   "Hannibal046/Awesome-LLM",
+   "mahseema/awesome-ai-tools"
+  ]
+ },
+ {
+  "id": "awesome-finance-skills",
+  "name": "Awesome Finance Skills",
+  "zh": "金融 Agent 技能集",
+  "repo": "RKiding/Awesome-finance-skills",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "即插即用金融 Agent 技能包，接实时行情、新闻、情绪分析与逻辑可视化，给 LLM 装上投研能力。",
+  "tags": [
+   "金融投研",
+   "Agent 技能",
+   "行情数据"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "技能依赖外部行情与新闻数据源，预测结论不构成投资建议，数据源额度需自备。",
+  "alt": [
+   "Thinklab-SJTU/Awesome-LLM4AD",
+   "VoltAgent/awesome-agent-skills"
+  ]
+ },
+ {
+  "id": "awesome-short-drama-skills",
+  "name": "Awesome Short Drama Skills",
+  "zh": "短剧漫剧技能集",
+  "repo": "UnderleveledBuilder/awesome-short-drama-skills",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "AI 短剧与漫剧技能精选，覆盖小说改编、分集剧本、分镜、视频提示词到出片，可装入主流编码 Agent。",
+  "tags": [
+   "短剧漫剧",
+   "技能包",
+   "视频制作"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "条目含视频提示词与技能包，生成效果依赖对应视频模型额度，部分工作流跨工具适配有限。",
+  "alt": [
+   "yoloytang/Awesome-LLMs-for-Video-Understanding"
+  ]
+ },
+ {
+  "id": "awesome-context-engineering",
+  "name": "Awesome Context Engineering",
+  "zh": "上下文工程清单",
+  "repo": "Meirtz/Awesome-Context-Engineering",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "上下文工程资源合集，从静态提示词到动态上下文系统、Agent 运行时、记忆、协议与编码实践，附综述。",
+  "tags": [
+   "上下文工程",
+   "提示词",
+   "Agent 运行时"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "带学术综述性质，条目横跨论文与工具，工程落地前需甄别成熟度与可复用性。",
+  "alt": [
+   "atfortes/Awesome-LLM-Reasoning",
+   "VoltAgent/awesome-agent-skills"
+  ]
+ },
+ {
+  "id": "awesome-code-llm",
+  "name": "Awesome Code LLM",
+  "zh": "代码大模型研究清单",
+  "repo": "codefuse-ai/Awesome-Code-LLM",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "精选代码及软件工程方向的语言建模研究与配套数据集，经 TMLR 收录，便于跟踪代码模型进展。",
+  "tags": [
+   "代码模型",
+   "研究综述",
+   "数据集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以研究论文与数据集收录为主，偏学术跟踪，不含可直接安装的工程工具。",
+  "alt": [
+   "ai-for-developers/awesome-ai-coding-tools",
+   "mbzuai-oryx/Awesome-LLM-Post-training"
   ]
  }
 ]

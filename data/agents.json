@@ -35,7 +35,7 @@
   "doclang": "英文",
   "notes": "复杂分支与错误恢复不如图模型可控。",
   "alt": [
-   "langgraph"
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -54,7 +54,7 @@
   "doclang": "英文",
   "notes": "处在向 Agent Framework 合并的迁移期，教程容易对不上代码。",
   "alt": [
-   "langgraph"
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -134,7 +134,7 @@
   "doclang": "英文",
   "notes": "生态比 LangGraph 小，复杂编排要自己补。",
   "alt": [
-   "langgraph"
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -171,7 +171,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "JS 生态，Python 团队慎入。"
+  "notes": "JS 生态，Python 团队慎入。",
+  "alt": []
  },
  {
   "id": "openhands",
@@ -229,7 +230,7 @@
   "doclang": "英文",
   "notes": "长任务容易跑偏，token 消耗要盯紧。",
   "alt": [
-   "openhands"
+   "All-Hands-AI/OpenHands"
   ]
  },
  {
@@ -269,7 +270,7 @@
   "doclang": "英文",
   "notes": "免费额度与配额策略变化频繁。",
   "alt": [
-   "opencode"
+   "sst/opencode"
   ]
  },
  {
@@ -329,7 +330,7 @@
   "doclang": "英文",
   "notes": "文档更新快于示例代码。",
   "alt": [
-   "langgraph"
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -349,7 +350,7 @@
   "doclang": "英文",
   "notes": "新项目建议直接用 LangGraph，别从链式 API 起步。",
   "alt": [
-   "langgraph"
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -369,7 +370,7 @@
   "doclang": "英文",
   "notes": "更新基本停了，任务一长就跑偏，只能当 Demo 看，别接生产。",
   "alt": [
-   "khoj"
+   "khoj-ai/khoj"
   ]
  },
  {
@@ -387,7 +388,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "索引质量和文档格式强相关，PDF 表格多的库效果会明显掉。"
+  "notes": "索引质量和文档格式强相关，PDF 表格多的库效果会明显掉。",
+  "alt": []
  },
  {
   "id": "autogpt",
@@ -982,7 +984,8 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "结论不构成投资建议，行情与新闻源质量决定输出；辩论轮次多，token 成本随深度上升。"
+  "notes": "结论不构成投资建议，行情与新闻源质量决定输出；辩论轮次多，token 成本随深度上升。",
+  "alt": []
  },
  {
   "id": "artex-global",
@@ -999,7 +1002,8 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "仅限授权环境使用，误扫真实目标有法律风险；工具链与靶场覆盖要自行补齐。"
+  "notes": "仅限授权环境使用，误扫真实目标有法律风险；工具链与靶场覆盖要自行补齐。",
+  "alt": []
  },
  {
   "id": "gpt-researcher",
@@ -1056,7 +1060,8 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "需要能跑代码实验的环境，算力与数据集自备；科研之外的通用任务适配有限。"
+  "notes": "需要能跑代码实验的环境，算力与数据集自备；科研之外的通用任务适配有限。",
+  "alt": []
  },
  {
   "id": "deep-research",
@@ -1595,8 +1600,8 @@
   "doclang": "英文",
   "notes": "官方已明确被 Agents SDK 取代，仓库不再加新特性，生产环境别直接上。",
   "alt": [
-   "autogen",
-   "crewai"
+   "microsoft/autogen",
+   "crewAIInc/crewAI"
   ]
  },
  {
@@ -1616,8 +1621,8 @@
   "doclang": "英文",
   "notes": "Elastic License 2.0 限制竞争性托管商用；长驻 Agent 跑在云电脑上，算力成本另算。",
   "alt": [
-   "coze-studio",
-   "n8n"
+   "coze-dev/coze-studio",
+   "n8n-io/n8n"
   ]
  },
  {
@@ -1637,8 +1642,8 @@
   "doclang": "双语",
   "notes": "依赖 Python 3.12 与 Node 22，接入的各编码 Harness 仍要自备账号与模型额度。",
   "alt": [
-   "crewai",
-   "pyspur"
+   "crewAIInc/crewAI",
+   "PySpur-Dev/pyspur"
   ]
  },
  {
@@ -1658,8 +1663,8 @@
   "doclang": "双语",
   "notes": "BSL 1.1 许可，商用上线前要核对转化条款；自身不提供模型，用量仍走各 CLI 订阅。",
   "alt": [
-   "conductor",
-   "simstudio"
+   "conductor-oss/conductor",
+   "simstudioai/sim"
   ]
  },
  {
@@ -1679,8 +1684,8 @@
   "doclang": "英文",
   "notes": "定位偏开发与评测壳，生产级权限控制与观测要自己补；pip 包名 fast-agent-mcp 别装错。",
   "alt": [
-   "smolagents",
-   "pydantic-ai"
+   "huggingface/smolagents",
+   "pydantic/pydantic-ai"
   ]
  },
  {
@@ -1700,8 +1705,8 @@
   "doclang": "英文",
   "notes": "Java 17 起步，模型与向量存储各有独立 starter 依赖，版本要对齐，升级时逐组件核对。",
   "alt": [
-   "langchain",
-   "semantic-kernel"
+   "langchain-ai/langchain",
+   "microsoft/semantic-kernel"
   ]
  },
  {
@@ -1721,8 +1726,8 @@
   "doclang": "双语",
   "notes": "记忆模块偏重，多知识库与并发调度要额外部署组件；召回效果依赖入库切分与标注质量。",
   "alt": [
-   "mem0",
-   "letta"
+   "mem0ai/mem0",
+   "letta-ai/letta"
   ]
  },
  {
@@ -1742,8 +1747,8 @@
   "doclang": "双语",
   "notes": "火山引擎出品，Studio 与部分托管能力绑自家云；分层索引构建耗时随文档量上升。",
   "alt": [
-   "mem0",
-   "cognee"
+   "mem0ai/mem0",
+   "topoteretes/cognee"
   ]
  },
  {
@@ -1763,8 +1768,8 @@
   "doclang": "双语",
   "notes": "要起 memory-core、hub 与代理多个服务，MongoDB 后端仍是实验性；迁移工具只覆盖 v2/v3。",
   "alt": [
-   "mem0",
-   "mcp-memory-service"
+   "mem0ai/mem0",
+   "doobidoo/mcp-memory-service"
   ]
  },
  {
@@ -1784,8 +1789,8 @@
   "doclang": "英文",
   "notes": "偏社区与团队运营场景，深度单任务规划能力有限；状态与记忆本地落盘，备份策略要自己定。",
   "alt": [
-   "n8n",
-   "activepieces"
+   "n8n-io/n8n",
+   "activepieces/activepieces"
   ]
  },
  {
@@ -1805,8 +1810,8 @@
   "doclang": "双语",
   "notes": "BSL 1.1 许可，商业分发先读条款；前身 Hermes Studio 改名，旧包名命令兼容但文档以新名为准。",
   "alt": [
-   "simstudio",
-   "pyspur"
+   "simstudioai/sim",
+   "PySpur-Dev/pyspur"
   ]
  },
  {
@@ -1826,8 +1831,8 @@
   "doclang": "双语",
   "notes": "工具链依赖 Node 与 Playwright MCP，多模态工具要配对应模型；研究取向，工程化封装偏薄。",
   "alt": [
-   "camel",
-   "autogen"
+   "camel-ai/camel",
+   "microsoft/autogen"
   ]
  },
  {
@@ -1847,8 +1852,8 @@
   "doclang": "英文",
   "notes": "企业版功能（存量工程分析、模型选型）不在开源范围；代码质量强依赖所接模型与提示工程。",
   "alt": [
-   "chatdev",
-   "metagpt"
+   "OpenBMB/ChatDev",
+   "FoundationAgents/MetaGPT"
   ]
  },
  {
@@ -1868,8 +1873,8 @@
   "doclang": "双语",
   "notes": "AGPL-3.0，二次开发对外服务需开源改动；渠道与插件多，初次配置和沙箱权限梳理费时。",
   "alt": [
-   "langbot",
-   "nanobot"
+   "langbot-app/LangBot",
+   "HKUDS/nanobot"
   ]
  },
  {
@@ -1889,8 +1894,8 @@
   "doclang": "双语",
   "notes": "核心是对话界面，Agent 编排与长期记忆弱于专用框架；MCP 需开编译开关，企业版功能不开源。",
   "alt": [
-   "khoj",
-   "nanobot"
+   "khoj-ai/khoj",
+   "HKUDS/nanobot"
   ]
  },
  {
@@ -1910,8 +1915,8 @@
   "doclang": "双语",
   "notes": "2.0 alpha 未发布，旧文档与 develop 分支脱节；要求 Node 24，新 Web 应用仍在打磨，别当稳定生产用。",
   "alt": [
-   "khoj",
-   "hope-agent"
+   "khoj-ai/khoj",
+   "shiwenwen/hope-agent"
   ]
  },
  {
@@ -1931,8 +1936,8 @@
   "doclang": "双语",
   "notes": "AGPL-3.0；画像依赖本人聊天数据，抽取走外部模型 API，敏感信息分级与导出要自己把控。",
   "alt": [
-   "letta",
-   "mem0"
+   "letta-ai/letta",
+   "mem0ai/mem0"
   ]
  },
  {
@@ -1942,7 +1947,7 @@
   "repo": "sigoden/aichat",
   "type": "Agent 框架",
   "sub": "个人助理",
-  "summary": "Rust 写的 LLM CLI，REPL 对话、Shell 助手、RAG 与工具 Agent 一体，接 20+ 供应商与本地模型。",
+  "summary": "Rust 写的 LLM CLI，REPL 对话、Shell 助手、RAG 与工具 Agent 一体。",
   "tags": [
    "CLI",
    "Shell助手",
@@ -1952,8 +1957,8 @@
   "doclang": "英文",
   "notes": "配置分散在主题、模型与 RAG 多套文件里；Shell 助手执行命令前仍要人工核对，避免误操作。",
   "alt": [
-   "nanobot",
-   "gemini-cli"
+   "HKUDS/nanobot",
+   "google-gemini/gemini-cli"
   ]
  },
  {
@@ -1973,8 +1978,8 @@
   "doclang": "双语",
   "notes": "GPL-3.0-or-later；社区中继送免费模型额度，长期自用建议换自建中继与自备模型 Key。",
   "alt": [
-   "zeroclaw",
-   "hope-agent"
+   "zeroclaw-labs/zeroclaw",
+   "shiwenwen/hope-agent"
   ]
  },
  {
@@ -1994,8 +1999,8 @@
   "doclang": "英文",
   "notes": "公开 Alpha，接口与集成仍在变；定位质量依赖日志与堆栈信息量，私有构建环境权限要单独打通。",
   "alt": [
-   "taskweaver",
-   "swe-agent"
+   "microsoft/TaskWeaver",
+   "SWE-agent/SWE-agent"
   ]
  },
  {
@@ -2015,8 +2020,8 @@
   "doclang": "双语",
   "notes": "行情上游常反爬变动，回测结果不代表实盘收益；项目不构成投资建议，下单决策需自行判断。",
   "alt": [
-   "tradingagents",
-   "go-stock"
+   "TauricResearch/TradingAgents",
+   "ArvinLovegood/go-stock"
   ]
  },
  {
@@ -2036,8 +2041,8 @@
   "doclang": "双语",
   "notes": "面向研究教学，不构成投资建议；免费数据源有频控与缺失，财报与龙虎榜覆盖需自行核验。",
   "alt": [
-   "tradingagents",
-   "go-stock"
+   "TauricResearch/TradingAgents",
+   "ArvinLovegood/go-stock"
   ]
  },
  {
@@ -2057,8 +2062,8 @@
   "doclang": "英文",
   "notes": "默认 danger-full-access 且不逐次确认，只运行信任的 Agent；混合 PolyForm 许可，商用前先核对条款。",
   "alt": [
-   "ekko-studio",
-   "simstudio"
+   "EKKOLearnAI/ekko-studio",
+   "simstudioai/sim"
   ]
  },
  {
@@ -2078,8 +2083,8 @@
   "doclang": "双语",
   "notes": "本地起服务要 Node 22、pnpm、uv 与 nginx，模型凭证自备；沙箱和前端组件多，首次部署链路长。",
   "alt": [
-   "fast-agent",
-   "langgraph"
+   "evalstate/fast-agent",
+   "langchain-ai/langgraph"
   ]
  },
  {
@@ -2099,8 +2104,8 @@
   "doclang": "英文",
   "notes": "README 提示 Claude Code 会话 30 天不挂自动保存钩子会过期；召回依赖入库切分，换后端要迁数据。",
   "alt": [
-   "mem0",
-   "cognee"
+   "mem0ai/mem0",
+   "topoteretes/cognee"
   ]
  },
  {
@@ -2120,8 +2125,8 @@
   "doclang": "英文",
   "notes": "核心刻意压到极简，生产需自补持久化、重试与观测；文档以 cookbook 示例为主，工程指引偏少。",
   "alt": [
-   "smolagents",
-   "pydantic-ai"
+   "huggingface/smolagents",
+   "pydantic/pydantic-ai"
   ]
  },
  {
@@ -2131,7 +2136,7 @@
   "repo": "alibaba/spring-ai-alibaba",
   "type": "Agent 框架",
   "sub": "编排框架",
-  "summary": "面向 Java 的 Agentic AI 框架，纳入 Spring 生态，模型调用、工具、RAG 与编排按 Starter 组装。",
+  "summary": "面向 Java 的 Agentic AI 框架，模型调用、工具、RAG 与编排按 Starter 组装。",
   "tags": [
    "Java",
    "Spring",
@@ -2141,8 +2146,8 @@
   "doclang": "英文",
   "notes": "绑定 Spring Boot 版本体系，各 Starter 要与 BOM 对齐；仅 JVM 可用，升级跟随 Spring 发布节奏。",
   "alt": [
-   "langchain4j",
-   "semantic-kernel"
+   "langchain4j/langchain4j",
+   "microsoft/semantic-kernel"
   ]
  },
  {
@@ -2152,7 +2157,7 @@
   "repo": "rowboatlabs/rowboat",
   "type": "Agent 框架",
   "sub": "多智能体",
-  "summary": "把多个 Agent 拉进同一群聊协作完成目标，服务端可自托管，Agent 经 MCP 接入，记忆存本地 Markdown。",
+  "summary": "把多个 Agent 拉进同一群聊协作完成目标，服务端可自托管，Agent 经 MCP 接入。",
   "tags": [
    "多Agent",
    "群聊协作",
@@ -2162,8 +2167,8 @@
   "doclang": "英文",
   "notes": "语音输入输出需另配 Deepgram、ElevenLabs 密钥；团队空间按域名隔离，多人部署要管服务端与账号。",
   "alt": [
-   "camel-owl",
-   "agency-swarm"
+   "camel-ai/owl",
+   "VRSEN/agency-swarm"
   ]
  },
  {
@@ -2201,8 +2206,680 @@
   "doclang": "英文",
   "notes": "偏论文复现性质，跑通要 Conda 环境与模型 API Key；图表文献质量依赖底层模型，工程化需自补。",
   "alt": [
-   "gpt-researcher",
-   "scientific-agent-skills"
+   "assafelovic/gpt-researcher",
+   "K-Dense-AI/scientific-agent-skills"
+  ]
+ },
+ {
+  "id": "agent-native",
+  "name": "Agent-Native",
+  "zh": "Agent 应用框架",
+  "repo": "BuilderIO/agent-native",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "TypeScript Agent 应用框架，能力定义为 action 并配套专用 UI，自主执行与界面渲染一套组装。",
+  "tags": [
+   "TypeScript",
+   "前端嵌入式",
+   "Action"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏前端嵌入式 Agent，后台长程任务要另接运行时；UI 组件与 action 绑定较深，换框架成本不低。",
+  "alt": [
+   "mastra-ai/mastra",
+   "VoltAgent/voltagent"
+  ]
+ },
+ {
+  "id": "upsonic",
+  "name": "Upsonic",
+  "zh": "自主 Agent 框架",
+  "repo": "Upsonic/Upsonic",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Python 自主 Agent 框架，既搭传统工作流 Agent，也做带工具与监控的自主协作体。",
+  "tags": [
+   "Python",
+   "自主 Agent",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "2026 年中后提交放缓，API 稳定性需自行锁定版本；生产部署要补自己的观测与重试。",
+  "alt": [
+   "pydantic/pydantic-ai",
+   "griptape-ai/griptape"
+  ]
+ },
+ {
+  "id": "koog",
+  "name": "Koog",
+  "zh": "JVM Agent 框架",
+  "repo": "JetBrains/koog",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "JetBrains 出的 Kotlin/JVM Agent 框架，可预测地编排模型调用、工具与多步流程。",
+  "tags": [
+   "Kotlin",
+   "JVM",
+   "JetBrains"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "JVM 生态专属，Python/TS 团队无现成迁移；文档与 API 仍在随版本打磨，示例覆盖偏少。",
+  "alt": [
+   "langchain4j/langchain4j",
+   "microsoft/semantic-kernel"
+  ]
+ },
+ {
+  "id": "adk-go",
+  "name": "ADK for Go",
+  "zh": "Go 版 Agent 开发包",
+  "repo": "google/adk-go",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Google ADK 的 Go 工具包，代码优先构建、评测并部署多步 AI Agent 应用。",
+  "tags": [
+   "Go",
+   "官方 SDK",
+   "编排"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "与 Python 版 ADK 能力不完全对齐，部分高层编排概念要自己补；Go 生态示例少于 Python 版。",
+  "alt": [
+   "openai/openai-agents-python",
+   "lastmile-ai/mcp-agent"
+  ]
+ },
+ {
+  "id": "astron-agent",
+  "name": "Astron Agent",
+  "zh": "讯飞 Agent 工作流平台",
+  "repo": "iflytek/astron-agent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "讯飞企业级 Agentic 工作流平台，可视化编排工具、知识与人审节点，商业友好可私有化。",
+  "tags": [
+   "企业级",
+   "工作流",
+   "私有化"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "企业部署要带知识库、权限与观测组件；深度能力与讯飞云端服务存在绑定，离线功能需核对。",
+  "alt": [
+   "dataelement/bisheng",
+   "1Panel-dev/MaxKB"
+  ]
+ },
+ {
+  "id": "everos",
+  "name": "EverOS",
+  "zh": "跨 Agent 记忆层",
+  "repo": "EverMind-AI/EverOS",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "本地优先的跨 Agent 记忆层，Markdown 原生存储，给不同助手共享同一套长期记忆。",
+  "tags": [
+   "记忆层",
+   "本地优先",
+   "Markdown"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "记忆质量依赖写入与召回策略，敏感信息要自行分级；多端同步机制仍在迭代，冲突合并需留意。",
+  "alt": [
+   "mem0ai/mem0",
+   "MemPalace/mempalace"
+  ]
+ },
+ {
+  "id": "obsidian-wiki",
+  "name": "obsidian-wiki",
+  "zh": "Agent 数字大脑",
+  "repo": "Ar9av/obsidian-wiki",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "和 Agent 一起长大的数字大脑，把讨论结论沉淀成双链知识，提问时按既有认知作答。",
+  "tags": [
+   "记忆",
+   "双链笔记",
+   "知识沉淀"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "基于 Obsidian 目录组织，脱离该工作流价值打折；记忆检索靠本地索引，大规模知识库要评估性能。",
+  "alt": [
+   "volcengine/OpenViking",
+   "topoteretes/cognee"
+  ]
+ },
+ {
+  "id": "nexent",
+  "name": "Nexent",
+  "zh": "零代码 Agent 平台",
+  "repo": "ModelEngine-Group/nexent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "零代码生成生产级 Agent 的平台，统一工具、技能、记忆与编排，带约束、反馈回路与控制面。",
+  "tags": [
+   "低代码",
+   "控制面",
+   "企业部署"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "平台抽象层厚，复杂定制仍需写插件；私有化部署依赖 Docker 与配套中间件，先算运维成本。",
+  "alt": [
+   "coze-dev/coze-studio",
+   "dataelement/bisheng"
+  ]
+ },
+ {
+  "id": "solace-agent-mesh",
+  "name": "Solace Agent Mesh",
+  "zh": "事件总线 Agent 网格",
+  "repo": "SolaceProducts/solace-agent-mesh",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "以事件 Broker 为中枢的 Agent 开发运行时，托管 Agent、工具调用与会话、评估与观测。",
+  "tags": [
+   "事件驱动",
+   "运行时",
+   "企业级"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "BUSL-1.1 许可商用受限，仓库为只读镜像不接外部 PR；落地要带 Solace Broker，运维链路偏重。",
+  "alt": [
+   "crewAIInc/crewAI",
+   "VRSEN/agency-swarm"
+  ]
+ },
+ {
+  "id": "evolver",
+  "name": "Evolver",
+  "zh": "Agent 自进化引擎",
+  "repo": "EvoMap/evolver",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "Agent 自进化引擎，从运行表现里沉淀记忆、技能与演化资产，过程可审计回放。",
+  "tags": [
+   "自进化",
+   "技能沉淀",
+   "可审计"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "作者公告将转向 source-available，后续许可可能变化；GPL 传染性要求衍生项目同样开源。",
+  "alt": [
+   "langchain-ai/deepagents",
+   "kyegomez/swarms"
+  ]
+ },
+ {
+  "id": "quantdinger",
+  "name": "QuantDinger",
+  "zh": "量化研究 Agent 系统",
+  "repo": "OpenByteInc/QuantDinger",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "自托管量化研究 Agent 操作系统，把交易想法、回测与研究流程串成多 Agent 协作链路。",
+  "tags": [
+   "量化",
+   "回测",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "不提供投资建议，策略盈亏自负；回测数据与行情源需自行配置，实盘下单要再接风控。",
+  "alt": [
+   "TauricResearch/TradingAgents",
+   "HKUDS/Vibe-Trading"
+  ]
+ },
+ {
+  "id": "ds-bot",
+  "name": "DS Bot",
+  "zh": "长驻 Bot 团队",
+  "repo": "Fei-Craft/DS-Bot",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "基于 DeepSeek Harness 的长驻 Bot 团队，主从 Bot 分工，可作桌面应用或插件运行。",
+  "tags": [
+   "长驻 Bot",
+   "Harness 插件",
+   "分工协作"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "强依赖 DSH 运行时版本，升级 harness 可能破坏插件；机器人人设与工具配置分散在多个目录。",
+  "alt": [
+   "VRSEN/agency-swarm",
+   "open-multi-agent/open-multi-agent"
+  ]
+ },
+ {
+  "id": "open-executive",
+  "name": "Open Executive",
+  "zh": "虚拟高管团队",
+  "repo": "ForeactLabs/OpenExecutive",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "虚拟高管团队多 Agent 系统，带审批层级、额度范围与知识系统对接，规范人与 Agent 协作。",
+  "tags": [
+   "组织治理",
+   "审批流",
+   "多 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "流程偏组织治理，轻量任务上手成本不低；企业知识系统对接需要自行实现连接器。",
+  "alt": [
+   "kortix-ai/CompanyOS",
+   "VRSEN/agency-swarm"
+  ]
+ },
+ {
+  "id": "suparagent",
+  "name": "Suparagent",
+  "zh": "AI 同事工作台",
+  "repo": "Anil-matcha/suparagent",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "AI 同事工作台，给每个 Agent 命名、分配工作区，共享会话、记忆、例行任务与审批。",
+  "tags": [
+   "团队协作",
+   "工作区",
+   "BYOK"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自带引擎与账号需自备，托管服务是另一条产品线；多人协作权限模型仍在完善。",
+  "alt": [
+   "VRSEN/agency-swarm",
+   "rowboatlabs/rowboat"
+  ]
+ },
+ {
+  "id": "agent-squad",
+  "name": "Agent Squad",
+  "zh": "跨端多 Agent 框架",
+  "repo": "2FastLabs/agent-squad",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "轻量多 Agent 框架，Python/TS 云端编排、Swift 端侧运行，按决策模型路由分工。",
+  "tags": [
+   "多语言",
+   "端侧",
+   "路由分工"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "三语言实现功能不对齐，端侧能力最薄；调度模型质量决定分工效果，复杂流程要自己补状态管理。",
+  "alt": [
+   "langroid/langroid",
+   "agentuniverse-ai/agentUniverse"
+  ]
+ },
+ {
+  "id": "tongyi-deepresearch",
+  "name": "Tongyi DeepResearch",
+  "zh": "通义深度研究 Agent",
+  "repo": "Alibaba-NLP/DeepResearch",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "通义深度研究 Agent，放出 30B-A3B 配套模型，多轮检索、综述与引用核对产出研究报告。",
+  "tags": [
+   "深度研究",
+   "开源模型",
+   "报告生成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "报告质量依赖后端模型与检索源，本地跑 30B 要备好显存；论文式长文仍需人工核对事实。",
+  "alt": [
+   "assafelovic/gpt-researcher",
+   "dzhng/deep-research"
+  ]
+ },
+ {
+  "id": "inkos",
+  "name": "InkOS",
+  "zh": "故事创作 Agent",
+  "repo": "Narcooo/inkos",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "面向小说、剧本、互动影游与翻译的故事创作 Agent，管理人设、情节与多语言产出。",
+  "tags": [
+   "故事创作",
+   "剧本",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL 传染性强，网络服务化部署要开源衍生代码；长篇结构连贯性需要反复迭代大纲。",
+  "alt": [
+   "zenstory-ai/oh-story-claudecode",
+   "PenglongHuang/chinese-novelist-skill"
+  ]
+ },
+ {
+  "id": "aide-ml",
+  "name": "AIDE ML",
+  "zh": "机器学习工程 Agent",
+  "repo": "WecoAI/aideml",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "树搜索式机器学习工程 Agent，自主起草、调试并 benchmark 模型代码，迭代改进方案。",
+  "tags": [
+   "AutoML",
+   "树搜索",
+   "实验迭代"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每轮实验都消耗算力与训练预算，小数据集也可能跑多轮；产出代码仍需人工复核才可上生产。",
+  "alt": [
+   "microsoft/TaskWeaver",
+   "zi-yue-1129/DATAGEN"
+  ]
+ },
+ {
+  "id": "medrax",
+  "name": "MedRAX",
+  "zh": "胸片医学推理 Agent",
+  "repo": "bowang-lab/MedRAX",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "面向胸片的医学推理 Agent，结合影像解读与文献证据给出诊断思路，附工具调用链路。",
+  "tags": [
+   "医疗影像",
+   "胸片",
+   "研究原型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究原型不替代放射科医师诊断，模型泛化受训练数据集限制；接入院内影像系统需另做合规评估。",
+  "alt": [
+   "RUC-NLPIR/Arbor",
+   "yilewang/llm-for-zotero"
+  ]
+ },
+ {
+  "id": "chatbox",
+  "name": "Chatbox",
+  "zh": "多模型对话客户端",
+  "repo": "chatboxai/chatbox",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "多模型 AI 对话客户端社区版，桌面与移动端统一接入各家 API，管理会话与参数。",
+  "tags": [
+   "对话客户端",
+   "多模型",
+   "桌面端"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "GPL 许可，二次分发要开源；模型与额度走自备 Key，云端账号风控由对应服务商决定。",
+  "alt": [
+   "ChatGPTNextWeb/NextChat",
+   "sigoden/aichat"
+  ]
+ },
+ {
+  "id": "agentic-seek",
+  "name": "AgenticSeek",
+  "zh": "本地自主 Manus 替代",
+  "repo": "Fosowl/agenticSeek",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "全本地私有 Manus 替代，不调付费 API，在本机沙箱里自主完成检索、写文件与操作任务。",
+  "tags": [
+   "本地优先",
+   "自主任务",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本地跑对机器配置要求高，模型能力上限受端侧权重约束；沙箱隔离与文件权限要自行把关。",
+  "alt": [
+   "FoundationAgents/OpenManus",
+   "zeroclaw-labs/zeroclaw"
+  ]
+ },
+ {
+  "id": "openjarvis",
+  "name": "OpenJarvis",
+  "zh": "设备端个人 AI",
+  "repo": "open-jarvis/OpenJarvis",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "装在个人设备上的私人 AI，本地调度语音、工具与设备能力，做日常任务助手。",
+  "tags": [
+   "端侧",
+   "语音助手",
+   "个人设备"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "项目较新，工具与设备覆盖有限；端侧模型与唤醒链路在不同硬件上兼容性需实测。",
+  "alt": [
+   "leon-ai/leon",
+   "shiwenwen/hope-agent"
+  ]
+ },
+ {
+  "id": "rakazo",
+  "name": "Rakazo",
+  "zh": "自托管 AI 队友",
+  "repo": "elie222/rakazo",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "可自托管的 AI 队友，带记忆、例行任务、浏览器与电脑操作、沙箱和子 Agent 委派。",
+  "tags": [
+   "自托管",
+   "电脑操作",
+   "子 Agent"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "电脑操作面广，授权与沙箱边界要配紧；团队共享电脑是可选模式，敏感会话默认私有化。",
+  "alt": [
+   "xming521/WeClone",
+   "Anil-matcha/suparagent"
+  ]
+ },
+ {
+  "id": "openai-agents-js",
+  "name": "OpenAI Agents SDK (JS/TS)",
+  "zh": "TS 版 Agents SDK",
+  "repo": "openai/openai-agents-js",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "OpenAI Agents SDK 的 JS/TS 实现，编排多 Agent 工作流与语音 Agent，后端可换。",
+  "tags": [
+   "TypeScript",
+   "官方 SDK",
+   "多 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "与 Python 版能力对齐中，部分工具与 tracing 生态仍偏 Python；类型与 API 随版本演进，示例要核对版本。",
+  "alt": [
+   "openai/openai-agents-python",
+   "mastra-ai/mastra"
+  ]
+ },
+ {
+  "id": "skywork-deepresearch-agent",
+  "name": "DeepResearchAgent",
+  "zh": "自进化研究 Agent",
+  "repo": "SkyworkAI/DeepResearchAgent",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "分层多 Agent 系统，用资源协议层与自进化协议层管理生命周期、版本追踪与可审计回滚的改进闭环。",
+  "tags": [
+   "自进化",
+   "分层多 Agent",
+   "协议层"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "协议层偏重资源注册与版本治理，轻量任务配置成本不低；研究取向，生产部署要另补观测与重试。",
+  "alt": [
+   "EvoMap/evolver",
+   "dzhng/deep-research"
+  ]
+ },
+ {
+  "id": "evoagentx",
+  "name": "EvoAgentX",
+  "zh": "自进化 Agent 生态",
+  "repo": "ANative-Lab/EvoAgentX",
+  "type": "Agent 框架",
+  "sub": "编排框架",
+  "summary": "面向自进化 Agent 生态的框架，组织角色、记忆与演化算子，让 Agent 在运行中迭代改进自身策略。",
+  "tags": [
+   "自进化",
+   "生态系统",
+   "记忆"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "自进化闭环与算子覆盖仍在迭代，策略改进质量依赖评测信号；仓库页许可探测未识别，LICENSE 文件为 MIT。",
+  "alt": [
+   "EvoMap/evolver",
+   "langchain-ai/deepagents"
+  ]
+ },
+ {
+  "id": "github-squad",
+  "name": "Squad",
+  "zh": "人主导 Agent 团队",
+  "repo": "github/squad",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "人主导的 AI 专家团队，在仓库里跨会话保留上下文，经 Copilot 等客户端分工推进项目并留审批节点。",
+  "tags": [
+   "人在环",
+   "分工协作",
+   "仓库上下文"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "成员跑在已安装的编码客户端里，本身不自带模型；上下文随仓库文件沉淀，跨项目迁移需要手动导出。",
+  "alt": [
+   "VRSEN/agency-swarm",
+   "2FastLabs/agent-squad"
+  ]
+ },
+ {
+  "id": "autonomous-company",
+  "name": "Autonomous Company",
+  "zh": "自主公司 Agent 群",
+  "repo": "MaxMiksa/Autonomous-Company",
+  "type": "Agent 框架",
+  "sub": "多智能体",
+  "summary": "PC 上 24/7 运转的自主公司框架，定义十四个角色 Agent，按工作流分工研究、产出与跟进任务。",
+  "tags": [
+   "角色分工",
+   "自主运行",
+   "本地看板"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "底层驱动 Claude Code 或 Codex CLI，需自备对应账号；角色定义偏模板，真实业务流程与权限要自行配置。",
+  "alt": [
+   "kortix-ai/CompanyOS",
+   "ForeactLabs/OpenExecutive"
+  ]
+ },
+ {
+  "id": "n8n-nod",
+  "name": "Nod",
+  "zh": "自带电脑个人 Agent",
+  "repo": "n8n-io/nod",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "n8n 出品的开源个人 Agent，在本机浏览器里处理账单、通话准备与退订试用，动作前先向你确认。",
+  "tags": [
+   "个人助理",
+   "浏览器操作",
+   "本机运行"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "浏览器动作在真实站点执行，确认与授权边界要配紧；模型与额度自备，网页改版后自动化步骤可能失效。",
+  "alt": [
+   "Fosowl/agenticSeek",
+   "FoundationAgents/OpenManus"
+  ]
+ },
+ {
+  "id": "gptme",
+  "name": "gptme",
+  "zh": "终端本地工具 Agent",
+  "repo": "gptme/gptme",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "终端里的个人 Agent，可写文件、跑命令、浏览网页，接入 MCP 与 ACP 工具并带护栏与自主模式。",
+  "tags": [
+   "终端",
+   "本地工具",
+   "MCP 接入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "终端内可写文件并执行命令，沙箱与文件权限要自行收紧；编码与通用任务混用，长程任务状态管理偏薄。",
+  "alt": [
+   "sigoden/aichat",
+   "open-jarvis/OpenJarvis"
+  ]
+ },
+ {
+  "id": "mirix",
+  "name": "MIRIX",
+  "zh": "屏幕记忆助理",
+  "repo": "Mirix-AI/MIRIX",
+  "type": "Agent 框架",
+  "sub": "个人助理",
+  "summary": "多 Agent 个人助理，六类记忆组件分工管理，通过屏幕观察与日常对话沉淀长期记忆，本地存储并支持检索。",
+  "tags": [
+   "记忆系统",
+   "屏幕观察",
+   "多 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "持续采集屏幕内容涉及隐私，数据虽落本地仍要自行分级；依赖 PostgreSQL，图记忆可选 Neo4j，部署不轻。",
+  "alt": [
+   "mem0ai/mem0",
+   "EverMind-AI/EverOS"
+  ]
+ },
+ {
+  "id": "ai-novel-studio",
+  "name": "Biz Novel Studio",
+  "zh": "长篇小说工作台",
+  "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+  "type": "Agent 框架",
+  "sub": "垂直 Agent",
+  "summary": "AI 原生长篇小说系统，用 Agent、世界观与写法引擎加 RAG，从一句灵感走到分章完稿与存稿。",
+  "tags": [
+   "网文写作",
+   "长篇生产",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "AGPL-3.0 网络服务化要开源衍生代码；长篇连贯依赖大纲与记忆条目，初稿仍需人工润色后才可发布。",
+  "alt": [
+   "Narcooo/inkos",
+   "PenglongHuang/chinese-novelist-skill"
   ]
  }
 ]

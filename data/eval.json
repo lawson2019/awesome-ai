@@ -134,7 +134,8 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "跑全量很慢，注意版本与提示模板差异。"
+  "notes": "跑全量很慢，注意版本与提示模板差异。",
+  "alt": []
  },
  {
   "id": "opencompass",
@@ -632,9 +633,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "静态扫描不能证明本地已装护栏或实时生效；规则库更新速度决定新型攻击的覆盖程度。",
-  "alt": [
-   "protectai/rebuff"
-  ]
+  "alt": []
  },
  {
   "id": "agentic-security",
@@ -874,8 +873,8 @@
   "doclang": "英文",
   "notes": "SDK 开源，但规则判定与红队扫描主要走 superagent.sh 云端 API，使用前需申请密钥。",
   "alt": [
-   "agentic-security",
-   "ai-infra-guard"
+   "msoedov/agentic_security",
+   "Tencent/AI-Infra-Guard"
   ]
  },
  {
@@ -895,8 +894,8 @@
   "doclang": "英文",
   "notes": "样本只覆盖 2022 至 2023 年的平台言论，不含新型攻击；仓库仅供研究，不得用于绕过防护。",
   "alt": [
-   "garak",
-   "giskard"
+   "NVIDIA/garak",
+   "Giskard-AI/giskard"
   ]
  },
  {
@@ -916,8 +915,8 @@
   "doclang": "英文",
   "notes": "评测要另配 Whisper/Paraformer 识别模型与说话人验证权重；测试集停留在 2024 年版本。",
   "alt": [
-   "evalscope",
-   "lighteval"
+   "modelscope/evalscope",
+   "huggingface/lighteval"
   ]
  },
  {
@@ -937,8 +936,8 @@
   "doclang": "双语",
   "notes": "开源版只开放基础模块，部分分析与评测能力对应商业版；评测打分要接指定模型端点。",
   "alt": [
-   "langfuse",
-   "phoenix"
+   "langfuse/langfuse",
+   "Arize-ai/phoenix"
   ]
  },
  {
@@ -958,8 +957,8 @@
   "doclang": "英文",
   "notes": "判定规则靠反馈函数自行编写；Snowflake Cortex 等云端看板为可选，OTel trace 可导出到自有后端。",
   "alt": [
-   "ragas",
-   "deepeval"
+   "explodinggradients/ragas",
+   "confident-ai/deepeval"
   ]
  },
  {
@@ -979,8 +978,8 @@
   "doclang": "英文",
   "notes": "规则需按业务逐条编写与回归；护栏主要约束对话流，工具调用与多模态风险要另配策略。",
   "alt": [
-   "hol-guard",
-   "superagent-sdk"
+   "hashgraph-online/hol-guard",
+   "superagent-ai/superagent"
   ]
  },
  {
@@ -1000,8 +999,8 @@
   "doclang": "双语",
   "notes": "面向通用机器学习模型，LLM 专属越狱与提示注入探针覆盖有限；攻击成功不等于线上真实可利用。",
   "alt": [
-   "garak",
-   "giskard"
+   "NVIDIA/garak",
+   "Giskard-AI/giskard"
   ]
  },
  {
@@ -1021,8 +1020,239 @@
   "doclang": "双语",
   "notes": "评测显存与推理耗时随模型规模上升；榜单成绩受后端模型与打分脚本版本影响，跨榜对比需对齐口径。",
   "alt": [
-   "evalscope",
-   "lighteval"
+   "modelscope/evalscope",
+   "huggingface/lighteval"
+  ]
+ },
+ {
+  "id": "hallucination-leaderboard",
+  "name": "Hallucination Leaderboard",
+  "zh": "幻觉评测榜",
+  "repo": "vectara/hallucination-leaderboard",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "用 Vectara HHEM 模型给各 LLM 摘要文档时的幻觉频次打分，公开排名并定期更新。",
+  "tags": [
+   "幻觉检测",
+   "摘要评测",
+   "公开榜单"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "评分依赖 HHEM 模型本身，与人工标注结论可能有偏差，榜单只覆盖摘要场景。",
+  "alt": [
+   "EleutherAI/lm-evaluation-harness",
+   "modelscope/evalscope"
+  ]
+ },
+ {
+  "id": "keystone-bench",
+  "name": "Keystone Bench",
+  "zh": "临床证据基准",
+  "repo": "xinxuxin/keystone-bench",
+  "type": "评测观测",
+  "sub": "评测基准",
+  "summary": "临床决策证据基准，抽取答案所依事实并替换、反驳，看回答是否随证据变动，配医生评分 rubric。",
+  "tags": [
+   "医疗问答",
+   "证据一致性",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "面向聊天助手的证据推理评判，非通用医学知识考试，评分 rubric 需自行套用。",
+  "alt": [
+   "THUDM/AgentBench",
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "evalplus",
+  "name": "EvalPlus",
+  "zh": "代码严格评测",
+  "repo": "evalplus/evalplus",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "在 HumanEval/MBPP 上补边界测试用例，严格评判 LLM 合成代码，被多家 LLM 团队采用作基准。",
+  "tags": [
+   "代码评测",
+   "测试用例",
+   "基准集"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只覆盖 Python 代码生成正确性，不含多轮工具调用或长程 Agent 任务评测。",
+  "alt": [
+   "SWE-bench/SWE-bench",
+   "openai/evals"
+  ]
+ },
+ {
+  "id": "evo-autoresearch",
+  "name": "evo",
+  "zh": "自动研究循环",
+  "repo": "evo-hq/evo",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "接现有 Agent 框架的自动研究插件，自动发现指标、搭评测集并跑实验迭代，两条命令起步。",
+  "tags": [
+   "自动实验",
+   "指标发现",
+   "研究循环"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "开源部分为插件，自定义部署与深度能力需申请 evo 商业平台权限。",
+  "alt": [
+   "raga-ai-hub/RagaAI-Catalyst",
+   "evidentlyai/evidently"
+  ]
+ },
+ {
+  "id": "free-coding-models",
+  "name": "free-coding-models",
+  "zh": "免费编码模型测速",
+  "repo": "vava-nessa/free-coding-models",
+  "type": "评测观测",
+  "sub": "评测框架",
+  "summary": "实时测速并评判 222 个免费编码模型的延迟、稳定性与结论，可把选中模型直接装进编码工具。",
+  "tags": [
+   "编码模型",
+   "延迟测速",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "排名依赖各第三方公开额度与当时网络，免费接口限流或下线后结论会变化。",
+  "alt": [
+   "EleutherAI/lm-evaluation-harness",
+   "SWE-bench/SWE-bench"
+  ]
+ },
+ {
+  "id": "agentic-adr",
+  "name": "ADR",
+  "zh": "Agent 检测响应",
+  "repo": "uber/ADR",
+  "type": "评测观测",
+  "sub": "可观测",
+  "summary": "Uber 开源的 Agent 检测响应系统，防护员工侧 Cursor、Claude Code 等编码 Agent。",
+  "tags": [
+   "Agent 安全",
+   "行为检测",
+   "企业防护"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "企业级部署组件偏重，面向已在生产使用内部 Agent 的团队，个人小项目上手成本高。",
+  "alt": [
+   "msoedov/agentic_security",
+   "Tencent/AI-Infra-Guard"
+  ]
+ },
+ {
+  "id": "strix",
+  "name": "Strix",
+  "zh": "AI 渗透测试",
+  "repo": "usestrix/strix",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "开源自主 AI 渗透测试工具，自动发现并修复应用漏洞，可接入 GitHub Actions 在 PR 阶段拦截。",
+  "tags": [
+   "渗透测试",
+   "自主 Agent",
+   "CI 集成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需自备可用的 LLM 后端与目标授权范围，扫描结果误报需人工复核后再修复。",
+  "alt": [
+   "NVIDIA/garak",
+   "microsoft/PyRIT"
+  ]
+ },
+ {
+  "id": "artex",
+  "name": "ARTEX",
+  "zh": "多 Agent 渗透平台",
+  "repo": "BaaRai/ARTEX",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "自托管多 Agent 攻防平台，规划者探索、worker 跑真实工具，每条发现都绑定资产与 HTTP 流量证据。",
+  "tags": [
+   "多智能体",
+   "渗透测试",
+   "证据留存"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "采用 AGPL-3.0，二次开发或商用集成需留意开源传染条款，部署要对接模型 API。",
+  "alt": [
+   "msoedov/agentic_security",
+   "Giskard-AI/giskard"
+  ]
+ },
+ {
+  "id": "cyberstrike",
+  "name": "CyberStrike",
+  "zh": "AI 渗透 Agent",
+  "repo": "CyberStrikeus/CyberStrike",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "开源 AI Agent 执行渗透测试，可接 Claude、GPT、Gemini 等百余家模型，多语言界面。",
+  "tags": [
+   "渗透测试",
+   "多模型接入",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0 许可，深度定制受条款约束；实际攻击能力取决于所接模型与工具链配置。",
+  "alt": [
+   "NVIDIA/garak",
+   "microsoft/PyRIT"
+  ]
+ },
+ {
+  "id": "pentest-ai",
+  "name": "Pentest-AI",
+  "zh": "AI 漏洞赏金",
+  "repo": "0xSteph/pentest-ai",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "开源 AI 渗透与漏洞赏金工具，把 AI 客户端接到真实渗透流程，用机器 oracle 复跑验证发现。",
+  "tags": [
+   "漏洞验证",
+   "赏金测试",
+   "可复现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做发现与复现验证，不替代人工漏洞定级；需在授权目标上使用，避免越权扫描。",
+  "alt": [
+   "Giskard-AI/giskard",
+   "Trusted-AI/adversarial-robustness-toolbox"
+  ]
+ },
+ {
+  "id": "fuzzyai",
+  "name": "FuzzyAI",
+  "zh": "LLM 模糊测试",
+  "repo": "cyberark/FuzzyAI",
+  "type": "评测观测",
+  "sub": "安全红队",
+  "summary": "CyberArk 开源的 LLM 模糊测试器，自动生成变异输入，挖掘越狱提示与 API 安全漏洞。",
+  "tags": [
+   "模糊测试",
+   "越狱挖掘",
+   "API 安全"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "针对 LLM API 输入面，不覆盖模型权重侧鲁棒性；跑大规模变异会消耗较多模型调用额度。",
+  "alt": [
+   "NVIDIA/garak",
+   "NVIDIA-NeMo/Guardrails"
   ]
  }
 ]

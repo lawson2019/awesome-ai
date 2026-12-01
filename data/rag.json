@@ -711,9 +711,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "双塔检索不含重排模型，百万级以上图片库要自己接向量库与过滤管线。",
-  "alt": [
-   "openai/CLIP"
-  ]
+  "alt": []
  },
  {
   "id": "colpali",
@@ -1372,8 +1370,8 @@
   "doclang": "英文",
   "notes": "默认走向量模型跑版面，全量转几万页 PDF 得先备好 GPU 或改用轻量模式。",
   "alt": [
-   "docling",
-   "mineru"
+   "docling-project/docling",
+   "opendatalab/MinerU"
   ]
  },
  {
@@ -1393,8 +1391,8 @@
   "doclang": "双语",
   "notes": "主要服务编码场景，通用文档图谱能力有限；重度使用依赖搭配的编码 CLI 技能。",
   "alt": [
-   "graphiti",
-   "graphrag"
+   "getzep/graphiti",
+   "microsoft/graphrag"
   ]
  },
  {
@@ -1414,8 +1412,8 @@
   "doclang": "英文",
   "notes": "分析流程绑定 Claude Code 等外部编码 Agent，官网另推商业个人助手，本地复现要看文档。",
   "alt": [
-   "fast-graphrag",
-   "graphiti"
+   "circlemind-ai/fast-graphrag",
+   "getzep/graphiti"
   ]
  },
  {
@@ -1435,8 +1433,8 @@
   "doclang": "英文",
   "notes": "解析精度受前端语言支持度影响，冷门语言类型检查失败会回退到纯语法分析。",
   "alt": [
-   "lightrag",
-   "nano-graphrag"
+   "HKUDS/LightRAG",
+   "gusye1234/nano-graphrag"
   ]
  },
  {
@@ -1456,8 +1454,8 @@
   "doclang": "双语",
   "notes": "监督模型需自备标注数据训练，LLM 抽取路线要调外部模型接口，工程化示例偏学术。",
   "alt": [
-   "graphrag",
-   "neo4j-graphrag-python"
+   "microsoft/graphrag",
+   "neo4j/neo4j-graphrag-python"
   ]
  },
  {
@@ -1467,7 +1465,7 @@
   "repo": "AgriciDaniel/claude-obsidian",
   "type": "检索增强",
   "sub": "GraphRAG",
-  "summary": "Obsidian 本地 AI 第二大脑，素材丢入后由 Claude 阅读、链接、归档成纯 Markdown 互联 wiki。",
+  "summary": "Obsidian 本地 AI 第二大脑，素材由 Claude 阅读、链接、归档成 Markdown wiki。",
   "tags": [
    "个人知识库",
    "Markdown",
@@ -1477,8 +1475,8 @@
   "doclang": "英文",
   "notes": "整理动作依赖 Claude Code 等外部 Agent 执行，仓库本体是技能与约定，离开这些客户端跑不起来。",
   "alt": [
-   "cognee",
-   "mem0"
+   "topoteretes/cognee",
+   "mem0ai/mem0"
   ]
  },
  {
@@ -1498,8 +1496,8 @@
   "doclang": "英文",
   "notes": "抽取质量依赖所选模型，复杂嵌套 schema 要自己写约束，大批量调用会产生模型费用。",
   "alt": [
-   "unstructured",
-   "markitdown"
+   "Unstructured-IO/unstructured",
+   "microsoft/markitdown"
   ]
  },
  {
@@ -1519,8 +1517,8 @@
   "doclang": "英文",
   "notes": "底层调用 Tesseract 等 OCR 引擎，多语言包要按语言另装；彩色扫描件版面还原有限。",
   "alt": [
-   "pymupdf",
-   "docling"
+   "pymupdf/PyMuPDF",
+   "docling-project/docling"
   ]
  },
  {
@@ -1540,8 +1538,8 @@
   "doclang": "英文",
   "notes": "小字与弯曲版面准确率一般，手写支持有限；CPU 推理偏慢，批量识别建议上 GPU。",
   "alt": [
-   "paddleocr",
-   "umi-ocr"
+   "PaddlePaddle/PaddleOCR",
+   "hiroi-sora/Umi-OCR"
   ]
  },
  {
@@ -1561,8 +1559,8 @@
   "doclang": "英文",
   "notes": "只覆盖公式场景，普通正文表格不支持；模型更新节奏慢，复杂分式与符号可能认错。",
   "alt": [
-   "surya",
-   "umi-ocr"
+   "VikParuchuri/surya",
+   "hiroi-sora/Umi-OCR"
   ]
  },
  {
@@ -1572,7 +1570,7 @@
   "repo": "run-llama/liteparse",
   "type": "检索增强",
   "sub": "文档解析",
-  "summary": "LlamaIndex 快速文档解析器，提供 Python/Rust/npm/WASM 接口，抽正文与结构喂给 RAG。",
+  "summary": "LlamaIndex 快速文档解析器，提供 Python/Rust/npm/WASM 接口。",
   "tags": [
    "文档解析",
    "多端接口",
@@ -1582,8 +1580,8 @@
   "doclang": "双语",
   "notes": "复杂版面的表格公式还原不如专用模型，重排版文档可能要后处理清洗。",
   "alt": [
-   "docling",
-   "unstructured"
+   "docling-project/docling",
+   "Unstructured-IO/unstructured"
   ]
  },
  {
@@ -1603,8 +1601,8 @@
   "doclang": "英文",
   "notes": "模型较重，跑批量文档需要 GPU；小语种与罕见版式覆盖有限，效果要按样本实测。",
   "alt": [
-   "surya",
-   "mineru"
+   "VikParuchuri/surya",
+   "opendatalab/MinerU"
   ]
  },
  {
@@ -1624,8 +1622,8 @@
   "doclang": "英文",
   "notes": "自然场景与弯曲文字弱于深度学习方案，需先做二值化预处理；多语言要单独下载 traineddata。",
   "alt": [
-   "doctr",
-   "paddleocr"
+   "mindee/doctr",
+   "PaddlePaddle/PaddleOCR"
   ]
  },
  {
@@ -1645,8 +1643,8 @@
   "doclang": "双语",
   "notes": "场景垂直在简历与求职，通用文档抽取能力有限；匹配效果受岗位描述与切块策略影响。",
   "alt": [
-   "ragflow",
-   "anything-llm"
+   "infiniflow/ragflow",
+   "Mintplex-Labs/anything-llm"
   ]
  },
  {
@@ -1666,8 +1664,8 @@
   "doclang": "双语",
   "notes": "数据留在单进程内存或本地文件，不天然支持多机共享与水平扩容，大规模场景要另选分布式库。",
   "alt": [
-   "milvus",
-   "qdrant"
+   "milvus-io/milvus",
+   "qdrant/qdrant"
   ]
  },
  {
@@ -1687,8 +1685,8 @@
   "doclang": "英文",
   "notes": "工程偏底层研究库，周边工具链不如主流向量库齐全；增量更新与运维要自己搭。",
   "alt": [
-   "hnswlib",
-   "faiss"
+   "nmslib/hnswlib",
+   "facebookresearch/faiss"
   ]
  },
  {
@@ -1708,8 +1706,8 @@
   "doclang": "英文",
   "notes": "高级压缩与 GPU 能力部分依赖商业版特性，跨语言绑定的成熟度参差不齐。",
   "alt": [
-   "hnswlib",
-   "faiss"
+   "nmslib/hnswlib",
+   "facebookresearch/faiss"
   ]
  },
  {
@@ -1729,8 +1727,8 @@
   "doclang": "英文",
   "notes": "重型集群组件多，单机轻量 RAG 用不上；向量只是附加能力，主力还是时序分析场景。",
   "alt": [
-   "weaviate",
-   "lancedb"
+   "weaviate/weaviate",
+   "lancedb/lancedb"
   ]
  },
  {
@@ -1750,8 +1748,8 @@
   "doclang": "英文",
   "notes": "索引构建依赖本地算力，超大语料首次建库耗时；召回质量剪枝后要按自己的语料验证。",
   "alt": [
-   "cognee",
-   "mem0"
+   "topoteretes/cognee",
+   "mem0ai/mem0"
   ]
  },
  {
@@ -1761,7 +1759,7 @@
   "repo": "devflowinc/trieve",
   "type": "检索增强",
   "sub": "RAG 框架",
-  "summary": "一体化搜索、推荐与 RAG 平台，提供 API 与仪表盘，可自托管在 VPC 或本地，内置 CPU/GPU 嵌入服务。",
+  "summary": "一体化搜索、推荐与 RAG 平台，提供 API 与仪表盘，可自托管在 VPC 或本地。",
   "tags": [
    "搜索平台",
    "RAG",
@@ -1771,8 +1769,8 @@
   "doclang": "英文",
   "notes": "组件多，docker compose 起全套依赖不轻；云端免费额度有限，深度定制要看开源版边界。",
   "alt": [
-   "r2r",
-   "ragflow"
+   "SciPhi-AI/R2R",
+   "infiniflow/ragflow"
   ]
  },
  {
@@ -1792,8 +1790,8 @@
   "doclang": "英文",
   "notes": "实时同步依赖 Pathway 的数据流模型，改动部署拓扑不如手写管线灵活；支持的向量库有限定列表。",
   "alt": [
-   "haystack",
-   "ragflow"
+   "deepset-ai/haystack",
+   "infiniflow/ragflow"
   ]
  },
  {
@@ -1813,8 +1811,8 @@
   "doclang": "英文",
   "notes": "本地模型吃显存，API 重排按次计费；不同模型分数口径不一致，混用时要做归一化。",
   "alt": [
-   "colpali",
-   "text2vec"
+   "illuin-tech/ColPali",
+   "shibing624/text2vec"
   ]
  },
  {
@@ -1824,7 +1822,7 @@
   "repo": "anush008/fastembed-rs",
   "type": "检索增强",
   "sub": "检索评测",
-  "summary": "Rust 编写的本地嵌入与重排库，走 ONNX Runtime 推理，无需 Tokio 运行时，给检索链路出向量分数。",
+  "summary": "Rust 编写的本地嵌入与重排库，走 ONNX Runtime 推理，无需 Tokio 运行时。",
   "tags": [
    "嵌入",
    "Rust",
@@ -1834,8 +1832,8 @@
   "doclang": "英文",
   "notes": "模型覆盖面不如 Python 版 fastembed，新模型支持滞后；生态以 Rust 项目为主，Python 调用要走绑定。",
   "alt": [
-   "text2vec",
-   "colpali"
+   "shibing624/text2vec",
+   "illuin-tech/ColPali"
   ]
  },
  {
@@ -1845,7 +1843,7 @@
   "repo": "PrithivirajDamodaran/FlashRank",
   "type": "检索增强",
   "sub": "检索评测",
-  "summary": "面向检索链路的轻量重排器，支持 SoTA Pairwise 与 Listwise 模型，在送进 LLM 前先筛掉不相关结果。",
+  "summary": "面向检索链路的轻量重排器，支持 SoTA Pairwise 与 Listwise 模型。",
   "tags": [
    "重排",
    "轻量",
@@ -1855,8 +1853,8 @@
   "doclang": "英文",
   "notes": "小模型重排精度不及大模型精排，长文档上下文有限；部分 LLM 式重排要调外部接口。",
   "alt": [
-   "rerankers",
-   "colpali"
+   "AnswerDotAI/rerankers",
+   "illuin-tech/ColPali"
   ]
  },
  {
@@ -1866,7 +1864,7 @@
   "repo": "RapidAI/RapidOCR",
   "type": "检索增强",
   "sub": "文档解析",
-  "summary": "多后端 OCR 工具包，封装检测识别管线，支持 ONNX/OpenVINO/MNN，把扫描件文字抽出供 RAG 入库。",
+  "summary": "多后端 OCR 工具包，封装检测识别管线，支持 ONNX/OpenVINO/MNN。",
   "tags": [
    "OCR识别",
    "多后端",
@@ -1876,8 +1874,655 @@
   "doclang": "双语",
   "notes": "面向图片与扫描件文字抽取，不做通用版面理解；不同后端精度速度有差，端侧部署要选对应轻量模型包。",
   "alt": [
-   "paddleocr",
-   "umi-ocr"
+   "PaddlePaddle/PaddleOCR",
+   "hiroi-sora/Umi-OCR"
   ]
+ },
+ {
+  "id": "infinity",
+  "name": "Infinity",
+  "zh": "AI 原生混合检索库",
+  "repo": "infiniflow/infinity",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "面向 LLM 应用的 AI 原生数据库，稠密/稀疏向量、张量与全文混合检索一体支持。",
+  "tags": [
+   "混合检索",
+   "向量库",
+   "全文检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "分布式部署与运维文档偏工程向；复杂混合查询的调优需要理解其索引与分片配置。",
+  "alt": [
+   "milvus-io/milvus",
+   "qdrant/qdrant"
+  ]
+ },
+ {
+  "id": "vearch",
+  "name": "Vearch",
+  "zh": "分布式向量数据库",
+  "repo": "vearch/vearch",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "云原生分布式向量数据库，为 AI 应用做嵌入向量相似度检索，带分片与高可用。",
+  "tags": [
+   "分布式",
+   "向量检索",
+   "高可用"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "生态规模小于主流向量库，新算法与客户端支持跟进较慢；生产部署需自备集群运维。",
+  "alt": [
+   "milvus-io/milvus",
+   "weaviate/weaviate"
+  ]
+ },
+ {
+  "id": "vectorchord",
+  "name": "VectorChord",
+  "zh": "PG 十亿级向量检索",
+  "repo": "supervc-stack/VectorChord",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Postgres 上的向量检索扩展，面向亿级向量规模，单实例可扛上亿向量并平滑扩容。",
+  "tags": [
+   "Postgres",
+   "向量检索",
+   "大规模"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是 pgvecto.rs 的后继实现，旧项目已建议迁移；依赖 Postgres 版本与扩展编译环境。",
+  "alt": [
+   "pgvector/pgvector",
+   "asg017/sqlite-vec"
+  ]
+ },
+ {
+  "id": "jvector",
+  "name": "JVector",
+  "zh": "Java 嵌入式 ANN 引擎",
+  "repo": "datastax/jvector",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Java 库实现的 ANN 图索引，HNSW 层级加 Vamana 分层，支持磁盘检索与压缩向量。",
+  "tags": [
+   "Java",
+   "图索引",
+   "磁盘检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向 JVM 内嵌场景，需 Java 11 以上、SIMD 加速建议 Java 22；不是独立服务端。",
+  "alt": [
+   "nmslib/hnswlib",
+   "unum-cloud/USearch"
+  ]
+ },
+ {
+  "id": "turbovec",
+  "name": "turbovec",
+  "zh": "低比特压缩向量索引",
+  "repo": "RyanCodrai/turbovec",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "进程内向量索引，按 TurboQuant 把向量压到 2 或 4 bit，压缩态直接 SIMD 检索，省内存更快。",
+  "tags": [
+   "量化压缩",
+   "进程内索引",
+   "低内存"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究性量化方案，召回与精度需按自己的向量分布实测；只做索引，不含向量库服务端能力。",
+  "alt": [
+   "facebookresearch/faiss",
+   "unum-cloud/USearch"
+  ]
+ },
+ {
+  "id": "vane",
+  "name": "Vane",
+  "zh": "隐私优先问答引擎",
+  "repo": "ItzCrazyKns/Vane",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "跑在自有硬件上的隐私问答引擎，接本地 Ollama 或云端模型，联网检索后带引用来源作答。",
+  "tags": [
+   "本地优先",
+   "联网检索",
+   "引用溯源"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本地模型质量受硬件限制；联网检索与引用链路在复杂多跳问题上仍可能漏源。",
+  "alt": [
+   "Cinnamon/kotaemon",
+   "onyx-dot-app/onyx"
+  ]
+ },
+ {
+  "id": "db-gpt",
+  "name": "DB-GPT",
+  "zh": "数据智能体平台",
+  "repo": "eosphoros-ai/DB-GPT",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "面向受控数据智能体的开源产品，从数据问题到可核对查询、分析报表与可复用看板。",
+  "tags": [
+   "Text-to-SQL",
+   "数据分析",
+   "看板"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "组件多、部署链路重，接私有库需配数据源与权限；复杂 SQL 的准确性依赖所选模型与 schema 描述。",
+  "alt": [
+   "Canner/WrenAI",
+   "Zleap-AI/SAG"
+  ]
+ },
+ {
+  "id": "semantica",
+  "name": "Semantica",
+  "zh": "图谱原生语义层",
+  "repo": "semantica-agi/semantica",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "图谱原生的企业语义层，沉淀知识图谱、推理链路与出处，可自托管且不锁单一后端。",
+  "tags": [
+   "语义层",
+   "知识图谱",
+   "出处溯源"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向企业知识治理场景，接入 Databricks、Snowflake 等数据源配置成本不低；社区规模尚小。",
+  "alt": [
+   "SciPhi-AI/R2R",
+   "getzep/graphiti"
+  ]
+ },
+ {
+  "id": "openkb",
+  "name": "OpenKB",
+  "zh": "开源 LLM 知识库",
+  "repo": "VectifyAI/OpenKB",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "本地优先的开源 LLM 知识库，自带工作台与检索编排，可接 Ollama、LM Studio 等本地运行时。",
+  "tags": [
+   "知识库",
+   "本地优先",
+   "工作台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "默认关闭鉴权，对外暴露前要配 API Token；云端索引为可选，本地索引无外部依赖。",
+  "alt": [
+   "Mintplex-Labs/anything-llm",
+   "Cinnamon/kotaemon"
+  ]
+ },
+ {
+  "id": "ragent",
+  "name": "Ragent",
+  "zh": "Java 企业级 Agentic RAG",
+  "repo": "nageoffer/ragent",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "Java 技术栈的 Agentic RAG 平台，混合向量/关键词/图谱/联网召回，带问题重写、路由与会话记忆。",
+  "tags": [
+   "Java",
+   "混合检索",
+   "意图识别"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "面向后端团队转型实践，模型档位与熔断降级需自行配置；工程完整度对比主流 RAG 产品仍偏轻。",
+  "alt": [
+   "infiniflow/ragflow",
+   "labring/FastGPT"
+  ]
+ },
+ {
+  "id": "cocoindex",
+  "name": "CocoIndex",
+  "zh": "增量上下文索引引擎",
+  "repo": "cocoindex-io/cocoindex",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "把代码库、笔记、收件箱、PDF、视频转成持续新鲜的代理上下文，只处理增量变更。",
+  "tags": [
+   "增量索引",
+   "上下文更新",
+   "数据管道"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "声明式 Python 管道，新数据源接入要写转换逻辑；增量一致性依赖其快照与变更检测。",
+  "alt": [
+   "VectifyAI/PageIndex",
+   "llmware-ai/llmware"
+  ]
+ },
+ {
+  "id": "unstract",
+  "name": "Unstract",
+  "zh": "非结构化数据抽取",
+  "repo": "Zipstack/unstract",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "LLM 驱动的非结构化文档抽取平台，把合同、票据等解析成结构化字段，面向 API 与 ETL 部署。",
+  "tags": [
+   "文档抽取",
+   "结构化",
+   "LLM 解析"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0，商用 SaaS 化需评估授权；抽取准确率依赖版面模型与字段提示词，复杂表格要调模板。",
+  "alt": [
+   "Unstructured-IO/unstructured",
+   "docling-project/docling"
+  ]
+ },
+ {
+  "id": "pdf-craft",
+  "name": "PDF Craft",
+  "zh": "扫描书转 EPUB",
+  "repo": "oomol-lab/pdf-craft",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "把扫描版 PDF 识别成可编辑 Markdown 或 EPUB，识别正文、目录、脚注、表格公式与图，还能翻译回写。",
+  "tags": [
+   "扫描件",
+   "EPUB",
+   "翻译回写"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "扫描质量差的页面识别率下降；翻译与双语 EPUB 会额外调用翻译模型，批量处理注意成本。",
+  "alt": [
+   "opendatalab/MinerU",
+   "datalab-to/marker"
+  ]
+ },
+ {
+  "id": "potpie",
+  "name": "Potpie",
+  "zh": "代码库上下文图谱",
+  "repo": "potpie-ai/potpie",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "把代码库与研发生命周期织成活的上下文图谱，代理据此答问、规划改动、定位缺陷并写代码。",
+  "tags": [
+   "代码图谱",
+   "研发上下文",
+   "GraphRAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "索引覆盖代码结构、决策与历史，大仓库首次建图耗时；图谱新鲜度依赖定期重建。",
+  "alt": [
+   "vitali87/code-graph-rag",
+   "Graphify-Labs/graphify"
+  ]
+ },
+ {
+  "id": "trustgraph",
+  "name": "TrustGraph",
+  "zh": "本体超图运行时",
+  "repo": "trustgraph-ai/trustgraph",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "面向代理的开源本体超图运行时，按自有本体、规则组织知识并供代理检索推理。",
+  "tags": [
+   "超图",
+   "本体",
+   "规则推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "概念偏本体工程，上手需先建模；产品成熟度与企业案例少于主流 GraphRAG 方案。",
+  "alt": [
+   "getzep/graphiti",
+   "memgraph/memgraph"
+  ]
+ },
+ {
+  "id": "llm-graph-builder",
+  "name": "LLM Graph Builder",
+  "zh": "文档转 Neo4j 图谱",
+  "repo": "neo4j-labs/llm-graph-builder",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "用 LLM 与 LangChain 把 PDF、文档、视频、网页抽成结构化知识图，存入 Neo4j。",
+  "tags": [
+   "Neo4j",
+   "知识图谱",
+   "文档入图"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Neo4j Labs 实验项目，不在官方产品支持范围；需 Neo4j 5.23+ 并装 APOC，图谱质量依赖模型抽取。",
+  "alt": [
+   "neo4j/neo4j-graphrag-python",
+   "OpenSPG/KAG"
+  ]
+ },
+ {
+  "id": "autoflow",
+  "name": "AutoFlow",
+  "zh": "TiDB 图 RAG 知识库",
+  "repo": "pingcap/autoflow",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "基于 TiDB Vector、LlamaIndex、DSPy 的图 RAG 知识库，带对话检索、站点爬虫与多路召回。",
+  "tags": [
+   "GraphRAG",
+   "对话检索",
+   "TiDB"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "早期阶段尚未发 Python 包，接口与部署方式可能调整；生产使用需跟踪后续打包进度。",
+  "alt": [
+   "HKUDS/LightRAG",
+   "circlemind-ai/fast-graphrag"
+  ]
+ },
+ {
+  "id": "graphrag-sdk",
+  "name": "GraphRAG SDK",
+  "zh": "FalkorDB 图 RAG 框架",
+  "repo": "FalkorDB/GraphRAG-SDK",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "建在 FalkorDB 上的图 RAG 框架，加载分块 lexical 图到抽取精炼持久化，多路检索出答案。",
+  "tags": [
+   "GraphRAG",
+   "FalkorDB",
+   "多路检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 FalkorDB 图数据库，换存储需改适配；SDK 较新，高级检索策略文档仍在补。",
+  "alt": [
+   "FalkorDB/FalkorDB",
+   "microsoft/graphrag"
+  ]
+ },
+ {
+  "id": "korvus",
+  "name": "Korvus",
+  "zh": "Postgres 统一检索 SDK",
+  "repo": "postgresml/korvus",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "基于 Postgres 把嵌入、检索、重排整条 RAG 管线收进一次查询，提供 Python/JS/Rust 绑定。",
+  "tags": [
+   "Postgres",
+   "检索SDK",
+   "RAG管线"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "强依赖 Postgres 生态，非 PG 技术栈接入成本高；高级检索能力与 PG 扩展版本绑定。",
+  "alt": [
+   "SciPhi-AI/R2R",
+   "infiniflow/ragflow"
+  ]
+ },
+ {
+  "id": "aingdesk",
+  "name": "AingDesk",
+  "zh": "自托管知识库助手",
+  "repo": "aingdesk/AingDesk",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "Electron 桌面助手，自带知识库、模型 API 接入、联网搜索与智能体，可分享对话与文档。",
+  "tags": [
+   "知识库",
+   "桌面助手",
+   "联网搜索"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "偏轻量桌面助手，知识库规模、权限分级与企业级检索能力弱于成熟 RAG 平台。",
+  "alt": [
+   "Mintplex-Labs/anything-llm",
+   "onyx-dot-app/onyx"
+  ]
+ },
+ {
+  "id": "raglite",
+  "name": "RAGLite",
+  "zh": "轻量 RAG 工具包",
+  "repo": "superlinear-ai/raglite",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "Python RAG 工具包，支持 DuckDB/Postgres，经 LiteLLM 接本地或云端模型并评测。",
+  "tags": [
+   "DuckDB",
+   "Postgres",
+   "可评测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MPL-2.0 许可；本地 DuckDB 适合中小知识库，数据量上来后需迁移到 Postgres 部署。",
+  "alt": [
+   "Cinnamon/kotaemon",
+   "infiniflow/ragflow"
+  ]
+ },
+ {
+  "id": "paper-qa",
+  "name": "PaperQA2",
+  "zh": "科研文献 RAG",
+  "repo": "Future-House/paper-qa",
+  "type": "检索增强",
+  "sub": "RAG 框架",
+  "summary": "面向科研论文与技术文档的高精度 RAG，多轮检索后给出带引用的问答、摘要与矛盾点比对。",
+  "tags": [
+   "科研问答",
+   "引用溯源",
+   "文献检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向学术文献场景，多轮检索与摘要耗 token；结构化报告强，但通用网页问答并非主打。",
+  "alt": [
+   "SciPhi-AI/R2R",
+   "HKUDS/LightRAG"
+  ]
+ },
+ {
+  "id": "helix-db",
+  "name": "HelixDB",
+  "zh": "图向量混合数据库",
+  "repo": "HelixDB/helix-db",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Rust 编写、构建在对象存储上的图数据库，原生带向量检索与 BM25 全文，存实体、关系与嵌入。",
+  "tags": [
+   "图存储",
+   "混合检索",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "较新的数据库产品，生产案例与客户端生态少于成熟图库和向量库，复杂部署文档仍在完善。",
+  "alt": [
+   "memgraph/memgraph",
+   "weaviate/weaviate"
+  ]
+ },
+ {
+  "id": "riot",
+  "name": "Riot",
+  "zh": "Go 文本向量检索",
+  "repo": "vcaesar/riot",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Go 实现的分布式检索引擎，支持数值/日期/地理字段与 HNSW int8 向量 KNN，图索引落盘内存映射。",
+  "tags": [
+   "Go",
+   "HNSW",
+   "混合检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "向量走 int8 量化，高精度浮点检索能力有限；性能对比基于合成数据，非正式基准。",
+  "alt": [
+   "nmslib/hnswlib",
+   "unum-cloud/USearch"
+  ]
+ },
+ {
+  "id": "chromem-go",
+  "name": "chromem-go",
+  "zh": "Go 嵌入式向量库",
+  "repo": "philippgille/chromem-go",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "Go 语言可嵌入向量库，接口贴近 Chroma、零第三方依赖，内存存储可选持久化，随进程一起部署。",
+  "tags": [
+   "嵌入式",
+   "零依赖",
+   "Go"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MPL-2.0；无独立服务端，持久化需显式开启，规模与分布式能力弱于独立向量数据库。",
+  "alt": [
+   "asg017/sqlite-vec",
+   "facebookresearch/faiss"
+  ]
+ },
+ {
+  "id": "myscaledb",
+  "name": "MyScaleDB",
+  "zh": "ClickHouse 向量库",
+  "repo": "myscale/MyScaleDB",
+  "type": "检索增强",
+  "sub": "向量库",
+  "summary": "基于 ClickHouse 的 SQL 向量数据库，向量检索、过滤与 SQL-向量联接都用熟悉的 SQL 函数完成。",
+  "tags": [
+   "ClickHouse",
+   "SQL",
+   "混合查询"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "运维需熟悉 ClickHouse，存储与排序引擎调优有门槛；大规模部署成本高于轻量嵌入库。",
+  "alt": [
+   "milvus-io/milvus",
+   "qdrant/qdrant"
+  ]
+ },
+ {
+  "id": "docetl",
+  "name": "DocETL",
+  "zh": "代理式文档 ETL",
+  "repo": "ucbepic/docetl",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "用自然语言写地图-归约算子，由 LLM 流水线清洗文档，提供 Python API、YAML 与 Web UI。",
+  "tags": [
+   "文档ETL",
+   "声明式",
+   "地图归约"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "每个算子都过 LLM，大批量处理模型成本高；流程按声明式 DAG 组织，链路调试偏长。",
+  "alt": [
+   "docling-project/docling"
+  ]
+ },
+ {
+  "id": "xberg",
+  "name": "Xberg",
+  "zh": "多格式文档解析引擎",
+  "repo": "xberg-io/xberg",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "一个引擎统一识别 PDF、扫描图、表格、音频、网页与源码树，抽回正文、表格、元数据与结构化数据。",
+  "tags": [
+   "多格式",
+   "PDF转Markdown",
+   "OCR"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "覆盖 107 种格式依赖外部解析组件，部分格式要装系统库；性能基准数据来自官方自测。",
+  "alt": [
+   "Unstructured-IO/unstructured",
+   "docling-project/docling"
+  ]
+ },
+ {
+  "id": "omniparse",
+  "name": "OmniParse",
+  "zh": "多模态数据解析平台",
+  "repo": "adithya-s-k/omniparse",
+  "type": "检索增强",
+  "sub": "文档解析",
+  "summary": "把文档、表格、图片、视频、音频与网页统一摄入并解析成结构化数据，供 RAG 与微调直接使用。",
+  "tags": [
+   "多模态",
+   "结构化抽取",
+   "RAG前置"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "GPL-3.0 传染性强，商用集成需谨慎；多媒体解析依赖较重模型，部署显存与镜像体积偏大。",
+  "alt": [
+   "opendatalab/MinerU",
+   "datalab-to/marker"
+  ]
+ },
+ {
+  "id": "youtu-graphrag",
+  "name": "Youtu-GraphRAG",
+  "zh": "统一代理图谱 RAG",
+  "repo": "TencentCloudADP/youtu-graphrag",
+  "type": "检索增强",
+  "sub": "GraphRAG",
+  "summary": "用垂直统一的代理架构做图谱检索增强复杂推理，论文宣称较 SOTA 降 token 成本并提升准确率。",
+  "tags": [
+   "图谱RAG",
+   "代理编排",
+   "学术复现"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "研究型框架，工程化部署与长期维护弱于产品级 GraphRAG；效果数据来自论文基线，需自行复测。",
+  "alt": [
+   "HKUDS/LightRAG",
+   "circlemind-ai/fast-graphrag"
+  ]
+ },
+ {
+  "id": "vectordbbench",
+  "name": "VectorDBBench",
+  "zh": "向量库基准测试",
+  "repo": "zilliztech/VectorDBBench",
+  "type": "检索增强",
+  "sub": "检索评测",
+  "summary": "可复现的向量数据库与云服务基准工具，在统一负载下对比性能、成本效益与易用性，供选型复测。",
+  "tags": [
+   "基准评测",
+   "选型对比",
+   "性能压测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "基准负载与真实业务分布有差距，云厂商结果受配置与数据集影响，正式选型需按自身场景复测。",
+  "alt": []
  }
 ]

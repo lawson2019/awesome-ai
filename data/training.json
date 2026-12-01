@@ -896,8 +896,8 @@
   "doclang": "英文",
   "notes": "基于 verl 与 vLLM 搭建，rollout 可作为 K8s Job 运行；上手需要多卡 GPU 与可用推理后端。",
   "alt": [
-   "openrlhf",
-   "verl"
+   "OpenRLHF/OpenRLHF",
+   "volcengine/verl"
   ]
  },
  {
@@ -917,8 +917,8 @@
   "doclang": "英文",
   "notes": "自带 SFT 蒸馏与批处理示例；自建训练要自备 GPU，W&B Serverless 后端是托管付费服务。",
   "alt": [
-   "trl",
-   "openrlhf"
+   "huggingface/trl",
+   "OpenRLHF/OpenRLHF"
   ]
  },
  {
@@ -938,8 +938,8 @@
   "doclang": "英文",
   "notes": "通用 Python 计算框架而非 LLM 专用；上集群后依赖调度与对象存储，运维成本不低。",
   "alt": [
-   "deepspeed",
-   "megatron"
+   "deepspeedai/DeepSpeed",
+   "NVIDIA/Megatron-LM"
   ]
  },
  {
@@ -959,8 +959,8 @@
   "doclang": "英文",
   "notes": "生成质量取决于所接模型与校验器设计；插件和 MCP 工具接入方式需对照 NeMo 平台文档。",
   "alt": [
-   "distilabel",
-   "datadreamer"
+   "argilla-io/distilabel",
+   "datadreamer-dev/DataDreamer"
   ]
  },
  {
@@ -980,8 +980,8 @@
   "doclang": "双语",
   "notes": "代码执行沙箱可切本地、Docker 或 e2b；大规模跑数的模型调用账单需要自己控制额度。",
   "alt": [
-   "distilabel",
-   "easy-dataset"
+   "argilla-io/distilabel",
+   "ConardLi/easy-dataset"
   ]
  },
  {
@@ -1001,8 +1001,8 @@
   "doclang": "英文",
   "notes": "只面向文字识别场景，不生成 LLM 指令或对话数据；非拉丁语言需自行补齐字体与语料。",
   "alt": [
-   "autodistill",
-   "datadreamer"
+   "autodistill/autodistill",
+   "datadreamer-dev/DataDreamer"
   ]
  },
  {
@@ -1022,8 +1022,8 @@
   "doclang": "英文",
   "notes": "跨模态示例分散在各 cookbook；近期提交节奏放缓，适配新模型可能要自己改动脚本。",
   "alt": [
-   "alignment-handbook",
-   "trl"
+   "huggingface/alignment-handbook",
+   "huggingface/trl"
   ]
  },
  {
@@ -1043,8 +1043,8 @@
   "doclang": "英文",
   "notes": "维护更新较慢，对新模型结构的兼容要靠自定义插件；更适合离线调试而非线上观测。",
   "alt": [
-   "phoenix",
-   "evidently"
+   "Arize-ai/phoenix",
+   "evidentlyai/evidently"
   ]
  },
  {
@@ -1064,8 +1064,8 @@
   "doclang": "英文",
   "notes": "v3 要求 Python 3.12 与 PyTorch 2.14 以上；聚类指标依赖可选的 scikit-learn 后端。",
   "alt": [
-   "bge",
-   "llm2vec"
+   "FlagOpen/FlagEmbedding",
+   "McGill-NLP/llm2vec"
   ]
  },
  {
@@ -1085,8 +1085,8 @@
   "doclang": "双语",
   "notes": "文档与示例偏大模型训练；新版 API 迭代较快，旧教程里的接口写法可能已经过时。",
   "alt": [
-   "deepspeed",
-   "megatron"
+   "deepspeedai/DeepSpeed",
+   "NVIDIA/Megatron-LM"
   ]
  },
  {
@@ -1106,8 +1106,8 @@
   "doclang": "英文",
   "notes": "是平台级集合而非单一训练框架，组件多、上手要懂 K8s；各子项目成熟度不一。",
   "alt": [
-   "determined",
-   "pytorch-lightning"
+   "determined-ai/determined",
+   "Lightning-AI/pytorch-lightning"
   ]
  },
  {
@@ -1127,8 +1127,8 @@
   "doclang": "英文",
   "notes": "负责资源编排而非训练框架本身；跨云账单与配额按云厂商结算，停机策略需自行配置。",
   "alt": [
-   "determined",
-   "ray"
+   "determined-ai/determined",
+   "ray-project/ray"
   ]
  },
  {
@@ -1148,8 +1148,8 @@
   "doclang": "英文",
   "notes": "开源代码更新放缓，公共协作网络节点数随时间波动；私有组网速度受成员带宽制约。",
   "alt": [
-   "ray",
-   "megatron"
+   "ray-project/ray",
+   "NVIDIA/Megatron-LM"
   ]
  },
  {
@@ -1169,8 +1169,8 @@
   "doclang": "英文",
   "notes": "偏重离线工作流编排，不提供训练算法；本地开发用 Devbox，生产部署依赖 K8s 与存储组件。",
   "alt": [
-   "determined",
-   "kubeflow"
+   "determined-ai/determined",
+   "kubeflow/kubeflow"
   ]
  },
  {
@@ -1190,8 +1190,8 @@
   "doclang": "英文",
   "notes": "以结构化配置为核心，复杂定制仍需写 Python 回调；表格与经典任务能力比 LLM 链路更成熟。",
   "alt": [
-   "axolotl",
-   "peft"
+   "axolotl-ai-cloud/axolotl",
+   "huggingface/peft"
   ]
  },
  {
@@ -1211,8 +1211,218 @@
   "doclang": "双语",
   "notes": "新模型适配依赖社区更新；高阶并行与量化组合的坑需对照官方示例逐步验证。",
   "alt": [
-   "ms-swift",
-   "unsloth"
+   "modelscope/ms-swift",
+   "unslothai/unsloth"
+  ]
+ },
+ {
+  "id": "palm-rlhf-pytorch",
+  "name": "PaLM-rlhf-pytorch",
+  "zh": "PaLM RLHF 复现",
+  "repo": "lucidrains/PaLM-rlhf-pytorch",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "PaLM 架构上 RLHF 的 PyTorch 参考实现，含奖励建模与策略训练链路，供学习对齐流程对照。",
+  "tags": [
+   "RLHF",
+   "参考实现",
+   "复现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "README 标注 wip，架构偏老，未做工程优化，适合读原理而非直接拿去生产训练。",
+  "alt": [
+   "huggingface/trl",
+   "OpenRLHF/OpenRLHF"
+  ]
+ },
+ {
+  "id": "cleanrl",
+  "name": "CleanRL",
+  "zh": "干净强化学习实现",
+  "repo": "vwxyzjn/cleanrl",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "单文件高质量 DRL 算法实现（含 PPO），代码简洁可扩展，可作为 RLHF 阶段的 RL 基线。",
+  "tags": [
+   "强化学习",
+   "PPO",
+   "单文件"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是通用深度强化学习库，接奖励模型与 LLM 对齐流程需自行组装奖励与环境。",
+  "alt": [
+   "volcengine/verl",
+   "THUDM/slime"
+  ]
+ },
+ {
+  "id": "medicalgpt",
+  "name": "MedicalGPT",
+  "zh": "医疗大模型训练",
+  "repo": "shibing624/MedicalGPT",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "医疗 GPT 训练管线，覆盖增量预训练、SFT、RLHF 奖励建模与强化学习、DPO、OPD 全流程。",
+  "tags": [
+   "医疗领域",
+   "RLHF",
+   "训练管线"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "面向中文医疗语料，合规与临床准确性需自行把关；训练成本随基座规模上升明显。",
+  "alt": [
+   "hiyouga/LLaMA-Factory",
+   "modelscope/ms-swift"
+  ]
+ },
+ {
+  "id": "sdv",
+  "name": "SDV",
+  "zh": "表格数据合成",
+  "repo": "sdv-dev/SDV",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "表格数据合成 Python 库，用机器学习学习真实数据分布后生成样本，支持多种生成模型。",
+  "tags": [
+   "表格合成",
+   "数据脱敏",
+   "生成模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "面向结构化表格与时序，不处理文本或图像样本；高维稀疏表上保真度需抽样评估。",
+  "alt": [
+   "argilla-io/distilabel",
+   "datadreamer-dev/DataDreamer"
+  ]
+ },
+ {
+  "id": "fg-data-synthetic",
+  "name": "fg-data-synthetic",
+  "zh": "生成式造数",
+  "repo": "Data-Centric-AI-Community/fg-data-synthetic",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "用生成式模型合成表格与时序数据，带 Streamlit 低代码界面，可交互调参后导出训练样本。",
+  "tags": [
+   "时序合成",
+   "低代码",
+   "生成模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "样本质量依赖所选生成模型与参考数据，敏感字段仍需做隐私与泄露检查。",
+  "alt": [
+   "autodistill/autodistill",
+   "datadreamer-dev/DataDreamer"
+  ]
+ },
+ {
+  "id": "docta",
+  "name": "Docta",
+  "zh": "数据健康诊疗",
+  "repo": "Docta-ai/docta",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "数据-centric AI 平台，诊断并整改表格、文本、图像与嵌入数据问题，无需额外训练即可跑。",
+  "tags": [
+   "数据清洗",
+   "数据诊断",
+   "质量治理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "采用 CC-BY-NC 非商业许可，商用需联系授权；定位数据诊断整改，不做样本批量生成。",
+  "alt": [
+   "argilla-io/argilla",
+   "bespokelabsai/curator"
+  ]
+ },
+ {
+  "id": "anylabeling",
+  "name": "AnyLabeling",
+  "zh": "AI 辅助标注",
+  "repo": "vietanhdev/anylabeling",
+  "type": "训练微调",
+  "sub": "数据合成",
+  "summary": "AI 辅助图像标注，接 YOLO 与 SAM 自动预标注，整合 LabelImg、Labelme 改进后的界面。",
+  "tags": [
+   "图像标注",
+   "自动标注",
+   "CV 数据"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "GPL-3.0 许可，闭源商用集成受限；自动标注结果仍需人工校对，模型权重按需下载。",
+  "alt": [
+   "autodistill/autodistill",
+   "Belval/TextRecognitionDataGenerator"
+  ]
+ },
+ {
+  "id": "accelerate",
+  "name": "Accelerate",
+  "zh": "PyTorch 分布式启动",
+  "repo": "huggingface/accelerate",
+  "type": "训练微调",
+  "sub": "分布式训练",
+  "summary": "给原始 PyTorch 训练脚本抽离多 GPU、TPU、FP16/BF16 启动样板，配置化切换设备与分布式策略。",
+  "tags": [
+   "多 GPU",
+   "启动配置",
+   "PyTorch"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做设备与分布式启动抽象，不替代并行策略优化；大模型显存瓶颈仍需配合并行方案。",
+  "alt": [
+   "deepspeedai/DeepSpeed",
+   "hpcaitech/ColossalAI"
+  ]
+ },
+ {
+  "id": "gepa",
+  "name": "GEPA",
+  "zh": "遗传帕累托优化",
+  "repo": "gepa-ai/gepa",
+  "type": "训练微调",
+  "sub": "对齐",
+  "summary": "用 LLM 反思加帕累托进化搜索优化提示词、代码、Agent 架构与配置等文本参数，按评测指标迭代。",
+  "tags": [
+   "提示优化",
+   "进化搜索",
+   "反思对齐"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "优化效果取决于所给评测指标与反馈信号，跑进化迭代会产生较多 LLM 调用成本。",
+  "alt": [
+   "huggingface/trl",
+   "Spielewoy/autoprompt-skill"
+  ]
+ },
+ {
+  "id": "gpt-neox",
+  "name": "GPT-NeoX",
+  "zh": "大规模 LLM 训练库",
+  "repo": "EleutherAI/gpt-neox",
+  "type": "训练微调",
+  "sub": "分布式训练",
+  "summary": "EleutherAI 大模型训练库，基于 Megatron 融合 DeepSpeed，支持 GPU 模型并行训练。",
+  "tags": [
+   "模型并行",
+   "Megatron",
+   "大模型训练"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "与 GPT-NeoX 模型权重绑定较深，硬件显存要求高，迁移到其他架构需改造并行配置。",
+  "alt": [
+   "deepspeedai/DeepSpeed",
+   "NVIDIA/Megatron-LM"
   ]
  }
 ]

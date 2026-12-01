@@ -2,7 +2,7 @@
 
 **中文优先的 AI 开源索引。** 不从「有哪些」开始，从「该用哪个」开始。
 
-12 个类型、50 个二级分类，共 **968 条**，star 过千就收。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
+12 个类型、50 个二级分类，共 **1217 条**，star 过千就收。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
 
 [在线站点](https://lawson2019.github.io/awesome-ai/) · [数据面板](https://lawson2019.github.io/awesome-ai/stats/) · [提交条目](https://github.com/lawson2019/awesome-ai/issues/new/choose)
 
@@ -79,7 +79,7 @@ python scripts/build.py
 python -m http.server 8000 --directory dist
 ```
 
-`fetch_meta.py` 走仓库公开页面 + commits atom feed + shields.io，不吃 REST 配额；968 个仓库约 15 分钟，失败保留旧值。
+`fetch_meta.py` 走仓库公开页面 + commits atom feed + shields.io，不吃 REST 配额；1217 个仓库约 20 分钟，失败保留旧值。
 
 ## 部署到 GitHub Pages
 

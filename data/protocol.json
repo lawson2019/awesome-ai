@@ -1,59 +1,60 @@
 [
-  {
-    "id": "ag-ui",
-    "name": "AG-UI",
-    "zh": "Agent 前端协议",
-    "repo": "ag-ui-protocol/ag-ui",
-    "type": "Skill 与协议",
-    "sub": "交互协议",
-    "summary": "把 Agent 的思考、工具调用、流式输出标准化成事件流，前端拿到就能直接渲染。",
-    "tags": [
-      "协议",
-      "前端",
-      "流式"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "协议还在快速迭代，各家 SDK 覆盖不一致，接之前先对齐版本，别按旧文档写。",
-    "alt": [
-      "a2a"
-    ]
-  },
-  {
-    "id": "a2a",
-    "name": "A2A",
-    "zh": "Agent 间通信协议",
-    "repo": "a2aproject/A2A",
-    "type": "Skill 与协议",
-    "sub": "交互协议",
-    "summary": "Google 主导的 Agent 互操作协议：能力卡、任务、流式消息都有规范，跨厂商调 Agent 用。",
-    "tags": [
-      "协议",
-      "多智能体",
-      "互操作"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "和 MCP 不是二选一——MCP 接工具、A2A 接 Agent，两套都要维护，落地案例还不多。",
-    "alt": [
-      "ag-ui"
-    ]
-  },
-  {
-    "id": "a2ui",
-    "name": "A2UI",
-    "zh": "Agent 生成 UI 协议",
-    "repo": "google/a2ui",
-    "type": "Skill 与协议",
-    "sub": "交互协议",
-    "summary": "让 Agent 用声明式 JSON 描述界面，客户端渲染成原生组件，不用拼 HTML。",
-    "tags": [
-      "协议",
-      "UI",
-      "声明式"
-    ],
-    "host": "yes",
-    "doclang": "英文",
-    "notes": "很新，标准和实现都还在变，别在长期维护的产品上押注。"
-  }
+ {
+  "id": "ag-ui",
+  "name": "AG-UI",
+  "zh": "Agent 前端协议",
+  "repo": "ag-ui-protocol/ag-ui",
+  "type": "Skill 与协议",
+  "sub": "交互协议",
+  "summary": "把 Agent 的思考、工具调用、流式输出标准化成事件流，前端拿到就能直接渲染。",
+  "tags": [
+   "协议",
+   "前端",
+   "流式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "协议还在快速迭代，各家 SDK 覆盖不一致，接之前先对齐版本，别按旧文档写。",
+  "alt": [
+   "a2aproject/A2A"
+  ]
+ },
+ {
+  "id": "a2a",
+  "name": "A2A",
+  "zh": "Agent 间通信协议",
+  "repo": "a2aproject/A2A",
+  "type": "Skill 与协议",
+  "sub": "交互协议",
+  "summary": "Google 主导的 Agent 互操作协议：能力卡、任务、流式消息都有规范，跨厂商调 Agent 用。",
+  "tags": [
+   "协议",
+   "多智能体",
+   "互操作"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "和 MCP 不是二选一——MCP 接工具、A2A 接 Agent，两套都要维护，落地案例还不多。",
+  "alt": [
+   "ag-ui-protocol/ag-ui"
+  ]
+ },
+ {
+  "id": "a2ui",
+  "name": "A2UI",
+  "zh": "Agent 生成 UI 协议",
+  "repo": "google/a2ui",
+  "type": "Skill 与协议",
+  "sub": "交互协议",
+  "summary": "让 Agent 用声明式 JSON 描述界面，客户端渲染成原生组件，不用拼 HTML。",
+  "tags": [
+   "协议",
+   "UI",
+   "声明式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "很新，标准和实现都还在变，别在长期维护的产品上押注。",
+  "alt": []
+ }
 ]

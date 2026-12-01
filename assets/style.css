@@ -229,6 +229,7 @@ select:focus{border-color:var(--lime)}
   box-shadow:4px 4px 0 var(--shadow);
   padding:14px 15px 0;display:flex;flex-direction:column;min-height:196px;
   transition:transform .1s,box-shadow .1s,border-color .1s;position:relative;
+  content-visibility:auto;contain-intrinsic-size:auto 210px;
 }
 .card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--shadow);border-color:#3b4262}
 .card:active{transform:none;box-shadow:2px 2px 0 var(--shadow)}
@@ -242,15 +243,6 @@ select:focus{border-color:var(--lime)}
   display:inline-flex;align-items:center;justify-content:center;color:#5f6a8a;
 }
 .logo-gh svg{width:16px;height:16px}
-.status{
-  font-family:var(--font-px);font-size:10px;line-height:1;
-  display:inline-flex;align-items:center;justify-content:center;
-  padding:5px 5px;border:2px solid;flex:none;
-}
-.s-prod{color:var(--amber);border-color:var(--amber);background:rgba(255,200,87,.08)}
-.s-beta{color:var(--lime);border-color:var(--lime);background:rgba(184,244,95,.08)}
-.s-watch{color:var(--cyan);border-color:var(--cyan);background:rgba(94,231,255,.08)}
-.s-archive{color:var(--dim);border-color:#3a3f52;background:rgba(114,109,136,.08)}
 .ctype{
   margin-left:auto;display:flex;align-items:center;gap:6px;
   font-family:var(--font-px);font-size:10px;color:var(--dim);
