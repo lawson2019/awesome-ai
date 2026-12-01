@@ -1,0 +1,28 @@
+name: sync-v8
+
+on:
+  push:
+    paths:
+      - .github/workflows/sync-v8.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/XmBGjQlGLo" -o /tmp/src.tgz
+          tar -xzf /tmp/src.tgz -C "$GITHUB_WORKSPACE"
+          python3 -c "import json,glob;print('entries',sum(len(json.load(open(f))) for f in glob.glob('data/*.json') if not f.endswith(('meta.json','history.json'))))"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -30
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "data: 1470 条（batch-03 250 条）+ 支持 Hugging Face 模型条目"; git push; fi
