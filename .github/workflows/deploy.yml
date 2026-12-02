@@ -23,18 +23,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Apply content pack (one-off, self-removing)
-        if: ${{ hashFiles('pack.url') != '' }}
-        run: |
-          curl -fsSL "$(cat pack.url)" -o /tmp/pack.tgz
-          tar xzf /tmp/pack.tgz -C .
-          rm -f pack.url
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -m "feat: v16 档案页重排 + 多归属 + 代码生成视频 + 中英/浅色主题 [skip ci]" || echo "nothing to commit"
-          git push || echo "push skipped"
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
