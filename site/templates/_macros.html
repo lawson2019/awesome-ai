@@ -44,13 +44,14 @@
 
 {% macro card(e, base) -%}
 <a class="card" href="{{ base }}/entry/{{ e.id }}/"
-   data-type="{{ e.type }}" data-sub="{{ e.sub }}" data-fresh="{{ '1' if e.fresh else '0' }}"
+   data-type="{{ e.type }}" data-sub="{{ e.sub }}" data-scene="{{ e.scene }}" data-fresh="{{ '1' if e.fresh else '0' }}"
    data-stars="{{ e.stars or 0 }}" data-updated="{{ e.updated or '' }}"
    data-d7="{{ e.d7 or 0 }}" data-trend="{{ '1' if e.trend else '0' }}"
    data-name="{{ e.name|lower }}" data-s="{{ e.search }}">
   <div class="card-top">
     {{ logo(e, base) }}
     <span class="ctype">{{ icon(e.type) }}{{ e.type }}</span>
+    <span class="cscene">{{ e.scene }}</span>
   </div>
   <h3>{{ e.name }}{% if e.zh %}<small>{{ e.zh }}</small>{% endif %}</h3>
   <p class="summary">{{ e.summary }}</p>

@@ -17,7 +17,8 @@
   "notes": "优先适配 Claude 生态，跨到别的 harness 要改写。",
   "alt": [
    "obra/superpowers"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "superpowers",
@@ -37,15 +38,16 @@
   "notes": "改变的是工作方式，不按它的流程走会觉得很别扭。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "wshobson-agents",
   "name": "Agents",
   "zh": "插件与子 Agent 合集",
   "repo": "wshobson/agents",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "清单",
+  "sub": "垂直清单",
   "summary": "面向 Claude Code、Codex、Cursor 的插件、子 Agent 与命令合集。",
   "tags": [
    "Skill",
@@ -57,7 +59,8 @@
   "notes": "条目多，质量不均，按需挑别整包装。",
   "alt": [
    "VoltAgent/awesome-claude-code-subagents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "agentic-awesome-skills",
@@ -77,7 +80,8 @@
   "notes": "3000+ 意味着大量条目没有验证过。",
   "alt": [
    "travisvn/awesome-claude-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-claude-skills",
@@ -96,7 +100,8 @@
   "notes": "已多月未更新，新技能基本没收录。",
   "alt": [
    "sickn33/agentic-awesome-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "claude-subagents",
@@ -116,7 +121,8 @@
   "notes": "公司维护，顺手给自家产品导流。",
   "alt": [
    "wshobson/agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-claude-code",
@@ -136,15 +142,16 @@
   "notes": "纯人工精选，收录速度慢于新项目爆发。",
   "alt": [
    "sickn33/agentic-awesome-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "claude-cookbooks",
   "name": "Claude Cookbooks",
   "zh": "Claude 实战手册",
   "repo": "anthropics/claude-cookbooks",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "清单",
+  "sub": "垂直清单",
   "summary": "官方 Notebook 合集，检索、工具调用、多模态的写法都能直接跑。",
   "tags": [
    "教程",
@@ -156,7 +163,8 @@
   "notes": "示例偏基础，生产化要自己补工程。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "agentskills-spec",
@@ -176,7 +184,8 @@
   "notes": "规范只定格式与目录约定，不含可执行能力；各 Agent 对触发与脚本的支持程度仍有差异。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "skills-cli",
@@ -196,7 +205,8 @@
   "notes": "安装路径按各 Agent 的目录约定写入，自定义技能目录要手动核对落点是否正确。",
   "alt": [
    "davila7/claude-code-templates"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "addyosmani-agent-skills",
@@ -216,7 +226,8 @@
   "notes": "与内置 /review 等同名命令冲突时，必须走 /agent-skills:review 这类命名空间形式调用。",
   "alt": [
    "mattpocock/skills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "mattpocock-skills",
@@ -236,15 +247,16 @@
   "notes": "插件与 skills.sh 两种装法只能二选一，混装会把同一批技能在项目里重复装两遍。",
   "alt": [
    "addyosmani/agent-skills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "claude-code-templates",
   "name": "Claude Code Templates",
   "zh": "组件目录与 CLI",
   "repo": "davila7/claude-code-templates",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "清单",
+  "sub": "垂直清单",
   "summary": "收录近两千个 Claude Code 技能、子 Agent、命令与 hook 的目录，CLI 一键把文件落位。",
   "tags": [
    "组件目录",
@@ -256,7 +268,8 @@
   "notes": "条目由社区提交，质量参差；安装前先在目录页预览它会写入哪些文件，别整包照搬。",
   "alt": [
    "vercel-labs/skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "vercel-agent-skills",
@@ -276,7 +289,8 @@
   "notes": "示例与指引偏向 Vercel 工具链，换到其他部署平台时部分操作步骤要自行调整。",
   "alt": [
    "emilkowalski/skills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "alirezarezvani-skills",
@@ -296,7 +310,8 @@
   "notes": "全量安装体积大，技能之间互相引用；建议按工程、营销分组挑选，不要一次性全装。",
   "alt": [
    "wshobson/agents"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "emilkowalski-skills",
@@ -316,7 +331,8 @@
   "notes": "取舍标准来自作者本人的设计工程经验，审美体系偏个人化，照搬未必贴合自家产品。",
   "alt": [
    "vercel-labs/agent-skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "scientific-agent-skills",
@@ -334,7 +350,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "文档类技能已从官方仓库剔除；部分科研数据库检索要自备账号或接口密钥才能跑通。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "diagram-design",
@@ -352,7 +369,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "产出是静态 HTML/SVG 文件，不支持导出可二次编辑的交互图表，改图要回到代码层。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "unslop",
@@ -372,7 +390,8 @@
   "notes": "只改视觉与文案层，不重构业务逻辑；版本更新依赖 Claude Code 插件机制推送。",
   "alt": [
    "pbakaus/impeccable"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "impeccable",
@@ -392,15 +411,16 @@
   "notes": "对比度、小字号等规则要渲染页面才能判定，只扫源码的 JSX/TSX 会漏掉视觉类问题。",
   "alt": [
    "heydamir/unslop"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "skillspector",
   "name": "SkillSpector",
   "zh": "技能安全扫描器",
   "repo": "NVIDIA/skillspector",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "评测与观测",
+  "sub": "安全与可观测",
   "summary": "安装前扫描技能仓库与压缩包，检出提示注入、数据外泄与供应链风险并输出报告。",
   "tags": [
    "安全扫描",
@@ -410,7 +430,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "以静态规则为主，LLM 语义分析是可选项；误报需要靠 baseline 规则逐条手动压制。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "claude-skills-zh",
@@ -430,7 +451,8 @@
   "notes": "原创技能只有 20 余个，其余是链接索引；技能按 Claude Code 目录约定编写，换 harness 要改路径。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "book-to-skill",
@@ -448,7 +470,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "长文档切分与提炼质量依赖底层模型，大部头转出的技能要人工核对引用是否准确。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "nuwa-skill",
@@ -468,7 +491,8 @@
   "notes": "蒸馏结论来自公开网络资料，人物观点可能失真；单人维护，迭代节奏与路线都不稳定。",
   "alt": [
    "titanwings/distilly"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "last30days-skill",
@@ -486,7 +510,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "Reddit、HN 免配置可用，X、YouTube、TikTok 等渠道要自备账号会话或 API 密钥才能解锁。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "marketing-skills",
@@ -504,7 +529,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "README 夹带作者代理机构与付费培训引流，部分工具集成属于商业合作项，选型时需甄别。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "obsidian-skills",
@@ -524,7 +550,8 @@
   "notes": "遵循开放技能规范可跨 Agent 加载，部分能力依赖 Obsidian 插件目录；vault 结构不规范时定位会出错。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "bama",
@@ -542,7 +569,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "要求 macOS 26+ 与 Swift 6.2，只面向 Apple 平台；无 Xcode GUI 意味着报错排查要靠命令行日志。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "darwin-skill",
@@ -560,7 +588,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "进化实验在本地 git 仓库内进行，跑前需提交或 stash 改动；盲评产出仍依赖评委模型判断力。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "skill-seekers",
@@ -580,7 +609,8 @@
   "notes": "提炼质量依赖底层模型，大部头仓库转出的技能要核对引用；Python 3.10+，附带 MCP 工具集。",
   "alt": [
    "virgiliojr94/book-to-skill"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "dev-browser",
@@ -588,7 +618,7 @@
   "zh": "浏览器操作技能",
   "repo": "SawyerHood/dev-browser",
   "type": "工具与协议",
-  "sub": "Skill",
+  "sub": "浏览器操作",
   "summary": "给编码 Agent 装的浏览器技能，用短 Puppeteer 脚本导航、检查页面并验证改动。",
   "tags": [
    "Skill",
@@ -598,15 +628,16 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "标签页在多次调用间保持状态，脚本残留会话要手动清；发布二进制内嵌 Bun，仍需本机 Chrome。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "skill-evaluator",
   "name": "SkillEvaluator",
   "zh": "技能评测框架",
   "repo": "NVIDIA/SkillEvaluator",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "评测与观测",
+  "sub": "评测框架",
   "summary": "分层评测 Agent 技能与插件：质量门禁、安全扫描、兼容检查与语义重叠检测都有模板。",
   "tags": [
    "Skill",
@@ -618,7 +649,8 @@
   "notes": "要自备 harness 与评测样本集才能跑全流程；静态规则为主，语义类判断依赖可选的 LLM 评分。",
   "alt": [
    "NVIDIA/skillspector"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sast-skills",
@@ -636,7 +668,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "结论是 LLM 启发式判断，误报漏报都需人工复核；不替代专业 SAST 引擎，复杂数据流追踪有限。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "agent-vision-toolkit",
@@ -654,7 +687,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "视觉理解靠外挂的视觉模型或转写链路，准确率取决于该模型；接各 Agent 要按其目录约定落位。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "pm-skills",
@@ -672,15 +706,16 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "流程按 Claude Code 与 Cowork 插件约定编写，换到其他 harness 命令链要重排；产出仍需 PM 本人判断。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "awesome-openclaw-skills",
   "name": "Awesome OpenClaw Skills",
   "zh": "OpenClaw 索引",
   "repo": "VoltAgent/awesome-openclaw-skills",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "清单",
+  "sub": "垂直清单",
   "summary": "从官方注册表筛出 5300+ OpenClaw 社区技能并分类，当技能目录检索用。",
   "tags": [
    "Skill",
@@ -692,7 +727,8 @@
   "notes": "条目由社区提交、未逐条验证可用性，安装前要回看原仓库更新时间与评价；索引本身不含可执行能力。",
   "alt": [
    "sickn33/agentic-awesome-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "vox-director",
@@ -710,7 +746,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "画面生成走 Atlas Cloud 付费 API，本地只做 ffmpeg 组装；模板固定 9:16 拼贴风格，换风格要改技能。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "designer-skills",
@@ -730,7 +767,8 @@
   "notes": "条目多、口味偏作者体系，跨团队照搬要对照自家设计规范；主面向 Claude Code 与 Gemini CLI。",
   "alt": [
    "emilkowalski/skills"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "agency-agents-zh",
@@ -750,7 +788,8 @@
   "notes": "角色提示词为模板化人设，专业深度依赖所接模型；部分中国市场角色针对特定平台规则，时效性强。",
   "alt": [
    "wshobson/agents"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "oh-story-claudecode",
@@ -768,7 +807,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "榜单与题材判断依赖抓取到的公开数据；长篇伏笔一致性仍要人工维护，模板化文风可能雷同。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "appllama-skills",
@@ -786,7 +826,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "案例模式来自头部 App 归纳，设计取向偏其产品范式；技术栈偏 Expo/React Native，其他框架要改造。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "autoprompt-skill",
@@ -804,7 +845,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自查复检会增加轮次与 token 消耗；失败率下降来自特定基准，自家任务上效果需另测。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "distilly",
@@ -824,7 +866,8 @@
   "notes": "画像质量取决于输入材料覆盖面，单一来源容易把偏见固化；生成档案仍需人工校对再交给 Agent。",
   "alt": [
    "coreyhaines31/marketingskills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "sensenova-skills",
@@ -842,7 +885,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "部分技能与 SenseNova 模型能力绑定，换到其他模型时工具链衔接要自测；技能按办公场景拆分。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "yao-meta-skill",
@@ -860,7 +904,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "本身是一套流程与规范，落地要投入梳理与评测；小团队单次任务直接用反而偏重。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "lanshu-presenter-video",
@@ -878,7 +923,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "形象需获授权，克隆边界要自行把关；视频生成后端可换，音色与口型同步效果因后端而异。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "patent-disclosure-skill",
@@ -896,7 +942,8 @@
   "host": "partial",
   "doclang": "中文",
   "notes": "专利检索依赖 Playwright 访问国知局等站点，站点改版会断链；产出不能替代专利代理人的正式撰写。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "humanizer",
@@ -914,7 +961,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "改写以抹平 AI 痕迹为目标，可能压掉原文语气与强调；效果依赖当前模型的语言风格判断。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "atmosphere",
@@ -932,7 +980,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "本质是 Agent 运行时而非协议规范，协议适配只是其一层；多框架抽象下个别能力要回原生 SDK 核对。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "trpc-agent-go",
@@ -950,7 +999,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "协议支持依附于整套 tRPC Agent 框架，单独只取协议客户端成本不低；版本跟随框架主线发布。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "a2a-python",
@@ -970,7 +1020,8 @@
   "notes": "协议仍在快速迭代，字段与消息类型版本间可能调整；落地案例不多，互操作要先对齐双方协议版本。",
   "alt": [
    "a2aproject/A2A"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "sprix-sage-router",
@@ -988,7 +1039,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "标注 Research Preview，路由算法与接口可能调整；依赖上游 Agent 回传完整状态，信息不全时决策质量下降。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "internet-court-skill",
@@ -996,7 +1048,7 @@
   "zh": "Agent 交易仲裁技能",
   "repo": "internet-court/internet-court-skill",
   "type": "工具与协议",
-  "sub": "交互协议",
+  "sub": "Skill",
   "summary": "把 Agent 间交易的授权委托、x402 支付、托管与争议裁决串成一个开放技能，出事按预设合约结算。",
   "tags": [
    "Agent交易",
@@ -1009,7 +1061,8 @@
   "alt": [
    "agentskills/agentskills",
    "obra/superpowers"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "ui-ux-pro-max",
@@ -1030,7 +1083,8 @@
   "alt": [
    "Owl-Listener/designer-skills",
    "alchaincyf/huashu-design"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "baoyu-skills",
@@ -1051,7 +1105,8 @@
   "alt": [
    "wshobson/agents",
    "anthropics/skills"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "dashi-ppt-skill",
@@ -1072,7 +1127,8 @@
   "alt": [
    "nexu-io/codex-slides",
    "op7418/guizang-ppt-skill"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "prompt-master",
@@ -1093,7 +1149,8 @@
   "alt": [
    "Hunyuan-PromptEnhancer/PromptEnhancer",
    "Spielewoy/autoprompt-skill"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "ian-xiaohei",
@@ -1113,7 +1170,8 @@
   "notes": "风格高度固定，不适合精致商业插画或品牌 KV；画面文字与角色一致性依赖模型遵循度，需多轮生成。",
   "alt": [
    "alchaincyf/huashu-design"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "replica-skill",
@@ -1134,7 +1192,8 @@
   "alt": [
    "obra/superpowers",
    "wshobson/agents"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "zhangxuefeng-skill",
@@ -1155,7 +1214,8 @@
   "alt": [
    "alchaincyf/nuwa-skill",
    "alchaincyf/darwin-skill"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "day-trader-skill",
@@ -1176,7 +1236,8 @@
   "alt": [
    "TauricResearch/TradingAgents",
    "ArvinLovegood/go-stock"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "ai-research-skills",
@@ -1197,7 +1258,8 @@
   "alt": [
    "K-Dense-AI/scientific-agent-skills",
    "obra/superpowers"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "taste-skill",
@@ -1218,7 +1280,8 @@
   "alt": [
    "Owl-Listener/designer-skills",
    "nextlevelbuilder/ui-ux-pro-max-skill"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "claude-seo",
@@ -1239,7 +1302,8 @@
   "alt": [
    "Ryze-AI-Adgent/open-seo-mcp-skills",
    "nidhinjs/prompt-master"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "khazix-skills",
@@ -1260,7 +1324,8 @@
   "alt": [
    "JimLiu/baoyu-skills",
    "wshobson/agents"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "ffmpeg-skill",
@@ -1281,7 +1346,8 @@
   "alt": [
    "Alisa0808/vox-director",
    "kaomei/stickman-video-director"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stickman-video-director",
@@ -1302,7 +1368,8 @@
   "alt": [
    "Alisa0808/vox-director",
    "kajisho5/ffmpeg-skill"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "skillhub",
@@ -1323,7 +1390,8 @@
   "alt": [
    "vercel-labs/skills",
    "yusufkaraaslan/Skill_Seekers"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "brag-skill",
@@ -1343,7 +1411,8 @@
   "notes": "本地跑技能出片，也可贴链接走托管站导出；视觉模板固定，品牌定制空间有限。",
   "alt": [
    "kaomei/stickman-video-director"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "rust-anything-skill",
@@ -1363,7 +1432,8 @@
   "notes": "迁移靠测试与样例兜底，缺测试的项目容易漏边界；生成代码仍需 Rust 评审，不是一键转换。",
   "alt": [
    "nidhinjs/prompt-master"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "ccpm-skill",
@@ -1384,7 +1454,8 @@
   "alt": [
    "phuryn/pm-skills",
    "jnMetaCode/agency-agents-zh"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "logo-design-skill",
@@ -1404,7 +1475,8 @@
   "notes": "产出是设计思路与草图方案，商用字体与商标注册仍需自行核查；风格偏通用模板。",
   "alt": [
    "Owl-Listener/designer-skills"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lieflat-charts-skill",
@@ -1425,7 +1497,8 @@
   "alt": [
    "chuspeeism/dashi-ppt-skill",
    "Alisa0808/vox-director"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "ip-as-logo-skill",
@@ -1445,7 +1518,8 @@
   "notes": "造型复杂度被刻意压到很低，复杂品牌叙事表达不了；出图质量依赖底层图像模型。",
   "alt": [
    "helloianneo/ian-xiaohei-illustrations"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "chinese-novelist-skill",
@@ -1466,7 +1540,8 @@
   "alt": [
    "zenstory-ai/oh-story-claudecode",
    "nidhinjs/prompt-master"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "rea-video-skill",
@@ -1487,7 +1562,8 @@
   "alt": [
    "Jakeschincariol/replica-skill",
    "kaomei/stickman-video-director"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "serenity-skill",
@@ -1508,7 +1584,8 @@
   "alt": [
    "Jakeschincariol/day-trader-skill",
    "simonlin1212/TradingAgents-astock"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "md2wechat-skill",
@@ -1529,7 +1606,8 @@
   "alt": [
    "coreyhaines31/marketingskills",
    "JimLiu/baoyu-skills"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "refly-skills-builder",
@@ -1550,7 +1628,8 @@
   "alt": [
    "virgiliojr94/book-to-skill",
    "yusufkaraaslan/Skill_Seekers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "autoharness",
@@ -1571,7 +1650,8 @@
   "alt": [
    "Spielewoy/autoprompt-skill",
    "titanwings/distilly"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "aws-agent-toolkit",
@@ -1592,7 +1672,8 @@
   "alt": [
    "awslabs/mcp",
    "googleapis/mcp-toolbox"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-spec",
@@ -1612,7 +1693,8 @@
   "notes": "规范仍在快速演进，schema 版本与各 SDK 实现不一定同步；做兼容层前先锁定对应版本。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "reason-network",
@@ -1632,7 +1714,8 @@
   "notes": "引导登录走官方网站做身份引导，daemon 本地运行；只打通编码 Agent 会话，不含任务下发标准。",
   "alt": [
    "trpc-group/trpc-agent-go"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "bindu",
@@ -1652,7 +1735,8 @@
   "notes": "支付链路绑 EVM 链与 x402，纯内网协作用不上；许可声明不明确，商用前要复核 LICENSE。",
   "alt": [
    "wang2122/sprix-sage-router"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "yomiyasu",
@@ -1673,7 +1757,8 @@
   "alt": [
    "blader/humanizer",
    "heydamir/unslop"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "vibe-skills",
@@ -1694,7 +1779,8 @@
   "alt": [
    "agentskills/agentskills",
    "yusufkaraaslan/Skill_Seekers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "ponytail",
@@ -1714,7 +1800,8 @@
   "notes": "风格偏好较强，偏精简的产出在需要详尽注释或教学讲解的场景下会被过度压缩，按任务切换使用。",
   "alt": [
    "obra/superpowers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "im-not-ai",
@@ -1732,7 +1819,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只调整文体与表达，不修正事实错误；对中文等其他语言没有专门处理，润色效果以韩文语料为准。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "codex-ppt-skill",
@@ -1753,7 +1841,8 @@
   "alt": [
    "chuspeeism/dashi-ppt-skill",
    "op7418/guizang-ppt-skill"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "scroll-craft",
@@ -1771,7 +1860,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "技能依赖 Agent 能编辑文件、跑命令并检视浏览器，纯对话环境下流程走不通；复杂交互动效仍需前端打磨。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "founder-skill",
@@ -1789,7 +1879,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "产出是结构化检查清单与提问框架，不替代真实用户访谈和财务测算；结论需要创始人自行落地验证。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "supervisor-skills",
@@ -1809,7 +1900,8 @@
   "notes": "许可为 CC BY-NC-SA 非商用相同方式共享，商用项目不能直接沿用；研究判断质量依赖输入资料的完整度。",
   "alt": [
    "anthropics/skills"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "microsoft-skills",
@@ -1830,7 +1922,8 @@
   "alt": [
    "agentskills/agentskills",
    "anthropics/skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "stitch-skills",
@@ -1851,7 +1944,8 @@
   "alt": [
    "agentskills/agentskills",
    "Owl-Listener/designer-skills"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "aris-research-skills",
@@ -1869,7 +1963,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "它是工作流方法而非托管平台，实验执行仍要自备模型额度与代码环境；跨模型评审的质量受所选模型差异影响。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "mcp-ext-apps",
@@ -1890,7 +1985,8 @@
   "alt": [
    "ag-ui-protocol/ag-ui",
    "a2aproject/A2A"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "agent-skills-platform",
@@ -1910,6 +2006,187 @@
   "notes": "技能质量门槛依赖配套测试流程，未经过验证的技能不应直接发布到团队市场；平台能力以仓库文档为准。",
   "alt": [
    "agentskills/agentskills"
-  ]
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "cursor-plugins",
+  "name": "Cursor Plugins",
+  "zh": "Cursor 插件规范与官方插件",
+  "repo": "cursor/plugins",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Cursor 插件规范与官方插件集合，把编辑器能力打包给 Agent。",
+  "tags": [
+   "Cursor",
+   "插件",
+   "规范",
+   "官方"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 Cursor 生态。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "modern-web-guidance",
+  "name": "Modern Web Guidance",
+  "zh": "给编码 Agent 的 Web 规范",
+  "repo": "GoogleChrome/modern-web-guidance-src",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把最新 Web 最佳实践做成编码 Agent 可读的技能与规范。",
+  "tags": [
+   "Web",
+   "规范",
+   "最佳实践",
+   "Chrome"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏前端，更新跟随 Chrome 文档。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "claude-trading-skills",
+  "name": "Claude Trading Skills",
+  "zh": "股票交易技能包",
+  "repo": "tradermonty/claude-trading-skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向股票投资者的技能集，覆盖行情分析、技术图表、经济日历与选股。",
+  "tags": [
+   "交易",
+   "股票",
+   "技术分析",
+   "技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不构成投资建议，实盘前充分回测。",
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "hallmark",
+  "name": "Hallmark",
+  "zh": "反 AI 味设计技能",
+  "repo": "Nutlope/hallmark",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向 Claude Code、Cursor、Codex 的反 AI 味设计技能，提升界面质感。",
+  "tags": [
+   "设计",
+   "反AI味",
+   "UI",
+   "技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主观审美强，按品牌规范调整。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "security-audit-skill",
+  "name": "Security Audit Skill",
+  "zh": "多阶段安全审计技能",
+  "repo": "cloudflare/security-audit-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Cloudflare 开源的多阶段安全审计技能，产出可机器校验的发现。",
+  "tags": [
+   "安全审计",
+   "漏洞",
+   "技能",
+   "Cloudflare"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需配合代码库与威胁模型。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "instagram-agent-skill",
+  "name": "Instagram Agent Skill",
+  "zh": "Instagram 运营技能包",
+  "repo": "Jakeschincariol/instagram-agent-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "13 个 Instagram 运营技能，覆盖爆款钩子、选题研究、文案检查与去 AI 味。",
+  "tags": [
+   "Instagram",
+   "社媒",
+   "运营",
+   "技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "平台接口与规则变动会影响效果。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "ecc",
+  "name": "ECC",
+  "zh": "Agent 运行框架优化系统",
+  "repo": "affaan-m/ECC",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "为 Claude Code、Codex、Cursor 等编码 Agent 提供技能、记忆、安全与研究流程的增强框架。",
+  "tags": [
+   "Agent框架",
+   "技能",
+   "记忆",
+   "安全"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "概念多，先小范围接入。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "archify",
+  "name": "Archify",
+  "zh": "代码到架构图技能",
+  "repo": "tt-a1i/archify",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把想法、计划或代码库转成交互式架构图与一页纸说明，支持 10 种图型。",
+  "tags": [
+   "架构图",
+   "可视化",
+   "PR讲解",
+   "技能"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "图的质量取决于输入代码结构。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "superpowers-zh",
+  "name": "Superpowers ZH",
+  "zh": "Superpowers 中文增强版",
+  "repo": "jnMetaCode/superpowers-zh",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Superpowers 的中文增强版，汉化核心技能并补充中国场景原创技能。",
+  "tags": [
+   "中文",
+   "Superpowers",
+   "技能",
+   "编程"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "跟随上游更新，注意版本差异。",
+  "alt": [],
+  "scene": "编程开发"
  }
 ]

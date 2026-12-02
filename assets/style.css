@@ -189,8 +189,9 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
   display:grid;grid-template-columns:1fr 1fr;
 }
 .frow{display:flex;align-items:flex-start;gap:14px;padding:10px 14px}
-.frow:nth-child(odd){border-right:2px solid var(--line-2)}
+.frow:nth-child(2){border-right:2px solid var(--line-2)}
 .frow:nth-child(-n+2){border-bottom:2px solid var(--line-2)}
+.frow.wide{grid-column:1/-1;border-right:0}
 .flabel{
   flex:none;width:64px;font-family:var(--font-px);font-size:11px;
   color:var(--dim);padding-top:6px;
@@ -248,6 +249,7 @@ select:focus{border-color:var(--lime)}
   font-family:var(--font-px);font-size:10px;color:var(--dim);
 }
 .ctype svg{width:14px;height:14px;color:#5f6a8a}
+.cscene{font-family:var(--font-px);font-size:9px;color:#8f9ab8;border:1px solid #2b3044;padding:2px 4px;white-space:nowrap;flex:none}
 .card h3{
   margin:0 0 6px;font-family:var(--font-px);font-size:14px;line-height:1.6;
   color:var(--ink);font-weight:400;word-break:break-word;

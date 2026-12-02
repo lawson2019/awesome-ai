@@ -17,7 +17,8 @@
   "notes": "停更已久，模型部分严重过时，只看方法论章节。",
   "alt": [
    "aishwaryanr/awesome-generative-ai-guide"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "genai-guide",
@@ -37,7 +38,8 @@
   "notes": "跨度大，找具体工具时效率低。",
   "alt": [
    "Hannibal046/Awesome-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "best-of-ml",
@@ -55,7 +57,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "分数只是相对排序，不代表适合你的场景。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-agents",
@@ -74,7 +77,8 @@
   "notes": "更新放缓，新项目覆盖不足。",
   "alt": [
    "Shubhamsaboo/awesome-llm-apps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-apps",
@@ -94,7 +98,8 @@
   "notes": "示例质量参差，挑 star 多、目录完整的先跑。",
   "alt": [
    "e2b-dev/awesome-ai-agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-course",
@@ -114,7 +119,8 @@
   "notes": "英文为主，部分章节链接已老化。",
   "alt": [
    "microsoft/generative-ai-for-beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "genai-beginners",
@@ -134,7 +140,8 @@
   "notes": "偏应用入门，深度不够。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "ai-agents-beginners",
@@ -154,7 +161,8 @@
   "notes": "示例偏简单，生产问题基本没覆盖。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-mcp",
@@ -174,7 +182,8 @@
   "notes": "PR 敞开导致积压，当发现引擎用，别当已验证用。",
   "alt": [
    "yzfly/Awesome-MCP-ZH"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-mcp-zh",
@@ -194,7 +203,8 @@
   "notes": "更新跟随作者个人时间，部分条目落后上游。",
   "alt": [
    "punkpeye/awesome-mcp-servers"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "self-llm",
@@ -215,7 +225,8 @@
   "notes": "示例跟随早期模型版本，部分旧框架接口已变动，跑通前先翻 issue 区的适配说明。",
   "alt": [
    "datawhalechina/happy-llm"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-cookbook",
@@ -236,7 +247,8 @@
   "notes": "主仓库已停更一年以上，内容停留在早期 API 用法，新模型特性未覆盖。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-universe",
@@ -257,7 +269,8 @@
   "notes": "示例基于早期 LangChain 版本，部分调用链写法与当前框架已不一致。",
   "alt": [
    "NirDiamant/RAG_Techniques"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "happy-llm",
@@ -277,7 +290,8 @@
   "notes": "按训练营节奏编排，自学时部分作业缺少参考答案，本地环境说明也不全。",
   "alt": [
    "rasbt/LLMs-from-scratch"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-chinese-llm",
@@ -297,7 +311,8 @@
   "notes": "模型条目更新滞后于新发布，只列名称与参数，缺少部署成本与效果对比。",
   "alt": [
    "Hannibal046/Awesome-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-interview-note",
@@ -317,7 +332,8 @@
   "notes": "以八股笔记为主，工程落地经验少；公式推导需要读者自己补数学基础。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "prompt-engineering-guide",
@@ -337,7 +353,8 @@
   "notes": "内容横跨多个主题，入门要先按目录挑章节；部分论文链接需翻墙访问。",
   "alt": [
    "anthropics/prompt-eng-interactive-tutorial"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-multimodal-llm",
@@ -355,7 +372,8 @@
   "host": "no",
   "doclang": "双语",
   "notes": "偏学术论文追踪，工程选型看不到部署门槛与实际效果，链接多指向 arXiv。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-vector-search",
@@ -375,7 +393,8 @@
   "notes": "个人维护，条目数量有限，云服务部分更新慢，新出的检索引擎覆盖不足。",
   "alt": [
    "facebookresearch/faiss"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-deepseek-integration",
@@ -393,7 +412,8 @@
   "host": "no",
   "doclang": "双语",
   "notes": "只收录 DeepSeek 一家的接入方案，其他模型对接不在范围内；部分社区项目维护不明。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-security",
@@ -413,7 +433,8 @@
   "notes": "社区 PR 合集，工具质量参差，安全建议落地前需自行核对工具来源与适用范围。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-local-llms",
@@ -433,7 +454,8 @@
   "notes": "收录面铺到训练、框架与应用，本地模型只是其中一类；增长数据不代表生产可用。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "openai-cookbook",
@@ -453,7 +475,8 @@
   "notes": "示例面向 OpenAI 付费 API，跑通需要 API Key；模型迭代后旧 Notebook 偶有参数过时。",
   "alt": [
    "anthropics/claude-cookbooks"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "gemini-cookbook",
@@ -473,7 +496,8 @@
   "notes": "示例绑定 Gemini API 与 Google 生态，部分能力在其他模型上没有对应实现。",
   "alt": [
    "mistralai/cookbook"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "mistral-cookbook",
@@ -493,7 +517,8 @@
   "notes": "条目数量比 OpenAI、Google 的 cookbook 少，部分 Notebook 依赖最新 API 版本。",
   "alt": [
    "google-gemini/cookbook"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "anthropic-prompt-tutorial",
@@ -513,7 +538,8 @@
   "notes": "仓库长期停更，示例接口与当前 Claude 版本能力有差距。",
   "alt": [
    "dair-ai/Prompt-Engineering-Guide"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llms-from-scratch",
@@ -533,7 +559,8 @@
   "notes": "复现需要一定 PyTorch 基础，章节按图书顺序编排，跳读会缺上下文。",
   "alt": [
    "karpathy/nanoGPT"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "nanogpt",
@@ -551,7 +578,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "为教学做了极简取舍，不含分布式训练与生产服务化，不能直接当框架用。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "nn-zero-to-hero",
@@ -571,7 +599,8 @@
   "notes": "代码仓库长期停更，内容以视频为准；框架版本较旧，复现需自行调依赖。",
   "alt": [
    "rasbt/LLMs-from-scratch"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "ml-for-beginners",
@@ -591,7 +620,8 @@
   "notes": "内容偏传统机器学习与经典算法，大模型章节很少，不能当 LLM 课用。",
   "alt": [
    "microsoft/generative-ai-for-beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "rag-techniques",
@@ -611,7 +641,8 @@
   "notes": "示例多为单点技术演示，缺少完整工程架构；部分 Notebook 需要付费模型 API。",
   "alt": [
    "NirDiamant/GenAI_Agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "genai-agents",
@@ -631,7 +662,8 @@
   "notes": "教学示例偏简化，工具接入与生产可靠性问题未展开；部分 Notebook 依赖闭源 API。",
   "alt": [
    "e2b-dev/awesome-ai-agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "persona-skills",
@@ -649,7 +681,8 @@
   "host": "no",
   "doclang": "中文",
   "notes": "以角色扮演提示词蒸馏为主，工程可复用性低；条目多为个人整理，版权与肖像风险需自行评估。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "llama-chinese",
@@ -669,7 +702,8 @@
   "notes": "2025 年春后更新放缓，模型条目落后新发布；教程分散在社区与外部文档，部分脚本依赖早期版本。",
   "alt": [
    "HqWu-HITCS/Awesome-Chinese-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "agent-guide",
@@ -689,7 +723,8 @@
   "notes": "教程与求职内容混排，面试题答案更新滞后于框架版本；部分章节依赖外部专栏链接。",
   "alt": [
    "datawhalechina/hello-agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "wang-llm-resources",
@@ -709,7 +744,8 @@
   "notes": "收录式清单只做链接罗列，缺少可用性对比；新工具覆盖滞后，链接落地前需自行复核。",
   "alt": [
    "Hannibal046/Awesome-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "funnlp",
@@ -729,7 +765,8 @@
   "notes": "条目多年累积，部分链接与仓库已失效；各类词库语料授权不同，商用前要逐条核对来源。",
   "alt": [
    "HqWu-HITCS/Awesome-Chinese-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-action",
@@ -747,7 +784,8 @@
   "host": "no",
   "doclang": "中文",
   "notes": "笔记按主题堆叠，部分配套代码与线上框架版本脱节；深读需对照当前新版文档。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "ai-interview-questions",
@@ -767,7 +805,8 @@
   "notes": "以问答速查为主，工程深度有限；题目更新跟随社区贡献，新框架与新模型考点覆盖不全。",
   "alt": [
    "wdndev/llm_interview_note"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-json",
@@ -785,7 +824,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "小方向资源总量有限，部分教程绑定特定模型版本；榜单更新不频繁，新结构化生成方法覆盖滞后。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-reasoning",
@@ -803,7 +843,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "论文链接为主，缺少方法间效果与代价对比；推理技术迭代快，早期 CoT 工作结论已被后续模型刷新。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-agent-skills",
@@ -823,7 +864,8 @@
   "notes": "条目数量靠社区 PR 增长，质量未逐一验证；Skills 与具体 CLI 版本绑定，换工具后可能不兼容。",
   "alt": [
    "addyosmani/agent-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-post-training",
@@ -843,7 +885,8 @@
   "notes": "配套综述聚焦推理模型，条目以论文为主；训练数据与复现脚本分散在各仓库，需自行甄别成熟度。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm4ad",
@@ -861,7 +904,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "纯论文清单，不提供可运行方案；车载落地涉及数据与仿真，论文方法距工程部署差距较大。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-inference",
@@ -881,7 +925,8 @@
   "notes": "以论文追踪为主，工程落地门槛与硬件需求未标注；部分早期方法已被新推理引擎吸收。",
   "alt": [
    "Dao-AILab/flash-attention"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-video-llm",
@@ -901,7 +946,8 @@
   "notes": "学术追踪导向，模型多为论文 Demo，未标部署成本与实测效果；数据集链接需自行下载复现。",
   "alt": [
    "BradyFU/Awesome-Multimodal-Large-Language-Models"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-companion",
@@ -919,7 +965,8 @@
   "host": "no",
   "doclang": "双语",
   "notes": "小众方向，项目成熟度差异大；虽然声称逐条读码并扫恶意依赖，合规与隐私风险仍需自行复核。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-robotics",
@@ -937,7 +984,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "偏学术论文罗列，复现依赖各自仿真环境；条目按时间倒序新增，早期工作工程参考价值有限。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-coding-tools",
@@ -957,7 +1005,8 @@
   "notes": "榜单含赞助与 newsletter 导流条目，商业工具占比高；开源与免费额度未统一标注，选型要另查许可。",
   "alt": [
    "Aider-AI/aider"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "hf-agents-course",
@@ -977,7 +1026,8 @@
   "notes": "课程主体托管在 HF Learn 站点，仓库主要是配套材料；示例偏 smolagents 等 HF 生态，生产框架覆盖有限。",
   "alt": [
    "microsoft/ai-agents-for-beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "easy-vibe",
@@ -997,7 +1047,8 @@
   "notes": "项目示例依赖 Supabase 等第三方服务与最新编码 Agent；教程跟随工具迭代快，旧步骤偶有接口变动。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-twin-course",
@@ -1017,7 +1068,8 @@
   "notes": "示例默认用 OpenAI API，跑通需自费约 1 美元；课程围绕单一数字孪生场景，其他业务形态要自行迁移。",
   "alt": [
    "NirDiamant/RAG_Techniques"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "genai-roadmap",
@@ -1037,7 +1089,8 @@
   "notes": "教程、项目与面试题混编，深度不一；部分案例依赖闭源 API，内容更新随视频频道节奏。",
   "alt": [
    "aishwaryanr/awesome-generative-ai-guide"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "all-in-rag",
@@ -1057,7 +1110,8 @@
   "notes": "教程示例绑定特定向量库与模型版本，换技术栈需自行改造；进阶章节依赖前置基础。",
   "alt": [
    "NirDiamant/RAG_Techniques"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "hello-agents",
@@ -1077,7 +1131,8 @@
   "notes": "教程跟随主流框架更新，版本迭代后部分 API 示例可能过时；配套练习需自备模型接口。",
   "alt": [
    "microsoft/ai-agents-for-beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "ai-agent-book",
@@ -1095,7 +1150,8 @@
   "host": "no",
   "doclang": "中文",
   "notes": "书稿持续写作中，章节完成度不一；案例多基于特定框架，直接复现要核对版本。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "d2l-zh",
@@ -1115,7 +1171,8 @@
   "notes": "教材侧重经典深度学习基础，大模型新进展覆盖有限；部分框架版本较旧，练习需核对环境。",
   "alt": [
    "microsoft/ML-For-Beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llmops",
@@ -1135,7 +1192,8 @@
   "notes": "社区 PR 合集，条目只做分类罗列，缺少生产可用性对比；新出的观测与网关工具覆盖可能滞后。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-aigc-tutorials",
@@ -1155,27 +1213,8 @@
   "notes": "2024 年初后基本停更，工具与模型版本偏旧；链接多指向外部课程，部分已随平台改版失效。",
   "alt": [
    "dair-ai/Prompt-Engineering-Guide"
-  ]
- },
- {
-  "id": "awesome-ai-tools",
-  "name": "Awesome AI Tools",
-  "zh": "AI 工具大全",
-  "repo": "mahseema/awesome-ai-tools",
-  "type": "清单",
-  "sub": "综合清单",
-  "summary": "跨文本、代码、图像、视频、音频与营销的 AI 工具目录，按用途分类收录商业与开源产品。",
-  "tags": [
-   "清单",
-   "工具目录",
-   "选型"
   ],
-  "host": "no",
-  "doclang": "英文",
-  "notes": "PR 敞开收录，条目质量参差，偏商业产品导航；不少链接指向官网，开源与否需自行甄别。",
-  "alt": [
-   "lukasmasuch/best-of-ml-python"
-  ]
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-agentic-ai-zh",
@@ -1196,7 +1235,8 @@
   "alt": [
    "genieincodebottle/generative-ai",
    "microsoft/ai-agents-for-beginners"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-design-md",
@@ -1217,7 +1257,8 @@
   "alt": [
    "VoltAgent/awesome-agent-skills",
    "alchaincyf/huashu-design"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-generative-ai",
@@ -1238,7 +1279,8 @@
   "alt": [
    "Shubhamsaboo/awesome-llm-apps",
    "BradyFU/Awesome-Multimodal-Large-Language-Models"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llm-engineer-toolkit",
@@ -1259,7 +1301,8 @@
   "alt": [
    "Hannibal046/Awesome-LLM",
    "Shubhamsaboo/awesome-llm-apps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-cursorrules",
@@ -1280,7 +1323,8 @@
   "alt": [
    "VoltAgent/awesome-agent-skills",
    "VoltAgent/awesome-design-md"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "ai-expert-roadmap",
@@ -1301,7 +1345,8 @@
   "alt": [
    "genieincodebottle/generative-ai",
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-opensource-ai",
@@ -1322,7 +1367,8 @@
   "alt": [
    "mahseema/awesome-ai-tools",
    "steven2358/awesome-generative-ai"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-tools-weekly",
@@ -1343,7 +1389,8 @@
   "alt": [
    "mahseema/awesome-ai-tools",
    "Hannibal046/Awesome-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-copilot",
@@ -1364,7 +1411,8 @@
   "alt": [
    "PatrickJS/awesome-cursorrules",
    "ai-for-developers/awesome-ai-coding-tools"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-codex-skills",
@@ -1385,7 +1433,8 @@
   "alt": [
    "VoltAgent/awesome-agent-skills",
    "momozi1996/awesome-ai-persona-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-apps",
@@ -1406,7 +1455,8 @@
   "alt": [
    "Shubhamsaboo/awesome-llm-apps",
    "steven2358/awesome-generative-ai"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-langchain",
@@ -1427,7 +1477,8 @@
   "alt": [
    "e2b-dev/awesome-ai-agents",
    "Shubhamsaboo/awesome-llm-apps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-harness-engineering",
@@ -1448,7 +1499,8 @@
   "alt": [
    "VoltAgent/awesome-agent-skills",
    "e2b-dev/awesome-ai-agents"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "rag-hub",
@@ -1469,7 +1521,8 @@
   "alt": [
    "currentslab/awesome-vector-search",
    "NirDiamant/RAG_Techniques"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-pytorch-list",
@@ -1490,7 +1543,8 @@
   "alt": [
    "lukasmasuch/best-of-ml-python",
    "Hannibal046/Awesome-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-hermes-agent",
@@ -1511,7 +1565,8 @@
   "alt": [
    "deepseek-ai/awesome-deepseek-integration",
    "punkpeye/awesome-mcp-servers"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "gamedev-agent-skills",
@@ -1532,7 +1587,8 @@
   "alt": [
    "Owl-Listener/designer-skills",
    "momozi1996/awesome-ai-persona-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "claude-video-skills",
@@ -1553,7 +1609,8 @@
   "alt": [
    "yoloytang/Awesome-LLMs-for-Video-Understanding",
    "steven2358/awesome-generative-ai"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-zh-nlp-models",
@@ -1574,7 +1631,8 @@
   "alt": [
    "HqWu-HITCS/Awesome-Chinese-LLM",
    "LlamaChinese/Llama-Chinese"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-chatgpt-zh",
@@ -1595,7 +1653,8 @@
   "alt": [
    "datawhalechina/self-llm",
    "datawhalechina/llm-cookbook"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-chatgpt-repos",
@@ -1616,7 +1675,8 @@
   "alt": [
    "Hannibal046/Awesome-LLM",
    "mahseema/awesome-ai-tools"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-finance-skills",
@@ -1637,7 +1697,8 @@
   "alt": [
    "Thinklab-SJTU/Awesome-LLM4AD",
    "VoltAgent/awesome-agent-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-short-drama-skills",
@@ -1657,7 +1718,8 @@
   "notes": "条目含视频提示词与技能包，生成效果依赖对应视频模型额度，部分工作流跨工具适配有限。",
   "alt": [
    "yoloytang/Awesome-LLMs-for-Video-Understanding"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-context-engineering",
@@ -1678,7 +1740,8 @@
   "alt": [
    "atfortes/Awesome-LLM-Reasoning",
    "VoltAgent/awesome-agent-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-code-llm",
@@ -1699,7 +1762,8 @@
   "alt": [
    "ai-for-developers/awesome-ai-coding-tools",
    "mbzuai-oryx/Awesome-LLM-Post-training"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai4med",
@@ -1717,7 +1781,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "条目以研究模型与论文为主，落地医疗场景仍需核验合规与临床适用性，更新节奏需自行判断。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llm-vuln-detection",
@@ -1737,7 +1802,8 @@
   "notes": "收录偏研究文献与基准，工程化工具占比有限，选型时要区分论文复现与可落地项目。",
   "alt": [
    "ottosulin/awesome-ai-security"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-model-quantization",
@@ -1757,7 +1823,8 @@
   "notes": "论文与工具混排，部分方法仅在特定模型族验证，实际压缩前需核对自身架构是否支持。",
   "alt": [
    "xlite-dev/Awesome-LLM-Inference"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-evals",
@@ -1777,7 +1844,8 @@
   "notes": "清单由维护者主观筛选，收录工具成熟度不一，接入前需确认项目仍在维护与许可条款。",
   "alt": [
    "tensorchord/Awesome-LLMOps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-memory",
@@ -1795,7 +1863,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "中英文条目混排，研究论文与工程框架并存，生产选型需核对代码仓库的活跃度与依赖。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-chinese-nlp",
@@ -1815,7 +1884,8 @@
   "notes": "目录停更较早，部分链接与项目版本偏旧，引用前需逐个确认上游是否仍可获取。",
   "alt": [
    "fighting41love/funNLP"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-chinese-medical-nlp",
@@ -1833,7 +1903,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "更新偏旧，语料与模型许可各异，医疗数据使用前需核对授权与合规要求。",
-  "alt": []
+  "alt": [],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-engineering",
@@ -1853,7 +1924,8 @@
   "notes": "清单偏学习与求职导向，工具与教程混排，生产落地选型需另查项目成熟度与维护状态。",
   "alt": [
    "mahseema/awesome-ai-tools"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "time-to-first-token",
@@ -1873,7 +1945,8 @@
   "notes": "课程式项目清单，知识点以推理服务为主，跟练需要具备基础 Python 与 GPU 环境。",
   "alt": [
    "mlabonne/llm-course"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-production-ml",
@@ -1893,7 +1966,8 @@
   "notes": "条目以通用 ML 生产工具为主，LLM 专属方案占比有限，落地前需核对项目活跃度。",
   "alt": [
    "tensorchord/Awesome-LLMOps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-nlp",
@@ -1913,7 +1987,8 @@
   "notes": "目录更新较杂，部分早期 NLP 项目已过时，检索时要区分研究代码与仍可维护的工具。",
   "alt": [
    "fighting41love/funNLP"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-mlops",
@@ -1933,7 +2008,8 @@
   "notes": "清单停更于 2024 年底，部分工具与链接偏旧，引用前需确认上游仍在维护。",
   "alt": [
    "tensorchord/Awesome-LLMOps"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-llms-in-china",
@@ -1953,7 +2029,8 @@
   "notes": "信息来自社区线索汇总，模型能力与版本变动快，条目需以官方最新公告为准。",
   "alt": [
    "HqWu-HITCS/Awesome-Chinese-LLM"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-prompt-engineering",
@@ -1973,7 +2050,8 @@
   "notes": "论文、工具与教程混排，课程与社区链接占比不低，按工具选型需自行甄别成熟度。",
   "alt": [
    "dair-ai/Prompt-Engineering-Guide"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-video-diffusion",
@@ -1993,7 +2071,8 @@
   "notes": "收录以模型与论文为主，工程化部署方案较少，复现需另找对应的推理框架与环境。",
   "alt": [
    "steven2358/awesome-generative-ai"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "awesome-ai-in-finance",
@@ -2013,7 +2092,8 @@
   "notes": "偏策略与研究资源，金融场景合规与回测要求高，条目不能直接作为可交易建议。",
   "alt": [
    "RKiding/Awesome-finance-skills"
-  ]
+  ],
+  "scene": "学习与教学"
  },
  {
   "id": "llama-cookbook",
@@ -2033,6 +2113,127 @@
   "notes": "示例围绕 Llama 系列，部分功能依赖特定模型权重与本地环境，跨模型迁移需要改动配置。",
   "alt": [
    "openai/openai-cookbook"
-  ]
+  ],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "awesome-chatgpt-prompts",
+  "name": "Awesome ChatGPT Prompts",
+  "zh": "提示词清单",
+  "repo": "f/awesome-chatgpt-prompts",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "头部提示词合集，覆盖角色扮演、写作、编程与工作效率场景。",
+  "tags": [
+   "提示词",
+   "合集",
+   "角色",
+   "效率"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "质量参差，按场景筛选后再用。",
+  "alt": [],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "awesome-machine-learning",
+  "name": "Awesome Machine Learning",
+  "zh": "经典 ML 资源清单",
+  "repo": "josephmisiti/awesome-machine-learning",
+  "type": "清单",
+  "sub": "综合清单",
+  "summary": "跨语言、跨框架的机器学习资源大清单，覆盖经典 ML 与 AI 工具。",
+  "tags": [
+   "机器学习",
+   "资源",
+   "清单",
+   "跨语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏传统 ML，LLM 内容需另找。",
+  "alt": [],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "llm101n",
+  "name": "LLM101n",
+  "zh": "从零构建 LLM 课程",
+  "repo": "karpathy/LLM101n",
+  "type": "清单",
+  "sub": "中文与路线",
+  "summary": "Karpathy 的 LLM 从零教学系列，按章节构建小型语言模型。",
+  "tags": [
+   "课程",
+   "从零",
+   "教学",
+   "LLM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以英文为主，适合有编程基础。",
+  "alt": [],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "google-genai-samples",
+  "name": "Google GenAI Samples",
+  "zh": "谷歌生成式 AI 示例",
+  "repo": "GoogleCloudPlatform/generative-ai",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "Google Cloud 官方生成式 AI 教程与可运行示例，覆盖 Gemini、Vertex 与 RAG。",
+  "tags": [
+   "Google",
+   "Gemini",
+   "示例",
+   "教程"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 GCP 服务，部分示例要配额。",
+  "alt": [],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "nvidia-genai-examples",
+  "name": "NVIDIA GenAI Examples",
+  "zh": "NVIDIA 生成式 AI 示例",
+  "repo": "NVIDIA/GenerativeAIExamples",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "NVIDIA 官方 GenAI 参考实现，覆盖 RAG、微调与 NIM 部署。",
+  "tags": [
+   "NVIDIA",
+   "NIM",
+   "RAG",
+   "参考实现"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖 NVIDIA 硬件与容器环境。",
+  "alt": [],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "langchain-academy",
+  "name": "LangChain Academy",
+  "zh": "LangChain 官方课程",
+  "repo": "langchain-ai/langchain-academy",
+  "type": "清单",
+  "sub": "中文与路线",
+  "summary": "LangChain 官方课程仓库，覆盖 LangGraph、Agent 与 RAG 实战。",
+  "tags": [
+   "LangChain",
+   "课程",
+   "LangGraph",
+   "实战"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以英文为主，版本迭代快。",
+  "alt": [],
+  "scene": "学习与教学"
  }
 ]

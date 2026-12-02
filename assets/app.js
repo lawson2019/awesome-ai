@@ -29,10 +29,10 @@
   try { SUBCOUNT = JSON.parse(document.getElementById('subcount').textContent); } catch (e) {}
 
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var state = { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' };
+  var state = { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' };
 
   var params = new URLSearchParams(location.search);
-  ['q', 'type', 'sub', 'quality', 'sort'].forEach(function (k) {
+  ['q', 'type', 'sub', 'scene', 'quality', 'sort'].forEach(function (k) {
     if (params.get(k)) state[k] = params.get(k);
   });
   if (qInput) qInput.value = state.q;
@@ -42,6 +42,7 @@
     var d = card.dataset;
     if (state.type !== 'all' && d.type !== state.type) return false;
     if (state.sub !== 'all' && d.sub !== state.sub) return false;
+    if (state.scene !== 'all' && d.scene !== state.scene) return false;
     if (state.quality === 'recent' && d.fresh !== '1') return false;
     if (state.quality === 'star' && (+d.stars) < 10000) return false;
     if (state.quality === 'trend' && d.trend !== '1') return false;
@@ -100,6 +101,7 @@
       var n = 0;
       if (state.type !== 'all') n++;
       if (state.sub !== 'all') n++;
+      if (state.scene !== 'all') n++;
       if (state.quality !== 'all') n++;
       fc.textContent = n;
       fc.classList.toggle('on', n > 0);
@@ -109,6 +111,7 @@
     if (state.q) p.set('q', state.q);
     if (state.type !== 'all') p.set('type', state.type);
     if (state.sub !== 'all') p.set('sub', state.sub);
+    if (state.scene !== 'all') p.set('scene', state.scene);
     if (state.quality !== 'all') p.set('quality', state.quality);
     if (state.sort !== 'rec') p.set('sort', state.sort);
     var qs = p.toString();
@@ -181,10 +184,10 @@
   var reset = document.getElementById('reset');
   if (reset) {
     reset.addEventListener('click', function () {
-      Object.assign(state, { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' });
+      Object.assign(state, { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' });
       if (qInput) qInput.value = '';
       if (sortSel) sortSel.value = 'rec';
-      setChips('quality'); setSide(); renderSubChips();
+      setChips('quality'); setChips('scene'); setSide(); renderSubChips();
       render();
     });
   }
@@ -201,7 +204,7 @@
 
   cards.forEach(function (c, i) { c.dataset.rank = i; });
 
-  setChips('quality'); setSide(); renderSubChips();
+  setChips('quality'); setChips('scene'); setSide(); renderSubChips();
   render();
   wireTop();
 

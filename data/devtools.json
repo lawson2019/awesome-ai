@@ -15,7 +15,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "YAML 配置项很多，团队要统一规则得花时间；交互流畅度还不如闭源 IDE。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "roo-code",
@@ -33,7 +34,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自动改文件的范围容易超出预期，务必先开 git 保护再放手跑。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "crush",
@@ -51,7 +53,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "项目很新，插件和规则生态少，出问题基本只能读源码，团队用要有人兜底。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "qwen-code",
@@ -69,7 +72,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "默认绑定 Qwen 模型，换别家要改配置，工具调用的兼容性会打折。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "void",
@@ -87,7 +91,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "插件市场兼容性不如上游，部分扩展装了跑不起来，迁移前先试常用插件。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "e2b",
@@ -107,7 +112,8 @@
   "notes": "托管沙箱按使用时长计费，自托管要自备容器运行时与网络隔离方案。",
   "alt": [
    "daytonaio/daytona"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "daytona",
@@ -127,7 +133,8 @@
   "notes": "自托管依赖 Docker 与编排组件，资源开销高于单容器沙箱方案。",
   "alt": [
    "e2b-dev/E2B"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "humanlayer",
@@ -135,7 +142,7 @@
   "zh": "人审控制面",
   "repo": "humanlayer/humanlayer",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "编排框架",
   "summary": "编码 Agent 的团队协作控制面，任务、会话与审批统一管理。",
   "tags": [
    "人审",
@@ -147,7 +154,8 @@
   "notes": "刚转向团队协作控制面，自托管只给参考栈需自行改造；本地构建依赖 Bun、Docker 与 Rust。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "swe-agent",
@@ -167,7 +175,8 @@
   "notes": "面向单条 Issue 的自动修复，长程多文件改造效果不稳定。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "gortex",
@@ -187,7 +196,8 @@
   "notes": "单二进制零依赖，但 257 语言解析靠 tree-sitter 三级回退，冷门语言置信度下降；可选 LLM 只做增强，不接也能建索引。",
   "alt": [
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "harnessrouter",
@@ -205,7 +215,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自托管社区版需 Docker 与自备 provider key，约 4GB 磁盘；托管云为商业版；各 Harness 支持度看兼容矩阵。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "zeron",
@@ -225,15 +236,16 @@
   "notes": "多设备同步需登录同账号，互信设备才可互读工作区文件；headless 守护进程目前仅 Linux，本地会话默认不上传。",
   "alt": [
    "humanlayer/humanlayer"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "composio",
   "name": "Composio",
   "zh": "Agent 工具集成平台",
   "repo": "ComposioHQ/composio",
-  "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "type": "工具与协议",
+  "sub": "MCP 开发与生态",
   "summary": "给 Agent 接 1000+ 预鉴权工具包、用户会话、认证触发器与沙箱工作台，多框架适配。",
   "tags": [
    "工具生态",
@@ -245,7 +257,8 @@
   "notes": "SDK 开源，但工具鉴权、会话与市场需 Composio 云 dashboard 的 API key；自托管能覆盖的工具与审批流有限。",
   "alt": [
    "modelcontextprotocol/registry"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "celesto",
@@ -265,7 +278,8 @@
   "notes": "本地 macOS 靠 Homebrew 装 QEMU、Linux 可能要 sudo；云端机器走 Celesto Cloud 与 API key，隔离边界比进程级强。",
   "alt": [
    "e2b-dev/E2B"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "codeburn",
@@ -283,15 +297,16 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "靠读各工具本机配置与日志文件对账，工具改路径或格式就可能读失败；桌面端遥测默认开启，需手动关。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "agent-governance-toolkit",
   "name": "Agent Governance Toolkit",
   "zh": "Agent 治理 SDK",
   "repo": "microsoft/agent-governance-toolkit",
-  "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "type": "评测与观测",
+  "sub": "安全与可观测",
   "summary": "给 Agent 工具调用套策略引擎、身份校验、沙箱与审计留痕，拒绝越权动作并落日志。",
   "tags": [
    "策略治理",
@@ -303,7 +318,8 @@
   "notes": "是嵌入式 SDK，需自己写 policy.yaml 并把工具包进治理链；策略引擎可替换为上游 ACS SDK，Python 3.11+。",
   "alt": [
    "humanlayer/humanlayer"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "headroom",
@@ -321,7 +337,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "压缩靠专用小模型与规则，JSON、日志压缩率高，自然语言内容有损；团队与企业版走托管，开源版不含。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "herdr",
@@ -339,7 +356,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "不包装或替代 Agent，只管终端；机器重启后原进程不存活，只恢复保存的会话状态；Windows 仍 beta。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "theia",
@@ -359,7 +377,8 @@
   "notes": "本体是 IDE 搭建框架而非成品编辑器，AI 能力要另装 Theia AI；自建产品有框架与扩展开发成本。",
   "alt": [
    "voideditor/void"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "copilot-for-xcode",
@@ -377,7 +396,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "仅 macOS，后端全靠第三方订阅，不接本地模型；靠钩子读取 Xcode 状态，多窗口多显示器下可能失准。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "claude-code-nvim",
@@ -397,7 +417,8 @@
   "notes": "必须先装好 Claude Code CLI 并登录；插件只做编辑器侧集成，Agent 能力受 Claude Code 本身限制。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "thinkrail",
@@ -415,7 +436,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "需自备模型提供商（JetBrains AI 或自有 OpenAI 兼容后端）；Linux 桌面要求 glibc 2.38+ 与 GTK/WebKitGTK，属孵化项目。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "llama-vscode",
@@ -435,7 +457,8 @@
   "notes": "补全质量取决于本地模型与上下文窗口；大上下文复用依赖 llama.cpp 上游能力，低端硬件要自己调上下文预算。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "twinny",
@@ -455,15 +478,16 @@
   "notes": "补全效果面向 7B 级小模型调过；团队网关五人以上收费，高级许可功能不在开源版内。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "guizang-ppt-skill",
   "name": "Guizang PPT Skill",
   "zh": "网页 PPT 生成技能",
   "repo": "op7418/guizang-ppt-skill",
-  "type": "Agent",
-  "sub": "垂直与办公 Agent",
+  "type": "工具与协议",
+  "sub": "Skill",
   "summary": "给 Claude Code/Codex 装的网页 PPT 技能，出单文件 HTML 翻页幻灯片、配图与封面。",
   "tags": [
    "HTML 幻灯片",
@@ -475,7 +499,8 @@
   "notes": "产物是单文件 HTML 而非原生 PPTX，落地排版要看浏览器；技能本体 AGPL-3.0，样式与配图依赖宿主模型生图能力。",
   "alt": [
    "alchaincyf/huashu-design"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "office-cli",
@@ -495,7 +520,8 @@
   "notes": "单二进制免装 Office，但复杂排版与宏靠自带 HTML 引擎近似还原；只暴露命令行能力，没有图形编辑器。",
   "alt": [
    "GongRzhe/Office-Word-MCP-Server"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "document",
@@ -513,7 +539,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "AI 助手仍是实验 Beta，改动需人工预览；PDF 以批注为主，复杂排版与表格兼容性待验证；本体 AGPL-3.0。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "gpt-academic",
@@ -533,15 +560,16 @@
   "notes": "插件与历史版本累积较多，配置项复杂；新 GUI 仍在测试，接本地模型要自行准备推理环境。",
   "alt": [
    "khoj-ai/khoj"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "huashu-design",
   "name": "huashu-design",
   "zh": "一句话出设计稿技能",
   "repo": "alchaincyf/huashu-design",
-  "type": "Agent",
-  "sub": "垂直与办公 Agent",
+  "type": "工具与协议",
+  "sub": "Skill",
   "summary": "Agent 技能：一句话产出网页原型、宣传图、信息图与可编辑 PPTX，带 92 种风格库。",
   "tags": [
    "PPTX",
@@ -553,7 +581,8 @@
   "notes": "形态是可安装的 Skill 包，生图依赖宿主环境或额外生图 API；430+ 素材脚本目录缺一不可，旧版 skills CLI 会漏装。",
   "alt": [
    "op7418/guizang-ppt-skill"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "codex-slides",
@@ -571,7 +600,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "复用现有 codex 登录态，不另发 key；模板风格质量依赖内置视觉系统，深度定制要改前端工程。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "pptagent",
@@ -589,7 +619,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "需先装 Claude Code/Codex/OpenCode CLI、uv、npm 和 LibreOffice（macOS 还要 Chrome）；视觉评审依赖多模态模型 API，无 Windows 原生包。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "siyuan",
@@ -609,7 +640,8 @@
   "notes": "AGPLv3 协议，网络分发或二次开发需开源改动；AI 能力要外接模型服务，本地部署需自备存储。",
   "alt": [
    "khoj-ai/khoj"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "monkeycode",
@@ -627,7 +659,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "AGPL-3.0 协议，企业私有化部署需遵守开源条款；高级管控与团队资源能力依赖配套服务端。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "jcode",
@@ -647,7 +680,8 @@
   "notes": "仅 macOS 与 Linux；自带自我开发模式可改自身源码并重载二进制，误操作风险需自己管控。",
   "alt": [
    "charmbracelet/crush"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "open-swe",
@@ -667,7 +701,8 @@
   "notes": "原样部署依赖 LangChain 托管 Deep Agents，自托管需 fork 改适配自己的运行时；本地执行没有云端沙箱隔离。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "pi",
@@ -687,7 +722,8 @@
   "notes": "默认不带子代理与计划模式，要靠扩展包自己补；运行要求 Node.js 22.19 以上。",
   "alt": [
    "sst/opencode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "coffee",
@@ -705,7 +741,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只覆盖 React 系框架和简单 prop 类型；必须挂 OpenAI API Key，跑在 Docker 容器里，非 React 项目用不上。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "moai-adk",
@@ -725,7 +762,8 @@
   "notes": "不替代 Claude Code，需先装好对应 CLI；会话状态堆在 ~/.moai，长期用要定期清理，凭证迁移后状态会分裂。",
   "alt": [
    "teaql/teaql-agent-kit"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "openbitfun",
@@ -745,7 +783,8 @@
   "notes": "核心代码 MIT，但设备中继与身份服务走官方 Relay；局域网模式也需在线身份登录，私有中继要自行构建匹配客户端。",
   "alt": [
    "block/goose"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "hax",
@@ -765,7 +804,8 @@
   "notes": "Linux/macOS/BSD 原生，Windows 只能走 WSL；功能面比主流 Agent 精简，复杂工程要自己补工具链。",
   "alt": [
    "QwenLM/qwen-code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "openmonoagent",
@@ -783,7 +823,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "仍处 Beta；本地跑 27B 级模型对显存或统一内存要求高，需 Docker，目前只有 Linux 与 macOS 构建。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "codewhale",
@@ -803,7 +844,8 @@
   "notes": "默认接 DeepSeek，未配 key 时才探测本地 Ollama；本地小模型的工具调用成功率明显不如前沿模型。",
   "alt": [
    "charmbracelet/crush"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opencursor",
@@ -823,7 +865,8 @@
   "notes": "部分功能首启要下载原生运行时和模型文件，离线环境需提前备好；扩展要求 VS Code 1.96 以上。",
   "alt": [
    "RooCodeInc/Roo-Code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "grok-cli",
@@ -843,7 +886,8 @@
   "notes": "非 xAI 官方项目，需自备 Grok API key；模型与搜索结果受 xAI 接口策略影响，社区维护节奏不定。",
   "alt": [
    "QwenLM/qwen-code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "janus",
@@ -863,7 +907,8 @@
   "notes": "能力取决于当天可用的免费模型与额度，限速和日额度经常变动，大文件上下文容易撞限流。",
   "alt": [
    "QwenLM/qwen-code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "teaql-agent-kit",
@@ -883,7 +928,8 @@
   "notes": "治理能力随宿主 Agent 适配器生效，并非所有功能都开启；流程绑定 TeaQL 建模方法，非 Java/DDD 项目收益有限。",
   "alt": [
    "modu-ai/moai-adk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "kilocode",
@@ -903,7 +949,8 @@
   "notes": "main 分支已冻结新特性，新功能在 v2 分支开发；模型与效果依赖所选后端，本地小模型成功率需自测。",
   "alt": [
    "sst/opencode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "surfsense",
@@ -924,7 +971,8 @@
   "alt": [
    "Cinnamon/kotaemon",
    "Mintplex-Labs/anything-llm"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "athas",
@@ -945,7 +993,8 @@
   "alt": [
    "continuedev/continue",
    "eclipse-theia/theia"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "context-mode",
@@ -966,7 +1015,8 @@
   "alt": [
    "yvgude/lean-ctx",
    "upstash/context7"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "orca-bots",
@@ -987,7 +1037,8 @@
   "alt": [
    "herdrdev/herdr",
    "headroomlabs-ai/headroom"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "t3code",
@@ -1008,7 +1059,8 @@
   "alt": [
    "OleksandrChekhovskyi/hax",
    "sst/opencode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "open-code-review",
@@ -1029,7 +1081,8 @@
   "alt": [
    "SWE-agent/SWE-agent",
    "codewhale-hq/Codewhale"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "caveman",
@@ -1050,7 +1103,8 @@
   "alt": [
    "yvgude/lean-ctx",
    "mksglu/context-mode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "claude-mem",
@@ -1071,7 +1125,8 @@
   "alt": [
    "mem0ai/mem0",
    "letta-ai/letta"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "plandex",
@@ -1092,7 +1147,8 @@
   "alt": [
    "earendil-works/pi",
    "Kilo-Org/kilocode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "paseo",
@@ -1113,7 +1169,8 @@
   "alt": [
    "herdrdev/herdr",
    "headroomlabs-ai/headroom"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "agent-orchestrator",
@@ -1134,7 +1191,8 @@
   "alt": [
    "herdrdev/herdr",
    "stablyai/orca"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "trail-code",
@@ -1155,7 +1213,8 @@
   "alt": [
    "mksglu/context-mode",
    "yvgude/lean-ctx"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "agentmemory",
@@ -1176,7 +1235,8 @@
   "alt": [
    "thedotmack/claude-mem",
    "mem0ai/mem0"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "atlas-agent-viz",
@@ -1197,7 +1257,8 @@
   "alt": [
    "herdrdev/herdr",
    "pingdotgg/t3code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "openrig",
@@ -1218,7 +1279,8 @@
   "alt": [
    "stablyai/orca",
    "herdrdev/herdr"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "loopx",
@@ -1239,7 +1301,8 @@
   "alt": [
    "stablyai/orca",
    "OrchestratorInc/agent-orchestrator"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opcode",
@@ -1260,7 +1323,8 @@
   "alt": [
    "zeronsh/zeron",
    "pingdotgg/t3code"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "eigent",
@@ -1281,7 +1345,8 @@
   "alt": [
    "zeronsh/zeron",
    "Orkas-AI/Orkas"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "orkas",
@@ -1302,7 +1367,8 @@
   "alt": [
    "zeronsh/zeron",
    "eigent-ai/eigent"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "aionui",
@@ -1323,7 +1389,8 @@
   "alt": [
    "zeronsh/zeron",
    "eigent-ai/eigent"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "insforge",
@@ -1344,7 +1411,8 @@
   "alt": [
    "e2b-dev/E2B",
    "daytonaio/daytona"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "stagewise",
@@ -1365,7 +1433,8 @@
   "alt": [
    "continuedev/continue",
    "eclipse-theia/theia"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "aide",
@@ -1386,7 +1455,8 @@
   "alt": [
    "ggml-org/llama.vscode",
    "twinnydotdev/twinny"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "banana-slides",
@@ -1407,7 +1477,8 @@
   "alt": [
    "icip-cas/PPTAgent",
    "alchaincyf/huashu-design"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "obsidian-copilot",
@@ -1428,7 +1499,8 @@
   "alt": [
    "siyuan-note/siyuan",
    "Cinnamon/kotaemon"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "gstack",
@@ -1449,7 +1521,8 @@
   "alt": [
    "alibaba/open-code-review",
    "JuliusBrussee/caveman"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "atuin",
@@ -1470,7 +1543,8 @@
   "alt": [
    "thedotmack/claude-mem",
    "rohitg00/agentmemory"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "oh-my-claudecode",
@@ -1491,7 +1565,8 @@
   "alt": [
    "OrchestratorInc/agent-orchestrator",
    "stablyai/orca"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "open-slide",
@@ -1512,15 +1587,16 @@
   "alt": [
    "Anionex/banana-slides",
    "nexu-io/codex-slides"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "kami",
   "name": "Kami",
   "zh": "文档排版模板规则",
   "repo": "tw93/Kami",
-  "type": "Agent",
-  "sub": "垂直与办公 Agent",
+  "type": "工具与协议",
+  "sub": "Skill",
   "summary": "给编码代理一套 PDF、PNG 与可编辑 PPT 排版规则和九套模板，中文字体与版式预先处理。",
   "tags": [
    "排版模板",
@@ -1533,7 +1609,8 @@
   "alt": [
    "alchaincyf/huashu-design",
    "icip-cas/PPTAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "aio-sandbox",
@@ -1554,7 +1631,8 @@
   "alt": [
    "e2b-dev/E2B",
    "daytonaio/daytona"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "kun",
@@ -1575,7 +1653,8 @@
   "alt": [
    "sst/opencode",
    "plandex-ai/plandex"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "kandev",
@@ -1596,7 +1675,8 @@
   "alt": [
    "sst/opencode",
    "plandex-ai/plandex"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "thclaws",
@@ -1617,7 +1697,8 @@
   "alt": [
    "sst/opencode",
    "cline/cline"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "empryo",
@@ -1638,7 +1719,8 @@
   "alt": [
    "Aider-AI/aider",
    "cline/cline"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "repowise",
@@ -1658,7 +1740,8 @@
   "notes": "AGPL-3.0；大型仓库首次建库耗时，回答覆盖度取决于索引范围与历史记录质量。",
   "alt": [
    "vitali87/code-graph-rag"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "nono",
@@ -1678,7 +1761,8 @@
   "notes": "接入的代理与工具都要在其策略下白名单化，第一次配置权限与凭据规则会花上一些时间。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opensandbox",
@@ -1698,7 +1782,8 @@
   "notes": "属 AAIF 孵化项目，文档与接口仍在迭代，生产前先在测试集群验证隔离与回收。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "cube-sandbox",
@@ -1718,7 +1803,8 @@
   "notes": "高密度调度依赖宿主机资源与网络配置，多云或跨机扩缩容需要自行补齐编排。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "smolvm",
@@ -1738,7 +1824,8 @@
   "notes": "微虚拟机自带内核，启动与内存开销比容器重，轻量本地沙箱优先评估再决定。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "sandcastle",
@@ -1758,7 +1845,8 @@
   "notes": "并行跑多个代理时代理本身与沙箱后端的成本叠加，云端后端按用量计费。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "sandstorm-sandbox",
@@ -1778,7 +1866,8 @@
   "notes": "双后端混部需要分别准备 gVisor 与 Firecracker 环境，运维与排障复杂度高于单后端。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "k8s-agent-sandbox",
@@ -1798,7 +1887,8 @@
   "notes": "面向 K8s 声明式编排，脱离集群单用意义不大；底层隔离仍依赖 gVisor/Kata 运行时。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "agentos-runtime",
@@ -1818,7 +1908,8 @@
   "notes": "以 Rust actor 与嵌入式 TS API 两种形态交付，嵌入 Node 应用时注意运行时与版本对齐。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "devpod",
@@ -1838,7 +1929,8 @@
   "notes": "只供给开发环境容器，不含内置代理或模型能力；后端驱动与持久化目录需自行配置。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opensumi",
@@ -1858,7 +1950,8 @@
   "notes": "是搭 IDE 的底座框架而非成品编辑器，要做出可用产品仍需自行实现界面与代理接入。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "nezha",
@@ -1878,7 +1971,8 @@
   "notes": "GPL-3.0 许可，二次开发分发需遵守开源义务；多会话并发吃终端与内存资源。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "sidex",
@@ -1898,7 +1992,8 @@
   "notes": "代理服务作为子进程本机拉起，缺少本地模型服务时聊天面板会显示断开；凭证走环境变量。",
   "alt": [
    "voideditor/void"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "novel-editor",
@@ -1916,7 +2011,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "AI 补全需要自备 OpenAI 兼容 Key，编辑器本体与协作存储需另行对接后端。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "oleafly",
@@ -1934,7 +2030,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "AGPL-3.0 许可，商用集成需关注开源义务；AI 代理能力仍需接入模型接口。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "smart-second-brain",
@@ -1952,7 +2049,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "图谱与搜索本地可跑，完整 AI 助手仍需接一个模型提供商；作为 Obsidian 插件受宿主能力约束。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "mini-swe-agent",
@@ -1972,7 +2070,8 @@
   "notes": "代码体量极小，复杂工程能力依赖外接模型与工具配置；作为轻量基线代理，大型重构需人工把关。",
   "alt": [
    "Aider-AI/aider"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "pi-desktop",
@@ -1992,7 +2091,8 @@
   "notes": "定位是承载代理的桌面环境而非单一编码模型；插件与模型需自行接入，跨平台功能成熟度不一。",
   "alt": [
    "sst/opencode"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "sidekick-nvim",
@@ -2012,7 +2112,8 @@
   "notes": "依赖 Neovim 与对应 Copilot LSP/AI CLI 配置；脱离编辑器环境后不独立提供编码能力。",
   "alt": [
    "continuedev/continue"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "note-gen",
@@ -2030,7 +2131,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "AI 整理与生成需接模型接口；同步与自托管为可选能力，纯本地使用时功能受限。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "blinko",
@@ -2048,7 +2150,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "定位个人轻量记录，多人协作与长文档编辑能力有限；AI 能力需另行配置模型。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "yank-note",
@@ -2066,7 +2169,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "编辑器本体本地运行，AI 补全与绘图需接模型接口；扩展以 Markdown 原语法实现，复杂排版受限。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "open-knowledge",
@@ -2084,7 +2188,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "AI 编写依赖外接代理或 CLI；图谱与多端同步能力仍在完善，团队协作需自行部署。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "presentation-ai",
@@ -2102,7 +2207,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "生成质量依赖所选模型；模板与版式定制空间有限，属 ALLWEONE 平台下的一个应用模块。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "openbidkit",
@@ -2120,7 +2226,8 @@
   "host": "partial",
   "doclang": "中文",
   "notes": "垂直面向国内招投标场景，行业术语与模板需自行积累；AI 生成内容仍需人工核对合规与响应条款。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "cicada-notes",
@@ -2138,6 +2245,67 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "核心能力依赖语音识别与翻译，跨平台本地识别支持不一；手机端受系统录音权限限制，需外放使用。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "tabby",
+  "name": "Tabby",
+  "zh": "自托管编码助手",
+  "repo": "TabbyML/tabby",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "可自托管的 AI 编码助手，提供 IDE 补全、聊天与仓库上下文。",
+  "tags": [
+   "自托管",
+   "代码补全",
+   "IDE",
+   "私有化"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "模型与 GPU 要自备，补全质量看仓库规模。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "kimi-cli",
+  "name": "Kimi CLI",
+  "zh": "月之暗面终端编码 Agent",
+  "repo": "MoonshotAI/kimi-cli",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "Moonshot 官方终端编码 Agent，支持长上下文代码理解与工具调用。",
+  "tags": [
+   "终端",
+   "编码Agent",
+   "长上下文",
+   "国产"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "依赖 Kimi 服务，离线场景另选。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "plannotator",
+  "name": "Plannotator",
+  "zh": "Agent 计划评审工作台",
+  "repo": "backnotprop/plannotator",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "面向编码 Agent 的计划、批注、代码评审与反馈工作台。",
+  "tags": [
+   "计划评审",
+   "代码评审",
+   "协作",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "要接入现有 Agent 流程才发挥价值。",
+  "alt": [],
+  "scene": "编程开发"
  }
 ]

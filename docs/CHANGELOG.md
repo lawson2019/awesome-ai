@@ -1,3 +1,11 @@
+# 2026-12-02 · v12 · 1612 条 + 使用场景
+
+- 收录 **1612 条**，8 类型 / 37 二级不变，新增 7 个「使用场景」横切维度：编程开发 397、研究与分析 389、内容创作 281、模型与部署 177、工作与生活 165、学习与教学 115、数据与自动化 88。
+- 按独立评估团队的结论修正分类：internet-court-skill / guizang-ppt-skill / huashu-design / kami 归 Skill；taskweaver 归编排框架；openserp 归爬虫与采集；casdoor 归服务化与网关；skillspector / skill-evaluator 归评测与观测；dev-browser 归浏览器操作；claude-code-templates / awesome-openclaw-skills / wshobson-agents / claude-cookbooks 归清单；composio 归 MCP 开发与生态；humanlayer 归编排框架；agent-governance-toolkit / artex-global 归安全与可观测。
+- 修正数据：surya 与 surya-ocr 合并；neutts、vieneu-tts 移到语音音频；移出 appium、conductor、robotgo、spider-flow、cot-hub 等 5 条不含 AI 的通用项目，以及与 weekly 清单重复的 awesome-ai-tools。
+- 新增 **72 条**：补覆盖缺口 52 条（Open WebUI、Eliza、Flowise、LobeChat、Cherry Studio、Tabby、Kimi CLI、OpenBB、GUI Agent 基线、HumanEval / MMLU / MMMU / GAIA、ControlNet / Fooocus / InstantID / FLUX.1-schnell / 3DGS、Elasticsearch / Pathway / Quivr 等），趋势榜与主题页 20 条（CLI-Anything、Plannotator、DeepSeek Harness、Hermes Agent、REA、Paperclip、Hyperframes、Superpowers 中文版等）。
+- 场景维度接入首页筛选、URL `?scene=`、卡片角标、详情页 SPEC 与数据面板柱状图。
+
 # 2026-12-02 · v11 · 浏览器操作 / 电脑操作拆到「工具与协议」
 
 - 「浏览器操作」与「电脑操作」从 Agent 拆出，各成一个二级，归入「工具与协议」：浏览器操作 24 条、电脑操作 33 条。

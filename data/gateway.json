@@ -17,7 +17,8 @@
   "notes": "主干更新放缓，新功能基本都在 new-api 分支上，长期项目要评估换不换。",
   "alt": [
    "Calcium-Ion/new-api"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "new-api",
@@ -37,7 +38,8 @@
   "notes": "功能多导致配置项很重，升级前先备份数据库，迁移脚本偶尔要手改。",
   "alt": [
    "songquanpeng/one-api"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "portkey-gateway",
@@ -55,7 +57,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "高级可观测和 guardrails 在云版，开源自托管只覆盖基础转发能力。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "higress",
@@ -73,7 +76,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "整套是 K8s 加 Envoy 体系，没有集群的小团队接进来偏重，不如轻量网关。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "helicone",
@@ -91,7 +95,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自托管要 ClickHouse，数据量一大运维成本就上来了，先算存储。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "agent-router",
@@ -111,6 +116,7 @@
   "notes": "自身不带推理引擎，必须外接 vLLM、Ollama 等后端；刚从 Envoy 迁出更名，文档与版本仍在切换。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  }
 ]

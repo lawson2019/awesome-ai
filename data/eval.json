@@ -17,7 +17,8 @@
   "notes": "数据量大后存储成本要规划。",
   "alt": [
    "Arize-ai/phoenix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "promptfoo",
@@ -37,7 +38,8 @@
   "notes": "评测集要自己维护，否则只是自嗨。",
   "alt": [
    "confident-ai/deepeval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ragas",
@@ -57,7 +59,8 @@
   "notes": "指标依赖 LLM 打分，结果有波动。",
   "alt": [
    "confident-ai/deepeval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepeval",
@@ -77,7 +80,8 @@
   "notes": "内置指标偏通用，业务指标要自定义。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "phoenix",
@@ -97,7 +101,8 @@
   "notes": "生产部署文档不如 Langfuse 细。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "opik",
@@ -117,7 +122,8 @@
   "notes": "生态较新，集成数量还在追赶。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lm-eval",
@@ -135,7 +141,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "跑全量很慢，注意版本与提示模板差异。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "opencompass",
@@ -155,7 +162,8 @@
   "notes": "内置数据集首次跑要下载几十 GB；部分老榜单存在训练数据污染，分数需谨慎解读。",
   "alt": [
    "modelscope/evalscope"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "evalscope",
@@ -175,7 +183,8 @@
   "notes": "评测数据走 ModelScope 拉取，海外网络下载不稳；内置榜单偏通用能力，业务场景要自建评测集。",
   "alt": [
    "open-compass/opencompass"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "helm",
@@ -195,7 +204,8 @@
   "notes": "配置项极多、数据集体量大，跑全量评测成本高；题项以英文为主，中文覆盖很少。",
   "alt": [
    "huggingface/lighteval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lighteval",
@@ -215,7 +225,8 @@
   "notes": "深度绑定 HF 生态，接自研推理后端要自己写集成；任务配置沿用 HF dataset 格式。",
   "alt": [
    "UKGovernmentBEIS/inspect_ai"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "inspect-ai",
@@ -235,7 +246,8 @@
   "notes": "文档示例偏英文场景，自定义评测集要按其 task 与 solver 模型重写，上手有结构成本。",
   "alt": [
    "stanford-crfm/helm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "agentbench",
@@ -255,7 +267,8 @@
   "notes": "多个任务要搭浏览器、终端等沙箱环境，搭建繁琐；题项年代较早，部分能力已被新模型刷爆。",
   "alt": [
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "swe-bench",
@@ -275,7 +288,8 @@
   "notes": "全套要在 Docker 沙箱里逐条编译跑测试，算力与时间成本高；样本基于早期 Python 仓库。",
   "alt": [
    "evalplus/evalplus"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openai-evals",
@@ -295,7 +309,8 @@
   "notes": "注册表数据走 Git-LFS，需先装 git-lfs 拉全量；内置 evals 多为 OpenAI 模型场景，仓库更新偏慢。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "garak",
@@ -315,7 +330,8 @@
   "notes": "扫描结果需人工判读误报，规则库偏越狱与注入类；业务合规题项要自己补探测器。",
   "alt": [
    "microsoft/PyRIT"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "pyrit",
@@ -335,7 +351,8 @@
   "notes": "不少流程示例依赖 Azure OpenAI 资源；本地跑要自备模型端点，攻击编排配置门槛不低。",
   "alt": [
    "NVIDIA/garak"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "giskard",
@@ -355,7 +372,8 @@
   "notes": "v3 为全新重写，v2 的表格/ML 扫描已不再维护；用例生成依赖 LLM 打分，结果有波动。",
   "alt": [
    "confident-ai/deepeval"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openllmetry",
@@ -375,7 +393,8 @@
   "notes": "只做埋点与 OTel 导出，界面、存储与告警要另接 Phoenix、Jaeger 或商业后端。",
   "alt": [
    "Arize-ai/phoenix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "langwatch",
@@ -395,7 +414,8 @@
   "notes": "开源版可自托管，路由、治理等高级能力在云版；Agent 链路长时 trace 存储成本要提前规划。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "wandb",
@@ -415,7 +435,8 @@
   "notes": "主打 SaaS，开源核心自托管能力有限；私有数据默认上云，团队协作与私有化按席位收费。",
   "alt": [
    "mlflow/mlflow"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mlflow",
@@ -435,7 +456,8 @@
   "notes": "LLM 评测与 prompt 管理是后加模块，深度不及专用评测框架；实验对比 UI 偏传统 ML 习惯。",
   "alt": [
    "wandb/wandb"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openlit",
@@ -455,7 +477,8 @@
   "notes": "埋点覆盖 70+ 集成，但深度分析与报表要接自己的 OTel 后端；成本按调用口径归集，口径需对齐。",
   "alt": [
    "traceloop/openllmetry"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "pandaprobe",
@@ -475,7 +498,8 @@
   "notes": "社区版可 Docker 自托管，高级部署在云版；框架集成数量还在追赶主流观测平台。",
   "alt": [
    "comet-ml/opik"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "latitude",
@@ -495,7 +519,8 @@
   "notes": "自托管要起整套后端服务；自动派 Agent 修复依赖其编排链路，误判时可能改错方向。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openinference",
@@ -515,7 +540,8 @@
   "notes": "只做埋点与导出，界面、存储与告警要另接 Phoenix 或其他 OTel 后端；新框架的 instrumentation 覆盖不全。",
   "alt": [
    "traceloop/openllmetry"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "failproofai",
@@ -535,7 +561,8 @@
   "notes": "守护进程在本地热路径，但审计与失败学习默认接 Failproof Cloud；Commons Clause 限制商用转售。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "logfire",
@@ -555,7 +582,8 @@
   "notes": "SDK 开源可接任意 OTel 后端，但 UI 与后端闭源，自托管需要另购企业许可。",
   "alt": [
    "Arize-ai/phoenix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "laminar",
@@ -575,7 +603,8 @@
   "notes": "自托管用 Docker Compose 起多组件，生产部署官方推荐托管版；信号规则要自己用自然语言描述。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "pipelock",
@@ -595,7 +624,8 @@
   "notes": "核心 Apache 2.0，企业版能力走 ELv2 许可；只防护经过其中介的流量，旁路调用不在审计范围内。",
   "alt": [
    "invariantlabs-ai/mcp-scan"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "ai-infra-guard",
@@ -615,7 +645,8 @@
   "notes": "扫描规则覆盖 Agent/MCP 面较新，误报需人工判读；部分评测场景依赖指定模型端点，私有部署要自备。",
   "alt": [
    "NVIDIA/garak"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "hol-guard",
@@ -633,7 +664,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "静态扫描不能证明本地已装护栏或实时生效；规则库更新速度决定新型攻击的覆盖程度。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "agentic-security",
@@ -653,7 +685,8 @@
   "notes": "探针语料以公开攻击集为主，业务自定义攻击要自己补；多步混淆与多模态探针的检出率需用自有业务复测。",
   "alt": [
    "microsoft/PyRIT"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "superclue",
@@ -673,7 +706,8 @@
   "notes": "仓库以报告与官网榜单链接为主，可复现评测套件有限；送测模型与题目可能存在数据污染，分数需谨慎对照。",
   "alt": [
    "open-compass/opencompass"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "clawbench",
@@ -693,27 +727,8 @@
   "notes": "任务跑在真实网站上，页面改版会让旧用例失效；轨迹打分要另配裁判模型，结果受其判断影响。",
   "alt": [
    "SWE-bench/SWE-bench"
-  ]
- },
- {
-  "id": "cot-hub",
-  "name": "Chain-of-Thought Hub",
-  "zh": "推理对比基准",
-  "repo": "FranxYao/chain-of-thought-hub",
-  "type": "评测与观测",
-  "sub": "评测基准",
-  "summary": "用思维链提示对比各 LLM 的复杂推理能力，汇集 GSM8K 等数学与推理题上的跑分脚本。",
-  "tags": [
-   "推理",
-   "数学",
-   "对比"
   ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "仓库停留在 2023–2024 年的模型与版本，跑分只作历史参考；新模型复现要自行更新依赖与提示模板。",
-  "alt": [
-   "EleutherAI/lm-evaluation-harness"
-  ]
+  "scene": "研究与分析"
  },
  {
   "id": "osworld",
@@ -733,7 +748,8 @@
   "notes": "整套任务要搭虚拟机/沙箱环境，部署繁琐；题项年代较早，部分常见操作已被新模型刷高分。",
   "alt": [
    "THUDM/AgentBench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chinese-llm-benchmark",
@@ -753,7 +769,8 @@
   "notes": "分数随模型版本与供应商接口波动，复测口径与题目更新频率需看仓库说明；不宜直接当作横向选型依据。",
   "alt": [
    "open-compass/opencompass"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llm-as-a-verifier",
@@ -773,7 +790,8 @@
   "notes": "打分质量依赖裁判模型本身，不同模型判分有波动；反馈粒度细，但仍需人工抽检对齐口径。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tracely",
@@ -793,7 +811,8 @@
   "notes": "自托管要起 Postgres、ClickHouse、Redis、MinIO 一整套；回放用例依赖原始 trace 与外部依赖可复现。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ragaai-catalyst",
@@ -814,7 +833,8 @@
   "notes": "埋点 SDK 开源，仪表盘与高级分析多依赖其云服务，私有化部署文档有限；业务指标要自己定义。",
   "alt": [
    "Arize-ai/phoenix"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "evidently",
@@ -834,7 +854,8 @@
   "notes": "内置指标偏表格与通用文本，业务打分要自定义；LLM 类指标依赖模型判断，结果会有波动。",
   "alt": [
    "confident-ai/deepeval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "future-agi",
@@ -854,7 +875,8 @@
   "notes": "功能面铺得广，单模块深度不及专用工具；默认单机 Docker 配 2 核 4G，数据量大要提前扩存储。",
   "alt": [
    "langfuse/langfuse"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "superagent-sdk",
@@ -875,7 +897,8 @@
   "alt": [
    "msoedov/agentic_security",
    "Tencent/AI-Infra-Guard"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "jailbreak-llms",
@@ -896,7 +919,8 @@
   "alt": [
    "NVIDIA/garak",
    "Giskard-AI/giskard"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "seed-tts-eval",
@@ -917,7 +941,8 @@
   "alt": [
    "modelscope/evalscope",
    "huggingface/lighteval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "coze-loop",
@@ -938,7 +963,8 @@
   "alt": [
    "langfuse/langfuse",
    "Arize-ai/phoenix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "trulens",
@@ -959,7 +985,8 @@
   "alt": [
    "explodinggradients/ragas",
    "confident-ai/deepeval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nemo-guardrails",
@@ -980,7 +1007,8 @@
   "alt": [
    "hashgraph-online/hol-guard",
    "superagent-ai/superagent"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "adversarial-robustness-toolbox",
@@ -1001,7 +1029,8 @@
   "alt": [
    "NVIDIA/garak",
    "Giskard-AI/giskard"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vlmevalkit",
@@ -1022,7 +1051,8 @@
   "alt": [
    "modelscope/evalscope",
    "huggingface/lighteval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "hallucination-leaderboard",
@@ -1043,7 +1073,8 @@
   "alt": [
    "EleutherAI/lm-evaluation-harness",
    "modelscope/evalscope"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "keystone-bench",
@@ -1064,7 +1095,8 @@
   "alt": [
    "THUDM/AgentBench",
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "evalplus",
@@ -1085,7 +1117,8 @@
   "alt": [
    "SWE-bench/SWE-bench",
    "openai/evals"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "evo-autoresearch",
@@ -1106,7 +1139,8 @@
   "alt": [
    "raga-ai-hub/RagaAI-Catalyst",
    "evidentlyai/evidently"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "free-coding-models",
@@ -1127,7 +1161,8 @@
   "alt": [
    "EleutherAI/lm-evaluation-harness",
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "agentic-adr",
@@ -1148,7 +1183,8 @@
   "alt": [
    "msoedov/agentic_security",
    "Tencent/AI-Infra-Guard"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "strix",
@@ -1169,7 +1205,8 @@
   "alt": [
    "NVIDIA/garak",
    "microsoft/PyRIT"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "artex",
@@ -1190,7 +1227,8 @@
   "alt": [
    "msoedov/agentic_security",
    "Giskard-AI/giskard"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "cyberstrike",
@@ -1211,7 +1249,8 @@
   "alt": [
    "NVIDIA/garak",
    "microsoft/PyRIT"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "pentest-ai",
@@ -1232,7 +1271,8 @@
   "alt": [
    "Giskard-AI/giskard",
    "Trusted-AI/adversarial-robustness-toolbox"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "fuzzyai",
@@ -1253,7 +1293,8 @@
   "alt": [
    "NVIDIA/garak",
    "NVIDIA-NeMo/Guardrails"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "kernelbench",
@@ -1273,7 +1314,8 @@
   "notes": "题目围绕 CUDA/DSL 算子，跑分依赖本地 GPU 环境，结果需结合硬件型号解读。",
   "alt": [
    "evalplus/evalplus"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tau2-bench",
@@ -1293,7 +1335,8 @@
   "notes": "任务以企业服务流程为主，跨语言与语音分支配置较重，跑全量需要准备对应环境。",
   "alt": [
    "THUDM/AgentBench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "terminal-bench",
@@ -1313,7 +1356,8 @@
   "notes": "每个任务都在容器内执行，本地跑需要 Docker 与镜像，耗时随任务数线性增长。",
   "alt": [
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "livebench",
@@ -1333,7 +1377,8 @@
   "notes": "题目随版本滚动更新，历史分数不可跨版本直接比较，评判依赖内置规则与工具结果。",
   "alt": [
    "xinxuxin/keystone-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "longbench",
@@ -1353,7 +1398,8 @@
   "notes": "长序列推理对显存要求高，不同上下文长度下分数差异明显，需按档位对照。",
   "alt": [
    "huggingface/lighteval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "whichllm",
@@ -1371,7 +1417,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "跑分受本机显卡与驱动影响，榜单结果只在相同硬件档位下才有可比性。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "pinchbench",
@@ -1391,7 +1438,8 @@
   "notes": "仓库只提供任务与评测技能，不含官方榜单结果，得分要自行在对应 harness 上复现。",
   "alt": [
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "paperguru-benchmark",
@@ -1411,7 +1459,8 @@
   "notes": "评测围绕论文阅读与综述生成，复现链路较长，结论依赖所提供记忆框架的实现。",
   "alt": [
    "THUDM/AgentBench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "assetopsbench",
@@ -1431,7 +1480,8 @@
   "notes": "场景贴合 IoT 与时序运维，跑通需要接入对应数据集与 MCP 工具，领域门槛偏高。",
   "alt": [
    "THUDM/AgentBench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "skillsbench",
@@ -1451,7 +1501,8 @@
   "notes": "指标拆成技能质量与使用效果两层，换不同 Agent 后端时需要分别对照分数。",
   "alt": [
    "NVIDIA/SkillEvaluator"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "harvey-lab",
@@ -1471,7 +1522,8 @@
   "notes": "任务文本受法律语料约束，分数只反映该垂直场景，不能外推到通用编码或对话能力。",
   "alt": [
    "THUDM/AgentBench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "arena-hard-auto",
@@ -1491,7 +1543,8 @@
   "notes": "排名依赖裁判模型偏好，换裁判或版本后结论可能变动，需固定评判配置再对比。",
   "alt": [
    "openai/evals"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "carlini-yaba-bench",
@@ -1511,7 +1564,8 @@
   "notes": "题库规模小且偏作者个人需求，结论只能作侧面参考，不宜当作通用能力排名。",
   "alt": [
    "openai/evals"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "webarena",
@@ -1531,7 +1585,8 @@
   "notes": "需要拉起一组本地 Web 容器，部署与网络配置较重，任务成功率受站点版本影响。",
   "alt": [
    "xlang-ai/OSWorld"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mle-bench",
@@ -1551,7 +1606,8 @@
   "notes": "任务以竞赛代码与提交结果为准，复现需要对应数据与计算资源，耗时较长。",
   "alt": [
    "SWE-bench/SWE-bench"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nemo-gym",
@@ -1569,7 +1625,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "内置大量基准任务与沙箱，接入自有任务需要按其环境接口封装，配置步骤较多。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "harbor-eval",
@@ -1587,7 +1644,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "跨多种 Agent 后端配置各异，自建 benchmark 后需维护任务与评分脚本的一致性。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "ifixai",
@@ -1607,7 +1665,8 @@
   "notes": "问题清单依赖参考行为定义，业务流程差异大时需要先写好期望行为基线。",
   "alt": [
    "raga-ai-hub/RagaAI-Catalyst"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openjudge",
@@ -1627,7 +1686,8 @@
   "notes": "评分可作奖励信号接入训练，但其判分口径需要按业务场景校准，默认权重未必贴合。",
   "alt": [
    "llm-as-a-verifier/llm-as-a-verifier"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "agentops",
@@ -1647,7 +1707,8 @@
   "notes": "基础追踪可本地跑，看板与部分托管分析能力依赖其云服务，自托管功能边界需先核对文档。",
   "alt": [
    "traceloop/openllmetry"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "shannon",
@@ -1667,7 +1728,8 @@
   "notes": "AGPL-3.0 商用需注意许可；运行需要 Docker worker 容器，攻击动作仅限自有授权目标。",
   "alt": [
    "0xSteph/pentest-ai"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "agentic-bug-hunter",
@@ -1687,7 +1749,8 @@
   "notes": "发现质量依赖所接扫描器与靶场，输出报告前应人工核实，避免把误报当作可利用漏洞。",
   "alt": [
    "CyberStrikeus/CyberStrike"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "agentdojo",
@@ -1707,7 +1770,8 @@
   "notes": "环境随任务动态生成，攻击路径多样，做防御对照时需固定攻击集与评分口径。",
   "alt": [
    "msoedov/agentic_security"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "exploitgym",
@@ -1727,7 +1791,8 @@
   "notes": "题目来自真实漏洞，复现 exploit 需要编译与调试环境，部分样本难度高、成功率低。",
   "alt": [
    "usestrix/strix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "akto",
@@ -1747,7 +1812,8 @@
   "notes": "开源自托管可跑基础扫描，高级治理与托管能力在其商业侧，OWASP 对照规则需自行维护。",
   "alt": [
    "NVIDIA-NeMo/Guardrails"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lmms-eval",
@@ -1767,7 +1833,8 @@
   "notes": "多模态任务与模型适配多，跑全量需要准备对应图像、视频权重与数据集，配置较重。",
   "alt": [
    "open-compass/VLMEvalKit"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "judgeval",
@@ -1787,7 +1854,8 @@
   "notes": "裁判评分依赖所选评判模型，生产案例不足时归因结论偏粗，OTel 接入需要改造函数调用。",
   "alt": [
    "truera/trulens"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "alpaca-eval",
@@ -1807,7 +1875,8 @@
   "notes": "胜率受回复长度与裁判模型影响，榜单随版本更新，跨版本比较需对齐同一套配置。",
   "alt": [
    "openai/evals"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "bigcode-eval-harness",
@@ -1827,7 +1896,8 @@
   "notes": "代码任务依赖评测沙箱与样例环境，部分数据集体积较大，跑通前先确认运行依赖。",
   "alt": [
    "evalplus/evalplus"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "prompty",
@@ -1847,7 +1917,8 @@
   "notes": "以提示词资产格式为主，一致性校验偏结构层面，真实效果仍需接入业务评测集验证。",
   "alt": [
    "promptfoo/promptfoo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pezzo",
@@ -1867,6 +1938,130 @@
   "notes": "平台化组件需要配套服务与数据库，本地自托管要先算清运维开销；高级能力可能指向云端。",
   "alt": [
    "traceloop/openllmetry"
-  ]
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "human-eval",
+  "name": "HumanEval",
+  "zh": "代码生成评测基准",
+  "repo": "openai/human-eval",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "summary": "OpenAI 函数级代码生成基准，pass@k 的事实标准，后续衍生大量变体。",
+  "tags": [
+   "代码评测",
+   "pass@k",
+   "函数级",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "题目少且污染风险高，配合 EvalPlus 使用。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "mmlu",
+  "name": "MMLU",
+  "zh": "通用知识评测基准",
+  "repo": "cais/mmlu",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "summary": "57 学科多选题综合知识基准，长期作为 LLM 通用能力对照。",
+  "tags": [
+   "综合知识",
+   "多选题",
+   "基准",
+   "英文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "饱和与污染问题明显，看新基准补充。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
+ },
+ {
+  "id": "mmmu",
+  "name": "MMMU",
+  "zh": "多模态大学级推理",
+  "repo": "MMMU/MMMU",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "summary": "大学级多学科多模态理解与推理基准，覆盖图表、公式与图像。",
+  "tags": [
+   "多模态",
+   "推理",
+   "大学级",
+   "基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "难度高，模型间差距要看分学科。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
+ },
+ {
+  "id": "gaia",
+  "name": "GAIA",
+  "zh": "通用 Agent 基准",
+  "repo": "gaia-benchmark/GAIA",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "summary": "面向通用助手与工具使用的 Agent 基准，题目贴近真实信息检索与操作。",
+  "tags": [
+   "Agent",
+   "工具使用",
+   "基准",
+   "真实任务"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需联网与工具环境，评测成本高。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
+ },
+ {
+  "id": "llm-guard",
+  "name": "LLM Guard",
+  "zh": "LLM 输入输出防护",
+  "repo": "protectai/llm-guard",
+  "type": "评测与观测",
+  "sub": "安全与可观测",
+  "summary": "开源 LLM 安全库，覆盖输入过滤、脱敏、提示注入与输出审查。",
+  "tags": [
+   "安全",
+   "Guardrail",
+   "脱敏",
+   "注入检测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "规则型防护有漏报，生产要分层。",
+  "alt": [],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "rebuff",
+  "name": "Rebuff",
+  "zh": "提示注入检测",
+  "repo": "protectai/rebuff",
+  "type": "评测与观测",
+  "sub": "安全与可观测",
+  "summary": "提示注入检测与自加固库，多检测器组合识别恶意输入。",
+  "tags": [
+   "提示注入",
+   "安全",
+   "检测",
+   "红队"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "检测器可被绕过，不能单独当防线。",
+  "alt": [],
+  "scene": "模型与部署"
  }
 ]

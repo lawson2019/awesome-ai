@@ -17,7 +17,8 @@
   "notes": "官方实现不等于生产级，部分 server 仍标 experimental。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-python-sdk",
@@ -37,7 +38,8 @@
   "notes": "低层 API 偏啰嗦，日常开发建议直接上 FastMCP。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-ts-sdk",
@@ -57,7 +59,8 @@
   "notes": "2.x 拆包后有破坏性变更，注意版本。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "fastmcp",
@@ -77,7 +80,8 @@
   "notes": "封装越高，越要回头读一遍协议原文。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-registry",
@@ -97,7 +101,8 @@
   "notes": "生态仍在收敛，很多 server 尚未登记。",
   "alt": [
    "punkpeye/awesome-mcp-servers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-use",
@@ -117,7 +122,8 @@
   "notes": "抽象层较薄，异常处理要自己补。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "context7",
@@ -135,7 +141,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "依赖它的云端索引，私有库覆盖有限。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "github-mcp-server",
@@ -155,7 +162,8 @@
   "notes": "权限范围要给窄，别直接上全仓 token。",
   "alt": [
    "modelcontextprotocol/servers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "playwright-mcp",
@@ -175,7 +183,8 @@
   "notes": "复杂页面仍会卡住，建议配超时与重试。",
   "alt": [
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "serena",
@@ -195,7 +204,8 @@
   "notes": "语言支持取决于 LSP 质量，小众语言体验一般。",
   "alt": [
    "github/github-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-inspector",
@@ -215,7 +225,8 @@
   "notes": "内置的 mcpdo 连接 CLI 仍是 experimental，输出结构后续可能调整。",
   "alt": [
    "modelcontextprotocol/servers"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-go-sdk",
@@ -235,7 +246,8 @@
   "notes": "生态成熟度不及 Python/TS SDK，部分协议新特性跟进相对滞后。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-csharp-sdk",
@@ -255,7 +267,8 @@
   "notes": "以 .NET 8+ 为目标框架，老版本 .NET Framework 项目不能直接套用。",
   "alt": [
    "modelcontextprotocol/typescript-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-rust-sdk",
@@ -275,7 +288,8 @@
   "notes": "API 随协议版本调整较频繁，锁定版本时要逐条对照 changelog。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "microsoft-mcp",
@@ -295,7 +309,8 @@
   "notes": "单仓多 server，发布节奏按子项目走，升级时要分别看各 server 的 changelog。",
   "alt": [
    "awslabs/mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "aws-mcp",
@@ -315,7 +330,8 @@
   "notes": "现行版本只支持 stdio，SSE 已在大版本中移除，Streamable HTTP 仍在开发。",
   "alt": [
    "microsoft/mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "cloudflare-mcp",
@@ -335,7 +351,8 @@
   "notes": "旧 /sse 路径已 410 下线，客户端要改连 /mcp；部分产品功能属付费套餐。",
   "alt": [
    "awslabs/mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "docker-mcp-gateway",
@@ -355,7 +372,8 @@
   "notes": "密钥依赖 Docker Desktop 的 secrets 管理，无头 Linux 环境不能照搬桌面配置。",
   "alt": [
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "metamcp",
@@ -375,7 +393,8 @@
   "notes": "作者公开承认近期维护延迟，目前仅保证合并 PR，新功能排期不确定。",
   "alt": [
    "IBM/mcp-context-forge"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-proxy",
@@ -395,7 +414,8 @@
   "notes": "只做传输层转发，鉴权与工具白名单需要在两侧另行配置。",
   "alt": [
    "docker/mcp-gateway"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-context-forge",
@@ -415,7 +435,8 @@
   "notes": "本地开发也必须配 JWT_SECRET_KEY 与 AUTH_ENCRYPTION_SECRET，缺密钥直接起不来。",
   "alt": [
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-scan",
@@ -433,7 +454,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "扫描会按配置拉起 stdio server 并发出网络请求，评估第三方配置时务必先放进沙箱。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "postgres-mcp",
@@ -453,7 +475,8 @@
   "notes": "SSE 与 HTTP 传输默认不带鉴权，暴露到公网前必须自己再加一层认证。",
   "alt": [
    "benborla/mcp-server-mysql"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mysql-mcp-server",
@@ -473,7 +496,8 @@
   "notes": "默认只读，写操作要靠环境变量显式打开；远程模式用 bearer token 鉴权。",
   "alt": [
    "crystaldba/postgres-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "exa-mcp-server",
@@ -493,7 +517,8 @@
   "notes": "匿名托管版有限流，更高额度与 Exa Agent 能力需要 OAuth 或自备 API key。",
   "alt": [
    "tavily-ai/tavily-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "tavily-mcp",
@@ -513,7 +538,8 @@
   "notes": "必须自备 Tavily API key，按调用量计费，匿名无法直接使用。",
   "alt": [
    "exa-labs/exa-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "browsermcp",
@@ -533,7 +559,8 @@
   "notes": "需要 Node 24 与 Chromium 内核浏览器，Firefox 没有 debugger API 无法支持；扩展首启要手动核对六位码。",
   "alt": [
    "microsoft/playwright-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "browser-tools-mcp",
@@ -553,7 +580,8 @@
   "notes": "要求 Node 22.19 以上；Windows 下 npx 找不到时要改用 cmd /c 调用。",
   "alt": [
    "microsoft/playwright-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-atlassian",
@@ -573,7 +601,8 @@
   "notes": "Cloud 版要个人 API token，Server/Data Center 改用 PAT；权限范围建议给到最小必要。",
   "alt": [
    "larksuite/lark-openapi-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "lark-openapi-mcp",
@@ -593,7 +622,8 @@
   "notes": "以用户身份调用要自建飞书应用并配 OAuth 回调 localhost:3000/callback；版本仍标 Beta，接口可能调整。",
   "alt": [
    "sooperset/mcp-atlassian"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-12306",
@@ -611,7 +641,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "依赖非官方页面接口，12306 改版可能随时失效；运行需 Node 18+，调试模式另需 Node 22.19+。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "antv-chart-mcp",
@@ -629,7 +660,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "默认走公共渲染服务，私有化部署要自配渲染器与 SERVICE_ID；数据出本地需评估。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "rednote-mcp",
@@ -647,7 +679,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "首次 init 扫码登录，cookie 存本地 ~/.mcp/rednote/cookies.json；登录态过期要重新扫码，账号有风控风险。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "wenyan-mcp",
@@ -665,7 +698,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "发布依赖公众号后台登录态，文章先进草稿箱，封面与摘要仍需人工在后台确认。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "figma-context-mcp",
@@ -683,7 +717,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "必须自己在 Figma 后台生成个人 access token；只能读取账号有权限访问的文件。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "word-mcp-server",
@@ -701,7 +736,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "单人维护的社区实现，复杂排版（样式继承、目录域）支持有限，复杂模板要手工补。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-java-sdk",
@@ -721,7 +757,8 @@
   "notes": "要求 Java 17+；低层 API 偏细，Spring AI 工程可优先看其集成封装，新特性跟进要对照 changelog。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "cortex-api-mcp",
@@ -739,7 +776,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "生成质量取决于源规范完整度；规范缺错误模型或鉴权说明时，产出的工具描述要人工补。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "open-connector",
@@ -757,7 +795,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "要求 Node.js 22+；provider 目录来自官方托管 catalog，自托管时可用连接器范围受目录覆盖限制。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "aci",
@@ -775,7 +814,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "开源核心可自托管，部分工具目录与托管服务走商业云；OAuth 授权链路与权限映射需按策略复核。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "nitrostack",
@@ -795,7 +835,8 @@
   "notes": "框架较新，抽象绑定到它的 widget 与 DI 模型；脱离框架后工具定义的迁移成本要提前评估。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcphub-nvim",
@@ -813,7 +854,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只服务 Neovim 生态，需配合聊天类插件使用；Lua 配置与各 server 传输方式要分别核对。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "lean-ctx",
@@ -831,7 +873,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "混合许可，OSS 可本地经 CLI、MCP、hooks 与 proxy 跑；裁剪效果缺公开基准，规则仍在收敛。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "ha-mcp",
@@ -849,7 +892,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "要填 HA 地址与长效令牌；写配置类工具已移到 beta 通道，默认先按只读评估。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "minimax-mcp",
@@ -867,7 +911,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "必须自备 MiniMax API key，语音、图片、视频生成按量计费；工具返回的是云端产物链接。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "markdownify-mcp",
@@ -885,7 +930,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "环境要装 Bun、Node 22、uv 与 Python 3.11+；音频转写另需转写模型，复杂表格易丢结构。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "js-reverse-mcp",
@@ -903,7 +949,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "反检测靠自维护 Patchright fork，强反爬站点还要另接 CloakBrowser 或代理；调试会话状态要自行清理。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "bb-browser",
@@ -923,7 +970,8 @@
   "notes": "站点封装都是非官方逆向页面，登录态与账号有风控风险；Node 18+，建议用独立浏览器配置文件跑。",
   "alt": [
    "BrowserMCP/mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "ghidra-mcp",
@@ -941,7 +989,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "需本机装好 Ghidra 与对应 Python/Java 环境；工具懒加载注册，大工程首次索引耗时明显。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "openserp",
@@ -949,7 +998,7 @@
   "zh": "自建网页搜索",
   "repo": "karust/openserp",
   "type": "工具与协议",
-  "sub": "MCP 服务",
+  "sub": "爬虫与采集",
   "summary": "自托管的多引擎网页搜索，浏览器渲染后返回排序结果与正文 Markdown，可挂 MCP。",
   "tags": [
    "MCP",
@@ -961,7 +1010,8 @@
   "notes": "每个查询都起真实浏览器，资源消耗远大于 API 搜索；搜索引擎反爬升级后对应引擎可能失效。",
   "alt": [
    "tavily-ai/tavily-mcp"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "mcp-memory-service",
@@ -981,7 +1031,8 @@
   "notes": "自带自动归纳，写入前要核对合并结果；存储随使用增长，私有数据不宜接云端实例。",
   "alt": [
    "mem0ai/mem0"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "blender-mcp",
@@ -1001,7 +1052,8 @@
   "notes": "非 Blender 基金会官方插件，需在 Blender 内装对应 Python 扩展；版本错配时桥接连不上。",
   "alt": [
    "CoplayDev/unity-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "next-ai-drawio",
@@ -1019,7 +1071,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "AI 生成的布局需人工微调；桌面端、Web 端与 MCP 三种形态功能不完全对齐。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "unity-mcp",
@@ -1039,7 +1092,8 @@
   "notes": "第三方社区维护，需本机打开 Unity Editor；插件与编辑器版本要对应，旧版本接口可能不兼容。",
   "alt": [
    "ahujasid/mcp-for-blender"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "desktop-commander-mcp",
@@ -1057,7 +1111,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "权限覆盖命令执行与文件写入，等于把本机 shell 交给模型；建议限目录并先审工具白名单。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "zotero-mcp",
@@ -1075,7 +1130,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "依赖本机 Zotero 运行与本地数据库，换电脑要同步库文件；全文解析质量受 PDF 排版影响。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "n8n-mcp",
@@ -1093,7 +1149,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "通过 n8n API key 接入，能改流程定义，生产实例建议先给只读或指向测试环境。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "tradingview-mcp",
@@ -1111,15 +1168,16 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "行情来自非官方连接通道，接口可能随时调整；托管版 TradingMCP 额外计费，自托管只取公开数据。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "casdoor",
   "name": "Casdoor",
   "zh": "身份认证 MCP 网关",
   "repo": "casdoor/casdoor",
-  "type": "工具与协议",
-  "sub": "MCP 开发与生态",
+  "type": "推理与训练",
+  "sub": "服务化与网关",
   "summary": "开源 IAM 服务端，除 OAuth/OIDC/SAML 外也讲 MCP，给 Agent 接入统一身份与鉴权。",
   "tags": [
    "MCP",
@@ -1129,7 +1187,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "主体是身份平台，MCP 只是其接入协议之一；自托管要维护完整用户、组织与策略面，配置成本不低。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "vybe-solana-mcp",
@@ -1147,7 +1206,8 @@
   "host": "no",
   "doclang": "英文",
   "notes": "本仓只存清单与元数据，运行中的远程 server 在另一仓库；工具只读行情与记录，不代签交易。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "archestra",
@@ -1167,7 +1227,8 @@
   "notes": "开源 AGPL 与企业版功能分层，部署要带 SSO、沙箱与观测组件；MCP 注册网关只是其中一个模块。",
   "alt": [
    "IBM/mcp-context-forge"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-toolbox",
@@ -1188,7 +1249,8 @@
   "alt": [
    "crystaldba/postgres-mcp",
    "benborla/mcp-server-mysql"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mobilebuildmcp",
@@ -1209,7 +1271,8 @@
   "alt": [
    "CursorTouch/Windows-MCP",
    "ahujasid/mcp-for-blender"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "xerj",
@@ -1230,7 +1293,8 @@
   "alt": [
    "upstash/context7",
    "exa-labs/exa-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "open-seo-mcp",
@@ -1251,7 +1315,8 @@
   "alt": [
    "tavily-ai/tavily-mcp",
    "exa-labs/exa-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "firecrawl-mcp",
@@ -1272,7 +1337,8 @@
   "alt": [
    "jae-jae/fetcher-mcp",
    "jina-ai/reader"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "fiveire",
@@ -1292,7 +1358,8 @@
   "notes": "工具功能依赖 Python、Node 与 uv 运行时，不装齐工具调不起来；客户端与 MCP server 清单要自行维护。",
   "alt": [
    "mcp-use/mcp-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "aideepin",
@@ -1313,7 +1380,8 @@
   "alt": [
    "dataelement/bisheng",
    "langbot-app/LangBot"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "chrome-devtools-mcp",
@@ -1334,7 +1402,8 @@
   "alt": [
    "microsoft/playwright-mcp",
    "AgentDeskAI/browser-tools-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "codebase-memory-mcp",
@@ -1355,7 +1424,8 @@
   "alt": [
    "oraios/serena",
    "upstash/context7"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "claude-context",
@@ -1376,7 +1446,8 @@
   "alt": [
    "oraios/serena",
    "upstash/context7"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "git-mcp",
@@ -1397,7 +1468,8 @@
   "alt": [
    "upstash/context7",
    "github/github-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "agent-device",
@@ -1418,7 +1490,8 @@
   "alt": [
    "wonderwhy-er/DesktopCommanderMCP",
    "getsentry/MobileBuildMCP"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "wigolo",
@@ -1439,7 +1512,8 @@
   "alt": [
    "exa-labs/exa-mcp-server",
    "tavily-ai/tavily-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "godot-ai-mcp",
@@ -1460,7 +1534,8 @@
   "alt": [
    "CoplayDev/unity-mcp",
    "ahujasid/mcp-for-blender"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "semble",
@@ -1481,7 +1556,8 @@
   "alt": [
    "oraios/serena",
    "DeusData/codebase-memory-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "notion-mcp-server",
@@ -1502,7 +1578,8 @@
   "alt": [
    "github/github-mcp-server",
    "sooperset/mcp-atlassian"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-obsidian",
@@ -1523,7 +1600,8 @@
   "alt": [
    "zilliztech/claude-context",
    "54yyyu/zotero-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "davinci-resolve-mcp",
@@ -1544,7 +1622,8 @@
   "alt": [
    "ahujasid/mcp-for-blender",
    "kajisho5/ffmpeg-skill"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "codegraphcontext-mcp",
@@ -1564,7 +1643,8 @@
   "notes": "建图要跑一遍索引，大型 monorepo 首次耗时不短；图随代码演进需定期重建才不漂移。",
   "alt": [
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "excel-mcp-server",
@@ -1585,7 +1665,8 @@
   "alt": [
    "GongRzhe/Office-Word-MCP-Server",
    "antvis/mcp-server-chart"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "linkedin-mcp-server",
@@ -1606,7 +1687,8 @@
   "alt": [
    "exa-labs/exa-mcp-server",
    "Ryze-AI-Adgent/open-seo-mcp-skills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-feedback-enhanced",
@@ -1627,7 +1709,8 @@
   "alt": [
    "wonderwhy-er/DesktopCommanderMCP",
    "googleapis/mcp-toolbox"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-grafana",
@@ -1648,7 +1731,8 @@
   "alt": [
    "czlonkowski/n8n-mcp",
    "googleapis/mcp-toolbox"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "laravel-boost-mcp",
@@ -1669,7 +1753,8 @@
   "alt": [
    "github/github-mcp-server",
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "google-workspace-mcp",
@@ -1690,7 +1775,8 @@
   "alt": [
    "sooperset/mcp-atlassian",
    "larksuite/lark-openapi-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "freecad-mcp",
@@ -1711,7 +1797,8 @@
   "alt": [
    "ahujasid/mcp-for-blender",
    "CoplayDev/unity-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "fli-flight-mcp",
@@ -1732,7 +1819,8 @@
   "alt": [
    "Joooook/12306-mcp",
    "exa-labs/exa-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "arxiv-mcp-server",
@@ -1753,7 +1841,8 @@
   "alt": [
    "54yyyu/zotero-mcp",
    "Orchestra-Research/AI-Research-SKILLs"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "paper-search-mcp",
@@ -1773,7 +1862,8 @@
   "notes": "免费优先策略下部分付费期刊取不到全文；检索召回偏宽，相关性需要 Agent 二次筛选。",
   "alt": [
    "54yyyu/zotero-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "dbhub-mcp",
@@ -1794,7 +1884,8 @@
   "alt": [
    "crystaldba/postgres-mcp",
    "benborla/mcp-server-mysql"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "code-review-graph",
@@ -1814,7 +1905,8 @@
   "notes": "建图占本地存储，分支切换后要重算；图覆盖不到的生成代码仍需全文检索兜底。",
   "alt": [
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcpo",
@@ -1835,7 +1927,8 @@
   "alt": [
    "sparfenyuk/mcp-proxy",
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "fastapi-mcp",
@@ -1856,7 +1949,8 @@
   "alt": [
    "jlowin/fastmcp",
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "gemini-notebook-mcp",
@@ -1876,7 +1970,8 @@
   "notes": "走非官方 Google 登录，凭据加密存本机钥匙串，账号受 Google 风控与改版影响；不支持离线库。",
   "alt": [
    "54yyyu/zotero-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "socraticode",
@@ -1896,7 +1991,8 @@
   "notes": "AGPL-3.0 传染性强，网络服务化要开源衍生代码；大仓首次建索引耗时，冷门语言解析会退化。",
   "alt": [
    "oraios/serena"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "unreal-mcp",
@@ -1917,7 +2013,8 @@
   "alt": [
    "CoplayDev/unity-mcp",
    "hi-godot/godot-ai"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "jcodemunch-mcp",
@@ -1938,7 +2035,8 @@
   "alt": [
    "oraios/serena",
    "MinishLab/semble"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "wordpress-mcp-adapter",
@@ -1959,7 +2057,8 @@
   "alt": [
    "makenotion/notion-mcp-server",
    "GongRzhe/Office-Word-MCP-Server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "search2ai",
@@ -1980,7 +2079,8 @@
   "alt": [
    "upstash/context7",
    "exa-labs/exa-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "korean-law-mcp",
@@ -1998,7 +2098,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "数据源为韩国政府公开接口，条文更新与接口可用性依赖对方；结论不能替代执业律师的正式法律意见。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "radar-mcp",
@@ -2018,7 +2119,8 @@
   "notes": "Agent 能读到集群资源状态，写操作与变更仍受你配置的 kubeconfig 权限约束，先给最小权限再接入。",
   "alt": [
    "grafana/mcp-grafana"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "jadx-ai-mcp",
@@ -2038,7 +2140,8 @@
   "notes": "面向授权样本与安全研究场景，分析受混淆与加固程度影响；请勿用于未授权应用的破解或绕过。",
   "alt": [
    "bethington/ghidra-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "x64dbg-mcp-server",
@@ -2058,7 +2161,8 @@
   "notes": "需要在 Windows 调试环境内加载对应插件并保持调试器开启，反汇编与内存解读仍需人工复核结论。",
   "alt": [
    "bethington/ghidra-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "engram",
@@ -2079,7 +2183,8 @@
   "alt": [
    "doobidoo/mcp-memory-service",
    "mem0ai/mem0"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "meigen-design-mcp",
@@ -2097,7 +2202,8 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "生图与生视频走外部模型接口，需自备对应 Key 并按调用计费；可交互界面随客户端支持程度不同。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "godot-mcp",
@@ -2118,7 +2224,8 @@
   "alt": [
    "hi-godot/godot-ai",
    "CoplayDev/unity-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "kordoc",
@@ -2139,7 +2246,8 @@
   "alt": [
    "GongRzhe/Office-Word-MCP-Server",
    "haris-musa/excel-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-php-sdk",
@@ -2160,7 +2268,8 @@
   "alt": [
    "modelcontextprotocol/python-sdk",
    "modelcontextprotocol/java-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-swift-sdk",
@@ -2180,7 +2289,8 @@
   "notes": "主要面向 Apple 生态，跨平台服务端能力有限；许可标注不完整，分发前需确认官方授权条款。",
   "alt": [
    "modelcontextprotocol/typescript-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-kotlin-sdk",
@@ -2201,7 +2311,8 @@
   "alt": [
    "modelcontextprotocol/java-sdk",
    "modelcontextprotocol/typescript-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-ui",
@@ -2221,7 +2332,8 @@
   "notes": "组件能否内联渲染取决于客户端对 MCP Apps 的支持程度，老版本客户端只能退回普通工具调用。",
   "alt": [
    "mcp-use/mcp-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "xmcp",
@@ -2242,7 +2354,8 @@
   "alt": [
    "jlowin/fastmcp",
    "mcp-use/mcp-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "supergateway",
@@ -2262,7 +2375,8 @@
   "notes": "转发层本身不带鉴权与加密，公网暴露时要额外套反向代理和访问控制，避免工具被任意调用。",
   "alt": [
    "sparfenyuk/mcp-proxy"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "unla",
@@ -2282,7 +2396,8 @@
   "notes": "项目仍在快速迭代，向后兼容不做百分百保证；接口鉴权与参数映射需要按 API 文档逐项配置。",
   "alt": [
    "mcp-use/mcp-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcphub",
@@ -2302,7 +2417,8 @@
   "notes": "作为统一入口需要维护服务清单与鉴权配置，接入的工具权限越大，控制面自身的安全边界越要收紧。",
   "alt": [
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "jarvis-registry",
@@ -2322,7 +2438,8 @@
   "notes": "定位企业内网接入场景，身份与权限体系需要对接组织目录；开源版与商业版能力边界以官方文档为准。",
   "alt": [
    "modelcontextprotocol/registry"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-gateway-registry",
@@ -2343,7 +2460,8 @@
   "alt": [
    "modelcontextprotocol/registry",
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "buildwithclaude",
@@ -2363,7 +2481,8 @@
   "notes": "收录内容多为社区第三方项目，质量与维护状态参差，安装前需逐条核查权限与更新情况。",
   "alt": [
    "agentskills/agentskills"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "drawio-mcp",
@@ -2381,7 +2500,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "图表结构与连线仍需人工检查可读性；服务依赖本地 draw.io 编辑器运行，浏览器版能力受限。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "talk-to-figma-mcp",
@@ -2401,7 +2521,8 @@
   "notes": "写操作受 Figma 文件权限与节点结构约束，批量改稿前先备份；接入需完成 Figma 侧授权。",
   "alt": [
    "GLips/Figma-Context-MCP"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "excalidraw-mcp",
@@ -2419,7 +2540,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "交互界面依赖客户端对 MCP Apps 的支持，不支持时只能退回普通工具调用；许可标注不完整，商用前核对。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "supabase-mcp",
@@ -2437,7 +2559,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "可接云端 Supabase 项目，自托管 Supabase 需自行部署；写库操作要按最小权限配置数据库角色。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "kubernetes-mcp-server",
@@ -2455,7 +2578,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "Agent 可用操作受 kubeconfig 权限约束，生产集群建议只读接入；敏感变更仍需人工复核后执行。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "gitlab-mcp",
@@ -2475,7 +2599,8 @@
   "notes": "工具数量多，token 开销随发现工具增长；写操作需配置对应项目权限令牌，注意令牌过期与 scope。",
   "alt": [
    "github/github-mcp-server"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "ida-pro-mcp",
@@ -2495,7 +2620,8 @@
   "notes": "需自备合法授权的 IDA Pro 环境，结论供授权样本研究使用；反汇编解读仍需安全人员复核。",
   "alt": [
    "bethington/ghidra-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "matlab-mcp-server",
@@ -2513,7 +2639,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "运行端需安装 MATLAB 并持有有效许可，计算环境与工具箱版本会影响可调用函数范围。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "mongodb-mcp-server",
@@ -2533,7 +2660,8 @@
   "notes": "可连本地库或 Atlas 云实例，连接凭证需按最小权限发放；聚合与查询性能受数据量与索引设计影响。",
   "alt": [
    "crystaldba/postgres-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "brave-search-mcp-server",
@@ -2554,7 +2682,8 @@
   "alt": [
    "exa-labs/exa-mcp-server",
    "tavily-ai/tavily-mcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mslearn-mcp",
@@ -2574,7 +2703,8 @@
   "notes": "数据源为微软在线文档，离线环境不可用；文档更新节奏快，引用 API 时仍需核对对应版本页面。",
   "alt": [
    "upstash/context7"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-go-mark3labs",
@@ -2594,7 +2724,8 @@
   "notes": "第三方实现，与官方协议版本的跟进节奏需留意；复杂传输与授权流程要按文档自行接入。",
   "alt": [
    "modelcontextprotocol/go-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "ruby-fast-mcp",
@@ -2614,7 +2745,8 @@
   "notes": "社区第三方实现，生态与示例少于主流语言 SDK；协议新特性的支持进度需对照仓库更新记录。",
   "alt": [
    "modelcontextprotocol/python-sdk"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcporter",
@@ -2634,7 +2766,8 @@
   "notes": "定位是把 MCP 工具带进脚本侧运行，服务端开发仍需另选框架；远端服务连接配置要自行管理。",
   "alt": [
    "mcp-use/mcp-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "arcade-mcp",
@@ -2654,7 +2787,8 @@
   "notes": "部分托管能力依赖 Arcade 平台目录，自建工具的鉴权与部署需对照官方文档配置。",
   "alt": [
    "jlowin/fastmcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcp-remote-bridge",
@@ -2674,7 +2808,8 @@
   "notes": "转发链路的鉴权与加密需按部署环境配置，公网开放时要额外限制来源，避免工具被未授权调用。",
   "alt": [
    "sparfenyuk/mcp-proxy"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcpjungle",
@@ -2694,7 +2829,8 @@
   "notes": "作为统一入口需要维护服务清单与连接配置，接入工具的权限越大，网关自身边界越要收紧。",
   "alt": [
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "mcpm-sh",
@@ -2714,7 +2850,8 @@
   "notes": "远程源收录内容质量参差，安装第三方服务前需核查其权限与维护状态；配置档切换注意环境隔离。",
   "alt": [
    "modelcontextprotocol/registry"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "toolhive",
@@ -2734,6 +2871,27 @@
   "notes": "面向平台工程场景，部署与策略配置需要 K8s 与运维基础；单机轻量使用略显偏重。",
   "alt": [
    "metatool-ai/metamcp"
-  ]
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "stripe-agent-toolkit",
+  "name": "Stripe Agent Toolkit",
+  "zh": "Stripe 支付 Agent 工具包",
+  "repo": "stripe/agent-toolkit",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "Stripe 官方支付域 Agent 工具包，封装客户、账单、支付链接等 API 为工具。",
+  "tags": [
+   "支付",
+   "Stripe",
+   "官方",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "涉及真实资金，先在测试模式验证。",
+  "alt": [],
+  "scene": "数据与自动化"
  }
 ]

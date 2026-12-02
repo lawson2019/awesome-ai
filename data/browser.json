@@ -17,7 +17,8 @@
   "notes": "页面结构一变就容易点错，生产要加断言和重试，别把关键流程裸交给它。",
   "alt": [
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "stagehand",
@@ -35,7 +36,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "复杂交互仍要手写 action，纯自然语言只覆盖常见路径，别指望全自动。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "skyvern",
@@ -53,7 +55,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "每一步都调视觉模型，批量任务成本比写脚本高一个量级，先算账再上。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "crawl4ai",
@@ -73,7 +76,8 @@
   "notes": "反爬站点要自己配代理和指纹，默认配置跑不动大站，别拿它硬刚 Cloudflare。",
   "alt": [
    "firecrawl/firecrawl"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "firecrawl",
@@ -91,7 +95,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自托管要 Redis 加 Playwright，机器开销不小；云版按页计费，抓大站先估算。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "jina-reader",
@@ -109,7 +114,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "云端服务有速率限制，开源版只是简化实现，复杂页面效果差一截。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "scrapegraph-ai",
@@ -127,7 +133,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "每页都过一遍模型，页数一多账单比写 CSS 选择器贵得多。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "open-interpreter",
@@ -145,7 +152,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "默认权限很大，必须放容器里跑；Windows 上体验明显弱于 macOS。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "mobile-agent",
@@ -163,7 +171,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "要真机或模拟器加 ADB，长链路任务成功率还不稳定，只能当实验。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "ui-tars-desktop",
@@ -183,7 +192,8 @@
   "notes": "桌面端与 UI-TARS 模型配套使用，跨应用操作的稳定性受屏幕分辨率与控件样式影响。",
   "alt": [
    "microsoft/OmniParser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "omniparser",
@@ -203,7 +213,8 @@
   "notes": "需下载视觉模型权重，本地推理建议带 GPU；只出元素框，动作执行要另配 Agent。",
   "alt": [
    "bytedance/UI-TARS-desktop"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "agent-zero",
@@ -221,7 +232,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "桌面组件跑在 Docker 沙箱里，挂载本机文件要手动授权；模型需自备 API key。",
-  "alt": []
+  "alt": [],
+  "scene": "编程开发"
  },
  {
   "id": "llm-scraper",
@@ -241,7 +253,8 @@
   "notes": "每页都要过一遍模型，批量抓取的模型成本不低；字段名选错时抽取结果会静默缺失，需要加校验。",
   "alt": [
    "raznem/parsera"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "apify-mcp-server",
@@ -259,7 +272,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "需要 Apify 账号和 Token，Actor 在云端按运行计费；自写抓取能力仍受平台配额与目标站点反爬限制。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "cyberscraper-2077",
@@ -277,7 +291,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "开源模型抽取效果依赖本机算力和提示词调优；带 GUI 适合轻量采集，大规模并发与反爬要另加代理和队列。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "crw",
@@ -297,7 +312,8 @@
   "notes": "本地二进制功能有限，完整渲染与反爬能力走托管 API 按额度计费；AGPL 许可，自托管前先确认条款。",
   "alt": [
    "firecrawl/firecrawl"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "parsera",
@@ -315,7 +331,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "GPL-2.0 许可，闭源商用需评估合规；动态渲染页面要自己接 Playwright 会话，抽取准确率依赖所选模型。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "fetcher-mcp",
@@ -333,7 +350,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "只取页面内容，不保留登录态和交互流程；渲染等待时长需按页面调，SPA 慢加载内容可能抓不全。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "agentql",
@@ -353,7 +371,8 @@
   "notes": "云端查询接口按用量计费，本地 SDK 仍要自己跑浏览器；选择器靠查询语句维护，页面大改后需重新调试。",
   "alt": [
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "webclaw",
@@ -373,7 +392,8 @@
   "notes": "AGPL-3.0 许可，商用集成要看条款；JS 重渲染页面仍需自带浏览器渲染链路，反爬站点要另配代理。",
   "alt": [
    "jina-ai/reader"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "douyin-tiktok-download-api",
@@ -393,7 +413,8 @@
   "notes": "平台接口与反爬随时变动，身份池需自行维护；抓取内容的版权与用途由使用者自行承担。",
   "alt": [
    "unclecode/crawl4ai"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "trendradar",
@@ -411,7 +432,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "各平台数据源稳定性不一，失效需手动补源；AI 简报质量取决于所接模型，GPL-3.0 协议注意分发要求。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "moli",
@@ -431,7 +453,8 @@
   "notes": "表格、公式等复杂页面的抽取质量仍落后 Chromium；兼容通过率随版本波动，关键流程需要自行复测。",
   "alt": [
    "lightpanda-io/browser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "crawlee",
@@ -451,7 +474,8 @@
   "notes": "浏览器方案仍依赖 Chromium 与对应驱动版本；大站反爬要自己配代理池和指纹，默认配置过不了强风控。",
   "alt": [
    "unclecode/crawl4ai"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "browser-skill",
@@ -469,7 +493,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "操作走本机浏览器，任务标签可借可还；页面控件读不到时需要人工接管，任务回放仅存单段 MP4。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "playwriter",
@@ -487,7 +512,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "连的是本机常驻 Chrome，杀进程或换 Profile 会话就丢；沙箱片段能力受 Playwright API 边界限制。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "obscura",
@@ -505,7 +531,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "原生渲染对站点特性的覆盖按构建版本有差异，WebGL 等能力有限制；反检测指纹仍可能被新版风控识别。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "nanobrowser",
@@ -525,7 +552,8 @@
   "notes": "扩展跑在真实浏览器里，登录态和 Cookie 都在本机；本地小模型上下文要留够 16k 以上，简单任务才稳。",
   "alt": [
    "browser-use/browser-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "stealth-browser-mcp",
@@ -543,7 +571,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "基于 nodriver 绕风控，Cloudflare 等强验证仍可能弹验证码；坐标和 DOM 定位随页面改版容易失效。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "lightpanda",
@@ -563,7 +592,8 @@
   "notes": "不是 Chromium 分叉，部分现代 JS 框架和 WebGL 支持不全，复杂站点要先跑兼容性再上生产。",
   "alt": [
    "lexmount/moli"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "page-agent",
@@ -583,7 +613,8 @@
   "notes": "纯文本定位读不到 Canvas 或自绘控件；跨标签任务要装扩展，自带 MCP 服务仍处 Beta。",
   "alt": [
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "ai-goofish-monitor",
@@ -601,7 +632,8 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "依赖闲鱼登录态 Cookie，风控和验证码出现时流程会断；页面改版后选择器要跟着改，频繁操作易触发账号限制。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "ego-lite",
@@ -619,7 +651,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "Agent 能读到你的登录态和标签页，误操作会影响真实账号；客户端目前以 macOS 安装包为主。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "agent-browser",
@@ -639,7 +672,8 @@
   "notes": "只暴露无障碍树里读得到的控件，纯 Canvas 或自绘页面定位不到；下一步动作仍要 Agent 自己规划。",
   "alt": [
    "nanobrowser/nanobrowser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "agent-desktop",
@@ -657,7 +691,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "靠无障碍树读控件，自绘界面和游戏读不到元素；跨平台覆盖程度不一，部分功能需手动开辅助权限。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "computer-use-ootb",
@@ -675,7 +710,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "演示任务偏研究场景，长流程稳定性一般；本地模型需要 GPU，接云端模型则要自备 API 额度。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "ghost-os",
@@ -693,7 +729,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "仅支持 macOS 14 以上，靠无障碍树识别控件；授权后 Agent 对桌面操作范围较大，需要自行限制边界。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "showui",
@@ -713,7 +750,8 @@
   "notes": "需下载模型权重，本地推理建议带 GPU；只出元素框和动作，任务规划与重试要另配上层 Agent。",
   "alt": [
    "microsoft/OmniParser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "agent-s",
@@ -731,7 +769,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "本机模式要跑视觉模型，显存吃紧时速度很慢；跨应用长链路成功率受界面样式和分辨率影响。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "open-computer-use",
@@ -749,7 +788,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "桌面环境跑在 E2B 云端沙箱，实例按时计费；接本地模型要自备推理能力，沙箱外的本机文件默认访问不到。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "mai-ui",
@@ -767,7 +807,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "模型侧重界面感知与动作预测，工程化执行链路要自己搭；小尺寸模型在复杂页面上的定位准确率有限。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "windows-mcp",
@@ -785,7 +826,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "只覆盖 Windows，截图坐标系受 DPI 缩放影响容易点偏；需授予辅助功能权限，部分新版控件识别不全。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "longhorizon-harness",
@@ -803,7 +845,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "外壳依赖 Claude Code、Codex 等宿主 Agent，自身不提供模型；长时间运行的状态校验和审计规则要自行配置。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "turix-cua",
@@ -821,7 +864,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "视觉定位受屏幕分辨率与控件缩放影响，坐标偏移会连锁走错步；复杂跨应用流程仍需人工兜底。",
-  "alt": []
+  "alt": [],
+  "scene": "数据与自动化"
  },
  {
   "id": "fara",
@@ -841,7 +885,8 @@
   "notes": "模型只出感知和动作建议，落地要另接执行环境；27B 本地推理建议带 GPU，评测成绩不等于真实任务成功率。",
   "alt": [
    "showlab/ShowUI"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "roubao",
@@ -859,7 +904,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "首次配置仍需 Mac 加 USB 授权，仅支持 iOS 26 以上；界面控制受系统授权范围约束，仓库为 AGPL 许可。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "andee",
@@ -877,7 +923,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "需手动授予无障碍和悬浮窗权限，记忆与密钥留在本机；高版本系统对后台无障碍服务有限制，跨 App 操作可能被打断。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "mobile-mcp",
@@ -897,7 +944,8 @@
   "notes": "真机和模拟器要自己接 ADB 或 XCTest 环境；截图坐标受分辨率和缩放影响，跨机型适配需逐一验证。",
   "alt": [
    "software-mansion/argent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "argent",
@@ -915,7 +963,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "面向调试与自动化场景，真机能力有限；安卓 TV、Apple TV 等外设需要对应开发环境和签名配置。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "mobile-use",
@@ -933,7 +982,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "依赖视觉模型读屏，截图分辨率与字体缩放会影响点击定位；设备连接和模型 API 需自备，部分 App 有权限限制。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "mobilerun",
@@ -951,7 +1001,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "需要真机或模拟器接入，设备集群和并发要自己搭；长链路任务在不同 App 间跳转时成功率波动较大。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "scrapling",
@@ -972,7 +1023,8 @@
   "alt": [
    "unclecode/crawl4ai",
    "ScrapeGraphAI/Scrapegraph-ai"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "maxun",
@@ -993,7 +1045,8 @@
   "alt": [
    "firecrawl/firecrawl",
    "mishushakov/llm-scraper"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "pinchtab",
@@ -1014,7 +1067,8 @@
   "alt": [
    "browser-use/browser-use",
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "browserless",
@@ -1035,7 +1089,8 @@
   "alt": [
    "vercel-labs/agent-browser",
    "browser-use/browser-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "playwright",
@@ -1056,7 +1111,8 @@
   "alt": [
    "browser-use/browser-use",
    "vercel-labs/agent-browser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "cc-haha",
@@ -1077,7 +1133,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "automate-assistant",
@@ -1098,28 +1155,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "mem0ai/mem0"
-  ]
- },
- {
-  "id": "robotgo",
-  "name": "RobotGo",
-  "zh": "Go 桌面 RPA",
-  "repo": "go-vgo/robotgo",
-  "type": "工具与协议",
-  "sub": "电脑操作",
-  "summary": "Go 原生跨平台桌面自动化库，控制键鼠、读屏、取窗口与位图，可作为 Computer Use 的底层操作层。",
-  "tags": [
-   "RPA",
-   "键鼠控制",
-   "跨平台"
   ],
-  "host": "yes",
-  "doclang": "双语",
-  "notes": "只发操作指令不内置模型，屏幕理解与动作规划要另外接 AI，各平台 API 覆盖有差异。",
-  "alt": [
-   "e2b-dev/open-computer-use",
-   "microsoft/OmniParser"
-  ]
+  "scene": "编程开发"
  },
  {
   "id": "lamda",
@@ -1140,28 +1177,8 @@
   "alt": [
    "minitap-ai/mobile-use",
    "X-PLUG/MobileAgent"
-  ]
- },
- {
-  "id": "appium",
-  "name": "Appium",
-  "zh": "跨端应用自动化",
-  "repo": "appium/appium",
-  "type": "Agent",
-  "sub": "移动端 Agent",
-  "summary": "基于 W3C WebDriver 的跨平台应用自动化框架，驱动原生、混合与移动网页应用做 UI 操作与校验。",
-  "tags": [
-   "应用自动化",
-   "WebDriver",
-   "跨平台"
   ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "面向测试自动化，本身没有 LLM 决策；跑真机或模拟器还要配各平台驱动与环境。",
-  "alt": [
-   "mobile-next/mobile-mcp",
-   "droidrun/mobilerun"
-  ]
+  "scene": "工作与生活"
  },
  {
   "id": "cua",
@@ -1182,7 +1199,8 @@
   "alt": [
    "e2b-dev/open-computer-use",
    "showlab/computer_use_ootb"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "gemini-computer-use",
@@ -1203,7 +1221,8 @@
   "alt": [
    "e2b-dev/open-computer-use",
    "showlab/computer_use_ootb"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "everywhere-assistant",
@@ -1224,7 +1243,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "openagent",
@@ -1245,7 +1265,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "skill-recorder",
@@ -1266,7 +1287,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "screenpipe",
@@ -1287,7 +1309,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "atomic-agent",
@@ -1308,7 +1331,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "e2b-dev/open-computer-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "desktop-companion-b",
@@ -1329,7 +1353,8 @@
   "alt": [
    "vercel-labs/agent-desktop",
    "showlab/computer_use_ootb"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "lavague",
@@ -1350,7 +1375,8 @@
   "alt": [
    "browser-use/browser-use",
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "artemis",
@@ -1371,7 +1397,8 @@
   "alt": [
    "minitap-ai/mobile-use",
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "mika-android",
@@ -1392,7 +1419,8 @@
   "alt": [
    "minitap-ai/mobile-use",
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "mobile-agent-testers",
@@ -1413,7 +1441,8 @@
   "alt": [
    "minitap-ai/mobile-use",
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "dsh-windows-mcp",
@@ -1434,7 +1463,8 @@
   "alt": [
    "mobile-next/mobile-mcp",
    "vercel-labs/agent-desktop"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "opencli",
@@ -1455,7 +1485,8 @@
   "alt": [
    "browser-use/browser-use",
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "openbrowser",
@@ -1476,7 +1507,8 @@
   "alt": [
    "browser-use/browser-use",
    "nanobrowser/nanobrowser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "steel-browser",
@@ -1497,7 +1529,8 @@
   "alt": [
    "browserless/browserless",
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "lcu",
@@ -1518,7 +1551,8 @@
   "alt": [
    "showlab/computer_use_ootb",
    "google-gemini/computer-use-preview"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "terminator-cua",
@@ -1539,7 +1573,8 @@
   "alt": [
    "CursorTouch/Windows-MCP",
    "trycua/cua"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "e2b-desktop",
@@ -1560,7 +1595,8 @@
   "alt": [
    "e2b-dev/E2B",
    "daytonaio/daytona"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "autocua",
@@ -1581,7 +1617,8 @@
   "alt": [
    "OpenInterpreter/open-interpreter",
    "Sylinko/Everywhere"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "clawgui",
@@ -1602,7 +1639,8 @@
   "alt": [
    "bytedance/UI-TARS-desktop",
    "showlab/ShowUI"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "typesafe-cua",
@@ -1623,7 +1661,8 @@
   "alt": [
    "screenpipe/screenpipe",
    "AtomicBot-ai/atomic-agent"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "operit",
@@ -1644,7 +1683,8 @@
   "alt": [
    "X-PLUG/MobileAgent",
    "wangzan101/Mika"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "mobiagent",
@@ -1665,7 +1705,8 @@
   "alt": [
    "minitap-ai/mobile-use",
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "easyspider",
@@ -1686,28 +1727,8 @@
   "alt": [
    "getmaxun/maxun",
    "D4Vinci/Scrapling"
-  ]
- },
- {
-  "id": "spider-flow",
-  "name": "SpiderFlow",
-  "zh": "流程图画爬虫平台",
-  "repo": "ssssssss-team/spider-flow",
-  "type": "工具与协议",
-  "sub": "爬虫与采集",
-  "summary": "以流程图拖拽定义爬虫，支持 XPath、CSS、正则混搭提取，接数据源与 SQL 落库。",
-  "tags": [
-   "爬虫平台",
-   "流程图",
-   "规则提取"
   ],
-  "host": "yes",
-  "doclang": "中文",
-  "notes": "架构偏传统 Web 平台，反爬对抗与动态渲染能力有限；插件生态更新较慢。",
-  "alt": [
-   "unclecode/crawl4ai",
-   "ScrapeGraphAI/Scrapegraph-ai"
-  ]
+  "scene": "数据与自动化"
  },
  {
   "id": "trafilatura",
@@ -1728,7 +1749,8 @@
   "alt": [
    "jina-ai/reader",
    "firecrawl/firecrawl"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "magnitude-browser-agent",
@@ -1749,7 +1771,8 @@
   "alt": [
    "browser-use/browser-use",
    "nanobrowser/nanobrowser"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "cogagent",
@@ -1770,7 +1793,8 @@
   "alt": [
    "trycua/cua",
    "CursorTouch/Windows-MCP"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "ui-venus",
@@ -1791,7 +1815,8 @@
   "alt": [
    "trycua/cua",
    "minitap-ai/mobile-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "anakin",
@@ -1812,7 +1837,8 @@
   "alt": [
    "firecrawl/firecrawl",
    "ScrapeGraphAI/Scrapegraph-ai"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "shortest",
@@ -1832,7 +1858,8 @@
   "notes": "测试执行走 Anthropic Claude 模型，跑长流程测试账单随步骤数增长；2FA 与邮件校验需额外配置。",
   "alt": [
    "browser-use/browser-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "e2e-test",
@@ -1852,15 +1879,16 @@
   "notes": "代理驱动步骤的稳定性取决于模型与页面可访问性，复杂断言仍要写定位器；BYO 模型费用自理。",
   "alt": [
    "browserbase/stagehand"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "local-file-organizer",
   "name": "Local File Organizer",
   "zh": "本地文件整理代理",
   "repo": "QiuYannnn/Local-File-Organizer",
-  "type": "工具与协议",
-  "sub": "电脑操作",
+  "type": "Agent",
+  "sub": "个人助理",
   "summary": "完全在本机运行的 AI 文件整理助手，默认本地 3B 模型分类归档图片、文档与表格，数据不上云。",
   "tags": [
    "本地整理",
@@ -1872,7 +1900,8 @@
   "notes": "默认 3B 本地模型分类准确度有限，Copilot 人工确认模式尚在规划；大目录首次扫描耗时。",
   "alt": [
    "OpenInterpreter/open-interpreter"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "phoneclaw",
@@ -1892,7 +1921,8 @@
   "notes": "仅 iOS 17 以上，能力围绕手机端技能与远端推理；安卓与桌面覆盖尚在路线图中。",
   "alt": [
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "anycrawl",
@@ -1912,7 +1942,8 @@
   "notes": "采集范围与合规需自行遵守目标站点条款；动态渲染与反爬场景可能需要补充浏览器后端。",
   "alt": [
    "unclecode/crawl4ai"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "memoh-agents",
@@ -1932,7 +1963,8 @@
   "notes": "默认提供托管云电脑，自托管需自备宿主机与隔离环境；代理执行能力取决于外接模型与内置代理配置。",
   "alt": [
    "OpenInterpreter/open-interpreter"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "webcmd",
@@ -1952,7 +1984,8 @@
   "notes": "记忆层依赖代理过往访问积累，新站点初期仍需重新探索；浏览器控制需配合对应代理运行。",
   "alt": [
    "browser-use/browser-use"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "openadapt",
@@ -1972,7 +2005,8 @@
   "notes": "界面元素随系统与应用版本变化会导致回放失配；内置模型能力有限，复杂流程需外接更强模型。",
   "alt": [
    "OpenInterpreter/open-interpreter"
-  ]
+  ],
+  "scene": "数据与自动化"
  },
  {
   "id": "omnibot",
@@ -1992,7 +2026,8 @@
   "notes": "本地模式能力受手机端模型限制，复杂任务需外接云端模型；部分系统级能力依赖安卓权限授予。",
   "alt": [
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "sim-use",
@@ -2012,7 +2047,8 @@
   "notes": "覆盖模拟器与真机调试场景，动作执行仍需外接代理决策；不同平台控件层级解析存在差异。",
   "alt": [
    "X-PLUG/MobileAgent"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "watercrawl",
@@ -2032,6 +2068,147 @@
   "notes": "本地 Docker 部署需配齐队列与存储；反爬站点的稳定性与抽取准确率受目标页面结构影响。",
   "alt": [
    "unclecode/crawl4ai"
-  ]
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "midscene",
+  "name": "Midscene.js",
+  "zh": "自然语言 Web 自动化",
+  "repo": "web-infra-dev/midscene",
+  "type": "工具与协议",
+  "sub": "浏览器操作",
+  "summary": "用自然语言驱动浏览器与 UI 自动化，字节系开源，支持断言与可视化报告。",
+  "tags": [
+   "浏览器",
+   "自然语言",
+   "UI自动化",
+   "字节"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "复杂页面要配选择器与重试。",
+  "alt": [],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "webvoyager",
+  "name": "WebVoyager",
+  "zh": "端到端 Web Agent 基线",
+  "repo": "MinorJerry/WebVoyager",
+  "type": "工具与协议",
+  "sub": "浏览器操作",
+  "summary": "用真实网站评测端到端 Web Agent 的经典基线，覆盖多站点任务。",
+  "tags": [
+   "WebAgent",
+   "评测",
+   "浏览器",
+   "基线"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖外部网站，复现要固定环境。",
+  "alt": [],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "self-operating-computer",
+  "name": "Self-Operating Computer",
+  "zh": "视觉键鼠闭环",
+  "repo": "OthersideAI/self-operating-computer",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "让多模态模型看屏幕、动键鼠完成桌面任务的早期开源实现。",
+  "tags": [
+   "ComputerUse",
+   "视觉",
+   "键鼠",
+   "桌面"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "稳定性与安全边界有限，适合实验。",
+  "alt": [],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "cli-anything",
+  "name": "CLI-Anything",
+  "zh": "让软件变成 Agent 原生 CLI",
+  "repo": "HKUDS/CLI-Anything",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "把任意 CLI 软件封装成 Agent 可调用的原生工具，配套 CLI-Hub 索引。",
+  "tags": [
+   "CLI",
+   "Agent原生",
+   "工具封装",
+   "Hub"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "封装质量看原 CLI 的交互设计。",
+  "alt": [],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "rea",
+  "name": "REA",
+  "zh": "Agent 逆向工程",
+  "repo": "morluto/rea",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "用 Agent 从 App 行为一路逆向到原生二进制，覆盖抓包、反编译与动态调试。",
+  "tags": [
+   "逆向",
+   "反编译",
+   "二进制",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅用于授权目标，注意法律边界。",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "openmausbot",
+  "name": "OpenMausBot",
+  "zh": "带虚拟机的 Bot 平台",
+  "repo": "milind-soni/OpenMausBot",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "给 Bot 一台可用虚拟机的开源平台，支持桌面操作与任务执行。",
+  "tags": [
+   "Bot",
+   "虚拟机",
+   "桌面",
+   "自动化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "隔离与安全策略要自行加固。",
+  "alt": [],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "bytebot",
+  "name": "Bytebot",
+  "zh": "自托管桌面 Agent",
+  "repo": "bytebot-ai/bytebot",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "在容器化 Linux 桌面里用自然语言完成电脑任务的自托管 Agent。",
+  "tags": [
+   "桌面Agent",
+   "容器",
+   "自托管",
+   "ComputerUse"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "项目更新放缓，生产需评估维护度。",
+  "alt": [],
+  "scene": "数据与自动化"
  }
 ]
