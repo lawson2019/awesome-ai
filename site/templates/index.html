@@ -23,7 +23,7 @@
     </div>
     <div class="side-group side-note">
       <h4 class="side-title">怎么用</h4>
-      <p>侧栏可切换「按类型 / 按场景」；场景是横切视图，可与类型、质量筛选叠加。三个筛选：近 30 天更新、1 万星以上、上过日/周/月增速榜前 30。</p>
+      <p>侧栏可切换「按类型 / 按场景」；场景是横切视图，可与类型、硬指标叠加。选类型后出现二级分类。三个硬指标：近 30 天更新、1 万星以上、上过日/周/月增速榜前 30。</p>
     </div>
   </aside>
 
@@ -32,7 +32,7 @@
       <img class="hero-art" src="{{ base }}/assets/hero-pixel.svg" alt="" width="288" height="224" loading="eager">
       <p class="kicker">PIXEL INDEX / v3.0</p>
       <h1 class="px-xl">从<span>「有哪些」</span>到<span>「该用哪个」</span></h1>
-      <p>8 个类型、每个类型再分二级，外加 7 个使用场景。star 过千就收，筛选只留三个客观信号：最近有没有动、star 有没有量、涨得快不快。每条都标注许可、最后提交和已知的坑。</p>
+      <p>8 个类型、每个类型再分二级，外加 7 个使用场景。star 过千就收，筛选只留三个硬指标：最近有没有动、star 有没有量、涨得快不快。每条都标注许可、最后提交和已知的坑。</p>
       <div class="hero-meta">
         <div class="readout"><b>{{ total }}</b><span>PROJECTS</span></div>
         <div class="readout"><b>{{ types|length }}</b><span>TYPES</span></div>
@@ -45,7 +45,7 @@
       <span>筛选</span><b id="fcount">0</b>
     </button>
 
-    <section class="filters" id="filters" aria-label="筛选">
+    <section class="filters no-sub" id="filters" aria-label="筛选">
       <div class="frow wide">
         <div class="flabel">使用场景</div>
         <div class="chips" data-key="scene" id="scenechips">
@@ -53,14 +53,14 @@
           {% for sc in scenes %}<button class="chip" data-v="{{ sc }}" title="{{ scene_desc[sc] }}">{{ sc }}<em>{{ scene_counts[sc] }}</em></button>{% endfor %}
         </div>
       </div>
-      <div class="frow">
+      <div class="frow" id="subrow" hidden>
         <div class="flabel">二级分类</div>
         <div class="chips" data-key="sub" id="subchips">
           <button class="chip on" data-v="all">全部</button>
         </div>
       </div>
-      <div class="frow">
-        <div class="flabel">质量</div>
+      <div class="frow" id="qualityrow">
+        <div class="flabel" title="三个客观硬指标，不是主观评分">硬指标</div>
         <div class="chips" data-key="quality">
           <button class="chip on" data-v="all">全部</button>
           <button class="chip" data-v="recent">近 30 天更新</button>

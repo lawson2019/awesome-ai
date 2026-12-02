@@ -35,23 +35,42 @@
   ['q', 'type', 'sub', 'scene', 'quality', 'sort'].forEach(function (k) {
     if (params.get(k)) state[k] = params.get(k);
   });
+  if (state.type === 'all') state.sub = 'all';
   var sideMode = (state.scene !== 'all' && state.type === 'all') ? 'scene' : 'type';
   if (qInput) qInput.value = state.q;
   if (sortSel) sortSel.value = state.sort;
 
-  function matches(card) {
-    var d = card.dataset;
-    if (state.type !== 'all' && d.type !== state.type) return false;
-    if (state.sub !== 'all' && d.sub !== state.sub) return false;
-    if (state.scene !== 'all' && d.scene !== state.scene) return false;
-    if (state.quality === 'recent' && d.fresh !== '1') return false;
-    if (state.quality === 'star' && (+d.stars) < 10000) return false;
-    if (state.quality === 'trend' && d.trend !== '1') return false;
-    if (state.q) {
-      var q = state.q.toLowerCase();
-      if ((d.s || '').indexOf(q) === -1) return false;
-    }
+  function qualityOK(d, q) {
+    if (q === 'recent') return d.fresh === '1';
+    if (q === 'star') return (+d.stars) >= 10000;
+    if (q === 'trend') return d.trend === '1';
     return true;
+  }
+
+  // 分面计数：统计某一维度时，忽略该维度自身的选中值，只受其他条件约束。
+  function facetMatch(d, skip, query, ignoreSub) {
+    if (query && (d.s || '').indexOf(query) === -1) return false;
+    if (skip !== 'type' && state.type !== 'all' && d.type !== state.type) return false;
+    if (!ignoreSub && skip !== 'sub' && state.sub !== 'all' && d.sub !== state.sub) return false;
+    if (skip !== 'scene' && state.scene !== 'all' && d.scene !== state.scene) return false;
+    if (skip !== 'quality' && !qualityOK(d, state.quality)) return false;
+    return true;
+  }
+
+  function countFacet(key, value) {
+    var query = state.q ? state.q.toLowerCase() : '';
+    var n = 0;
+    var ignoreSub = key === 'type';
+    cards.forEach(function (c) {
+      if (!facetMatch(c.dataset, key, query, ignoreSub)) return;
+      if (value !== 'all' && c.dataset[key] !== value) return;
+      n++;
+    });
+    return n;
+  }
+
+  function matches(card) {
+    return facetMatch(card.dataset, '', state.q ? state.q.toLowerCase() : '');
   }
 
   function sortCards(list) {
@@ -72,20 +91,31 @@
 
   function renderSubChips() {
     var box = document.getElementById('subchips');
+    var row = document.getElementById('subrow');
+    var filters = document.getElementById('filters');
     if (!box) return;
-    var subs = state.type === 'all' ? [] : (SUBS[state.type] || []);
-    var count = state.type === 'all' ? {} : (SUBCOUNT[state.type] || {});
-    var html = '<button class="chip' + (state.sub === 'all' ? ' on' : '') + '" data-v="all">全部</button>';
+    var hasType = state.type !== 'all';
+    if (row) row.hidden = !hasType;
+    if (filters) filters.classList.toggle('no-sub', !hasType);
+    if (!hasType) {
+      box.innerHTML = '';
+      box.classList.add('dim');
+      return;
+    }
+    var subs = SUBS[state.type] || [];
+    var allN = countFacet('sub', 'all');
+    var html = '<button class="chip' + (state.sub === 'all' ? ' on' : '') +
+      (allN === 0 && state.sub !== 'all' ? ' zero' : '') + '" data-v="all">全部 <i>' + allN + '</i></button>';
     subs.forEach(function (s) {
-      var n = count[s] || 0;
-      html += '<button class="chip' + (state.sub === s ? ' on' : '') + '" data-v="' + s + '">' +
-        s + (n ? ' <i>' + n + '</i>' : '') + '</button>';
+      var n = countFacet('sub', s);
+      html += '<button class="chip' + (state.sub === s ? ' on' : '') +
+        (n === 0 && state.sub !== s ? ' zero' : '') + '" data-v="' + s + '">' +
+        s + ' <i>' + n + '</i></button>';
     });
     box.innerHTML = html;
-    box.classList.toggle('dim', state.type === 'all');
-    if (state.type === 'all') {
-      box.insertAdjacentHTML('beforeend', '<span class="chip-hint">选一个类型后可按二级分类细筛</span>');
-    }
+    box.classList.remove('dim');
+    revealChipActive(box);
+    updateChipFade(box);
   }
 
   function render() {
@@ -110,6 +140,8 @@
     if (emptyEl) emptyEl.classList.toggle('hidden', visible.length !== 0);
     setSide();
     setSceneSide();
+    renderSubChips();
+    updateFacetCounts();
     var p = new URLSearchParams();
     if (state.q) p.set('q', state.q);
     if (state.type !== 'all') p.set('type', state.type);
@@ -139,6 +171,51 @@
     });
   }
 
+  function setFacetCount(el, n) {
+    var badge = el.querySelector('i, em');
+    if (!badge) {
+      badge = document.createElement(el.tagName === 'BUTTON' ? 'em' : 'i');
+      el.appendChild(badge);
+    }
+    badge.textContent = n;
+    el.classList.toggle('zero', n === 0 && !el.classList.contains('on'));
+  }
+
+  function updateFacetCounts() {
+    document.querySelectorAll('.chips[data-key="scene"] .chip').forEach(function (c) {
+      setFacetCount(c, countFacet('scene', c.dataset.v));
+    });
+    document.querySelectorAll('.side-item[data-type]').forEach(function (n) {
+      setFacetCount(n, countFacet('type', n.dataset.type));
+    });
+    document.querySelectorAll('.side-item[data-scene]').forEach(function (n) {
+      setFacetCount(n, countFacet('scene', n.dataset.scene));
+    });
+    var sceneBox = document.getElementById('scenechips');
+    if (sceneBox) {
+      revealChipActive(sceneBox);
+      updateChipFade(sceneBox);
+    }
+  }
+
+  function revealChipActive(box) {
+    if (!box || box.scrollWidth <= box.clientWidth) return;
+    var active = box.querySelector('.chip.on');
+    if (!active) return;
+    var br = box.getBoundingClientRect();
+    var ar = active.getBoundingClientRect();
+    if (ar.left < br.left + 2 || ar.right > br.right - 2) {
+      box.scrollLeft += ar.left - br.left - (box.clientWidth - active.offsetWidth) / 2;
+    }
+  }
+
+  function updateChipFade(box) {
+    if (!box) return;
+    var max = box.scrollWidth - box.clientWidth;
+    box.classList.toggle('more-left', box.scrollLeft > 2);
+    box.classList.toggle('more-right', max - box.scrollLeft > 2);
+  }
+
   function setSideMode(mode) {
     sideMode = mode;
     document.querySelectorAll('.side-tab').forEach(function (b) {
@@ -161,6 +238,18 @@
       box.scrollLeft = active.offsetLeft - (box.clientWidth - active.offsetWidth) / 2;
     }
   }
+
+  document.querySelectorAll('.filters .chips').forEach(function (box) {
+    box.addEventListener('scroll', function () { updateChipFade(box); }, { passive: true });
+    updateChipFade(box);
+  });
+
+  window.addEventListener('resize', function () {
+    document.querySelectorAll('.filters .chips').forEach(function (box) {
+      revealChipActive(box);
+      updateChipFade(box);
+    });
+  }, { passive: true });
 
   document.querySelectorAll('.chips').forEach(function (box) {
     var key = box.dataset.key;
@@ -186,7 +275,6 @@
       state.sub = 'all';
       setSideMode('type');
       setSide();
-      renderSubChips();
       render();
     });
   });
@@ -206,7 +294,6 @@
       setSide();
       setChips('scene');
       setSceneSide();
-      renderSubChips();
       render();
     });
   });
@@ -218,7 +305,6 @@
         state.type = 'all';
         state.sub = 'all';
         setSide();
-        renderSubChips();
       }
       setSideMode(mode);
       render();
@@ -246,6 +332,12 @@
       var box = document.getElementById('filters');
       var open = box.classList.toggle('open');
       ftog.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        document.querySelectorAll('.filters .chips').forEach(function (c) {
+          revealChipActive(c);
+          updateChipFade(c);
+        });
+      }
     });
   }
 
@@ -255,7 +347,7 @@
       Object.assign(state, { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' });
       if (qInput) qInput.value = '';
       if (sortSel) sortSel.value = 'rec';
-      setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode('type'); renderSubChips();
+      setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode('type');
       render();
     });
   }
@@ -272,7 +364,7 @@
 
   cards.forEach(function (c, i) { c.dataset.rank = i; });
 
-  setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode(sideMode); renderSubChips();
+  setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode(sideMode);
   render();
   revealSideActive();
   wireTop();

@@ -195,17 +195,18 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
 .filters{
   border:2px solid var(--line);background:var(--panel);
   box-shadow:5px 5px 0 var(--shadow);margin-bottom:18px;
-  display:grid;grid-template-columns:1fr 1fr;
+  display:grid;grid-template-columns:1fr;
 }
+.frow[hidden]{display:none!important}
+.filters.no-sub #qualityrow{grid-column:1/-1;border-right:0}
 .frow{display:flex;align-items:flex-start;gap:14px;padding:10px 14px}
-.frow:nth-child(2){border-right:2px solid var(--line-2)}
-.frow:nth-child(-n+2){border-bottom:2px solid var(--line-2)}
+.frow:not(:last-child){border-bottom:2px solid var(--line-2)}
 .frow.wide{grid-column:1/-1;border-right:0}
 .flabel{
   flex:none;width:64px;font-family:var(--font-px);font-size:11px;
   color:var(--dim);padding-top:6px;
 }
-.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%}
 .chip{
   font-family:var(--font-px);font-size:11px;color:var(--body);
   border:2px solid var(--line);background:#0e111b;padding:5px 9px;
@@ -215,6 +216,10 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
 .chip on,.chip.on{background:var(--lime);color:#0a0b12;border-color:var(--lime);box-shadow:2px 2px 0 #2b3a12}
 .chip.on:active{transform:translate(1px,1px);box-shadow:none}
 .chip em{font-style:normal;opacity:.6;margin-left:5px}
+.chip.zero{opacity:.38}
+.chip.zero:hover{opacity:.7}
+.side-item.zero{opacity:.38}
+.side-item.zero.on{opacity:1}
 
 .toolbar{display:flex;align-items:center;gap:14px;margin:0 0 14px;flex-wrap:wrap}
 .count{font-family:var(--font-px);font-size:11px;color:var(--dim)}
@@ -420,6 +425,18 @@ select:focus{border-color:var(--lime)}
   .frow{flex-direction:column;gap:6px;padding:9px 11px}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
   .chips::-webkit-scrollbar{display:none}
+  .chips.more-right:not(.more-left){
+    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 18px),transparent);
+    mask-image:linear-gradient(to right,#000 calc(100% - 18px),transparent);
+  }
+  .chips.more-left:not(.more-right){
+    -webkit-mask-image:linear-gradient(to right,transparent,#000 18px);
+    mask-image:linear-gradient(to right,transparent,#000 18px);
+  }
+  .chips.more-left.more-right{
+    -webkit-mask-image:linear-gradient(to right,transparent,#000 18px,#000 calc(100% - 18px),transparent);
+    mask-image:linear-gradient(to right,transparent,#000 18px,#000 calc(100% - 18px),transparent);
+  }
   .chip{flex:none;padding:5px 9px}
   .filter-toggle{
     display:flex;align-items:center;gap:8px;width:100%;
