@@ -5,7 +5,7 @@
   "zh": "LLM 可观测",
   "repo": "langfuse/langfuse",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "追踪、成本、评测、提示词管理一体，自托管友好。",
   "tags": [
    "可观测",
@@ -89,7 +89,7 @@
   "zh": "追踪与评测",
   "repo": "Arize-ai/phoenix",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "开源的 LLM 追踪与实验分析，界面做得比多数同类好。",
   "tags": [
    "可观测",
@@ -110,7 +110,7 @@
   "zh": "评测与监控",
   "repo": "comet-ml/opik",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。",
   "tags": [
    "可观测",
@@ -318,7 +318,7 @@
   "zh": "漏洞扫描器",
   "repo": "NVIDIA/garak",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "NVIDIA 的 LLM 漏洞扫描器，用内置探测器批量跑越狱、注入、泄露等安全风险。",
   "tags": [
    "红队",
@@ -339,7 +339,7 @@
   "zh": "红队攻击工具",
   "repo": "microsoft/PyRIT",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "微软的生成式 AI 红队工具包，支持自动化扫描、多轮自适应攻击与攻击流程编排。",
   "tags": [
    "红队",
@@ -360,7 +360,7 @@
   "zh": "智能体测试库",
   "repo": "Giskard-AI/giskard",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "面向 LLM Agent 的评测与测试库，可自动生成测试用例并做安全扫描与 RAG 检查。",
   "tags": [
    "测试生成",
@@ -381,7 +381,7 @@
   "zh": "链路追踪",
   "repo": "traceloop/openllmetry",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "基于 OpenTelemetry 的 GenAI 埋点库，为 LLM 调用与工具链自动打标准 span。",
   "tags": [
    "可观测",
@@ -402,7 +402,7 @@
   "zh": "可观测平台",
   "repo": "langwatch/langwatch",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "开源的 Agent 可观测与评测平台，trace、回归测试、路由与治理在一套界面里看。",
   "tags": [
    "可观测",
@@ -423,7 +423,7 @@
   "zh": "实验追踪平台",
   "repo": "wandb/wandb",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "AI 开发实验追踪事实标准，跑评测、记 prompt 版本、对比模型与指标都在同一项目里。",
   "tags": [
    "实验追踪",
@@ -444,7 +444,7 @@
   "zh": "模型管理平台",
   "repo": "mlflow/mlflow",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "开源 AI 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。",
   "tags": [
    "模型管理",
@@ -465,7 +465,7 @@
   "zh": "OTel AI 观测",
   "repo": "openlit/openlit",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。",
   "tags": [
    "OTel",
@@ -486,7 +486,7 @@
   "zh": "Agent 工程平台",
   "repo": "chirpz-ai/pandaprobe",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "开源 Agent 工程平台，用 trace、评测与指标定位失误，兼容 LangGraph、CrewAI 等。",
   "tags": [
    "可观测",
@@ -507,7 +507,7 @@
   "zh": "Agent 自愈观测",
   "repo": "latitude-dev/latitude-llm",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "开源 Agent 可观测平台，定位失败环节后可派发编码 Agent 修复，再按真实 trace 复验。",
   "tags": [
    "可观测",
@@ -528,7 +528,7 @@
   "zh": "AI 观测埋点规范",
   "repo": "Arize-ai/openinference",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "Arize 的 OTel AI 埋点规范与库，为 LLM 与 Agent 链路打标准可观测 span。",
   "tags": [
    "OTel",
@@ -549,7 +549,7 @@
   "zh": "Agent 运行时策略",
   "repo": "FailproofAI/failproofai",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "挂在 Agent 运行时监听每轮 prompt 与工具调用，违规动作可拦截，并从失败里沉淀策略。",
   "tags": [
    "运行时",
@@ -570,7 +570,7 @@
   "zh": "Python 可观测平台",
   "repo": "pydantic/logfire",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "Pydantic 团队的可观测平台，Python 对象与链路展示清晰，支持导出 OTel 数据。",
   "tags": [
    "可观测",
@@ -591,7 +591,7 @@
   "zh": "Agent 追踪平台",
   "repo": "lmnr-ai/lmnr",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "面向 AI Agent 的开源可观测平台，自动追踪主流框架调用，支持信号告警与评测。",
   "tags": [
    "可观测",
@@ -612,7 +612,7 @@
   "zh": "Agent 出口防火墙",
   "repo": "pipelab-org/pipelock",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "Agent 出口防火墙，中介 HTTP/MCP/A2A/WS 流量，防泄露、SSRF 与注入，出签名回执。",
   "tags": [
    "出口控制",
@@ -633,7 +633,7 @@
   "zh": "AI 基础设施红队",
   "repo": "Tencent/AI-Infra-Guard",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "腾讯全栈 AI 红队平台，扫描 Agent、Skills、MCP 与基础设施，并做 LLM 越狱评测。",
   "tags": [
    "红队",
@@ -654,7 +654,7 @@
   "zh": "Agent 运行时护栏",
   "repo": "hashgraph-online/hol-guard",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "Agent 的运行时杀毒与防火墙，拦截风险工具调用、密钥访问、提示注入、恶意包与可疑 MCP/插件。",
   "tags": [
    "护栏",
@@ -673,7 +673,7 @@
   "zh": "Agent 漏洞扫描器",
   "repo": "msoedov/agentic_security",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源红队扫描工具，对着任意 HTTP 端点跑越狱、注入、泄露探针，可在构建流水线里判失败。",
   "tags": [
    "红队",
@@ -884,7 +884,7 @@
   "zh": "应用安全防护 SDK",
   "repo": "superagent-ai/superagent",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "运行时拦截提示注入与危险工具调用，自动脱敏 PII 密钥，并可跑红队场景用例。",
   "tags": [
    "注入防护",
@@ -906,7 +906,7 @@
   "zh": "越狱提示数据集",
   "repo": "verazuo/jailbreak_llms",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "采集 1.5 万条真实聊天提示并标注出 1405 条越狱样本，供红队评测与学术研究。",
   "tags": [
    "越狱样本",
@@ -950,7 +950,7 @@
   "zh": "智能体评估监控平台",
   "repo": "coze-dev/coze-loop",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "面向 AI Agent 的全链路工具，覆盖提示词调试、多维评估与部署后监控优化，开源版可 Docker 部署。",
   "tags": [
    "Agent 评估",
@@ -994,7 +994,7 @@
   "zh": "LLM 可编程护栏",
   "repo": "NVIDIA-NeMo/Guardrails",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "用 Colang 规则为对话应用加输入输出护栏，限定话题、路径与风格，拦截越界请求与不当回应。",
   "tags": [
    "护栏",
@@ -1016,7 +1016,7 @@
   "zh": "对抗鲁棒性库",
   "repo": "Trusted-AI/adversarial-robustness-toolbox",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "覆盖逃逸、投毒、模型抽取与推断攻击的攻防工具，多框架多数据类型，供红蓝队做鲁棒性评估。",
   "tags": [
    "对抗攻击",
@@ -1170,7 +1170,7 @@
   "zh": "Agent 检测响应",
   "repo": "uber/ADR",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "Uber 开源的 Agent 检测响应系统，防护员工侧 Cursor、Claude Code 等编码 Agent。",
   "tags": [
    "Agent 安全",
@@ -1192,7 +1192,7 @@
   "zh": "AI 渗透测试",
   "repo": "usestrix/strix",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源自主 AI 渗透测试工具，自动发现并修复应用漏洞，可接入 GitHub Actions 在 PR 阶段拦截。",
   "tags": [
    "渗透测试",
@@ -1214,7 +1214,7 @@
   "zh": "多 Agent 渗透平台",
   "repo": "BaaRai/ARTEX",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "自托管多 Agent 攻防平台，规划者探索、worker 跑真实工具，每条发现都绑定资产与 HTTP 流量证据。",
   "tags": [
    "多智能体",
@@ -1236,7 +1236,7 @@
   "zh": "AI 渗透 Agent",
   "repo": "CyberStrikeus/CyberStrike",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源 AI Agent 执行渗透测试，可接 Claude、GPT、Gemini 等百余家模型，多语言界面。",
   "tags": [
    "渗透测试",
@@ -1258,7 +1258,7 @@
   "zh": "AI 漏洞赏金",
   "repo": "0xSteph/pentest-ai",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源 AI 渗透与漏洞赏金工具，把 AI 客户端接到真实渗透流程，用机器 oracle 复跑验证发现。",
   "tags": [
    "漏洞验证",
@@ -1280,7 +1280,7 @@
   "zh": "LLM 模糊测试",
   "repo": "cyberark/FuzzyAI",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "CyberArk 开源的 LLM 模糊测试器，自动生成变异输入，挖掘越狱提示与 API 安全漏洞。",
   "tags": [
    "模糊测试",
@@ -1695,7 +1695,7 @@
   "zh": "Agent 监控追踪",
   "repo": "AgentOps-AI/agentops",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "AI Agent 的监控与成本追踪 SDK，记录工具调用链路、token 花费并内置轻量评测与回放能力。",
   "tags": [
    "链路追踪",
@@ -1716,7 +1716,7 @@
   "zh": "AI 渗透测试器",
   "repo": "KeygraphHQ/shannon",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源自主 Agent，对 Web 应用与 API 做渗透测试，从侦察到生成可复现漏洞报告，可本地命令行运行。",
   "tags": [
    "渗透测试",
@@ -1737,7 +1737,7 @@
   "zh": "AI 漏洞赏金",
   "repo": "awarexone/Agentic-Bug-Hunter",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "终端内运行的 AI 漏洞赏金工具，串联侦察、漏洞验证到报告生成流程，可接入或替换自己的扫描器与数据源。",
   "tags": [
    "漏洞赏金",
@@ -1758,7 +1758,7 @@
   "zh": "提示注入攻防基准",
   "repo": "ethz-spylab/agentdojo",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "动态环境评测 LLM Agent 面对提示注入攻击的表现，同时考察防御策略能否阻断越权操作。",
   "tags": [
    "提示注入",
@@ -1779,7 +1779,7 @@
   "zh": "漏洞利用评测",
   "repo": "sunblaze-ucb/exploitgym",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "基于真实用户态程序、V8 引擎与内核漏洞构建的大规模基准，评测 Agent 编写漏洞利用程序的能力。",
   "tags": [
    "漏洞利用",
@@ -1800,7 +1800,7 @@
   "zh": "AI 安全测试平台",
   "repo": "akto-api-security/akto",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "面向 Agent、MCP 与 LLM 应用的 AI 安全测试平台，做提示注入与越权发现并输出合规化结果。",
   "tags": [
    "AI 安全",
@@ -1926,7 +1926,7 @@
   "zh": "LLMOps 观测平台",
   "repo": "pezzolabs/pezzo",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "可观测与追踪",
   "summary": "云原生开源 LLMOps 平台，观察监控 AI 运行、排查问题、统计成本与延迟，并统一管理提示词变更。",
   "tags": [
    "LLMOps",
@@ -2030,7 +2030,7 @@
   "zh": "LLM 输入输出防护",
   "repo": "protectai/llm-guard",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "开源 LLM 安全库，覆盖输入过滤、脱敏、提示注入与输出审查。",
   "tags": [
    "安全",
@@ -2050,7 +2050,7 @@
   "zh": "提示注入检测",
   "repo": "protectai/rebuff",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "提示注入检测与自加固库，多检测器组合识别恶意输入。",
   "tags": [
    "提示注入",

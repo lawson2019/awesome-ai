@@ -1384,8 +1384,8 @@
   "name": "MTEB",
   "zh": "嵌入检索基准",
   "repo": "embeddings-benchmark/mteb",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "跨语言与多模态的嵌入模型评测工具箱，检索、聚类、重排等任务有现成基准与榜单口径。",
   "tags": [
    "嵌入评测",
@@ -2614,8 +2614,8 @@
   "name": "VectorDBBench",
   "zh": "向量库基准测试",
   "repo": "zilliztech/VectorDBBench",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "可复现的向量数据库与云服务基准工具，在统一负载下对比性能、成本效益与易用性，供选型复测。",
   "tags": [
    "基准评测",
@@ -2822,8 +2822,8 @@
   "name": "BEIR",
   "zh": "异构检索基准",
   "repo": "beir-cellar/beir",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "覆盖多种异构 IR 任务的检索基准，统一框架评测 NLP 检索模型，附带十余个数据集便于复现对比。",
   "tags": [
    "IR 基准",

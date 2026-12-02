@@ -1043,7 +1043,7 @@
   "zh": "多 Agent 渗透测试",
   "repo": "jiwoochris/artex-global",
   "type": "评测与观测",
-  "sub": "安全与可观测",
+  "sub": "安全与红队",
   "summary": "LLM 多 Agent 驱动的自主渗透测试系统，从侦察到后渗透流程化推进并生成报告。",
   "tags": [
    "安全",

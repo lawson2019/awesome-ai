@@ -1177,7 +1177,7 @@
   "zh": "身份认证 MCP 网关",
   "repo": "casdoor/casdoor",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "开源 IAM 服务端，除 OAuth/OIDC/SAML 外也讲 MCP，给 Agent 接入统一身份与鉴权。",
   "tags": [
    "MCP",

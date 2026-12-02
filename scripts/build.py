@@ -88,6 +88,9 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
     if meta_path.exists():
         payload = json.loads(meta_path.read_text(encoding="utf-8"))
         meta = payload.get("repos", {})
+        declared = payload.get("count")
+        if declared is not None and int(declared) != len(meta):
+            raise SystemExit(f"meta count mismatch: declared={declared}, repos={len(meta)}")
         generated = payload.get("generated_at", generated)
 
     today = datetime.fromisoformat(generated).date()
@@ -150,6 +153,13 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                  " ".join(row.get("tags", []))]
             ).lower().replace('"', " ")
             rows.append(row)
+
+    known = {r["repo"] for r in rows}
+    missing = known - set(meta)
+    stale = set(meta) - known
+    if missing or stale:
+        detail = f"missing={sorted(missing)[:5]}, stale={sorted(stale)[:5]}"
+        raise SystemExit(f"meta entries mismatch: entries={len(rows)}, meta={len(meta)}; {detail}")
 
     # 单仓库粒度：用 meta 里上一份快照算单条增量（d7/d30 由 history 提供时更准）
     rows.sort(key=lambda r: -(r.get("metric_value") or 0))

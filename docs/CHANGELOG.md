@@ -1,3 +1,13 @@
+# 2026-12-02 · v13 · 39 二级 + 数据一致性
+
+- 二级 37 → 39：拆「评测与观测/安全与可观测」为「安全与红队」（28）与「可观测与追踪」（19）；拆「推理与训练/服务化与网关」为「推理服务与部署」（22）与「API 网关与路由」（32）。
+- 服务化杂项外迁：LibreChat → Agent/个人助理；RocketRide、Memori、Memvid → Agent/编排框架；Metaflow → 分布式与数据；Helicone、OrcaReplay → 可观测与追踪；PrivateGPT → 检索与知识/RAG 框架；Gradio、GPTCache 留在推理服务侧。
+- 统一 ASR 判据：whisper.cpp、faster-whisper、FunASR、SenseVoice，以及 ASR 优先的全栈工具 sherpa-onnx、ESPnet、GPA 共 7 条回迁「模型/语音识别」；TTS/克隆/音乐继续留在「生成媒体/语音音频」。
+- 检索基准归位：MTEB、BEIR、VectorDBBench 从 RAG 框架迁「评测与观测/评测基准」；LIT 从微调与对齐迁「可观测与追踪」。
+- 数据一致性：`meta.json` 清掉 7 条已删除条目的幽灵记录，count 1619 → 1612；`build.py` 增加 count 与条目总数、meta 与 entries 仓库集合的双重校验；`fetch_meta.py` 自动清理幽灵记录。
+- 归位后的场景同步微调：LibreChat → 工作与生活，RocketRide / Memori / Memvid → 编程开发，PrivateGPT → 研究与分析；场景变为编程 400、研究 390、工作生活 166、模型部署 172。
+- 条目总数保持 1612，id 与详情页 URL 不变。
+
 # 2026-12-02 · v12 · 1612 条 + 使用场景
 
 - 收录 **1612 条**，8 类型 / 37 二级不变，新增 7 个「使用场景」横切维度：编程开发 397、研究与分析 389、内容创作 281、模型与部署 177、工作与生活 165、学习与教学 115、数据与自动化 88。
