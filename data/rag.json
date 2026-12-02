@@ -17,7 +17,8 @@
   "notes": "抽象层厚，出问题时要能读源码。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "haystack",
@@ -37,7 +38,8 @@
   "notes": "文档偏重概念，快速原型不如 LlamaIndex 顺手。",
   "alt": [
    "run-llama/llama_index"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ragflow",
@@ -57,7 +59,8 @@
   "notes": "部署组件多，资源占用不小。",
   "alt": [
    "langgenius/dify"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "dify",
@@ -77,7 +80,8 @@
   "notes": "深度定制会撞到平台边界，复杂逻辑仍要写代码。",
   "alt": [
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "graphrag",
@@ -97,7 +101,8 @@
   "notes": "建图成本高，小数据集上性价比不明显。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lightrag",
@@ -117,7 +122,8 @@
   "notes": "图质量依赖抽取模型，中文实体要调提示词。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qdrant",
@@ -137,7 +143,8 @@
   "notes": "集群运维仍需经验，小项目单机足够。",
   "alt": [
    "milvus-io/milvus"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "milvus",
@@ -157,7 +164,8 @@
   "notes": "组件多，轻量场景属于过度设计。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chroma",
@@ -177,7 +185,8 @@
   "notes": "大规模与高并发场景要换库。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "weaviate",
@@ -196,7 +205,8 @@
   "notes": "模块化配置复杂，版本升级注意兼容。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pgvector",
@@ -216,7 +226,8 @@
   "notes": "千万级以上要仔细调索引参数。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "faiss",
@@ -236,7 +247,8 @@
   "notes": "只管索引不管服务，持久化和增删要自己设计。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "unstructured",
@@ -256,7 +268,8 @@
   "notes": "高级版面识别与 OCR 主要在商业托管版，开源版处理扫描件要自己接 OCR。",
   "alt": [
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "docling",
@@ -276,7 +289,8 @@
   "notes": "复杂双栏与嵌套表格的中文版面仍在迭代，扫描件质量差时输出会错位。",
   "alt": [
    "Unstructured-IO/unstructured"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "markitdown",
@@ -296,7 +310,8 @@
   "notes": "图片描述与语音转写依赖托管服务，扫描件 PDF 本身不做 OCR。",
   "alt": [
    "opendatalab/MinerU"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "mineru",
@@ -316,7 +331,8 @@
   "notes": "双栏嵌套表格解析时可能串行；4.0 起 Tasks API 与旧接口不兼容，升级要改造。",
   "alt": [
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chonkie",
@@ -334,7 +350,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "预置切分策略以英文分词为主，中文长段落需要自己补分隔规则。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "kotaemon",
@@ -354,7 +371,8 @@
   "notes": "界面与文档偏英文，中文检索质量取决于外接的 embedding 与重排模型。",
   "alt": [
    "Mintplex-Labs/anything-llm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "onyx",
@@ -374,7 +392,8 @@
   "notes": "官方连接器以海外 SaaS 为主，国内文档与 IM 源要自己写适配器。",
   "alt": [
    "Mintplex-Labs/anything-llm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "anything-llm",
@@ -394,7 +413,8 @@
   "notes": "多用户权限与协作管控较轻，企业级审计与组织隔离需要二次开发。",
   "alt": [
    "onyx-dot-app/onyx"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chatchat",
@@ -414,7 +434,8 @@
   "notes": "要自备本地模型与向量库，组件多、配置链路长，升级版本偶有兼容性改动。",
   "alt": [
    "netease-youdao/QAnything"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qanything",
@@ -434,7 +455,8 @@
   "notes": "默认绑定内置模型与向量检索链路，更换底层检索后端改动较大。",
   "alt": [
    "chatchat-space/Langchain-Chatchat"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "opensearch",
@@ -454,7 +476,8 @@
   "notes": "向量检索要单独安装 k-NN 插件，集群分片与运维成本高于单机向量库。",
   "alt": [
    "vespa-engine/vespa"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "vespa",
@@ -474,7 +497,8 @@
   "notes": "配置语言与部署拓扑都比较重，中小团队上手成本高，更适合大规模检索。",
   "alt": [
    "opensearch-project/OpenSearch"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "marqo",
@@ -494,7 +518,8 @@
   "notes": "服务端需单独部署，内置模型镜像体积大，纯 CPU 环境建索引很慢。",
   "alt": [
    "opensearch-project/OpenSearch"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "txtai",
@@ -514,7 +539,8 @@
   "notes": "索引随进程内存加载，超大规模语料要自己做分片与外部持久化。",
   "alt": [
    "chroma-core/chroma"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lancedb",
@@ -534,7 +560,8 @@
   "notes": "索引格式跟随 Lance 版本演进，跨大版本升级可能需要重建数据集。",
   "alt": [
    "chroma-core/chroma"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "hnswlib",
@@ -554,7 +581,8 @@
   "notes": "只提供内存索引算法，不含持久化服务、元数据过滤与多租户管理。",
   "alt": [
    "facebookresearch/faiss"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sqlite-vec",
@@ -574,7 +602,8 @@
   "notes": "单文件嵌入式索引，不适合多进程并发写入，大规模召回性能有限。",
   "alt": [
    "pgvector/pgvector"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nano-graphrag",
@@ -594,7 +623,8 @@
   "notes": "单人维护的教学级代码，缺企业级持久化、权限与并发控制，生产需自行加固。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fast-graphrag",
@@ -613,7 +643,8 @@
   "notes": "仓库已一年多无提交，依赖与接口可能过时，目前只适合参考实现思路。",
   "alt": [
    "gusye1234/nano-graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fastgpt",
@@ -633,7 +664,8 @@
   "notes": "核心卖点是 RAG 知识库问答，纯 Agent 编排与多 Agent 协作能力弱于同类平台。",
   "alt": [
    "langgenius/dify"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "paddleocr",
@@ -653,27 +685,8 @@
   "notes": "强依赖 PaddlePaddle 框架，只要纯 ONNX CPU 推理应改走 RapidOCR 路线。",
   "alt": [
    "RapidAI/RapidOCR"
-  ]
- },
- {
-  "id": "surya",
-  "name": "surya",
-  "zh": "版面 OCR",
-  "repo": "VikParuchuri/surya",
-  "type": "检索与知识",
-  "sub": "文档解析",
-  "summary": "90+ 语言的 OCR、版面分析、阅读顺序与表格识别一体方案。",
-  "tags": [
-   "OCR",
-   "版面分析",
-   "表格识别"
   ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "英文与多语言版面为主，中文印刷体精度不及 PaddleOCR，首跑需下载模型权重。",
-  "alt": [
-   "PaddlePaddle/PaddleOCR"
-  ]
+  "scene": "研究与分析"
  },
  {
   "id": "olmocr",
@@ -693,7 +706,8 @@
   "notes": "面向训练集整理的离线管线，单页 GPU 推理慢，扫描模糊页还原质量差。",
   "alt": [
    "VikParuchuri/surya"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "clip-retrieval",
@@ -711,7 +725,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "双塔检索不含重排模型，百万级以上图片库要自己接向量库与过滤管线。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "colpali",
@@ -731,7 +746,8 @@
   "notes": "按整页图像编码吃显存，中文页面效果未充分验证，代码偏研究版本。",
   "alt": [
    "rom1504/clip-retrieval"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "falkordb",
@@ -751,7 +767,8 @@
   "notes": "图库生态与 Cypher 成熟度不及 Neo4j；大规模图的持久化备份与集群方案要自行验证。",
   "alt": [
    "memgraph/memgraph"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "memgraph",
@@ -771,7 +788,8 @@
   "notes": "许可双轨（APL/BSL/MEL），商用前要核对条款；数据驻留内存，超大规模需评估落盘与扩容。",
   "alt": [
    "FalkorDB/FalkorDB"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "neo4j-graphrag-python",
@@ -791,7 +809,8 @@
   "notes": "必须另部署 Neo4j 服务，图谱未入库时要先跑实体关系抽取；能力跟随 Neo4j 版本与企业版特性。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kag",
@@ -811,7 +830,8 @@
   "notes": "图谱 schema 与本体要先建模，冷启动成本高于纯向量 RAG；专业领域规则需要持续维护。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "edgequake",
@@ -831,7 +851,8 @@
   "notes": "依赖 Postgres 存图与向量，增量建图与备份要自己管；项目较新，接口与算法仍在快速变动。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "aperag",
@@ -851,7 +872,8 @@
   "notes": "面向集群部署，组件与运维链路重；图谱抽取质量依赖所接 LLM，中文实体关系要调提示词。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "graphiti",
@@ -871,7 +893,8 @@
   "notes": "源自 Agent 记忆场景，图存储后端需另配 Neo4j 等图库；实体抽取依赖 LLM，关系噪声要靠校验收敛。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ragapp",
@@ -891,7 +914,8 @@
   "notes": "检索链路受 LlamaIndex 抽象约束，深度改召回策略要下沉到框架层；模型可接 Ollama 本地或云端。",
   "alt": [
    "Mintplex-Labs/anything-llm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "weknora",
@@ -911,7 +935,8 @@
   "notes": "组件含模型、向量库、存储与任务队列，私有云部署要预留资源；Agent 沙箱与浏览器扩展另需配置。",
   "alt": [
    "langgenius/dify"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "r2r",
@@ -931,7 +956,8 @@
   "notes": "近期提交放缓，版本升级注意接口兼容；自带图谱与深度研究链路，定制仍要读懂其分层。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "rag-anything",
@@ -951,7 +977,8 @@
   "notes": "图片与表格理解要接视觉模型，页数多了模型调用成本上去；底层图结构沿用 LightRAG。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llmware",
@@ -971,7 +998,8 @@
   "notes": "同时打包模型目录与 RAG 抽象，想换底层嵌入或向量库时要越过它的封装层。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ultrarag",
@@ -991,7 +1019,8 @@
   "notes": "管线组件参数多，切分与召回策略要按自己语料调；示例模型与国内模型接口需自行替换核对。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "trustrag",
@@ -1011,7 +1040,8 @@
   "notes": "模块边界清晰但默认配置偏研究示例，生产化要自己补权限、增量索引与监控；文档中英混排。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sag",
@@ -1031,7 +1061,8 @@
   "notes": "定位本地优先单用户，起步用 SQLite 加 LanceDB，多人协作与生产后端路径尚不成熟；建图要过抽取模型。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "document-ai",
@@ -1051,7 +1082,8 @@
   "notes": "版本与权限不变量压在数据库触发器上，入库前要先理清文档生命周期；需自备 OpenAI 兼容生成服务。",
   "alt": [
    "onyx-dot-app/onyx"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "swirl-search",
@@ -1071,7 +1103,8 @@
   "notes": "社区版缺多遍重排与 MCP 等企业能力；连接器以海外 SaaS 为主，国内数据源要自写适配器。",
   "alt": [
    "onyx-dot-app/onyx"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pageindex",
@@ -1091,7 +1124,8 @@
   "notes": "复杂版面走云端视觉索引要 API key，本地版只适合文本型 PDF；召回质量仍依赖外接模型。",
   "alt": [
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "orama",
@@ -1111,7 +1145,8 @@
   "notes": "内存型索引，持久化与多副本同步要自己做；超大规模召回与分布式分片不是它的定位。",
   "alt": [
    "chroma-core/chroma"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "moss-retrieval",
@@ -1131,7 +1166,8 @@
   "notes": "入库、嵌入与索引存储都在 Moss Cloud，自托管后端未开放；SDK 二进制采用 PolyForm Shield 许可，商用需看条款。",
   "alt": [
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "colivara",
@@ -1151,7 +1187,8 @@
   "notes": "需另起 ColiVarE 嵌入服务与 S3 兼容存储；按页面图像编码吃算力，中文页面效果未充分验证。",
   "alt": [
    "illuin-tech/ColPali"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pymupdf",
@@ -1171,7 +1208,8 @@
   "notes": "核心库为 AGPL 许可，闭源商用要评估授权；复杂双栏与表格仍需抽检输出，扫描件要另接 OCR。",
   "alt": [
    "Unstructured-IO/unstructured"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "opendataloader-pdf",
@@ -1191,7 +1229,8 @@
   "notes": "运行需 Java 11+；PDF/UA 导出与无障碍工作室属企业版，开源版不含；混合模式复杂页要过模型。",
   "alt": [
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llm-aided-ocr",
@@ -1211,7 +1250,8 @@
   "notes": "纠错依赖 LLM 二次通读，长文档处理慢且产生调用成本；底模仍是 Tesseract，模糊页先天上限有限。",
   "alt": [
    "allenai/olmocr"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "knowhere",
@@ -1231,7 +1271,8 @@
   "notes": "完整自托管栈在单独的 knowhere-self-hosted 仓库；复杂版面走前沿视觉模型，解析质量与成本受模型影响。",
   "alt": [
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pdfmathtranslate",
@@ -1251,7 +1292,8 @@
   "notes": "复杂扫描件与乱版 PDF 仍可能丢排版；翻译质量随所选模型波动，AGPL-3.0 协议对网络分发有要求。",
   "alt": [
    "opendatalab/MinerU"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "umi-ocr",
@@ -1271,7 +1313,8 @@
   "notes": "识别效果以内置中文模型为主，复杂手写与小语种需另装语言库；Windows 体验最完整，Linux 端功能偏少。",
   "alt": [
    "PaddlePaddle/PaddleOCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "zerox",
@@ -1291,7 +1334,8 @@
   "notes": "每页都要过一遍多模态模型，页数一多调用账单明显；仓库近期提交放缓，换模型接口要自己适配。",
   "alt": [
    "VikParuchuri/surya"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "doctr",
@@ -1311,7 +1355,8 @@
   "notes": "只出检测框与文字，阅读顺序、版面还原与 Markdown 化要自己拼；模型权重首跑需下载。",
   "alt": [
    "PaddlePaddle/PaddleOCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "flashrag",
@@ -1331,15 +1376,16 @@
   "notes": "面向研究复现，生产组件化程度低；跑实验要自备 LLM 与嵌入模型，预处理索引构建耗时不短。",
   "alt": [
    "explodinggradients/ragas"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mteb",
   "name": "MTEB",
   "zh": "嵌入检索基准",
   "repo": "embeddings-benchmark/mteb",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "跨语言与多模态的嵌入模型评测工具箱，检索、聚类、重排等任务有现成基准与榜单口径。",
   "tags": [
    "嵌入评测",
@@ -1351,7 +1397,8 @@
   "notes": "数据集与任务清单持续更新，跑全量基准耗时与下载量大；分数要对齐任务版本，跨榜单比较注意口径。",
   "alt": [
    "FlagOpen/FlagEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "marker",
@@ -1372,7 +1419,8 @@
   "alt": [
    "docling-project/docling",
    "opendatalab/MinerU"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "graphify",
@@ -1393,7 +1441,8 @@
   "alt": [
    "getzep/graphiti",
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "understand-anything",
@@ -1414,7 +1463,8 @@
   "alt": [
    "circlemind-ai/fast-graphrag",
    "getzep/graphiti"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "code-graph-rag",
@@ -1435,7 +1485,8 @@
   "alt": [
    "HKUDS/LightRAG",
    "gusye1234/nano-graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepke",
@@ -1456,7 +1507,8 @@
   "alt": [
    "microsoft/graphrag",
    "neo4j/neo4j-graphrag-python"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "claude-obsidian",
@@ -1477,7 +1529,8 @@
   "alt": [
    "topoteretes/cognee",
    "mem0ai/mem0"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "langextract",
@@ -1498,7 +1551,8 @@
   "alt": [
    "Unstructured-IO/unstructured",
    "microsoft/markitdown"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ocrmypdf",
@@ -1519,7 +1573,8 @@
   "alt": [
    "pymupdf/PyMuPDF",
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "easyocr",
@@ -1540,7 +1595,8 @@
   "alt": [
    "PaddlePaddle/PaddleOCR",
    "hiroi-sora/Umi-OCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "latex-ocr",
@@ -1561,7 +1617,8 @@
   "alt": [
    "VikParuchuri/surya",
    "hiroi-sora/Umi-OCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "liteparse",
@@ -1582,7 +1639,8 @@
   "alt": [
    "docling-project/docling",
    "Unstructured-IO/unstructured"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chandra",
@@ -1603,7 +1661,8 @@
   "alt": [
    "VikParuchuri/surya",
    "opendatalab/MinerU"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tesseract",
@@ -1624,7 +1683,8 @@
   "alt": [
    "mindee/doctr",
    "PaddlePaddle/PaddleOCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "resume-matcher",
@@ -1645,7 +1705,8 @@
   "alt": [
    "infiniflow/ragflow",
    "Mintplex-Labs/anything-llm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "zvec",
@@ -1666,7 +1727,8 @@
   "alt": [
    "milvus-io/milvus",
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sptag",
@@ -1687,7 +1749,8 @@
   "alt": [
    "nmslib/hnswlib",
    "facebookresearch/faiss"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "usearch",
@@ -1708,7 +1771,8 @@
   "alt": [
    "nmslib/hnswlib",
    "facebookresearch/faiss"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pinot",
@@ -1729,7 +1793,8 @@
   "alt": [
    "weaviate/weaviate",
    "lancedb/lancedb"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "leann",
@@ -1750,7 +1815,8 @@
   "alt": [
    "topoteretes/cognee",
    "mem0ai/mem0"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "trieve",
@@ -1771,7 +1837,8 @@
   "alt": [
    "SciPhi-AI/R2R",
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "serviette",
@@ -1792,7 +1859,8 @@
   "alt": [
    "deepset-ai/haystack",
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "rerankers",
@@ -1813,7 +1881,8 @@
   "alt": [
    "illuin-tech/ColPali",
    "shibing624/text2vec"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fastembed-rs",
@@ -1834,7 +1903,8 @@
   "alt": [
    "shibing624/text2vec",
    "illuin-tech/ColPali"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "flashrank",
@@ -1855,7 +1925,8 @@
   "alt": [
    "AnswerDotAI/rerankers",
    "illuin-tech/ColPali"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "rapidocr",
@@ -1876,7 +1947,8 @@
   "alt": [
    "PaddlePaddle/PaddleOCR",
    "hiroi-sora/Umi-OCR"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "infinity",
@@ -1897,7 +1969,8 @@
   "alt": [
    "milvus-io/milvus",
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "vearch",
@@ -1918,7 +1991,8 @@
   "alt": [
    "milvus-io/milvus",
    "weaviate/weaviate"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "vectorchord",
@@ -1939,7 +2013,8 @@
   "alt": [
    "pgvector/pgvector",
    "asg017/sqlite-vec"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "jvector",
@@ -1960,7 +2035,8 @@
   "alt": [
    "nmslib/hnswlib",
    "unum-cloud/USearch"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "turbovec",
@@ -1981,7 +2057,8 @@
   "alt": [
    "facebookresearch/faiss",
    "unum-cloud/USearch"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "vane",
@@ -2002,7 +2079,8 @@
   "alt": [
    "Cinnamon/kotaemon",
    "onyx-dot-app/onyx"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "db-gpt",
@@ -2023,7 +2101,8 @@
   "alt": [
    "Canner/WrenAI",
    "Zleap-AI/SAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "semantica",
@@ -2044,7 +2123,8 @@
   "alt": [
    "SciPhi-AI/R2R",
    "getzep/graphiti"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openkb",
@@ -2065,7 +2145,8 @@
   "alt": [
    "Mintplex-Labs/anything-llm",
    "Cinnamon/kotaemon"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ragent",
@@ -2086,7 +2167,8 @@
   "alt": [
    "infiniflow/ragflow",
    "labring/FastGPT"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "cocoindex",
@@ -2107,7 +2189,8 @@
   "alt": [
    "VectifyAI/PageIndex",
    "llmware-ai/llmware"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "unstract",
@@ -2128,7 +2211,8 @@
   "alt": [
    "Unstructured-IO/unstructured",
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pdf-craft",
@@ -2149,7 +2233,8 @@
   "alt": [
    "opendatalab/MinerU",
    "datalab-to/marker"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "potpie",
@@ -2170,7 +2255,8 @@
   "alt": [
    "vitali87/code-graph-rag",
    "Graphify-Labs/graphify"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "trustgraph",
@@ -2191,7 +2277,8 @@
   "alt": [
    "getzep/graphiti",
    "memgraph/memgraph"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llm-graph-builder",
@@ -2212,7 +2299,8 @@
   "alt": [
    "neo4j/neo4j-graphrag-python",
    "OpenSPG/KAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "autoflow",
@@ -2233,7 +2321,8 @@
   "alt": [
    "HKUDS/LightRAG",
    "circlemind-ai/fast-graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "graphrag-sdk",
@@ -2254,7 +2343,8 @@
   "alt": [
    "FalkorDB/FalkorDB",
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "korvus",
@@ -2275,7 +2365,8 @@
   "alt": [
    "SciPhi-AI/R2R",
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "aingdesk",
@@ -2296,7 +2387,8 @@
   "alt": [
    "Mintplex-Labs/anything-llm",
    "onyx-dot-app/onyx"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "raglite",
@@ -2317,7 +2409,8 @@
   "alt": [
    "Cinnamon/kotaemon",
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "paper-qa",
@@ -2338,7 +2431,8 @@
   "alt": [
    "SciPhi-AI/R2R",
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "helix-db",
@@ -2359,7 +2453,8 @@
   "alt": [
    "memgraph/memgraph",
    "weaviate/weaviate"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "riot",
@@ -2380,7 +2475,8 @@
   "alt": [
    "nmslib/hnswlib",
    "unum-cloud/USearch"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chromem-go",
@@ -2401,7 +2497,8 @@
   "alt": [
    "asg017/sqlite-vec",
    "facebookresearch/faiss"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "myscaledb",
@@ -2422,7 +2519,8 @@
   "alt": [
    "milvus-io/milvus",
    "qdrant/qdrant"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "docetl",
@@ -2442,7 +2540,8 @@
   "notes": "每个算子都过 LLM，大批量处理模型成本高；流程按声明式 DAG 组织，链路调试偏长。",
   "alt": [
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "xberg",
@@ -2463,7 +2562,8 @@
   "alt": [
    "Unstructured-IO/unstructured",
    "docling-project/docling"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "omniparse",
@@ -2484,7 +2584,8 @@
   "alt": [
    "opendatalab/MinerU",
    "datalab-to/marker"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "youtu-graphrag",
@@ -2505,15 +2606,16 @@
   "alt": [
    "HKUDS/LightRAG",
    "circlemind-ai/fast-graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "vectordbbench",
   "name": "VectorDBBench",
   "zh": "向量库基准测试",
   "repo": "zilliztech/VectorDBBench",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "可复现的向量数据库与云服务基准工具，在统一负载下对比性能、成本效益与易用性，供选型复测。",
   "tags": [
    "基准评测",
@@ -2523,7 +2625,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "基准负载与真实业务分布有差距，云厂商结果受配置与数据集影响，正式选型需按自身场景复测。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "local-deep-research",
@@ -2543,7 +2646,8 @@
   "notes": "本地跑大模型对显存与内存有要求，深度研究多轮检索会拉长单次任务耗时。",
   "alt": [
    "infiniflow/ragflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "papersgpt",
@@ -2563,7 +2667,8 @@
   "notes": "AGPL-3.0；云端模型按用量计费，本地离线模型能力有限，跨库精读依赖 Zotero 数据结构。",
   "alt": [
    "run-llama/llama_index"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sag-wiki",
@@ -2583,7 +2688,8 @@
   "notes": "索引检索免模型，问答环节仍要接模型；OCR 与表格增强是后台异步完成，初期结果待补全。",
   "alt": [
    "langgenius/dify"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lumos-rag",
@@ -2603,7 +2709,8 @@
   "notes": "受浏览器扩展沙箱限制，需本机再起 Ollama 本地服务；只能读当前页面上下文，跨站记忆有限。",
   "alt": [
    "deepset-ai/haystack"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pgvecto-rs",
@@ -2623,7 +2730,8 @@
   "notes": "官方已鼓励迁移到继任者 VectorChord，新项目建议直接评估后者，本仓库维护投入在下降。",
   "alt": [
    "pgvector/pgvector"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ai-knowledge-graph",
@@ -2643,7 +2751,8 @@
   "notes": "关系抽取依赖所选 LLM 质量，本地文件存储规模变大后浏览与检索性能需自测。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openspg",
@@ -2663,7 +2772,8 @@
   "notes": "体系偏重企业领域图谱建模，上手概念多；中小场景直接用偏图谱 RAG 框架会更轻。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kg-gen",
@@ -2683,7 +2793,8 @@
   "notes": "仓库未标注明确许可证，商用前需先与作者确认；抽取质量随模型与文本领域波动。",
   "alt": [
    "microsoft/graphrag"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "iwe",
@@ -2703,15 +2814,16 @@
   "notes": "以 Markdown 文件为唯一数据源，不适合非文本资料；代理侧能力经 CLI/MCP 暴露，生态仍早期。",
   "alt": [
    "HKUDS/LightRAG"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "beir",
   "name": "BEIR",
   "zh": "异构检索基准",
   "repo": "beir-cellar/beir",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "评测与观测",
+  "sub": "评测基准",
   "summary": "覆盖多种异构 IR 任务的检索基准，统一框架评测 NLP 检索模型，附带十余个数据集便于复现对比。",
   "tags": [
    "IR 基准",
@@ -2723,7 +2835,8 @@
   "notes": "偏检索/IR 评测，不含生成质量打分；数据集规模与领域有限，做生成式 RAG 需另配指标。",
   "alt": [
    "EleutherAI/lm-evaluation-harness"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "parsr",
@@ -2741,7 +2854,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "以规则与版式分析为主，复杂表格与手写场景需配合模型；项目更新节奏较慢，部署链路需自行组装。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "deepdoctection",
@@ -2759,7 +2873,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "需自行选择并下载检测/OCR 模型，PyTorch 环境依赖较重；偏流水线库而非开箱即用服务。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "text-extract-api",
@@ -2777,7 +2892,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "依赖 EasyOCR 与 Ollama 完成识别与整理，长文档异步处理；公式与复杂表格准确率受模型限制。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "sparrow-doc",
@@ -2795,7 +2911,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "面向企业单据场景，自定义版式需配置抽取规则；自托管不调外部云，但模型与算力成本需自备。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "paperless-gpt",
@@ -2813,7 +2930,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "依赖 paperless-ngx 作为文档库；接云端模型时数据会出本机，离线效果受本地模型能力限制。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "layout-parser",
@@ -2831,6 +2949,87 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "本身是模型与检测器封装层，不提供端到端文档问答；需自行搭配 OCR 与下游解析流程。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "zh": "分布式搜索与向量检索",
+  "repo": "elastic/elasticsearch",
+  "type": "检索与知识",
+  "sub": "向量库",
+  "summary": "老牌分布式搜索引擎，支持 BM25 与 kNN 向量混合检索，RAG 生产常用。",
+  "tags": [
+   "搜索引擎",
+   "BM25",
+   "向量检索",
+   "混合检索"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "运维重，轻量场景用 Qdrant 或 pgvector。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "pathway",
+  "name": "Pathway",
+  "zh": "流式 RAG 数据管道",
+  "repo": "pathwaycom/pathway",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "流式数据处理框架，RAG 管道可增量更新，适合实时知识库。",
+  "tags": [
+   "流式",
+   "RAG",
+   "实时",
+   "数据管道"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "学习曲线陡，团队要有数据工程能力。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "quivr",
+  "name": "Quivr",
+  "zh": "开源第二大脑",
+  "repo": "QuivrHQ/quivr",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "开源个人第二大脑，接入文档与网页构建可对话知识库。",
+  "tags": [
+   "第二大脑",
+   "知识库",
+   "RAG",
+   "个人"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏个人使用，企业权限与多租户较弱。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "pdf-extract-kit",
+  "name": "PDF-Extract-Kit",
+  "zh": "PDF 解析工具箱",
+  "repo": "opendatalab/PDF-Extract-Kit",
+  "type": "检索与知识",
+  "sub": "文档解析",
+  "summary": "版面检测、公式/表格/OCR 一体的 PDF 解析工具箱，适合论文与扫描件。",
+  "tags": [
+   "PDF",
+   "版面分析",
+   "公式",
+   "OCR"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "流程长、依赖多，先小样本验证。",
+  "alt": [],
+  "scene": "研究与分析"
  }
 ]

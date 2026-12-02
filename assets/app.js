@@ -29,12 +29,13 @@
   try { SUBCOUNT = JSON.parse(document.getElementById('subcount').textContent); } catch (e) {}
 
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var state = { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' };
+  var state = { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' };
 
   var params = new URLSearchParams(location.search);
-  ['q', 'type', 'sub', 'quality', 'sort'].forEach(function (k) {
+  ['q', 'type', 'sub', 'scene', 'quality', 'sort'].forEach(function (k) {
     if (params.get(k)) state[k] = params.get(k);
   });
+  var sideMode = (state.scene !== 'all' && state.type === 'all') ? 'scene' : 'type';
   if (qInput) qInput.value = state.q;
   if (sortSel) sortSel.value = state.sort;
 
@@ -42,6 +43,7 @@
     var d = card.dataset;
     if (state.type !== 'all' && d.type !== state.type) return false;
     if (state.sub !== 'all' && d.sub !== state.sub) return false;
+    if (state.scene !== 'all' && d.scene !== state.scene) return false;
     if (state.quality === 'recent' && d.fresh !== '1') return false;
     if (state.quality === 'star' && (+d.stars) < 10000) return false;
     if (state.quality === 'trend' && d.trend !== '1') return false;
@@ -100,15 +102,19 @@
       var n = 0;
       if (state.type !== 'all') n++;
       if (state.sub !== 'all') n++;
+      if (state.scene !== 'all') n++;
       if (state.quality !== 'all') n++;
       fc.textContent = n;
       fc.classList.toggle('on', n > 0);
     }
     if (emptyEl) emptyEl.classList.toggle('hidden', visible.length !== 0);
+    setSide();
+    setSceneSide();
     var p = new URLSearchParams();
     if (state.q) p.set('q', state.q);
     if (state.type !== 'all') p.set('type', state.type);
     if (state.sub !== 'all') p.set('sub', state.sub);
+    if (state.scene !== 'all') p.set('scene', state.scene);
     if (state.quality !== 'all') p.set('quality', state.quality);
     if (state.sort !== 'rec') p.set('sort', state.sort);
     var qs = p.toString();
@@ -127,12 +133,42 @@
     });
   }
 
+  function setSceneSide() {
+    document.querySelectorAll('.side-item[data-scene]').forEach(function (n) {
+      n.classList.toggle('on', n.dataset.scene === state.scene);
+    });
+  }
+
+  function setSideMode(mode) {
+    sideMode = mode;
+    document.querySelectorAll('.side-tab').forEach(function (b) {
+      var on = b.dataset.mode === mode;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    var types = document.getElementById('side-types');
+    var scenes = document.getElementById('side-scenes');
+    if (types) types.hidden = mode !== 'type';
+    if (scenes) scenes.hidden = mode !== 'scene';
+    revealSideActive();
+  }
+
+  function revealSideActive() {
+    var active = document.querySelector('.side-group:not([hidden]) .side-item.on');
+    if (!active) return;
+    var box = active.parentElement;
+    if (box.scrollWidth > box.clientWidth) {
+      box.scrollLeft = active.offsetLeft - (box.clientWidth - active.offsetWidth) / 2;
+    }
+  }
+
   document.querySelectorAll('.chips').forEach(function (box) {
     var key = box.dataset.key;
     box.addEventListener('click', function (e) {
       var btn = e.target.closest('.chip');
       if (!btn) return;
       state[key] = btn.dataset.v;
+      if (key === 'scene' && state.scene !== 'all' && state.type === 'all') setSideMode('scene');
       if (key === 'sub') setChips('sub'); else setChips(key);
       render();
     });
@@ -148,8 +184,43 @@
       var t = n.dataset.type;
       state.type = (t !== 'all' && state.type === t) ? 'all' : t;
       state.sub = 'all';
+      setSideMode('type');
       setSide();
       renderSubChips();
+      render();
+    });
+  });
+
+  document.querySelectorAll('.side-item[data-scene]').forEach(function (n) {
+    n.setAttribute('role', 'button');
+    n.setAttribute('tabindex', '0');
+    n.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); n.click(); }
+    });
+    n.addEventListener('click', function () {
+      var sc = n.dataset.scene;
+      state.scene = (sc !== 'all' && state.scene === sc) ? 'all' : sc;
+      state.type = 'all';
+      state.sub = 'all';
+      setSideMode('scene');
+      setSide();
+      setChips('scene');
+      setSceneSide();
+      renderSubChips();
+      render();
+    });
+  });
+
+  document.querySelectorAll('.side-tab').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var mode = b.dataset.mode;
+      if (mode === 'scene' && state.type !== 'all') {
+        state.type = 'all';
+        state.sub = 'all';
+        setSide();
+        renderSubChips();
+      }
+      setSideMode(mode);
       render();
     });
   });
@@ -181,10 +252,10 @@
   var reset = document.getElementById('reset');
   if (reset) {
     reset.addEventListener('click', function () {
-      Object.assign(state, { q: '', type: 'all', sub: 'all', quality: 'all', sort: 'rec' });
+      Object.assign(state, { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' });
       if (qInput) qInput.value = '';
       if (sortSel) sortSel.value = 'rec';
-      setChips('quality'); setSide(); renderSubChips();
+      setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode('type'); renderSubChips();
       render();
     });
   }
@@ -201,8 +272,9 @@
 
   cards.forEach(function (c, i) { c.dataset.rank = i; });
 
-  setChips('quality'); setSide(); renderSubChips();
+  setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode(sideMode); renderSubChips();
   render();
+  revealSideActive();
   wireTop();
 
   function wireTop() {

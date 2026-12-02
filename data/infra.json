@@ -17,7 +17,8 @@
   "notes": "新模型支持常滞后发布几天，急着上线要跟主干。",
   "alt": [
    "sgl-project/sglang"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "sglang",
@@ -37,7 +38,8 @@
   "notes": "配置项多，调优需要读文档。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "llama-cpp",
@@ -57,7 +59,8 @@
   "notes": "极致优化在 CPU/Metal，大规模 GPU 服务别用它。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "ollama",
@@ -65,7 +68,7 @@
   "zh": "一键本地跑模型",
   "repo": "ollama/ollama",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "一条命令拉模型跑起来，本地开发和 demo 的最短路径。",
   "tags": [
    "推理",
@@ -77,7 +80,8 @@
   "notes": "并发与多租户能力弱，生产服务换 vLLM。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tgi",
@@ -97,7 +101,8 @@
   "notes": "更新节奏放缓，新架构支持不如 vLLM 快。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tensorrt-llm",
@@ -117,7 +122,8 @@
   "notes": "编译链复杂，换模型要重新构建 engine。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mlx",
@@ -137,7 +143,8 @@
   "notes": "只服务 Apple Silicon，团队异构环境慎选。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "exo",
@@ -145,7 +152,7 @@
   "zh": "家庭集群推理",
   "repo": "exo-explore/exo",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "把多台日常设备拼成一个推理集群，跑大模型不用买卡。",
   "tags": [
    "分布式",
@@ -157,7 +164,8 @@
   "notes": "实验性质强，稳定性不适合生产。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "litellm",
@@ -165,7 +173,7 @@
   "zh": "模型网关",
   "repo": "berriai/litellm",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "一个 OpenAI 兼容层打通 100+ 供应商，成本统计与降级重试都内置。",
   "tags": [
    "网关",
@@ -177,7 +185,8 @@
   "notes": "代理层自己也会成为故障点，要做健康检查。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lmdeploy",
@@ -198,7 +207,8 @@
   "alt": [
    "sgl-project/sglang",
    "ModelTC/lightllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lightllm",
@@ -219,7 +229,8 @@
   "alt": [
    "InternLM/lmdeploy",
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "xorbits-inference",
@@ -239,7 +250,8 @@
   "notes": "平台层较厚，底层仍封装 vLLM、llama.cpp 等引擎，单机跑小模型场景用偏重。",
   "alt": [
    "triton-inference-server/server"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openvino",
@@ -259,7 +271,8 @@
   "notes": "优化深度绑定 Intel CPU/iGPU/NPU，换到 NVIDIA 或 AMD 显卡上基本吃不到它的优化。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "triton-server",
@@ -267,7 +280,7 @@
   "zh": "多模型服务端",
   "repo": "triton-inference-server/server",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "NVIDIA 出品的多框架推理服务端，统一 HTTP/gRPC 接口，云侧与边缘都能部署。",
   "tags": [
    "服务化",
@@ -280,7 +293,8 @@
   "alt": [
    "kserve/kserve",
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "kserve",
@@ -288,7 +302,7 @@
   "zh": "K8s 推理编排",
   "repo": "kserve/kserve",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "Kubernetes 上的标准化推理服务平台，把多框架模型包装成可伸缩的在线服务。",
   "tags": [
    "K8s",
@@ -300,7 +314,8 @@
   "notes": "必须跑在 Kubernetes 集群上，单机裸机无法直接起服务；抽象层对小规模部署偏繁。",
   "alt": [
    "triton-inference-server/server"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mnn",
@@ -321,7 +336,8 @@
   "alt": [
    "Tencent/ncnn",
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "ncnn",
@@ -341,7 +357,8 @@
   "notes": "起家于移动端 CV，LLM 推理支持较晚且模型覆盖少；不带 OpenAI 兼容接口，要自己包服务。",
   "alt": [
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "powerinfer",
@@ -362,7 +379,8 @@
   "alt": [
    "ollama/ollama",
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "llamafile",
@@ -382,7 +400,8 @@
   "notes": "底层基于 llama.cpp，新模型与量化格式跟进慢；主要支持 x86 桌面平台，ARM 手机端能力有限。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mistral-rs",
@@ -402,7 +421,8 @@
   "notes": "个人主导项目，新模型架构跟进比官方引擎慢；只提供推理库，服务化组件要自己补。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "dynamo",
@@ -410,7 +430,7 @@
   "zh": "数据中心推理",
   "repo": "ai-dynamo/dynamo",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "面向数据中心的分布式推理服务框架，做前缀缓存复用与多模型调度，压低大规模部署成本。",
   "tags": [
    "分布式",
@@ -422,7 +442,8 @@
   "notes": "面向数据中心多节点部署，单机或小集群收益有限；调度与缓存配置链路复杂。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "llm-d",
@@ -430,7 +451,7 @@
   "zh": "K8s 推理优化",
   "repo": "llm-d/llm-d",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "Kubernetes 上的高性能推理项目，围绕现代加速卡做路由、调度与批处理优化。",
   "tags": [
    "K8s",
@@ -442,7 +463,8 @@
   "notes": "项目较新，组件与 CRD 仍在快速变动；强依赖 Kubernetes 与 Gateway API Inference Extension。",
   "alt": [
    "kserve/kserve"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gptcache",
@@ -450,7 +472,7 @@
   "zh": "语义缓存层",
   "repo": "zilliztech/GPTCache",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "LLM 语义缓存层，按相似度命中历史问答，可挂到 LangChain、llama_index 链路上降本。",
   "tags": [
    "缓存",
@@ -462,7 +484,8 @@
   "notes": "语义命中阈值要自己调，阈值松了会把不相关答案当缓存返回；相似度检索依赖外接向量库。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vllm-ascend",
@@ -482,7 +505,8 @@
   "notes": "跟随 vLLM 主干版本节奏，版本错配要等插件适配；只支持昇腾 NPU，NVIDIA 卡用不上。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "omniroute",
@@ -490,7 +514,7 @@
   "zh": "多供应商网关",
   "repo": "cheaper-inference/OmniRoute",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "单端点接 395 家供应商，22 种路由策略加四级自动回退，兼容 OpenAI/Claude/Gemini。",
   "tags": [
    "网关",
@@ -502,7 +526,8 @@
   "notes": "免费额度通道随时下线或限流，稳定性不如付费直连；部分供应商走 OAuth/逆向接入，有账号合规风险。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "cliproxyapi",
@@ -510,7 +535,7 @@
   "zh": "CLI 账号转 API",
   "repo": "router-for-me/CLIProxyAPI",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "把各家 CLI 订阅账号转成 OpenAI/Claude/Gemini 兼容端点，多账号轮询负载均衡。",
   "tags": [
    "网关",
@@ -522,7 +547,8 @@
   "notes": "本质是 OAuth 订阅账号转发，多账号轮换与高并发易触发上游风控；非官方渠道，封号风险自担。",
   "alt": [
    "Calcium-Ion/new-api"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "bricksllm",
@@ -530,7 +556,7 @@
   "zh": "生产级网关",
   "repo": "bricks-cloud/BricksLLM",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "Go 写的生产网关，接 OpenAI、Anthropic、Azure、vLLM，按密钥限流并控成本。",
   "tags": [
    "网关",
@@ -542,7 +568,8 @@
   "notes": "自托管要随 Docker Compose 起 Postgres 和 Redis，单容器跑不起来。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "manifest-llm-gateway",
@@ -550,7 +577,7 @@
   "zh": "代理网关",
   "repo": "mnfst/llm-gateway",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "把 API 密钥、订阅与本地模型收到一个 OpenAI 兼容端点，失败自动换模型并算成本限额。",
   "tags": [
    "网关",
@@ -562,7 +589,8 @@
   "notes": "订阅类来源的可用性受上游账号条款约束，批量转发时注意各家限流差异。",
   "alt": [
    "Portkey-AI/gateway"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "kong",
@@ -570,7 +598,7 @@
   "zh": "云原生网关",
   "repo": "Kong/kong",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "通用 API/LLM/MCP 网关，靠插件接多模型，带鉴权、路由、健康检查与 AI 流量分析。",
   "tags": [
    "网关",
@@ -582,7 +610,8 @@
   "notes": "LLM 能力靠插件拼装，模型路由与缓存策略要自己配，不是开箱的模型网关。",
   "alt": [
    "apache/apisix"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gpt-load",
@@ -590,7 +619,7 @@
   "zh": "多凭据 AI 网关",
   "repo": "tbphp/gpt-load",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "自托管 AI 网关，统一接入多渠道 API Key 与订阅账号，做调度容错、日志与用量统计。",
   "tags": [
    "网关",
@@ -602,7 +631,8 @@
   "notes": "凭据本地加密存储，生产部署要自行做好访问控制；订阅账号接入受对应平台条款约束。",
   "alt": [
    "Portkey-AI/gateway"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "respan-gateway",
@@ -610,7 +640,7 @@
   "zh": "多模态网关",
   "repo": "respanai/respan-gateway",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "单个 Rust 二进制统一聊天、语音、图像、视频、嵌入与工具调用，协议双向互转带回退。",
   "tags": [
    "网关",
@@ -622,7 +652,8 @@
   "notes": "新接入供应商的字段透传不一定完整，流式与工具调用回包要逐项自测。",
   "alt": [
    "maximhq/bifrost"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "bifrost",
@@ -630,7 +661,7 @@
   "zh": "多供应商网关",
   "repo": "maximhq/bifrost",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "一个 OpenAI 兼容端点接入 23+ 供应商，自动故障切换、负载均衡与语义缓存。",
   "tags": [
    "网关",
@@ -642,7 +673,8 @@
   "notes": "集群、护栏等企业能力在商业版，开源版功能有裁剪。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "apipark",
@@ -650,7 +682,7 @@
   "zh": "AI 网关门户",
   "repo": "APIParkLab/APIPark",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "接入 100+ 模型，把模型和提示词模板组装成 API，带团队门户与密钥管理。",
   "tags": [
    "网关",
@@ -662,7 +694,8 @@
   "notes": "偏重企业 API 门户与发布流程，纯做模型转发会觉得界面偏重。",
   "alt": [
    "songquanpeng/one-api"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "apisix",
@@ -670,7 +703,7 @@
   "zh": "开源网关",
   "repo": "apache/apisix",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "通用网关加 AI 代理插件，多模型间负载均衡、重试回退与按令牌限流。",
   "tags": [
    "网关",
@@ -682,7 +715,8 @@
   "notes": "AI 代理是插件层能力，供应商协议兼容度不如专用模型网关，需逐项验证。",
   "alt": [
    "Kong/kong"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gomodel",
@@ -690,7 +724,7 @@
   "zh": "Go 网关",
   "repo": "ENTERPILOT/GoModel",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "Go 写的 AI 网关，带响应缓存、提示词压缩、智能路由与花费看板。",
   "tags": [
    "网关",
@@ -702,7 +736,8 @@
   "notes": "项目较新，供应商覆盖与协议边角字段要对照文档实测。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tensorzero",
@@ -710,7 +745,7 @@
   "zh": "模型网关与观测",
   "repo": "tensorzero/tensorzero",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "统一 API 接入各家模型，内置回退、A/B 实验与推理反馈留存。",
   "tags": [
    "网关",
@@ -722,7 +757,8 @@
   "notes": "观测与评测数据落自有数据库，自托管要备好 Postgres 类存储。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "llm-compressor",
@@ -742,7 +778,8 @@
   "notes": "量化档位越激进掉点越多，离线要跑评测对比，别只看显存下降。",
   "alt": [
    "pytorch/ao"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "trnrt",
@@ -762,7 +799,8 @@
   "notes": "README 自陈仅 CPU 验证、Trainium2 实跑未验证，生产上要先压测。",
   "alt": [
    "NVIDIA/TensorRT-LLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openset-llm",
@@ -782,7 +820,8 @@
   "notes": "仅支持 x86_64 的 AVX2/AVX-512，模型覆盖窄，速度也只在其自测口径内。",
   "alt": [
    "OpenNMT/CTranslate2"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "ctranslate2",
@@ -802,7 +841,8 @@
   "notes": "解码器模型清单偏老，新出的架构常不在支持列表，先查模型类型。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "rtp-llm",
@@ -822,7 +862,8 @@
   "notes": "模型适配面不如 vLLM/SGLang 广，选它前先确认目标架构已支持。",
   "alt": [
    "InternLM/lmdeploy"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lmcache",
@@ -842,7 +883,8 @@
   "notes": "缓存命中率低时反而多一层搬运开销，前缀重复少的短对话收益有限。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vllm-omni",
@@ -862,7 +904,8 @@
   "notes": "版本与 vLLM 主线绑定，跨节点 Ray 部署和新模态模型跟进有时滞。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "openllm",
@@ -870,7 +913,7 @@
   "zh": "模型打包服务",
   "repo": "bentoml/OpenLLM",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "一条命令把开源或自定义模型包成 OpenAI 兼容 API，带聊天 UI 与 Docker/K8s 部署流。",
   "tags": [
    "服务化",
@@ -882,7 +925,8 @@
   "notes": "底层推理后端可换，但模型支持列表更新慢于一线引擎，自定义模型要自己接后端。",
   "alt": [
    "huggingface/text-generation-inference"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gpustack",
@@ -890,7 +934,7 @@
   "zh": "GPU 集群调度",
   "repo": "gpustack/gpustack",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "管 GPU 集群与实例发放，编排 vLLM、SGLang、TensorRT-LLM 等引擎并做切片分配。",
   "tags": [
    "集群",
@@ -902,7 +946,8 @@
   "notes": "自身不做推理优化，吞吐上限取决于接的引擎；多集群网络与存储要自备。",
   "alt": [
    "kserve/kserve"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "sie",
@@ -910,7 +955,7 @@
   "zh": "集群推理服务",
   "repo": "superlinked/sie",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "一套自托管集群按 API 按需加载 100+ 模型，覆盖检索、结构化输出、转写与视觉调用。",
   "tags": [
    "服务化",
@@ -922,7 +967,8 @@
   "notes": "按任务换模型的配置分散在模型目录里，初次梳理接入模型要花些功夫。",
   "alt": [
    "triton-inference-server/server"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lemonade",
@@ -930,7 +976,7 @@
   "zh": "本地模型服务",
   "repo": "lemonade-sdk/lemonade",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "本地 AI 服务器，在自有 NPU/GPU 跑聊天、编码、语音与图像，暴露三家兼容接口。",
   "tags": [
    "本地服务",
@@ -942,7 +988,8 @@
   "notes": "模型与硬件适配跟随 AMD 生态，非 NPU 平台上的能力矩阵要查文档。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lorax",
@@ -950,7 +997,7 @@
   "zh": "多 LoRA 服务",
   "repo": "predibase/lorax",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "单卡服务上千个微调好的 LoRA 适配器，按请求热加载，省去每个适配器起一个实例。",
   "tags": [
    "服务化",
@@ -962,7 +1009,8 @@
   "notes": "只解决适配器并发挂载，基座推理性能仍取决于底层引擎；适配器多了显存要算清。",
   "alt": [
    "bentoml/OpenLLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "ramalama",
@@ -970,7 +1018,7 @@
   "zh": "容器化模型",
   "repo": "containers/ramalama",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "按主机 GPU 自动拉对应 OCI 镜像，用容器方式本地拉取、运行与服务模型。",
   "tags": [
    "容器",
@@ -982,7 +1030,8 @@
   "notes": "定位开发机与轻量本地服务，生产高并发扩缩容不是它的场景。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vllm-metal",
@@ -1002,7 +1051,8 @@
   "notes": "是后端插件而非独立服务，模型支持度跟随 vLLM 主线，Mac 显存上限仍在。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "node-llama-cpp",
@@ -1022,7 +1072,8 @@
   "notes": "预编译包缺省时要本机 cmake 编译，Node 侧调底层算子仍受 llama.cpp 能力边界限制。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vllm-mlx",
@@ -1042,7 +1093,8 @@
   "notes": "社区维护，与官方 vLLM 不同步，模型和功能更新节奏要自己跟 release。",
   "alt": [
    "vllm-project/vllm-metal"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "splash",
@@ -1062,7 +1114,8 @@
   "notes": "要求 M3 以上与较新 macOS，老款芯片和未适配模型跑不起来。",
   "alt": [
    "ml-explore/mlx"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "omlx",
@@ -1082,7 +1135,8 @@
   "notes": "个人项目，模型生态与工程化程度不如 Ollama/llama.cpp，生产慎用。",
   "alt": [
    "ollama/ollama"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vllm-semantic-router",
@@ -1090,7 +1144,7 @@
   "zh": "模型决策层",
   "repo": "vllm-project/semantic-router",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "可编程决策层，按策略在本地、私有与云端模型间选择或组合后端，Agent 循环保持在外。",
   "tags": [
    "路由",
@@ -1102,7 +1156,8 @@
   "notes": "策略规则要自己写，路由效果依赖你给的评测信号和成本权重。",
   "alt": [
    "Continuum-AI-Corp/OrcaRouter-Lite"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "orcarouter-lite",
@@ -1110,7 +1165,7 @@
   "zh": "预算路由",
   "repo": "Continuum-AI-Corp/OrcaRouter-Lite",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "给每个编码 Agent 设日预算，本地拦截各客户端请求，跨供应商统计花费与健康度。",
   "tags": [
    "配额",
@@ -1122,7 +1177,8 @@
   "notes": "面向编码客户端的本地/小队路由，不做复杂的模型语义选型。",
   "alt": [
    "vllm-project/semantic-router"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gpt4all",
@@ -1143,7 +1199,8 @@
   "alt": [
    "ollama/ollama",
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "opencodex",
@@ -1151,7 +1208,7 @@
   "zh": "编码工具模型代理",
   "repo": "lidge-jun/opencodex",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "本地统一代理层，让 Codex、Claude Code、Cline 等编码工具接任意厂商模型，托管各家配置切换。",
   "tags": [
    "模型代理",
@@ -1164,7 +1221,8 @@
   "alt": [
    "berriai/litellm",
    "APIParkLab/APIPark"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "coai",
@@ -1172,7 +1230,7 @@
   "zh": "多租户一站式网关",
   "repo": "coaidev/coai",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "多租户一体化 LLM 平台，聚合 200+ 模型与 35+ 提供商，按优先级路由、负载均衡并带计费与聊天界面。",
   "tags": [
    "多租户",
@@ -1185,7 +1243,8 @@
   "alt": [
    "berriai/litellm",
    "langbot-app/LangBot"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "rtk",
@@ -1193,7 +1252,7 @@
   "zh": "Agent 成本压缩代理",
   "repo": "rtk-ai/rtk",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "面向编码 Agent 的成本压缩引擎，单 Rust 二进制压缩测试输出、日志与命令结果，减少喂给模型的 token。",
   "tags": [
    "Token压缩",
@@ -1206,15 +1265,16 @@
   "alt": [
    "vllm-project/semantic-router",
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "rocketride",
   "name": "RocketRide",
   "zh": "Agent 运行时",
   "repo": "rocketride-org/rocketride-server",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "Agent",
+  "sub": "编排框架",
   "summary": "开源 AI 元框架运行时，C++ 内核编排、调试、观测并发布可长期运行的 Agent，MIT 协议无企业版锁定。",
   "tags": [
    "Agent运行时",
@@ -1227,15 +1287,16 @@
   "alt": [
    "bentoml/OpenLLM",
    "berriai/litellm"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "memori",
   "name": "Memori",
   "zh": "Agent 记忆基础设施",
   "repo": "MemoriLabs/Memori",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "Agent",
+  "sub": "编排框架",
   "summary": "模型与数据存储无关的 Agent 记忆层，把执行过程与对话沉淀为结构化持久状态，供生产系统读取。",
   "tags": [
    "Agent记忆",
@@ -1248,15 +1309,16 @@
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "memvid",
   "name": "Memvid",
   "zh": "单文件记忆层",
   "repo": "memvid/memvid",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "Agent",
+  "sub": "编排框架",
   "summary": "无数据库的 Agent 记忆层，把数据、嵌入、检索结构与元数据打成单个可移植文件，即取即检索。",
   "tags": [
    "记忆层",
@@ -1269,7 +1331,8 @@
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "metaflow",
@@ -1277,7 +1340,7 @@
   "zh": "ML 系统编排",
   "repo": "Netflix/metaflow",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "分布式与数据",
   "summary": "Netflix 开源的 ML 系统构建与部署框架，Pythonic API 打通原型、依赖管理、扩缩容与生产上线。",
   "tags": [
    "MLOps",
@@ -1289,15 +1352,16 @@
   "notes": "传统 ML 工作流编排，并非 LLM 专属；生产调度与数据存储要对接云平台或内部基础设施。",
   "alt": [
    "mlflow/mlflow"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "librechat",
   "name": "LibreChat",
   "zh": "自托管对话前端",
   "repo": "LibreChat-AI/LibreChat",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "Agent",
+  "sub": "个人助理",
   "summary": "自托管多模型对话前端，接 OpenAI、Gemini、DeepSeek 等后端，带 Agents 与会话检索。",
   "tags": [
    "对话前端",
@@ -1310,15 +1374,16 @@
   "alt": [
    "langbot-app/LangBot",
    "chatchat-space/Langchain-Chatchat"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "orcareplay",
   "name": "OrcaReplay",
   "zh": "Agent 运行回放",
   "repo": "Continuum-AI-Corp/OrcaReplay",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
   "summary": "录制任意编码 Agent 的运行，离线逐字节复现、从任一步分叉换模型对比，回放时不再调用模型。",
   "tags": [
    "运行回放",
@@ -1331,7 +1396,8 @@
   "alt": [
    "LMCache/LMCache",
    "zilliztech/GPTCache"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "airllm",
@@ -1352,7 +1418,8 @@
   "alt": [
    "ggml-org/llama.cpp",
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mooncake",
@@ -1373,7 +1440,8 @@
   "alt": [
    "sgl-project/sglang",
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "flashinfer",
@@ -1394,7 +1462,8 @@
   "alt": [
    "vllm-project/vllm",
    "InternLM/lmdeploy"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "shimmy",
@@ -1415,7 +1484,8 @@
   "alt": [
    "ggml-org/llama.cpp",
    "EricLBuehler/mistral.rs"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "meetily",
@@ -1436,7 +1506,8 @@
   "alt": [
    "SYSTRAN/faster-whisper",
    "ggml-org/whisper.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "chineseocr-lite",
@@ -1457,7 +1528,8 @@
   "alt": [
    "Tencent/ncnn",
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "digup",
@@ -1478,7 +1550,8 @@
   "alt": [
    "ml-explore/mlx",
    "exo-explore/exo"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "argmax-swift",
@@ -1499,15 +1572,16 @@
   "alt": [
    "ml-explore/mlx",
    "Tencent/ncnn"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "neutts",
   "name": "NeuTTS",
   "zh": "端侧 TTS 模型",
   "repo": "neuphonic/neutts",
-  "type": "推理与训练",
-  "sub": "端侧推理",
+  "type": "生成媒体",
+  "sub": "语音音频",
   "summary": "Neuphonic 开源端侧 TTS 模型，Air/Nano 多语种版本带 Q4/Q8 GGUF 权重。",
   "tags": [
    "端侧TTS",
@@ -1519,7 +1593,8 @@
   "notes": "开源版语种与情感控制有限，商用音色授权要看 Neuphonic 条款；长文本自然度不如云端大模型 TTS。",
   "alt": [
    "hexgrad/kokoro"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "porcupine",
@@ -1540,15 +1615,16 @@
   "alt": [
    "Tencent/ncnn",
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vieneu-tts",
   "name": "VieNeu-TTS",
   "zh": "越南语端侧 TTS",
   "repo": "pnnbao97/VieNeu-TTS",
-  "type": "推理与训练",
-  "sub": "端侧推理",
+  "type": "生成媒体",
+  "sub": "语音音频",
   "summary": "端侧实时 CPU 推理的越南语 TTS，万级小时双语训练，支持瞬时音色克隆与播客、会议音频生成。",
   "tags": [
    "端侧TTS",
@@ -1561,7 +1637,8 @@
   "alt": [
    "hexgrad/kokoro",
    "neuphonic/neutts"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "fastdeploy",
@@ -1582,7 +1659,8 @@
   "alt": [
    "InternLM/lmdeploy",
    "NVIDIA/TensorRT-LLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tensorrt-oss",
@@ -1603,7 +1681,8 @@
   "alt": [
    "RunanywhereAI/trnrt",
    "NVIDIA/TensorRT-LLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "audio-cpp",
@@ -1624,7 +1703,8 @@
   "alt": [
    "Michael-A-Kuykendall/shimmy",
    "ggml-org/whisper.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mlc-llm",
@@ -1632,7 +1712,7 @@
   "zh": "通用 LLM 部署引擎",
   "repo": "mlc-ai/mlc-llm",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "经 ML 编译的通用 LLM 部署引擎，把模型编译到手机、浏览器与本地 GPU 上跑兼容服务。",
   "tags": [
    "模型编译",
@@ -1645,15 +1725,16 @@
   "alt": [
    "ggml-org/llama.cpp",
    "ml-explore/mlx"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "private-gpt",
   "name": "PrivateGPT",
   "zh": "本地模型 API 层",
   "repo": "zylon-ai/private-gpt",
-  "type": "推理与训练",
-  "sub": "服务化与网关",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "把本地模型包成生产级 API 层，带 RAG、技能与接入层，数据不出本地即可建私有 AI 应用。",
   "tags": [
    "私有部署",
@@ -1666,7 +1747,8 @@
   "alt": [
    "ollama/ollama",
    "LibreChat-AI/LibreChat"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gradio",
@@ -1674,7 +1756,7 @@
   "zh": "ML 应用快速界面",
   "repo": "gradio-app/gradio",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "纯 Python 快速搭建与分享 ML/模型应用界面，组件直接绑模型函数，一行命令起可演示的 Web 应用。",
   "tags": [
    "应用界面",
@@ -1686,7 +1768,8 @@
   "notes": "适合原型与演示，多用户生产部署需另接鉴权与队列；复杂前后端交互能力有限。",
   "alt": [
    "bentoml/OpenLLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "rapid-mlx",
@@ -1694,7 +1777,7 @@
   "zh": "Mac MLX 兼容服务",
   "repo": "raullenchai/Rapid-MLX",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "macOS 上的 MLX 本地模型服务，安装脚本选模型，对外提供 OpenAI 与 Anthropic 兼容接口。",
   "tags": [
    "MLX",
@@ -1707,7 +1790,8 @@
   "alt": [
    "waybarrios/vllm-mlx",
    "jundot/omlx"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "litserve",
@@ -1715,7 +1799,7 @@
   "zh": "自定义推理服务器框架",
   "repo": "Lightning-AI/LitServe",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "纯 Python 搭自定义推理服务器，自行控制批处理、路由、流式与编排，无需 MLOps 配置堆砌。",
   "tags": [
    "推理服务",
@@ -1728,7 +1812,8 @@
   "alt": [
    "bentoml/OpenLLM",
    "triton-inference-server/server"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "deepreasoning",
@@ -1736,7 +1821,7 @@
   "zh": "推理模型统一 API",
   "repo": "winfunc/deepreasoning",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "统一 API 与聊天界面，融合 DeepSeek R1 的推理链与 Claude 的生成能力，Key 本地保管。",
   "tags": [
    "统一 API",
@@ -1748,7 +1833,8 @@
   "notes": "提供 BYOK 自托管与托管基础设施两种模式；闭源模型能力随上游变更，接口稳定性需自测。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "web-llm",
@@ -1769,7 +1855,8 @@
   "alt": [
    "mozilla-ai/llamafile",
    "withcatai/node-llama-cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "executorch",
@@ -1790,7 +1877,8 @@
   "alt": [
    "Tencent/ncnn",
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "litert",
@@ -1811,7 +1899,8 @@
   "alt": [
    "Tencent/ncnn",
    "openvinotoolkit/openvino"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "cactus",
@@ -1832,7 +1921,8 @@
   "alt": [
    "ggml-org/llama.cpp",
    "nomic-ai/gpt4all"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "geniex",
@@ -1852,7 +1942,8 @@
   "notes": "绑定 Qualcomm 芯片平台，非骁龙设备用不了加速；模型与驱动需匹配特定 SDK 版本。",
   "alt": [
    "Tencent/ncnn"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tengine",
@@ -1873,7 +1964,8 @@
   "alt": [
    "Tencent/ncnn",
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tnn",
@@ -1894,7 +1986,8 @@
   "alt": [
    "Tencent/ncnn",
    "alibaba/MNN"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "edge0",
@@ -1915,7 +2008,8 @@
   "alt": [
    "Tiiny-AI/PowerInfer",
    "vllm-project/vllm-metal"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "clawrouter",
@@ -1923,7 +2017,7 @@
   "zh": "代理本地模型路由",
   "repo": "BlockRunAI/ClawRouter",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "为自主代理设计的本地 LLM 路由，按 15 个维度在 1ms 内把请求分给最便宜且够用的模型。",
   "tags": [
    "模型路由",
@@ -1935,7 +2029,8 @@
   "notes": "路由本体本地 MIT 运行，计费走 BlockRun 托管或 USDC 钱包；自带模型额度需自备供应商 Key。",
   "alt": [
    "Continuum-AI-Corp/OrcaRouter-Lite"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "weave-router",
@@ -1943,7 +2038,7 @@
   "zh": "逐请求模型代理",
   "repo": "weave-os/router",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "逐请求选模型的代理，兼容 Anthropic、OpenAI、Gemini，可自托管用自有 Key 或接托管路由。",
   "tags": [
    "模型代理",
@@ -1955,7 +2050,8 @@
   "notes": "推荐体验走托管路由，自托管需自备各家 Key；路由策略与成本报表能力较基础。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "octopus-llm",
@@ -1963,7 +2059,7 @@
   "zh": "个人 LLM 聚合网关",
   "repo": "bestruirui/octopus",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "面向个人的 LLM API 聚合服务，Docker 一键起，统一接入多家模型并做接口聚合与管理。",
   "tags": [
    "API 聚合",
@@ -1973,7 +2069,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "AGPL-3.0，商用需评估授权；README 含中转比价赞助推广，生产使用建议自审上游渠道。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "semantic-router-lib",
@@ -1981,7 +2078,7 @@
   "zh": "向量语义路由库",
   "repo": "aurelio-labs/semantic-router",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "给 LLM 与代理的超快决策层，按向量语义匹配路由或调一个小决策模型，毫秒级定工具与意图。",
   "tags": [
    "语义路由",
@@ -1994,7 +2091,8 @@
   "alt": [
    "vllm-project/semantic-router",
    "zilliztech/GPTCache"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lucebox",
@@ -2015,7 +2113,8 @@
   "alt": [
    "NVIDIA/TensorRT-LLM",
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "distributed-llama",
@@ -2036,7 +2135,8 @@
   "alt": [
    "vllm-project/vllm",
    "sgl-project/sglang"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "infinity-emb",
@@ -2044,7 +2144,7 @@
   "zh": "嵌入重排服务引擎",
   "repo": "michaelfeil/infinity",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "REST 接口在线服务嵌入、重排、分类与决策模型，v3 原生 Rust 服务基于 LibTorch 跑模型推理。",
   "tags": [
    "嵌入服务",
@@ -2054,7 +2154,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "与 infiniflow/infinity 向量库同名但不同项目；v3 Rust 服务与旧 Python v2 能力边界有差异。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "tokenhub",
@@ -2062,7 +2163,7 @@
   "zh": "企业模型治理网关",
   "repo": "astaxie/TokenHub",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "企业级模型治理层，按场景、成本、性能与健康度做模型路由、访问控制、预算管控与账单对账。",
   "tags": [
    "模型路由",
@@ -2074,7 +2175,8 @@
   "notes": "定位企业治理网关，个人轻量使用偏重；计费对账等模块需要接上上游供应商账号与密钥。",
   "alt": [
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "cascadeflow",
@@ -2082,7 +2184,7 @@
   "zh": "代理运行时路由层",
   "repo": "lemony-ai/cascadeflow",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "代理运行时智能层，在多上游间按成本、延迟、质量与策略级联选择模型，提供 Python/TS 与框架适配。",
   "tags": [
    "级联路由",
@@ -2095,7 +2197,8 @@
   "alt": [
    "vllm-project/semantic-router",
    "zilliztech/GPTCache"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mtplx",
@@ -2116,7 +2219,8 @@
   "alt": [
    "ml-explore/mlx",
    "Tencent/ncnn"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "onnx-tensorrt",
@@ -2136,7 +2240,8 @@
   "notes": "受 TensorRT 版本与算子覆盖约束，不被支持的算子需回退或改图；NVIDIA 硬件专属。",
   "alt": [
    "NVIDIA/TensorRT-LLM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "uzu",
@@ -2156,7 +2261,8 @@
   "notes": "围绕苹果设备统一内存优化，跨平台与非 Apple 硬件支持有限；模型覆盖面仍在扩充。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "sidekick-mac",
@@ -2176,7 +2282,8 @@
   "notes": "内置 llama.cpp 后端只支持 GGUF，其他架构模型需走 OpenAI 兼容接口；功能聚焦 Mac 本地对话。",
   "alt": [
    "ml-explore/mlx"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "turbo-fieldfare",
@@ -2196,7 +2303,8 @@
   "notes": "仅支持 Apple Silicon 与较新 macOS，面向单一大模型，跨芯片与多模型通用性弱。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "tokenspeed",
@@ -2216,7 +2324,8 @@
   "notes": "面向 Blackwell 等新硬件优化，老显卡与冷门算子的覆盖需要自行验证；nightly 发布节奏快。",
   "alt": [
    "vllm-project/vllm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "xllm",
@@ -2236,7 +2345,8 @@
   "notes": "模型与硬件适配按版本推进，冷门架构需要核对官方支持列表；部署依赖配套运行时与驱动。",
   "alt": [
    "sgl-project/sglang"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "mlx-serve",
@@ -2244,7 +2354,7 @@
   "zh": "苹果硅本地模型服务",
   "repo": "ddalcu/mlx-serve",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "苹果硅 Mac 模型服务，应用加本地服务器，兼容 OpenAI、Anthropic、Ollama 接口，离线运行。",
   "tags": [
    "本地服务",
@@ -2256,7 +2366,8 @@
   "notes": "仅支持 Apple Silicon 与较新 macOS，模型需自行下载；媒体与多模态能力按机型内存取舍。",
   "alt": [
    "huggingface/text-generation-inference"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "kvcached",
@@ -2264,7 +2375,7 @@
   "zh": "弹性 KV 缓存守护进程",
   "repo": "ovg-project/kvcached",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "推理服务与部署",
   "summary": "面向共享 GPU 的 KV 缓存库，用操作系统式虚拟内存抽象按需分配显存，提升动态混合负载利用率。",
   "tags": [
    "KV 缓存",
@@ -2274,7 +2385,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "需接入 SGLang 或 vLLM 等服务引擎使用，本身不提供完整推理服务；内存上限要配合 CLI 或控制器配置。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "llmgateway",
@@ -2282,7 +2394,7 @@
   "zh": "多供应商 LLM 网关",
   "repo": "theopenco/llmgateway",
   "type": "推理与训练",
-  "sub": "服务化与网关",
+  "sub": "API 网关与路由",
   "summary": "开源 LLM API 网关，统一接入多家供应商，路由密钥管理、用量成本统计与性能监控，兼容 OpenAI 接口。",
   "tags": [
    "API 网关",
@@ -2295,7 +2407,8 @@
   "alt": [
    "Portkey-AI/gateway",
    "berriai/litellm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "bigmoe-on-edge",
@@ -2315,6 +2428,87 @@
   "notes": "基于 llama.cpp 构建并跨端自动配置；超大模型受闪存速度与内存容量限制，首 token 延迟偏高。",
   "alt": [
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "bentoml",
+  "name": "BentoML",
+  "zh": "模型服务化框架",
+  "repo": "bentoml/BentoML",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "把模型打包成可部署 API 的服务框架，支持批处理、GPU 与自动扩缩。",
+  "tags": [
+   "模型服务",
+   "API",
+   "GPU",
+   "部署"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "平台化能力要配生态，轻量服务可先用 FastAPI。",
+  "alt": [],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "seldon-core",
+  "name": "Seldon Core",
+  "zh": "K8s 模型推理平台",
+  "repo": "seldonio/seldon-core",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "Kubernetes 上的模型推理平台，支持多框架、A/B 与可观测。",
+  "tags": [
+   "Kubernetes",
+   "推理平台",
+   "AB测试",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "偏企业，集群与运维成本高。",
+  "alt": [],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "mediapipe",
+  "name": "MediaPipe",
+  "zh": "端侧多媒体 ML 管道",
+  "repo": "google-ai-edge/mediapipe",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "Google 端侧 ML 管道，手势、姿态、人脸与 LLM 推理开箱即用，移动与 Web 都能跑。",
+  "tags": [
+   "端侧",
+   "视觉",
+   "手势",
+   "移动端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自定义模型要转换，复杂模型受限。",
+  "alt": [],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "optimum",
+  "name": "Optimum",
+  "zh": "HF 硬件加速导出",
+  "repo": "huggingface/optimum",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "Hugging Face 官方优化库，把 Transformers 模型导出到 ONNX、TensorRT、OpenVINO 等后端。",
+  "tags": [
+   "推理优化",
+   "ONNX",
+   "TensorRT",
+   "OpenVINO"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "各后端差异大，按目标硬件选。",
+  "alt": [],
+  "scene": "模型与部署"
  }
 ]

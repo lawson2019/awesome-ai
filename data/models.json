@@ -27,7 +27,8 @@
     "k": "ms",
     "u": "https://modelscope.cn/models/Qwen/Qwen3-8B"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-v3",
@@ -57,7 +58,8 @@
     "k": "ms",
     "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-V3"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-r1",
@@ -87,7 +89,8 @@
     "k": "ms",
     "u": "https://modelscope.cn/models/deepseek-ai/DeepSeek-R1"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llama",
@@ -112,7 +115,8 @@
     "k": "hf",
     "u": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mistral",
@@ -137,7 +141,8 @@
     "k": "hf",
     "u": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "glm4",
@@ -166,7 +171,8 @@
     "k": "ms",
     "u": "https://modelscope.cn/models/ZhipuAI/glm-4-9b-chat"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kimi-k2",
@@ -192,7 +198,8 @@
     "k": "hf",
     "u": "https://huggingface.co/moonshotai/Kimi-K2-Instruct"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "minimax-01",
@@ -218,7 +225,8 @@
     "k": "hf",
     "u": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qwen-vl",
@@ -244,7 +252,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "internvl",
@@ -270,7 +279,8 @@
     "k": "hf",
     "u": "https://huggingface.co/OpenGVLab/InternVL3-8B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "flux",
@@ -295,7 +305,8 @@
     "k": "hf",
     "u": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sam2",
@@ -318,7 +329,8 @@
     "u": "https://huggingface.co/facebook/sam2-hiera-large"
    }
   ],
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "whisper",
@@ -343,7 +355,8 @@
     "k": "hf",
     "u": "https://huggingface.co/openai/whisper-large-v3"
    }
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "kokoro",
@@ -369,7 +382,8 @@
     "k": "hf",
     "u": "https://huggingface.co/hexgrad/Kokoro-82M"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "bge",
@@ -399,7 +413,8 @@
     "k": "ms",
     "u": "https://modelscope.cn/models/BAAI/bge-m3"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qwen3-coder",
@@ -419,7 +434,8 @@
   "notes": "满血 480B 级权重个人跑不动，日常用小尺寸蒸馏版更现实。",
   "alt": [
    "deepseek-ai/DeepSeek-Coder-V2"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "minicpm",
@@ -439,7 +455,8 @@
   "notes": "2B 级端侧尺寸，长上下文与复杂推理相比旗舰模型明显掉点。",
   "alt": [
    "huggingface/smollm"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "minicpm-v",
@@ -459,7 +476,8 @@
   "notes": "35B-A3B 版显存随图像分辨率上涨，1B 版细粒度文档识别会弱。",
   "alt": [
    "deepseek-ai/DeepSeek-VL2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen3-vl",
@@ -479,7 +497,8 @@
   "notes": "高分辨率与视频输入吃显存，量化后小字表格识别容易掉点。",
   "alt": [
    "OpenGVLab/InternVL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "glm-5",
@@ -499,7 +518,8 @@
   "notes": "满血 744B（激活 40B），自托管多卡门槛高，多数场景只能走 API。",
   "alt": [
    "MoonshotAI/Kimi-K2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "glm-45",
@@ -519,7 +539,8 @@
   "notes": "满血 355B（激活 32B），Air 版才是单机可尝试的尺寸。",
   "alt": [
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "yi",
@@ -539,7 +560,8 @@
   "notes": "仓库停更近两年，后续版本在 Yi-1.5 独立仓库，新生态适配滞后。",
   "alt": [
    "internlm/InternLM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "internlm",
@@ -559,7 +581,8 @@
   "notes": "中文资料不少，但社区工具链热度不如 Qwen，新框架适配常晚一步。",
   "alt": [
    "01-ai/Yi"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gemma",
@@ -579,7 +602,8 @@
   "notes": "仓库是 JAX 使用与微调库，权重在 Hugging Face，非 JAX 生态要自己转格式。",
   "alt": [
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-coder-v2",
@@ -599,7 +623,8 @@
   "notes": "236B 满血版需多卡，16B 版代码深度与长仓库理解有限。",
   "alt": [
    "QwenLM/Qwen3-Coder"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "minimax-m2",
@@ -619,7 +644,8 @@
   "notes": "总参 230B，即使只激活 10B，加载全量权重仍需多卡。",
   "alt": [
    "MoonshotAI/Kimi-K2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mimo",
@@ -639,7 +665,8 @@
   "notes": "7B 小尺寸，数学代码推理强，通用对话与中文写作能力一般。",
   "alt": [
    "deepseek-ai/DeepSeek-R1"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "codegeex4",
@@ -659,7 +686,8 @@
   "notes": "基于 GLM-4-9B 继续训练，仓库权重在 HF，IDE 插件是另外的产品。",
   "alt": [
    "deepseek-ai/DeepSeek-Coder-V2"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "deepseek-vl2",
@@ -679,7 +707,8 @@
   "notes": "MoE 结构，中文文档解析与新版 Qwen-VL 相比细粒度识别偏弱。",
   "alt": [
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "cogvlm2",
@@ -699,7 +728,8 @@
   "notes": "基座是 Llama3-8B，沿用 Llama 社区许可条款，商用前需核对。",
   "alt": [
    "deepseek-ai/DeepSeek-VL2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hy-mt2",
@@ -717,7 +747,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "翻译专用模型，通用对话、写作与 Agent 能力不是它的设计目标。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "starcoder2",
@@ -737,7 +768,8 @@
   "notes": "定位代码补全而非指令跟随，直接下指令写函数效果差。",
   "alt": [
    "THUDM/CodeGeeX4"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "smollm",
@@ -757,7 +789,8 @@
   "notes": "多语只覆盖英法西德意葡 6 种，中文不在官方支持语言内。",
   "alt": [
    "OpenBMB/MiniCPM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "olmo",
@@ -777,7 +810,8 @@
   "notes": "本仓库已声明停更，新版训练代码与权重迁到 allenai/OLMo-core。",
   "alt": [
    "allenai/OLMoE"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "olmoe",
@@ -797,7 +831,8 @@
   "notes": "小尺寸 MoE，评测以英文为主，中文表现缺官方数据。",
   "alt": [
    "allenai/OLMo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kimi-vl",
@@ -817,7 +852,8 @@
   "notes": "仓库偏模型卡与技术报告，推理服务示例要自己接 vLLM 等框架。",
   "alt": [
    "zai-org/CogVLM2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "pythia",
@@ -837,7 +873,8 @@
   "notes": "面向可解释性与训练研究，开箱对话体验差，不适合直接做产品后端。",
   "alt": [
    "allenai/OLMo"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "grok-1",
@@ -857,7 +894,8 @@
   "notes": "314B 权重需大显存多卡机器，示例 MoE 层未用自定义内核、效率低。",
   "alt": [
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chatglm3",
@@ -877,7 +915,8 @@
   "notes": "早期 6B 级对话模板，新工具链适配少，中文能力已被新版 GLM 超越。",
   "alt": [
    "zai-org/GLM-130B"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "glm-130b",
@@ -897,7 +936,8 @@
   "notes": "130B 参数需多卡推理，2022 年架构在效率与中文上均落后新一代。",
   "alt": [
    "zai-org/ChatGLM3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "baichuan2",
@@ -917,7 +957,8 @@
   "notes": "仓库停更超两年，权重不再迭代，社区微调衍生版比原版更常用。",
   "alt": [
    "01-ai/Yi"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gpt-2",
@@ -935,7 +976,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "仅作架构与权重的历史参考，文本生成能力远落后当代几 B 小模型。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "emollm",
@@ -955,7 +997,8 @@
   "notes": "权重托管在 ModelScope 与社区 HF，版本分散；心理危机场景不能替代专业医疗干预。",
   "alt": [
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fingpt",
@@ -981,7 +1024,8 @@
     "k": "hf",
     "u": "https://huggingface.co/FinGPT/fingpt-sentiment_llama2-13b_lora"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fengshenbang",
@@ -1007,7 +1051,8 @@
     "k": "hf",
     "u": "https://huggingface.co/IDEA-CCNL/Ziya-LLaMA-13B-Pretrain-v1"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "yayi",
@@ -1033,7 +1078,8 @@
     "k": "hf",
     "u": "https://huggingface.co/wenge-research/yayi-13b-llama2"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "belle",
@@ -1059,7 +1105,8 @@
     "k": "hf",
     "u": "https://huggingface.co/BELLE-2/BELLE-Llama2-13B-chat-0.4M"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chinese-llama-alpaca",
@@ -1079,7 +1126,8 @@
   "notes": "仓库声明仅供学术研究、严禁商用；基于老旧 LLaMA 底座，对话能力已被新一代中文模型超越。",
   "alt": [
    "LianjiaTech/BELLE"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chatglm2-6b",
@@ -1105,7 +1153,8 @@
     "k": "hf",
     "u": "https://huggingface.co/THUDM/chatglm2-6b"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "huginn-0125",
@@ -1131,7 +1180,8 @@
     "k": "hf",
     "u": "https://huggingface.co/tomg-group-umd/huginn-0125"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "moss",
@@ -1157,7 +1207,8 @@
     "k": "hf",
     "u": "https://huggingface.co/OpenMOSS-Team/moss-moon-003-sft"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "baichuan-13b",
@@ -1183,7 +1234,8 @@
     "k": "hf",
     "u": "https://huggingface.co/baichuan-inc/Baichuan-13B-Chat"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kimi-dev",
@@ -1209,7 +1261,8 @@
     "k": "hf",
     "u": "https://huggingface.co/moonshotai/Kimi-Dev-72B"
    }
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "codet5",
@@ -1235,7 +1288,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Salesforce/codet5p-6b"
    }
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opencoder",
@@ -1261,7 +1315,8 @@
     "k": "hf",
     "u": "https://huggingface.co/infly/OpenCoder-8B-Instruct"
    }
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "llm4decompile",
@@ -1287,7 +1342,8 @@
     "k": "hf",
     "u": "https://huggingface.co/LLM4Binary/llm4decompile-6.7b-v2"
    }
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "docowl",
@@ -1313,7 +1369,8 @@
     "k": "hf",
     "u": "https://huggingface.co/mPLUG/DocOwl2"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "glm-v",
@@ -1339,7 +1396,8 @@
     "k": "hf",
     "u": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "janus-multimodal",
@@ -1365,7 +1423,8 @@
     "k": "hf",
     "u": "https://huggingface.co/deepseek-ai/Janus-Pro-7B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mplug-owl",
@@ -1391,7 +1450,8 @@
     "k": "hf",
     "u": "https://huggingface.co/mPLUG/mPLUG-Owl3-7B-240728"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deepseek-vl",
@@ -1417,7 +1477,8 @@
     "k": "hf",
     "u": "https://huggingface.co/deepseek-ai/deepseek-vl-7b-chat"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "nextgpt",
@@ -1443,7 +1504,8 @@
     "k": "hf",
     "u": "https://huggingface.co/ChocoWu/nextgpt_7b_tiva_v0"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "internvideo",
@@ -1469,7 +1531,8 @@
     "k": "hf",
     "u": "https://huggingface.co/OpenGVLab/InternVideo2-Chat-8B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lisa",
@@ -1495,7 +1558,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Senqiao/LISA_Plus_7b"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ovis",
@@ -1521,7 +1585,8 @@
     "k": "hf",
     "u": "https://huggingface.co/AIDC-AI/Ovis2.5-9B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "show-o",
@@ -1547,7 +1612,8 @@
     "k": "hf",
     "u": "https://huggingface.co/showlab/show-o"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "llava-cot",
@@ -1573,7 +1639,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Xkev/Llama-3.2V-11B-cot"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "star-vector",
@@ -1599,7 +1666,8 @@
     "k": "hf",
     "u": "https://huggingface.co/starvector/starvector-8b-im2svg"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "llava-onevision-25",
@@ -1625,7 +1693,8 @@
     "k": "hf",
     "u": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "segment-anything",
@@ -1645,7 +1714,8 @@
   "notes": "仅支持图像，视频分割要看 SAM2；权重在 Meta CDN，商用前核对许可条款。",
   "alt": [
    "facebookresearch/sam2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "skywork-r1v",
@@ -1671,7 +1741,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Skywork/Skywork-R1V-38B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lance",
@@ -1697,7 +1768,8 @@
     "k": "hf",
     "u": "https://huggingface.co/bytedance-research/Lance"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "tribev2",
@@ -1721,7 +1793,8 @@
     "u": "https://huggingface.co/facebook/tribev2"
    }
   ],
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "3dllm",
@@ -1739,7 +1812,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "权重在 Google Drive，依赖 ScanNet/Objaverse 离线特征，复现链路重；HF 自动加载尚未完成。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "vlm-r1",
@@ -1765,7 +1839,8 @@
     "k": "hf",
     "u": "https://huggingface.co/omlab/VLM-R1-Qwen2.5VL-3B-Math-0305"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mgm",
@@ -1791,7 +1866,8 @@
     "k": "hf",
     "u": "https://huggingface.co/YanweiLi/MGM-13B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "xcomposer",
@@ -1817,7 +1893,8 @@
     "k": "hf",
     "u": "https://huggingface.co/internlm/internlm-xcomposer2d5-7b"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "bce-embedding",
@@ -1843,7 +1920,8 @@
     "k": "hf",
     "u": "https://huggingface.co/maidalun1020/bce-embedding-base_v1"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "text2vec",
@@ -1863,7 +1941,8 @@
   "notes": "主打中文句向量与传统表征，生产级检索通常还要接重排模型；模型下载依赖外部权重源。",
   "alt": [
    "FlagOpen/FlagEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llm2vec",
@@ -1889,7 +1968,8 @@
     "k": "hf",
     "u": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "wemm-embedding",
@@ -1915,7 +1995,8 @@
     "k": "hf",
     "u": "https://huggingface.co/collections/tencent/wemm-embedding"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "minimax-m1",
@@ -1941,7 +2022,8 @@
     "k": "hf",
     "u": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tora",
@@ -1967,7 +2049,8 @@
     "k": "hf",
     "u": "https://huggingface.co/llm-agents/tora-7b-v1.0"
    }
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "edgetam",
@@ -1993,7 +2076,8 @@
     "k": "hf",
     "u": "https://huggingface.co/facebook/EdgeTAM"
    }
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "edgesam",
@@ -2019,7 +2103,8 @@
     "k": "hf",
     "u": "https://huggingface.co/chongzhou/EdgeSAM"
    }
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "wenet",
@@ -2039,7 +2124,8 @@
   "notes": "预训练模型许可跟随对应数据集；全栈含 runtime，二次开发要同时理解训练与部署链路。",
   "alt": [
    "FunAudioLLM/SenseVoice"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "tfasr",
@@ -2059,7 +2145,8 @@
   "notes": "预训练权重挂在 Kaggle Models 而非 HF；TF2 生态，新推理框架适配不如 PyTorch 系齐全。",
   "alt": [
    "wenet-e2e/wenet"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "esp-sr",
@@ -2077,7 +2164,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "面向 MCU 命令词与唤醒词，不是通用大词汇流式转写；算子需对应乐鑫芯片型号。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "asrt",
@@ -2097,7 +2185,8 @@
   "notes": "GPL-3.0 有传染条款；权重从项目 wiki 下载，只覆盖普通话，方言与英文支持弱。",
   "alt": [
    "FunAudioLLM/SenseVoice"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "gigaam",
@@ -2123,7 +2212,8 @@
     "k": "hf",
     "u": "https://huggingface.co/collections/ai-sage/gigaam"
    }
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "streamspeech",
@@ -2149,7 +2239,8 @@
     "k": "hf",
     "u": "https://huggingface.co/ICTNLP/StreamSpeech_Models"
    }
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "transformers",
@@ -2170,7 +2261,8 @@
   "alt": [
    "vllm-project/vllm",
    "ggml-org/llama.cpp"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "paddlenlp",
@@ -2188,7 +2280,8 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "绑定飞桨框架与自研算子，脱离 PaddlePaddle 生态迁移成本高，低资源训练依赖其并行策略。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "hrm",
@@ -2208,7 +2301,8 @@
   "notes": "只在数独、迷宫、ARC 等合成任务上验证，通用对话与代码能力未覆盖；需自行编译 CUDA 扩展。",
   "alt": [
    "ATH-MaaS/Marco-o1"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "marco-o1",
@@ -2228,7 +2322,8 @@
   "notes": "面向数学与代码推理优化，通用闲聊与多模态能力有限；v1/v2 权重分栏，部署前先核对版本。",
   "alt": [
    "sapientinc/HRM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "webthinker",
@@ -2248,7 +2343,8 @@
   "notes": "联网环节要自备 Bing/Serper/Jina 搜索 Key，离线跑只能用基座模型本身的知识。",
   "alt": [
    "deepseek-ai/DeepSeek-R1"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "codegeex",
@@ -2269,7 +2365,8 @@
   "alt": [
    "THUDM/CodeGeeX4",
    "bigcode-project/starcoder2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "codegeex2",
@@ -2290,7 +2387,8 @@
   "alt": [
    "THUDM/CodeGeeX4",
    "deepseek-ai/DeepSeek-Coder-V2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llava",
@@ -2311,7 +2409,8 @@
   "alt": [
    "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
    "InternLM/InternLM-XComposer"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mm-cot",
@@ -2331,7 +2430,8 @@
   "notes": "评测与权重都围绕 ScienceQA 科学问答，换其他图文任务需自行微调；基座为 Flan-Alpaca-Large。",
   "alt": [
    "PKU-YuanGroup/LLaVA-CoT"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "minimind-v",
@@ -2351,7 +2451,8 @@
   "notes": "定位教学示例，权重能力仅限演示规模，复杂图文问答与长上下文不可与正式 VLM 相比。",
   "alt": [
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen-vl-v1",
@@ -2372,7 +2473,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "EvolvingLMMs-Lab/LLaVA-OneVision-2.5"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "timm",
@@ -2392,7 +2494,8 @@
   "notes": "只提供图像编码器与骨干，不含生成式头；换 backbone 时注意各模型预处理与权重维度差异。",
   "alt": [
    "facebookresearch/sam2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "yolov3",
@@ -2410,7 +2513,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "仓库代码 AGPL-3.0，商用需另购 Ultralytics 企业授权；精度在新一代 YOLO 面前已明显落后。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "whisperx",
@@ -2431,7 +2535,8 @@
   "alt": [
    "openai/whisper",
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "nemo-speech",
@@ -2452,7 +2557,8 @@
   "alt": [
    "NVIDIA/NeMo",
    "wenet-e2e/wenet"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "vosk-api",
@@ -2473,7 +2579,8 @@
   "alt": [
    "ggml-org/whisper.cpp",
    "wenet-e2e/wenet"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "whisper-live-kit",
@@ -2494,7 +2601,8 @@
   "alt": [
    "SYSTRAN/faster-whisper",
    "ggml-org/whisper.cpp"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "kaldi",
@@ -2515,7 +2623,8 @@
   "alt": [
    "wenet-e2e/wenet",
    "TensorSpeech/TensorFlowASR"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "coreml-models",
@@ -2536,7 +2645,8 @@
   "alt": [
    "chongzhou96/EdgeSAM",
    "OpenBMB/MiniCPM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "vibethinker",
@@ -2557,7 +2667,8 @@
   "alt": [
    "huggingface/smollm",
    "OpenBMB/MiniCPM"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "minimind",
@@ -2577,7 +2688,8 @@
   "notes": "教学定位，64M/198M 规模能力有限，长上下文与复杂推理不可对标正式 LLM；训练数据与流程偏演示。",
   "alt": [
    "jingyaogong/minimind-v"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "unilm",
@@ -2598,15 +2710,16 @@
   "alt": [
    "EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "surya-ocr",
   "name": "Surya",
   "zh": "文档理解模型",
   "repo": "datalab-to/surya",
-  "type": "模型",
-  "sub": "多模态模型",
+  "type": "检索与知识",
+  "sub": "文档解析",
   "summary": "689M 文档理解 VLM，做 90 多语种 OCR、版面分析、阅读顺序与表格识别，权重开放下载。",
   "tags": [
    "文档OCR",
@@ -2619,7 +2732,8 @@
   "alt": [
    "allenai/olmocr",
    "opendatalab/MinerU"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ultralytics-yolo",
@@ -2639,7 +2753,8 @@
   "notes": "代码 AGPL-3.0，闭源商用需购买 Ultralytics 企业授权；库内默认拉取最新权重，旧版复现需锁定版本。",
   "alt": [
    "ultralytics/yolov3"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "openpose",
@@ -2659,7 +2774,8 @@
   "notes": "仅限非商业免费使用，商用须走 FlintBox 授权；基于 Caffe 与老 C++ 栈，新项目建议换 RTMPose/MediaPipe。",
   "alt": [
    "chongzhou96/EdgeSAM"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "whisper-diarization",
@@ -2680,7 +2796,8 @@
   "alt": [
    "m-bain/whisperX",
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "whisper-jax",
@@ -2701,7 +2818,8 @@
   "alt": [
    "openai/whisper",
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "paddlespeech",
@@ -2722,7 +2840,8 @@
   "alt": [
    "modelscope/FunASR",
    "m-bain/whisperX"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "moonshine-voice",
@@ -2743,7 +2862,8 @@
   "alt": [
    "modelscope/FunASR",
    "ggml-org/whisper.cpp"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "model2vec-static-embed",
@@ -2764,7 +2884,8 @@
   "alt": [
    "FlagOpen/FlagEmbedding",
    "shibing624/text2vec"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chinese-clip",
@@ -2785,7 +2906,8 @@
   "alt": [
    "rom1504/clip-retrieval",
    "QwenLM/Qwen2.5-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ultravox-voice-llm",
@@ -2806,7 +2928,8 @@
   "alt": [
    "vllm-project/vllm-omni",
    "QwenLM/Qwen3-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen3-omni",
@@ -2827,7 +2950,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "vllm-project/vllm-omni"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "open-flamingo",
@@ -2848,7 +2972,8 @@
   "alt": [
    "OpenGVLab/InternVL",
    "zai-org/CogVLM2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen2-5-omni",
@@ -2869,7 +2994,8 @@
   "alt": [
    "QwenLM/Qwen2.5-VL",
    "k2-fsa/OmniVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "vit-pytorch",
@@ -2890,7 +3016,8 @@
   "alt": [
    "huggingface/pytorch-image-models",
    "ultralytics/ultralytics"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "audio-gpt",
@@ -2911,7 +3038,8 @@
   "alt": [
    "microsoft/OmniParser",
    "UMass-Embodied-AGI/3D-LLM"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mmf",
@@ -2932,7 +3060,8 @@
   "alt": [
    "OpenGVLab/InternVL",
    "zai-org/CogVLM2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "distil-whisper",
@@ -2953,7 +3082,8 @@
   "alt": [
    "openai/whisper",
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "moe-llava",
@@ -2974,7 +3104,8 @@
   "alt": [
    "OpenGVLab/InternVL",
    "zai-org/CogVLM2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ofa-unified",
@@ -2995,7 +3126,8 @@
   "alt": [
    "rom1504/clip-retrieval",
    "QwenLM/Qwen2.5-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "imgclsmob-vision-zoo",
@@ -3016,7 +3148,8 @@
   "alt": [
    "huggingface/pytorch-image-models",
    "ultralytics/ultralytics"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mano-p-edge-vla",
@@ -3037,7 +3170,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "OpenGVLab/InternVL"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "magicoder",
@@ -3058,7 +3192,8 @@
   "alt": [
    "bigcode-project/starcoder2",
    "deepseek-ai/DeepSeek-Coder-V2"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "opencodeinterpreter",
@@ -3079,7 +3214,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-Coder-V2",
    "QwenLM/Qwen3-Coder"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-coder-v1",
@@ -3100,7 +3236,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-Coder-V2",
    "bigcode-project/starcoder2"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "starcoder-v1",
@@ -3121,7 +3258,8 @@
   "alt": [
    "bigcode-project/starcoder2",
    "deepseek-ai/DeepSeek-Coder-V2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "codegen",
@@ -3141,7 +3279,8 @@
   "notes": "模型停留在较早训练节点，现代代码库与新框架支持有限，研究复现价值高于生产落地。",
   "alt": [
    "bigcode-project/starcoder2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "wizardlm",
@@ -3162,7 +3301,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V3",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-llm",
@@ -3183,7 +3323,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V3",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "stablelm",
@@ -3204,7 +3345,8 @@
   "alt": [
    "huggingface/smollm",
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ernie-45",
@@ -3225,7 +3367,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V3",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tinygpt-v",
@@ -3246,7 +3389,8 @@
   "alt": [
    "OpenBMB/MiniCPM-V",
    "QwenLM/Qwen2.5-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "grounding-dino",
@@ -3267,7 +3411,8 @@
   "alt": [
    "facebookresearch/segment-anything",
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "cogvlm",
@@ -3288,7 +3433,8 @@
   "alt": [
    "OpenBMB/MiniCPM-V",
    "InternLM/InternLM-XComposer"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "vila",
@@ -3309,7 +3455,8 @@
   "alt": [
    "OpenBMB/MiniCPM-V",
    "QwenLM/Qwen2.5-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "oxr-doc-parse",
@@ -3330,7 +3477,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "InternLM/InternLM-XComposer"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "chatrwkv",
@@ -3351,7 +3499,8 @@
   "alt": [
    "QwenLM/Qwen3",
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "baichuan-7b",
@@ -3372,7 +3521,8 @@
   "alt": [
    "baichuan-inc/Baichuan2",
    "zai-org/ChatGLM3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "huatuo-med-llm",
@@ -3393,7 +3543,8 @@
   "alt": [
    "baichuan-inc/Baichuan2",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-math",
@@ -3414,7 +3565,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-R1",
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "linly-llm",
@@ -3435,7 +3587,8 @@
   "alt": [
    "baichuan-inc/Baichuan2",
    "zai-org/ChatGLM3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "chinese-llama-alpaca-2",
@@ -3456,7 +3609,8 @@
   "alt": [
    "baichuan-inc/Baichuan2",
    "zai-org/ChatGLM3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "donut-doc-vlm",
@@ -3477,7 +3631,8 @@
   "alt": [
    "OpenBMB/MiniCPM-V",
    "QwenLM/Qwen3-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "marigold-depth",
@@ -3498,7 +3653,8 @@
   "alt": [
    "facebookresearch/segment-anything",
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen3-asr",
@@ -3519,7 +3675,8 @@
   "alt": [
    "openai/whisper",
    "modelscope/FunASR"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "moss-transcribe-diarize",
@@ -3540,7 +3697,8 @@
   "alt": [
    "openai/whisper",
    "modelscope/FunASR"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "firered-asr",
@@ -3561,7 +3719,8 @@
   "alt": [
    "openai/whisper",
    "modelscope/FunASR"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "modernbert",
@@ -3582,7 +3741,8 @@
   "alt": [
    "netease-youdao/BCEmbedding",
    "AnswerDotAI/rerankers"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "dreamomni2",
@@ -3603,7 +3763,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deepseek-v4-1-flash",
@@ -3626,7 +3787,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V4-Pro",
    "Qwen/Qwen3.8-27B"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "kimi-k3",
@@ -3648,7 +3810,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V4.1-Flash",
    "Qwen/Qwen3.8-27B"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen3-8-27b",
@@ -3670,7 +3833,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V4.1-Flash",
    "moonshotai/Kimi-K3"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deepseek-v4-pro",
@@ -3692,7 +3856,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V4.1-Flash",
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-v3-2",
@@ -3714,7 +3879,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-V3",
    "deepseek-ai/DeepSeek-R1"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepseek-r1-0528",
@@ -3736,7 +3902,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-R1",
    "deepseek-ai/DeepSeek-V3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kimi-k2-instruct",
@@ -3758,7 +3925,8 @@
   "alt": [
    "MoonshotAI/Kimi-K2",
    "moonshotai/Kimi-K3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kimi-k2-thinking",
@@ -3780,7 +3948,8 @@
   "alt": [
    "MoonshotAI/Kimi-K2",
    "moonshotai/Kimi-K3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qwen3-8-2-4t-a95b",
@@ -3802,7 +3971,8 @@
   "alt": [
    "Qwen/Qwen3.8-27B",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qwen3-coder-480b-a35b",
@@ -3824,7 +3994,8 @@
   "alt": [
    "QwenLM/Qwen3-Coder",
    "bigcode-project/starcoder2"
-  ]
+  ],
+  "scene": "编程开发"
  },
  {
   "id": "qwq-32b",
@@ -3846,7 +4017,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-R1",
    "QwenLM/Qwen3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "glm-5-2",
@@ -3868,7 +4040,8 @@
   "alt": [
    "zai-org/GLM-5",
    "zai-org/GLM-4.5"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "glm-4-7",
@@ -3890,7 +4063,8 @@
   "alt": [
    "zai-org/GLM-4.5",
    "zai-org/CodeGeeX2"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "minimax-m2-7",
@@ -3912,7 +4086,8 @@
   "alt": [
    "MiniMax-AI/MiniMax-M2",
    "MiniMax-AI/MiniMax-M1"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "step-3-5-flash",
@@ -3931,7 +4106,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "Apache-2.0；细粒度路由配合 MTP 加速，低显存取向；按卡片采样参数与官方推理框架配方部署。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "llama-3-3-70b-instruct",
@@ -3952,7 +4128,8 @@
   "notes": "gated，需在 HF 页面接受 Llama 3.3 社区许可才能下载；权重遵循 Llama 3.3 条款，商用需核对许可。",
   "alt": [
    "meta-llama/llama-models"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "llama-3-1-8b-instruct",
@@ -3973,7 +4150,8 @@
   "notes": "gated，需页面接受 Llama 3.1 许可；8B 尺寸单卡可跑，长上下文与复杂任务能力弱于大尺寸版本。",
   "alt": [
    "meta-llama/llama-models"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gemma-2-9b-it",
@@ -3994,7 +4172,8 @@
   "notes": "gated，需在 HF 接受 Gemma 许可；遵循 Gemma 社区条款，商用前核对；官方权重为 BF16 精度。",
   "alt": [
    "google-deepmind/gemma"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gpt-oss-120b",
@@ -4015,7 +4194,8 @@
   "notes": "Apache-2.0；必须配合 harmony 对话格式使用，直接 generate 需手动套模板；MoE 权重 MXFP4，框架需支持该精度。",
   "alt": [
    "openai/gpt-oss-20b"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gpt-oss-20b",
@@ -4036,7 +4216,8 @@
   "notes": "Apache-2.0；须使用 harmony 格式；定位低时延与本地场景，能力上限低于 120b 版本。",
   "alt": [
    "openai/gpt-oss-120b"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mixtral-8x7b-instruct-v0-1",
@@ -4055,7 +4236,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "Apache-2.0；卡片未标注上下文上限，长上下文需自行压测；官方推荐 vLLM 或 mistral-inference 部署。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "codestral-22b-v0-1",
@@ -4077,7 +4259,8 @@
   "alt": [
    "bigcode-project/starcoder2",
    "QwenLM/Qwen3-Coder"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "phi-4",
@@ -4096,7 +4279,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "MIT 可商用；上下文仅 16K，长文档场景受限；BF16 权重，单卡 24GB 级别显存可尝试加载。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "nemotron-70b-instruct-hf",
@@ -4117,7 +4301,8 @@
   "notes": "基底为 Llama-3.1-70B-Instruct，权重遵循 Llama 3.1 许可；此为 HF 格式转换版，评测数值可能与 NeMo 原版略有差异。",
   "alt": [
    "meta-llama/llama-models"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ernie-4-5-21b-a3b-thinking",
@@ -4138,7 +4323,8 @@
   "notes": "Apache-2.0 可商用；Thinking 版长链推理，输出时延高于普通版；官方推荐 vLLM 起服务。",
   "alt": [
    "PaddlePaddle/ERNIE"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tencent-hy3",
@@ -4159,7 +4345,8 @@
   "notes": "Apache-2.0；官方建议 8 张 H20 级别显存量部署；含 3.8B MTP 层，采样参数 temperature=0.9。",
   "alt": [
    "tencent/Hunyuan-A13B-Instruct"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "hunyuan-a13b-instruct",
@@ -4180,7 +4367,8 @@
   "notes": "许可是腾讯 Hunyuan-A13B 自定义条款；满血 256K 建议 H20 96GB 级别配置，FP8 KV 缓存可能影响生成质量。",
   "alt": [
    "tencent/Hy3"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lfm2-5-8b-a1b",
@@ -4199,7 +4387,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "许可为 LFM1.0 自定义条款；原生权重走 Transformers/vLLM/SGLang，GGUF/MLX/ONNX 量化版在独立仓库。",
-  "alt": []
+  "alt": [],
+  "scene": "研究与分析"
  },
  {
   "id": "tongyi-deepresearch-30b-a3b",
@@ -4221,7 +4410,8 @@
   "alt": [
    "Alibaba-NLP/DeepResearch",
    "assafelovic/gpt-researcher"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "qwen3-vl-8b-instruct",
@@ -4243,7 +4433,8 @@
   "alt": [
    "QwenLM/Qwen3-VL",
    "QwenLM/Qwen2.5-VL"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen25-omni-7b",
@@ -4264,7 +4455,8 @@
   "notes": "BF16 最低约 31.1GB 显存且实际占用通常再高约两成；不需要语音输出可关闭 Talker 省约 2GB 显存。",
   "alt": [
    "QwenLM/Qwen2.5-Omni"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "llama-32-11b-vision-instruct",
@@ -4283,7 +4475,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "gated，需在 HF 页面接受 Llama 3.2 许可才能下载；权重清单可见，模型卡需授权后查看。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "gemma-3-27b-it",
@@ -4304,7 +4497,8 @@
   "notes": "gated，需在 HF 页面接受 Gemma 许可才能下载；gemma 许可条款需逐条确认商用范围。",
   "alt": [
    "google-deepmind/gemma"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "phi-35-vision-instruct",
@@ -4323,7 +4517,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "MIT 许可可商用；主打显存与算力受限场景，多图与视频摘要需控制图片数量以免显存溢出。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "florence-2-large",
@@ -4342,7 +4537,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "卡片自述为继续预训练版本、仅用 0.1B 样本，可能未训充分；权重按 float16 训练，部署需配套 processor。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "minicpm-o-4-5",
@@ -4364,7 +4560,8 @@
   "alt": [
    "OpenBMB/MiniCPM-V",
    "OpenBMB/MiniCPM"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "smolvlm-instruct",
@@ -4385,7 +4582,8 @@
   "notes": "最低约 5.02GB GPU 显存；默认输入图 1536×1536，调低 longest_edge 可省显存但细节随之下降。",
   "alt": [
    "HuggingFaceTB/SmolVLM2-256M-Video-Instruct"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deepseek-ocr",
@@ -4407,7 +4605,8 @@
   "alt": [
    "deepseek-ai/DeepSeek-VL2",
    "allenai/olmocr"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "nvlm-d-72b",
@@ -4428,7 +4627,8 @@
   "notes": "cc-by-nc-4.0 仅可非商用；72B 规模需多卡部署，视觉编码器为 InternViT-6B 448px。",
   "alt": [
    "NVlabs/VILA"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "molmo-7b-d-0924",
@@ -4447,7 +4647,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "该检查点为 preview 版本，训练数据与评测产物后续才放出；bf16 权重可进一步降低显存占用。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "gemma-3-4b-it",
@@ -4469,7 +4670,8 @@
   "alt": [
    "google-deepmind/gemma",
    "google/gemma-4-E2B-it"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "lfm3-omni-2b",
@@ -4488,7 +4690,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "LFM Open License v1.0 自定义条款；视频 2fps、默认 4–384 帧，帧越多显存越高；提供 llama.cpp 端侧部署路径。",
-  "alt": []
+  "alt": [],
+  "scene": "模型与部署"
  },
  {
   "id": "smolvlm2-256m-video-instruct",
@@ -4509,7 +4712,8 @@
   "notes": "视频推理需安装 decord；模型不支持图像或视频生成，长视频靠抽帧控制显存占用。",
   "alt": [
    "HuggingFaceTB/SmolVLM-Instruct"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "minicpm-v-4-6",
@@ -4530,7 +4734,8 @@
   "notes": "视频默认最多 128 帧、短视频按 1FPS 采样；仓库另附 GGUF/AWQ/GPTQ 量化变体，本条只收原始权重。",
   "alt": [
    "OpenBMB/MiniCPM-V"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "gemma-4-e2b-it",
@@ -4552,7 +4757,8 @@
   "alt": [
    "google-deepmind/gemma",
    "google/gemma-3-4b-it"
-  ]
+  ],
+  "scene": "模型与部署"
  },
  {
   "id": "whisper-large-v3",
@@ -4575,7 +4781,8 @@
    "openai/whisper",
    "huggingface/distil-whisper",
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "whisper-large-v3-turbo",
@@ -4598,7 +4805,8 @@
    "openai/whisper",
    "m-bain/whisperX",
    "huggingface/distil-whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "pyannote-speaker-diarization-3-1",
@@ -4619,7 +4827,8 @@
   "notes": "gated auto，需在 HF 页面接受条款后下载；流水线权重在引用的组件仓，运行依赖 pyannote-audio 框架。",
   "alt": [
    "MahmoudAshraf97/whisper-diarization"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "parakeet-tdt-0-6b-v3",
@@ -4640,7 +4849,8 @@
   "notes": "CC-BY-4.0 可商用；NeMo 为主推理框架，覆盖欧洲语种，词与段级时间戳需调用接口开启。",
   "alt": [
    "openai/whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "canary-1b-v2",
@@ -4661,7 +4871,8 @@
   "notes": "CC-BY-4.0 可商用；NeMo 部署，翻译限英语与 24 种欧洲语言互译，并非对话大模型。",
   "alt": [
    "openai/whisper"
-  ]
+  ],
+  "scene": "工作与生活"
  },
  {
   "id": "seamless-m4t-v2-large",
@@ -4680,7 +4891,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "CC-BY-NC-4.0 不可商用；同模型含语音合成输出，纯 ASR 场景偏重，Transformers 可加载。",
-  "alt": []
+  "alt": [],
+  "scene": "工作与生活"
  },
  {
   "id": "bge-m3",
@@ -4702,7 +4914,8 @@
   "alt": [
    "netease-youdao/BCEmbedding",
    "Tencent/WeMM-Embedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "bge-reranker-v2-m3",
@@ -4723,7 +4936,8 @@
   "notes": "交叉编码器对 top-k 逐条打分，候选数量越大推理成本越高；不产出可落库的嵌入向量。",
   "alt": [
    "AnswerDotAI/rerankers"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gte-qwen2-7b-instruct",
@@ -4744,7 +4958,8 @@
   "notes": "显存约 16–32GB、需 NVIDIA SM≥8.0；仅查询侧加任务指令，文档侧不加，全量权重较大。",
   "alt": [
    "netease-youdao/BCEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "jina-embeddings-v3",
@@ -4766,7 +4981,8 @@
   "alt": [
    "netease-youdao/BCEmbedding",
    "Tencent/WeMM-Embedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "jina-reranker-v2-base-multilingual",
@@ -4787,7 +5003,8 @@
   "notes": "CC-BY-NC-4.0 不可商用；超 1024 token 滑窗切块分别打分，默认依赖 flash-attn 显卡。",
   "alt": [
    "AnswerDotAI/rerankers"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nomic-embed-text-v1-5",
@@ -4808,7 +5025,8 @@
   "notes": "英文为主；查询与文档必须带 search_query / search_document 前缀，旧版推理框架需 trust_remote_code。",
   "alt": [
    "netease-youdao/BCEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mxbai-embed-large-v1",
@@ -4829,7 +5047,8 @@
   "notes": "英文模型；检索查询需带指定 prompt 前缀，输入超 512 token 会被截断。",
   "alt": [
    "netease-youdao/BCEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "all-minilm-l6-v2",
@@ -4850,6 +5069,90 @@
   "notes": "英文为主，超 256 word pieces 截断；多语言或长文本场景需换专用嵌入模型。",
   "alt": [
    "netease-youdao/BCEmbedding"
-  ]
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "qwen3-embedding-8b",
+  "name": "Qwen3-Embedding-8B",
+  "zh": "Qwen3 8B 嵌入模型",
+  "repo": "Qwen/Qwen3-Embedding-8B",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "阿里 Qwen3 嵌入系列 8B 版本，多语言检索与排序表现强，支持 100+ 语言和长文本。",
+  "tags": [
+   "嵌入",
+   "重排",
+   "多语言",
+   "8B"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "8B 显存占用高，轻量场景选 0.6B/4B。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
+ },
+ {
+  "id": "e5-large-v2",
+  "name": "E5-Large-v2",
+  "zh": "多语言检索嵌入",
+  "repo": "intfloat/e5-large-v2",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "经典多语言检索嵌入模型，query/passage 前缀用法简单，长期作为 RAG 基线。",
+  "tags": [
+   "嵌入",
+   "多语言",
+   "检索",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "1024 维，长文本要切块；新项目可优先 bge-m3 或 Qwen3-Embedding。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
+ },
+ {
+  "id": "hunyuan-large",
+  "name": "Hunyuan-Large",
+  "zh": "腾讯混元大模型",
+  "repo": "tencent/Hunyuan-Large",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "腾讯开源的 389B MoE 语言模型，激活 52B，中文与长文本能力突出。",
+  "tags": [
+   "MoE",
+   "中文",
+   "长文本",
+   "389B"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "权重体量大，需要多卡推理。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "llama-4-scout",
+  "name": "Llama 4 Scout",
+  "zh": "Llama 4 小尺寸 MoE",
+  "repo": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Meta Llama 4 系列的 17B 激活 MoE 模型，原生多模态，支持超长上下文。",
+  "tags": [
+   "MoE",
+   "多模态",
+   "长上下文",
+   "Meta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "许可对月活有门槛，商用前核对。",
+  "alt": [],
+  "scene": "研究与分析",
+  "source": "hf"
  }
 ]

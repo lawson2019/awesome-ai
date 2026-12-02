@@ -17,7 +17,8 @@
   "notes": "默认参数不一定适合你的数据，别照抄。",
   "alt": [
    "unslothai/unsloth"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "unsloth",
@@ -37,7 +38,8 @@
   "notes": "支持的模型架构有限，冷门模型要等适配。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "axolotl",
@@ -57,7 +59,8 @@
   "notes": "配置项极多，新手容易被 YAML 淹没。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "trl",
@@ -77,7 +80,8 @@
   "notes": "显存需求高，先从小模型跑通流程。",
   "alt": [
    "volcengine/verl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "peft",
@@ -97,7 +101,8 @@
   "notes": "只管适配器，训练循环要自己搭。",
   "alt": [
    "unslothai/unsloth"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "deepspeed",
@@ -117,7 +122,8 @@
   "notes": "配置复杂，和最新框架的兼容偶尔掉队。",
   "alt": [
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "megatron",
@@ -137,7 +143,8 @@
   "notes": "门槛极高，不是给小团队准备的。",
   "alt": [
    "deepspeedai/DeepSpeed"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "verl",
@@ -157,7 +164,8 @@
   "notes": "偏研究向，工程化要自己补。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openrlhf",
@@ -177,7 +185,8 @@
   "notes": "依赖版本较敏感，环境要锁死。",
   "alt": [
    "volcengine/verl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ms-swift",
@@ -197,7 +206,8 @@
   "notes": "依赖 modelscope 客户端，模型与数据集默认走魔搭源，内网要自己换源。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "flash-attention",
@@ -217,7 +227,8 @@
   "notes": "预编译轮子滞后于新版 CUDA/PyTorch，新卡或新版本常需本地编译。",
   "alt": [
    "linkedin/Liger-Kernel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "litgpt",
@@ -237,7 +248,8 @@
   "notes": "权重走 Lightning 自有格式，和 HuggingFace 权重互转要走转换脚本。",
   "alt": [
    "meta-pytorch/torchtune"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "xtuner",
@@ -257,7 +269,8 @@
   "notes": "示例与默认配置偏向 InternLM 书生系列，换其他架构要自己调并行配置。",
   "alt": [
    "modelscope/ms-swift"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "slime",
@@ -277,7 +290,8 @@
   "notes": "训练侧绑 Megatron、rollout 绑 SGLang，换成其他引擎要改接口层。",
   "alt": [
    "volcengine/verl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "areal",
@@ -297,7 +311,8 @@
   "notes": "面向 Agent 与推理模型的异步 RL，纯 SFT/对话对齐不是它的主场。",
   "alt": [
    "OpenRLHF/OpenRLHF"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "easy-dataset",
@@ -317,7 +332,8 @@
   "notes": "许可证为 AGPL-3.0，闭源商用集成需先评估 copyleft 传染风险。",
   "alt": [
    "argilla-io/distilabel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "distilabel",
@@ -337,7 +353,8 @@
   "notes": "原作者已离开，现由社区协作维护，最新修复要切到 develop 分支。",
   "alt": [
    "ConardLi/easy-dataset"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "alignment-handbook",
@@ -357,7 +374,8 @@
   "notes": "示例围绕 Zephyr/Mistral 系模型，换底座要自己重调超参与数据配比。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "composer",
@@ -377,7 +395,8 @@
   "notes": "面向通用 CV/DL 训练循环，大模型 LLM 实战案例少，分布式策略要自己配。",
   "alt": [
    "deepspeedai/DeepSpeed"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "liger-kernel",
@@ -397,7 +416,8 @@
   "notes": "Triton 算子只覆盖主流 LLM 架构，冷门模型或新算子要自己补 kernel。",
   "alt": [
    "Dao-AILab/flash-attention"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "bitsandbytes",
@@ -417,7 +437,8 @@
   "notes": "二进制与 CUDA/PyTorch 版本绑定敏感，旧项目升级容易踩兼容问题。",
   "alt": [
    "unslothai/unsloth"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nemo",
@@ -437,7 +458,8 @@
   "notes": "体量很大且绑定 NVIDIA 配置体系，纯做 LLM 微调会带上语音等多余模块。",
   "alt": [
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "tunix",
@@ -457,7 +479,8 @@
   "notes": "基于 JAX/Flax NNX 栈，PyTorch 模型不能直接接入，rollout 还要另接 vLLM。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "torchao",
@@ -477,7 +500,8 @@
   "notes": "官方已收敛新功能开发，量化原语往 torch 主仓与 torchtitan 迁移。",
   "alt": [
    "bitsandbytes-foundation/bitsandbytes"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "skyrl",
@@ -497,7 +521,8 @@
   "notes": "库较新，模块拆分细但文档与示例仍在补齐，生产踩坑要自己趟。",
   "alt": [
    "THUDM/slime"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "argilla",
@@ -517,7 +542,8 @@
   "notes": "自托管要起服务与向量库，纯脚本批量产数据的流程显得偏重。",
   "alt": [
    "argilla-io/distilabel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "torchtune",
@@ -537,7 +563,8 @@
   "notes": "官方已在 2025 年停止主动维护，新模型与新特性不再跟进。",
   "alt": [
    "Lightning-AI/litgpt"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "determined",
@@ -557,7 +584,8 @@
   "notes": "开源版可自托管，企业级调度与支持在商业版；平台本身要占一套集群运维。",
   "alt": [
    "mosaicml/composer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pytorch-lightning",
@@ -577,7 +605,8 @@
   "notes": "高层抽象掩盖了底层细节，显存、通信出问题时调试链路比裸写 PyTorch 长。",
   "alt": [
    "mosaicml/composer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mlx-tune",
@@ -597,7 +626,8 @@
   "notes": "非官方 Unsloth 分支；GRPO 这类 RL 在 Mac 上 rollout 规模有限，大模型对齐要上 GPU 集群。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "maestro",
@@ -617,7 +647,8 @@
   "notes": "围绕小尺寸视觉模型和检测/抽取任务，文本大模型训练不在范围内。",
   "alt": [
    "Neywa-Labs/mlx-vlm"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "whisper-finetune",
@@ -637,7 +668,8 @@
   "notes": "只围绕 Whisper 语音识别，导出加速格式也需对应推理端配合。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gongbu",
@@ -657,7 +689,8 @@
   "notes": "推荐 docker-compose 加 nvidia-docker 部署，非 NVIDIA 环境要自行装依赖调试。",
   "alt": [
    "h2oai/h2o-llmstudio"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "h2o-llmstudio",
@@ -677,7 +710,8 @@
   "notes": "适合快速试跑，自定义训练逻辑和新模型架构要改代码，深度定制不如命令行框架。",
   "alt": [
    "axolotl-ai-cloud/axolotl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "oumi",
@@ -697,7 +731,8 @@
   "notes": "GRPO 依赖 verl 类 rollout 环境配套，框架与 Transformers/TRL/vLLM 版本要对齐。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "xturing",
@@ -717,7 +752,8 @@
   "notes": "模型覆盖偏老牌与小尺寸，新架构支持跟进较慢，复杂并行训练不是它的强项。",
   "alt": [
    "axolotl-ai-cloud/axolotl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "mlx-vlm",
@@ -737,7 +773,8 @@
   "notes": "只面向 Mac MLX 生态，模型清单和多模态能力随上游 MLX 模型更新。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "soup",
@@ -757,7 +794,8 @@
   "notes": "项目较新，支持模型与训练技巧仍在补齐，遇到冷门架构要查模型清单。",
   "alt": [
    "axolotl-ai-cloud/axolotl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "simpletuner",
@@ -777,7 +815,8 @@
   "notes": "定位学术向练习工程，生产级调度与数据管线要自己补。",
   "alt": [
    "huggingface/peft"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "firefly",
@@ -797,7 +836,8 @@
   "notes": "调试基于旧版 torch 与 transformers，新模型需自行升级环境；仓库未附明确许可文件，商用前先确认。",
   "alt": [
    "hiyouga/LLaMA-Factory"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kiln",
@@ -817,7 +857,8 @@
   "notes": "横跨评测与标注，单取合成数据一段时注意和现有评测/标注工具的边界重叠。",
   "alt": [
    "argilla-io/argilla"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "graphgen",
@@ -837,7 +878,8 @@
   "notes": "生成质量依赖源文本与图谱构建质量，缺口判定指标在小众领域未必准。",
   "alt": [
    "ConardLi/easy-dataset"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "datadreamer",
@@ -857,7 +899,8 @@
   "notes": "偏研究流水线，生产级数据治理、审核与版本管理要另接工具。",
   "alt": [
    "argilla-io/distilabel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "autodistill",
@@ -877,7 +920,8 @@
   "notes": "主要面向视觉检测/分类，教师模型的标注误差会原样带进学生模型，要抽检。",
   "alt": [
    "argilla-io/distilabel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "agent-lightning",
@@ -898,7 +942,8 @@
   "alt": [
    "OpenRLHF/OpenRLHF",
    "volcengine/verl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "openpipe-art",
@@ -919,7 +964,8 @@
   "alt": [
    "huggingface/trl",
    "OpenRLHF/OpenRLHF"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ray",
@@ -940,7 +986,8 @@
   "alt": [
    "deepspeedai/DeepSpeed",
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nemo-data-designer",
@@ -961,7 +1008,8 @@
   "alt": [
    "argilla-io/distilabel",
    "datadreamer-dev/DataDreamer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "bespoke-curator",
@@ -982,7 +1030,8 @@
   "alt": [
    "argilla-io/distilabel",
    "ConardLi/easy-dataset"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "trdg",
@@ -1003,7 +1052,8 @@
   "alt": [
    "autodistill/autodistill",
    "datadreamer-dev/DataDreamer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "align-anything",
@@ -1024,15 +1074,16 @@
   "alt": [
    "huggingface/alignment-handbook",
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lit-interpretability",
   "name": "LIT",
   "zh": "模型可解释性工具",
   "repo": "PAIR-code/lit",
-  "type": "推理与训练",
-  "sub": "微调与对齐",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
   "summary": "浏览器内交互式剖析模型行为，查看错误样本、显著性归因与反事实对比，框架无关。",
   "tags": [
    "可解释性",
@@ -1045,7 +1096,8 @@
   "alt": [
    "Arize-ai/phoenix",
    "evidentlyai/evidently"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pytorch-metric-learning",
@@ -1066,7 +1118,8 @@
   "alt": [
    "FlagOpen/FlagEmbedding",
    "McGill-NLP/llm2vec"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "colossalai",
@@ -1087,7 +1140,8 @@
   "alt": [
    "deepspeedai/DeepSpeed",
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kubeflow",
@@ -1108,7 +1162,8 @@
   "alt": [
    "determined-ai/determined",
    "Lightning-AI/pytorch-lightning"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "skypilot",
@@ -1129,7 +1184,8 @@
   "alt": [
    "determined-ai/determined",
    "ray-project/ray"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "petals",
@@ -1150,7 +1206,8 @@
   "alt": [
    "ray-project/ray",
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "flyte",
@@ -1171,7 +1228,8 @@
   "alt": [
    "determined-ai/determined",
    "kubeflow/kubeflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "ludwig",
@@ -1192,7 +1250,8 @@
   "alt": [
    "axolotl-ai-cloud/axolotl",
    "huggingface/peft"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "lmflow",
@@ -1213,7 +1272,8 @@
   "alt": [
    "modelscope/ms-swift",
    "unslothai/unsloth"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "palm-rlhf-pytorch",
@@ -1234,7 +1294,8 @@
   "alt": [
    "huggingface/trl",
    "OpenRLHF/OpenRLHF"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "cleanrl",
@@ -1255,7 +1316,8 @@
   "alt": [
    "volcengine/verl",
    "THUDM/slime"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "medicalgpt",
@@ -1276,7 +1338,8 @@
   "alt": [
    "hiyouga/LLaMA-Factory",
    "modelscope/ms-swift"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "sdv",
@@ -1297,7 +1360,8 @@
   "alt": [
    "argilla-io/distilabel",
    "datadreamer-dev/DataDreamer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "fg-data-synthetic",
@@ -1318,7 +1382,8 @@
   "alt": [
    "autodistill/autodistill",
    "datadreamer-dev/DataDreamer"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "docta",
@@ -1339,7 +1404,8 @@
   "alt": [
    "argilla-io/argilla",
    "bespokelabsai/curator"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "anylabeling",
@@ -1360,7 +1426,8 @@
   "alt": [
    "autodistill/autodistill",
    "Belval/TextRecognitionDataGenerator"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "accelerate",
@@ -1381,7 +1448,8 @@
   "alt": [
    "deepspeedai/DeepSpeed",
    "hpcaitech/ColossalAI"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gepa",
@@ -1402,7 +1470,8 @@
   "alt": [
    "huggingface/trl",
    "Spielewoy/autoprompt-skill"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "gpt-neox",
@@ -1423,7 +1492,8 @@
   "alt": [
    "deepspeedai/DeepSpeed",
    "NVIDIA/Megatron-LM"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "synthetic-data-kit",
@@ -1443,7 +1513,8 @@
   "notes": "生成质量依赖所用教师模型与提示设计，批量产出前应先抽样校验问答对的正确性。",
   "alt": [
    "Data-Centric-AI-Community/fg-data-synthetic"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "aisheets",
@@ -1463,7 +1534,8 @@
   "notes": "批量标注质量依赖所选模型，免费或本地模型出错率偏高，导出前应抽样核对字段正确性。",
   "alt": [
    "Data-Centric-AI-Community/fg-data-synthetic"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "rllm",
@@ -1483,7 +1555,8 @@
   "notes": "Agentic RL 依赖所接 harness 与沙箱环境，奖励与任务定义需要自行接入，训练成本不低。",
   "alt": [
    "huggingface/trl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "maxtext",
@@ -1503,7 +1576,8 @@
   "notes": "面向 TPU/GPU 集群优化，本地小卡复现需要裁剪模型规模与并行配置。",
   "alt": [
    "deepspeedai/DeepSpeed"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "kubeflow-trainer",
@@ -1523,7 +1597,8 @@
   "notes": "需要 K8s 集群与节点资源规划，单机试用先从最小示例和配额限制开始。",
   "alt": [
    "kubeflow/kubeflow"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "dlrover",
@@ -1543,7 +1618,8 @@
   "notes": "工程组件面向集群环境，PyTorch/TensorFlow 扩展库与运行时依赖需按示例逐一核对。",
   "alt": [
    "ray-project/ray"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "safe-rlhf",
@@ -1563,7 +1639,8 @@
   "notes": "偏好数据与安全约束标注有专门口径，复现约束对齐实验要核对数据集版本与评测协议。",
   "alt": [
    "OpenRLHF/OpenRLHF"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "verl-agent",
@@ -1583,7 +1660,8 @@
   "notes": "依赖主 veRL 生态与任务 harness，奖励环境、工具调用和沙箱需要自行接入联调。",
   "alt": [
    "volcengine/verl"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "nemo-curator",
@@ -1603,7 +1681,8 @@
   "notes": "数据清洗规则与质量阈值决定样本可用性，大规模多模态处理要预留磁盘与节点带宽。",
   "alt": [
    "argilla-io/distilabel"
-  ]
+  ],
+  "scene": "研究与分析"
  },
  {
   "id": "pyreft",
@@ -1623,6 +1702,47 @@
   "notes": "ReFT 表示层改动与原有适配器方法不同，迁移到自研模型前要先跑通官方示例核对收敛效果。",
   "alt": [
    "huggingface/peft"
-  ]
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "hf-datasets",
+  "name": "HF Datasets",
+  "zh": "数据集加载与流式处理",
+  "repo": "huggingface/datasets",
+  "type": "推理与训练",
+  "sub": "分布式与数据",
+  "summary": "Hugging Face 数据集加载与流式处理库，几行代码接上数万公开数据集。",
+  "tags": [
+   "数据集",
+   "流式",
+   "预处理",
+   "HuggingFace"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "大文件要配缓存，商用看数据集许可。",
+  "alt": [],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "stanford-alpaca",
+  "name": "Stanford Alpaca",
+  "zh": "指令微调复现",
+  "repo": "tatsu-lab/stanford_alpaca",
+  "type": "推理与训练",
+  "sub": "微调与对齐",
+  "summary": "Stanford Alpaca 指令微调复现，52k 合成指令数据与训练脚本，开启低成本对齐潮流。",
+  "tags": [
+   "指令微调",
+   "合成数据",
+   "LLaMA",
+   "教学"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "数据与模型已过时，作教学与基线参考。",
+  "alt": [],
+  "scene": "研究与分析"
  }
 ]

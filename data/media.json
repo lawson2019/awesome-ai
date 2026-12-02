@@ -17,7 +17,8 @@
   "notes": "节点生态混乱，装插件前先看维护状态。",
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "diffusers",
@@ -37,7 +38,8 @@
   "notes": "API 迭代快，教程容易过期。",
   "alt": [
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sd-webui",
@@ -57,7 +59,8 @@
   "notes": "2024 年后基本停更，生态靠分支与插件延续，新项目优先 ComfyUI。",
   "alt": [
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "fish-speech",
@@ -83,7 +86,8 @@
     "k": "hf",
     "u": "https://huggingface.co/fishaudio/fish-speech-1.5"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuanvideo",
@@ -109,7 +113,8 @@
     "k": "hf",
     "u": "https://huggingface.co/tencent/HunyuanVideo"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wan21",
@@ -135,7 +140,8 @@
     "k": "hf",
     "u": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B"
    }
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wan22",
@@ -156,7 +162,8 @@
   "alt": [
    "Wan-Video/Wan2.1",
    "Tencent-Hunyuan/HunyuanVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ltx-video",
@@ -176,7 +183,8 @@
   "notes": "时长和一致性弱于头部闭源模型，长镜头容易崩，适合短素材。",
   "alt": [
    "Wan-Video/Wan2.2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "open-sora",
@@ -194,7 +202,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "训练成本很高，官方权重和闭源差距仍明显，适合研究不适合直接做产品。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "cosyvoice",
@@ -214,7 +223,8 @@
   "notes": "零样本相似度依赖参考音频质量，流式与 TensorRT-LLM 加速需额外装依赖。",
   "alt": [
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "gpt-sovits",
@@ -235,7 +245,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "2noise/ChatTTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "chattts",
@@ -255,7 +266,8 @@
   "notes": "模型权重 CC BY-NC 4.0 禁商用，代码 AGPLv3+，说话人音色不可长期固定。",
   "alt": [
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "index-tts",
@@ -275,15 +287,16 @@
   "notes": "权重走 B 站自定义使用协议，商用需单独授权，长文本推理速度偏慢。",
   "alt": [
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sensevoice",
   "name": "SenseVoice",
   "zh": "多语 ASR",
   "repo": "FunAudioLLM/SenseVoice",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "中英日韩粤多语言 ASR，附带语种识别、情绪与音频事件检测。",
   "tags": [
    "语音识别",
@@ -296,15 +309,16 @@
   "alt": [
    "modelscope/FunASR",
    "openai/whisper"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "funasr",
   "name": "FunASR",
   "zh": "识别工具链",
   "repo": "modelscope/FunASR",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "阿里系开源 ASR 工具包，含 VAD、标点、说话人分离与流式管线。",
   "tags": [
    "语音识别",
@@ -316,15 +330,16 @@
   "notes": "预训练权重托管在 ModelScope，离线部署要自行打包模型，模块拼装门槛偏高。",
   "alt": [
    "FunAudioLLM/SenseVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "faster-whisper",
   "name": "Faster Whisper",
   "zh": "语音加速",
   "repo": "SYSTRAN/faster-whisper",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "基于 CTranslate2 的 Whisper 推理实现，CPU 与 GPU 上都更快更省显存。",
   "tags": [
    "语音识别",
@@ -337,15 +352,16 @@
   "alt": [
    "ggml-org/whisper.cpp",
    "openai/whisper"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "whisper-cpp",
   "name": "whisper.cpp",
   "zh": "端侧识别",
   "repo": "ggml-org/whisper.cpp",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "Whisper 的 C/C++ 移植，纯 CPU 与嵌入式设备上可跑语音识别。",
   "tags": [
    "语音识别",
@@ -357,7 +373,8 @@
   "notes": "只做推理不支持微调，中文 large 权重需自行转换 ggml 格式，量化后精度有损。",
   "alt": [
    "SYSTRAN/faster-whisper"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "rvc-webui",
@@ -377,7 +394,8 @@
   "notes": "训练前要自己切分标注音频，推理建议配 GPU，冒用他人音色存在版权与合规风险。",
   "alt": [
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deepfilternet",
@@ -395,7 +413,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只做降噪去混响，不含回声消除，接入实时通话要自己补前端处理管线。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "qwen-image",
@@ -415,7 +434,8 @@
   "notes": "20B 权重出图显存占用高，复杂排版仍需多次抽卡，编辑能力看单独的 Edit 权重。",
   "alt": [
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "animatediff",
@@ -435,7 +455,8 @@
   "notes": "主仓库 2024 年中后停更，仅适配 SD1.5/SDXL，长片段一致性靠社区工作流补。",
   "alt": [
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "musetalk",
@@ -453,7 +474,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "只对齐唇形，需先准备好正面人像视频与音频，侧脸、遮挡或低头时掉点明显。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "stableavatar",
@@ -473,7 +495,8 @@
   "notes": "论文较新，工程文档与社区案例尚少；长视频身份一致性仍受参考素材质量约束。",
   "alt": [
    "ali-vilab/dreamtalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wav2lip",
@@ -493,7 +516,8 @@
   "notes": "2020 年模型，清晰度与自然度低于其商业 Sync API；侧脸、遮挡和低头时口型掉点明显。",
   "alt": [
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "duix-avatar",
@@ -513,7 +537,8 @@
   "notes": "自定义社区许可，用户超 10 万或年收入超千万美元需另签商用协议；效果对标其商业 API 有差距。",
   "alt": [
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dreamtalk",
@@ -533,7 +558,8 @@
   "notes": "依赖旧版 Python 3.7 与 torch 1.8 环境，新装易踩依赖坑；只动头部，身体姿态不生成。",
   "alt": [
    "Rudrabha/Wav2Lip"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "imagen-pytorch",
@@ -553,7 +579,8 @@
   "notes": "无官方预训练权重，复现效果需自行训练；代码面向研究，工程化部署不完整。",
   "alt": [
    "lucidrains/DALLE2-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "kandinsky-2",
@@ -573,7 +600,8 @@
   "notes": "中文与复杂提示词理解弱于头部新模型；权重与教程偏俄语社区，文档需自行摸索。",
   "alt": [
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dalle-playground",
@@ -593,7 +621,8 @@
   "notes": "底模停留在 SD v2，画质落后当前模型；后端常需 Colab 或自备 GPU，不是开箱产品。",
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dalle2-pytorch",
@@ -613,7 +642,8 @@
   "notes": "仓库只给实现代码，不提供可直接出图的预训练权重；架构老旧，不适合直接做产品。",
   "alt": [
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mmagic",
@@ -633,7 +663,8 @@
   "notes": "2024 年后更新放缓，部分新扩散模型未收录；模型多版本碎，上手要先读 model zoo。",
   "alt": [
    "huggingface/diffusers"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "brushnet",
@@ -653,7 +684,8 @@
   "notes": "需搭配对应 SD/SDXL 底模使用，大改区域仍需多次抽卡；仓库未附独立商用许可说明。",
   "alt": [
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "multidiffusion",
@@ -673,7 +705,8 @@
   "notes": "基于 2023 年 SD 系模型，新底模兼容性未维护；大视角拼接处易出现接缝与重复纹理。",
   "alt": [
    "omerbt/TokenFlow"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "prompt-enhancer",
@@ -693,7 +726,8 @@
   "notes": "只做提示词改写，本身不出图，需再接 T2I 模型；混元社区许可有地区与商用条款限制。",
   "alt": [
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "rpg-diffusion-master",
@@ -713,7 +747,8 @@
   "notes": "依赖外部 MLLM 做重述规划，闭源模型调用有成本；流程比直出提示词多一轮 LLM 开销。",
   "alt": [
    "huggingface/diffusers"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "vimax",
@@ -733,7 +768,8 @@
   "notes": "自身不产模型，画面质量取决于接入的 OpenRouter、Seedance 等第三方 API，需自备 Key 并按调用计费。",
   "alt": [
    "HBAI-Ltd/Toonflow-app"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "allegro",
@@ -753,7 +789,8 @@
   "notes": "单段仅 6 秒，长叙事要自行拼接；权重与代码停在 2025 年初，新特性未跟进。",
   "alt": [
    "Lightricks/LTX-Video"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "videocrafter",
@@ -773,7 +810,8 @@
   "notes": "仓库未附明确 LICENSE，商用前需核对协议；模型年代较早，画质落后新一代视频模型。",
   "alt": [
    "Doubiiu/DynamiCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "autoclip",
@@ -791,7 +829,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "智能分段与重裁切依赖所接视觉/语音模型；桌面端仅支持 macOS 与 Windows，Linux 需 Docker 自建。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "arcreel",
@@ -811,7 +850,8 @@
   "notes": "AGPL-3.0 协议；生成能力靠配置的图像视频供应商 API，本地不跑模型，离线无法出片。",
   "alt": [
    "HBAI-Ltd/Toonflow-app"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "jellyfish",
@@ -831,7 +871,8 @@
   "notes": "出图出视频依赖外接模型，MCP 只做画布读写；跨镜角色一致性靠参考素材管理，不保证稳定。",
   "alt": [
    "ArcReel/ArcReel"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "toonflow",
@@ -851,7 +892,8 @@
   "notes": "自身不内置生成权重，画面与视频要接自选模型或第三方 API；README 含多家付费 API 推广链接。",
   "alt": [
    "Forget-C/Jellyfish"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "bernini",
@@ -871,7 +913,8 @@
   "notes": "1.3B 渲染器由 Wan2.1-1.3B 微调，复杂人物生成弱于大权重；完整模型显存门槛更高。",
   "alt": [
    "Tencent-Hunyuan/HunyuanVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "fastvideo",
@@ -892,7 +935,8 @@
   "alt": [
    "thu-ml/TurboDiffusion",
    "ali-vilab/TeaCache"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dynamicrafter",
@@ -912,7 +956,8 @@
   "notes": "运动幅度与长镜头一致性有限，复杂场景仍易形变；训练代码需自行准备数据。",
   "alt": [
    "guoyww/AnimateDiff"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuan-custom",
@@ -932,7 +977,8 @@
   "notes": "混元社区许可不适用于欧盟、英国、韩国地区；8GB 显存方案依赖第三方 Wan2GP 封装。",
   "alt": [
    "Wan-Video/Wan2.1"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "teacache",
@@ -952,7 +998,8 @@
   "notes": "缓存命中率随镜头运动强度下降，快速运动画面可能掉细节；需接入对应扩散模型代码。",
   "alt": [
    "hao-ai-lab/FastVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "tokenflow",
@@ -972,7 +1019,8 @@
   "notes": "逐帧特征匹配计算量大，长视频显存与耗时压力明显；只做编辑不生成新镜头。",
   "alt": [
    "TencentARC/BrushNet"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "money-printer-turbo",
@@ -992,7 +1040,8 @@
   "notes": "文案与配音要接外部大模型和 TTS 接口，素材版权需自行确认；成片质量受素材匹配与脚本模板限制。",
   "alt": [
    "hpcaitech/Open-Sora"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "show-1",
@@ -1012,7 +1061,8 @@
   "notes": "2023 年研究模型，原生分辨率与时序质量弱于新一代 DiT 视频模型，宜作研究参考。",
   "alt": [
    "hpcaitech/Open-Sora"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "turbodiffusion",
@@ -1032,7 +1082,8 @@
   "notes": "现有权重只在长英文提示词上训练，其他提示词需自行扩写；检查点与论文尚未定稿。",
   "alt": [
    "hao-ai-lab/FastVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "motion-director",
@@ -1052,7 +1103,8 @@
   "notes": "需要同一动作的参考视频片段做微调，外观与动作要分别给参考；代码停在 2024 年。",
   "alt": [
    "Doubiiu/DynamiCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "spark-tts",
@@ -1072,7 +1124,8 @@
   "notes": "主要覆盖中英，其他语种效果弱；仓库以推理代码为主，自行训练要补数据管线。",
   "alt": [
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "f5-tts",
@@ -1092,7 +1145,8 @@
   "notes": "长文本稳定性与多语种覆盖有限，克隆相似度受参考音频时长与质量影响。",
   "alt": [
    "2noise/ChatTTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "diffsinger",
@@ -1112,7 +1166,8 @@
   "notes": "出歌需要乐谱与歌词对齐数据，训练配置繁琐；开箱预训练音色覆盖有限。",
   "alt": [
    "RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "emotivoice",
@@ -1132,7 +1187,8 @@
   "notes": "情感标签可控但长文本韵律偶有僵硬；音色清单与模型权重需按文档单独下载。",
   "alt": [
    "2noise/ChatTTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "zonos",
@@ -1152,7 +1208,8 @@
   "notes": "权重开放但训练数据来源未完全透明，商用前需核对协议；长文本推理速度一般。",
   "alt": [
    "fishaudio/fish-speech"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "voxcpm",
@@ -1172,7 +1229,8 @@
   "notes": "2B 权重推理显存不低，零样本克隆相似度依赖参考音频；商用前核对模型协议。",
   "alt": [
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "videolingo",
@@ -1192,7 +1250,8 @@
   "notes": "长视频处理要排队过模型，算力与调用成本不低；配音音色与口型匹配度因语种和素材而异。",
   "alt": [
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen3-tts",
@@ -1212,7 +1271,8 @@
   "notes": "大权重对显存有要求，流式与加速部署需另装依赖；音色商用授权以模型卡为准。",
   "alt": [
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "orpheus-tts",
@@ -1232,7 +1292,8 @@
   "notes": "多语模型为研究预览，稳定性与音质不及主力语种；生产部署官方推荐 Baseten 托管加速。",
   "alt": [
    "Zyphra/Zonos"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "voicestudio",
@@ -1253,7 +1314,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "coqui-tts",
@@ -1274,7 +1336,8 @@
   "alt": [
    "hexgrad/kokoro",
    "fishaudio/fish-speech"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "openvoice",
@@ -1295,7 +1358,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "Zyphra/Zonos"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ebook2audiobook",
@@ -1315,7 +1379,8 @@
   "notes": "本身不带模型，语种与音色效果取决于所选引擎；现代 TTS 在 CPU 上很慢，长篇朗读建议上 GPU。",
   "alt": [
    "Huanshere/VideoLingo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dia-tts",
@@ -1336,7 +1401,8 @@
   "alt": [
    "canopyai/Orpheus-TTS",
    "2noise/ChatTTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "omnivoice",
@@ -1357,7 +1423,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "index-tts/index-tts"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "kitten-tts",
@@ -1378,15 +1445,16 @@
   "alt": [
    "hexgrad/kokoro",
    "SWivid/F5-TTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sherpa-onnx",
   "name": "sherpa-onnx",
   "zh": "离线语音引擎",
   "repo": "k2-fsa/sherpa-onnx",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "onnxruntime 离线语音栈，ASR、TTS、说话人分离、VAD 与音效标注一体，覆盖嵌入式到服务器。",
   "tags": [
    "离线",
@@ -1399,7 +1467,8 @@
   "alt": [
    "modelscope/FunASR",
    "ggml-org/whisper.cpp"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "tortoise-tts",
@@ -1420,7 +1489,8 @@
   "alt": [
    "coqui-ai/TTS",
    "bilibili/GPT-SoVITS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "yue-music",
@@ -1440,7 +1510,8 @@
   "notes": "翻唱需先转写旋律谱；音乐版权与商用授权需单独确认，长曲生成对显存和时长裁剪有要求。",
   "alt": [
    "MoonInTheRiver/DiffSinger"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "voice-pro",
@@ -1461,7 +1532,8 @@
   "alt": [
    "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
    "Huanshere/VideoLingo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "img2threejs",
@@ -1479,7 +1551,8 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "出稿要消耗视觉/代码模型 token，后端模型需自备；几何精度来自提示与评审轮次，复杂结构易丢细节。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "open-llm-vtuber",
@@ -1500,7 +1573,8 @@
   "alt": [
    "duixcom/Duix-Avatar",
    "ali-vilab/dreamtalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "trellis",
@@ -1520,7 +1594,8 @@
   "notes": "最大 2B 权重，单物体效果好于复杂场景；网格纹理与背面细节有缺失，局部编辑能力有限。",
   "alt": [
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sadtalker",
@@ -1541,7 +1616,8 @@
   "alt": [
    "Rudrabha/Wav2Lip",
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuan3d-2",
@@ -1561,7 +1637,8 @@
   "notes": "高分辨率输出对显存要求高，细碎结构易出现拓扑瑕疵；商用授权需查阅腾讯模型条款。",
   "alt": [
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "latentsync",
@@ -1582,7 +1659,8 @@
   "alt": [
    "Rudrabha/Wav2Lip",
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "cogvideo",
@@ -1603,7 +1681,8 @@
   "alt": [
    "Tencent-Hunyuan/HunyuanVideo",
    "Wan-Video/Wan2.1"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wangp",
@@ -1624,7 +1703,8 @@
   "alt": [
    "comfyanonymous/ComfyUI",
    "AUTOMATIC1111/stable-diffusion-webui"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuanvideo-15",
@@ -1645,7 +1725,8 @@
   "alt": [
    "Tencent-Hunyuan/HunyuanVideo",
    "Wan-Video/Wan2.2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "tune-a-video",
@@ -1666,7 +1747,8 @@
   "alt": [
    "guoyww/AnimateDiff",
    "showlab/MotionDirector"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "magi-1",
@@ -1687,7 +1769,8 @@
   "alt": [
    "hpcaitech/Open-Sora",
    "AILab-CVC/VideoCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "pyramid-flow",
@@ -1708,7 +1791,8 @@
   "alt": [
    "Lightricks/LTX-Video",
    "hao-ai-lab/FastVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "invokeai",
@@ -1729,7 +1813,8 @@
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "var-image",
@@ -1750,7 +1835,8 @@
   "alt": [
    "QwenLM/Qwen-Image",
    "ai-forever/Kandinsky-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dream-textures",
@@ -1771,7 +1857,8 @@
   "alt": [
    "comfyanonymous/ComfyUI",
    "huggingface/diffusers"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sd-cpp",
@@ -1792,7 +1879,8 @@
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
    "huggingface/diffusers"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "paddlegan",
@@ -1813,7 +1901,8 @@
   "alt": [
    "open-mmlab/mmagic",
    "TencentARC/BrushNet"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mockingbird",
@@ -1834,7 +1923,8 @@
   "alt": [
    "bilibili/GPT-SoVITS",
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sv2tts-voice-cloning",
@@ -1855,7 +1945,8 @@
   "alt": [
    "bilibili/GPT-SoVITS",
    "neonbjb/tortoise-tts"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "pocket-tts",
@@ -1876,7 +1967,8 @@
   "alt": [
    "hexgrad/kokoro",
    "KittenML/KittenTTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "youdub",
@@ -1897,7 +1989,8 @@
   "alt": [
    "Huanshere/VideoLingo",
    "RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ltx-2",
@@ -1918,7 +2011,8 @@
   "alt": [
    "Lightricks/LTX-Video",
    "Wan-Video/Wan2.2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "krita-ai-diffusion",
@@ -1939,7 +2033,8 @@
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "swarmui",
@@ -1960,7 +2055,8 @@
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
    "comfyanonymous/ComfyUI"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "omnigen",
@@ -1981,7 +2077,8 @@
   "alt": [
    "QwenLM/Qwen-Image",
    "FoundationVision/VAR"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "local-dream",
@@ -2002,7 +2099,8 @@
   "alt": [
    "leejet/stable-diffusion.cpp",
    "AUTOMATIC1111/stable-diffusion-webui"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "amazing-qr",
@@ -2023,7 +2121,8 @@
   "alt": [
    "zhouxiaoka/autoclip",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ddpm-pytorch",
@@ -2044,7 +2143,8 @@
   "alt": [
    "lucidrains/imagen-pytorch",
    "lucidrains/DALLE2-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dalle-pytorch",
@@ -2065,7 +2165,8 @@
   "alt": [
    "lucidrains/DALLE2-pytorch",
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "deep-daze",
@@ -2085,7 +2186,8 @@
   "notes": "属于早期 CLIP 引导路线，出图慢且分辨率有限，不适合作为生产绘图管线。",
   "alt": [
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "discoart",
@@ -2105,7 +2207,8 @@
   "notes": "底层仍是早期 Disco Diffusion 路线，出图风格偏梦境艺术，人物与写实结构能力有限。",
   "alt": [
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "nunchaku",
@@ -2126,7 +2229,8 @@
   "alt": [
    "leejet/stable-diffusion.cpp",
    "thu-ml/TurboDiffusion"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "tiled-diffusion-upscaler",
@@ -2147,7 +2251,8 @@
   "alt": [
    "omerbt/MultiDiffusion",
    "TencentARC/BrushNet"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "musev",
@@ -2168,7 +2273,8 @@
   "alt": [
    "TMElyralab/MuseTalk",
    "showlab/Tune-A-Video"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mimicmotion",
@@ -2189,7 +2295,8 @@
   "alt": [
    "guoyww/AnimateDiff",
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "code2video",
@@ -2210,7 +2317,8 @@
   "alt": [
    "zai-org/CogVideo",
    "AILab-CVC/VideoCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "vgen",
@@ -2231,7 +2339,8 @@
   "alt": [
    "zai-org/CogVideo",
    "AILab-CVC/VideoCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "champ",
@@ -2252,7 +2361,8 @@
   "alt": [
    "TMElyralab/MuseTalk",
    "OpenTalker/SadTalker"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "text2video-zero",
@@ -2273,7 +2383,8 @@
   "alt": [
    "showlab/Tune-A-Video",
    "zai-org/CogVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lightx2v",
@@ -2294,7 +2405,8 @@
   "alt": [
    "hao-ai-lab/FastVideo",
    "thu-ml/TurboDiffusion"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "amphion",
@@ -2315,7 +2427,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "myshell-ai/OpenVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "nerfstudio",
@@ -2336,7 +2449,8 @@
   "alt": [
    "microsoft/TRELLIS",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "live-talking",
@@ -2357,7 +2471,8 @@
   "alt": [
    "TMElyralab/MuseTalk",
    "OpenTalker/SadTalker"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "instant-ngp",
@@ -2378,7 +2493,8 @@
   "alt": [
    "microsoft/TRELLIS",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wonder3d",
@@ -2399,7 +2515,8 @@
   "alt": [
    "Tencent-Hunyuan/Hunyuan3D-2",
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "min-dalle",
@@ -2420,7 +2537,8 @@
   "alt": [
    "lucidrains/DALLE2-pytorch",
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "big-sleep",
@@ -2440,7 +2558,8 @@
   "notes": "早期 CLIP 优化路线，单张出图迭代慢、分辨率受限，不适合作为批量生产绘图管线。",
   "alt": [
    "lucidrains/imagen-pytorch"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "step1x-edit",
@@ -2460,7 +2579,8 @@
   "notes": "编辑效果依赖参考图质量与指令清晰度，复杂多步改图需分轮操作；新旧版权重推理链路存在差异。",
   "alt": [
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "helios-video",
@@ -2481,7 +2601,8 @@
   "alt": [
    "zai-org/CogVideo",
    "AILab-CVC/VideoCrafter"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "phantom-video",
@@ -2502,7 +2623,8 @@
   "alt": [
    "guoyww/AnimateDiff",
    "TMElyralab/MuseTalk"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuanworld-voyager",
@@ -2523,7 +2645,8 @@
   "alt": [
    "AILab-CVC/VideoCrafter",
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "dreamcraft3d",
@@ -2543,7 +2666,8 @@
   "notes": "流程串联多个先验模型，需下载零一二三与深度法线等外部权重；训练渲染步骤多，显存占用较高。",
   "alt": [
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "worldgen-3d",
@@ -2564,7 +2688,8 @@
   "alt": [
    "microsoft/TRELLIS",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "triposg",
@@ -2585,7 +2710,8 @@
   "alt": [
    "Tencent-Hunyuan/Hunyuan3D-2",
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "parler-tts",
@@ -2606,7 +2732,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "myshell-ai/OpenVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "moss-tts",
@@ -2627,15 +2754,16 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "myshell-ai/OpenVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "gpa-speech",
   "name": "GPA",
   "zh": "统一语音识别合成模型",
   "repo": "AutoArk/GPA",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "单一模型同时承担语音识别、语音合成与声音转换，开放 v1.5 权重并提供 ONNX 量化的端侧推理路径。",
   "tags": [
    "语音识别",
@@ -2648,7 +2776,8 @@
   "alt": [
    "k2-fsa/OmniVoice",
    "openai/whisper"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "heartmula-music",
@@ -2668,7 +2797,8 @@
   "notes": "3B 音乐模型与编解码器需配套使用，多语种歌词与复杂编曲覆盖有限；音频显存占用随曲目长度上升。",
   "alt": [
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stable-diffusion-v1",
@@ -2688,7 +2818,8 @@
   "notes": "分辨率与提示遵循能力停留在 v1 时代，文字渲染与复杂构图较弱；模型许可需核对原始权重条款。",
   "alt": [
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ip-adapter",
@@ -2708,7 +2839,8 @@
   "notes": "它是叠加在 SD 等上游模型上的适配器，本体不单独出图；需配套对应版本的扩散主干与权重使用。",
   "alt": [
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "generative-models",
@@ -2728,7 +2860,8 @@
   "notes": "仓库同时含多代模型代码，训练脚本依赖较重；SD3 部分权重与许可需按对应模型卡单独确认。",
   "alt": [
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stable-dreamfusion",
@@ -2749,7 +2882,8 @@
   "alt": [
    "xxlong0/Wonder3D",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lgm",
@@ -2770,7 +2904,8 @@
   "alt": [
    "xxlong0/Wonder3D",
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "zero123plus",
@@ -2791,7 +2926,8 @@
   "alt": [
    "xxlong0/Wonder3D",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "cube-3d",
@@ -2812,7 +2948,8 @@
   "alt": [
    "microsoft/TRELLIS",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stylestts2",
@@ -2833,15 +2970,16 @@
   "alt": [
    "myshell-ai/OpenVoice",
    "neonbjb/tortoise-tts"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "espnet",
   "name": "ESPnet",
   "zh": "端到端语音工具包",
   "repo": "espnet/espnet",
-  "type": "生成媒体",
-  "sub": "语音音频",
+  "type": "模型",
+  "sub": "语音识别",
   "summary": "端到端语音处理工具包，集成语音识别、合成、翻译与声码器等多类模型，提供 HF 检查点与完整训练推理链路。",
   "tags": [
    "语音识别",
@@ -2854,7 +2992,8 @@
   "alt": [
    "openai/whisper",
    "modelscope/FunASR"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "supir-restore",
@@ -2875,7 +3014,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "swinir-restore",
@@ -2896,7 +3036,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "moss-image",
@@ -2917,7 +3058,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "hunyuanimage-3",
@@ -2938,7 +3080,8 @@
   "alt": [
    "QwenLM/Qwen-Image",
    "black-forest-labs/flux"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "zero123",
@@ -2959,7 +3102,8 @@
   "alt": [
    "xxlong0/Wonder3D",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "moss-tts-nano",
@@ -2980,7 +3124,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "myshell-ai/OpenVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "whisperspeech",
@@ -3001,7 +3146,8 @@
   "alt": [
    "myshell-ai/OpenVoice",
    "huggingface/parler-tts"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "metavoice-1b",
@@ -3022,7 +3168,8 @@
   "alt": [
    "myshell-ai/OpenVoice",
    "FunAudioLLM/CosyVoice"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "misotts",
@@ -3043,7 +3190,8 @@
   "alt": [
    "FunAudioLLM/CosyVoice",
    "SWivid/F5-TTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "lux-tts",
@@ -3064,7 +3212,8 @@
   "alt": [
    "myshell-ai/OpenVoice",
    "SWivid/F5-TTS"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "rerender-video",
@@ -3085,7 +3234,8 @@
   "alt": [
    "zai-org/CogVideo",
    "Tencent-Hunyuan/HunyuanVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "infiniteyou",
@@ -3106,7 +3256,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stablesr",
@@ -3127,7 +3278,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "llamagen",
@@ -3148,7 +3300,8 @@
   "alt": [
    "black-forest-labs/flux",
    "QwenLM/Qwen-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "partcrafter",
@@ -3169,7 +3322,8 @@
   "alt": [
    "xxlong0/Wonder3D",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "flux1-dev",
@@ -3192,7 +3346,8 @@
   "alt": [
    "black-forest-labs/flux",
    "stabilityai/stable-diffusion-xl-base-1.0"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "flux1-kontext-dev",
@@ -3215,7 +3370,8 @@
   "alt": [
    "black-forest-labs/flux",
    "Qwen/Qwen-Image-Edit"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "flux2-dev",
@@ -3238,7 +3394,8 @@
   "alt": [
    "black-forest-labs/flux",
    "stabilityai/stable-diffusion-3.5-large"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sd35-large",
@@ -3261,7 +3418,8 @@
   "alt": [
    "CompVis/stable-diffusion",
    "stabilityai/stable-diffusion-xl-base-1.0"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "sdxl-base-1-0",
@@ -3283,7 +3441,8 @@
   "alt": [
    "CompVis/stable-diffusion",
    "stabilityai/stable-diffusion-3.5-large"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "qwen-image-edit",
@@ -3304,7 +3463,8 @@
   "notes": "Apache-2.0 可商用；同时输入参考图与 VAE 编码，显存门槛与 Qwen-Image 同级；默认 50 步采样，编辑长图耗时偏高。",
   "alt": [
    "black-forest-labs/FLUX.1-Kontext-dev"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "kolors",
@@ -3326,7 +3486,8 @@
   "alt": [
    "QwenLM/Qwen-Image",
    "zai-org/GLM-Image"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "glm-image",
@@ -3348,7 +3509,8 @@
   "alt": [
    "QwenLM/Qwen-Image",
    "Kwai-Kolors/Kolors"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wan21-t2v-14b",
@@ -3370,7 +3532,8 @@
   "alt": [
    "Wan-Video/Wan2.1",
    "Tencent-Hunyuan/HunyuanVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "wan22-ti2v-5b",
@@ -3392,7 +3555,8 @@
   "alt": [
    "Wan-Video/Wan2.2",
    "Wan-AI/Wan2.1-T2V-14B"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ltx-2-5",
@@ -3414,7 +3578,8 @@
   "alt": [
    "Lightricks/LTX-2",
    "Lightricks/LTX-Video"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "ltx-2-3",
@@ -3436,7 +3601,8 @@
   "alt": [
    "Lightricks/LTX-2",
    "Lightricks/LTX-2.5"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "mochi-1-preview",
@@ -3458,7 +3624,8 @@
   "alt": [
    "hpcaitech/Open-Sora",
    "zai-org/CogVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "svd-img2vid-xt",
@@ -3480,7 +3647,8 @@
   "alt": [
    "Lightricks/LTX-Video",
    "zai-org/CogVideo"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "kokoro-82m",
@@ -3502,7 +3670,8 @@
   "alt": [
    "hexgrad/kokoro",
    "myshell-ai/MeloTTS-English"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "stable-audio-open-1-0",
@@ -3521,7 +3690,8 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "gated 自动授权；stable-audio 社区许可，商用需核对条款；基于 stable-audio-tools 推理栈，显存占用随音频时长上升。",
-  "alt": []
+  "alt": [],
+  "scene": "内容创作"
  },
  {
   "id": "xtts-v2",
@@ -3543,7 +3713,8 @@
   "alt": [
    "myshell-ai/MeloTTS-English",
    "OpenBMB/VoxCPM"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "parler-tts-mini-v0-1",
@@ -3565,7 +3736,8 @@
   "alt": [
    "huggingface/parler-tts",
    "OpenBMB/VoxCPM"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "melotts-english",
@@ -3587,7 +3759,8 @@
   "alt": [
    "hexgrad/kokoro",
    "parler-tts/parler_tts_mini_v0.1"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "trellis2-4b",
@@ -3609,7 +3782,8 @@
   "alt": [
    "microsoft/TRELLIS",
    "Tencent-Hunyuan/Hunyuan3D-2"
-  ]
+  ],
+  "scene": "内容创作"
  },
  {
   "id": "triposr",
@@ -3631,6 +3805,268 @@
   "alt": [
    "VAST-AI-Research/TripoSG",
    "microsoft/TRELLIS"
-  ]
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "fooocus",
+  "name": "Fooocus",
+  "zh": "开箱即用 SDXL 界面",
+  "repo": "lllyasviel/Fooocus",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "开箱即用的 SDXL 图像生成界面，自动优化参数，低显存也能跑。",
+  "tags": [
+   "SDXL",
+   "文生图",
+   "低显存",
+   "界面"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "更新放缓，偏消费级而非生产管线。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "controlnet",
+  "name": "ControlNet",
+  "zh": "扩散模型结构控制",
+  "repo": "lllyasviel/ControlNet",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "用姿态、深度、边缘等条件控制扩散模型构图，是 SD 控制生态的基础。",
+  "tags": [
+   "可控生成",
+   "姿态",
+   "深度",
+   "SDXL"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要搭配 SD/SDXL 权重与控制图。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "instantid",
+  "name": "InstantID",
+  "zh": "单图人脸身份保持",
+  "repo": "InstantID/InstantID",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "基于 InsightFace 与 SDXL 的单图身份保持，换风格不换人。",
+  "tags": [
+   "人脸",
+   "身份保持",
+   "SDXL",
+   "单图"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖人脸检测，显存要求较高。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "photomaker",
+  "name": "PhotoMaker",
+  "zh": "腾讯人像定制",
+  "repo": "TencentARC/PhotoMaker",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "堆叠多张 ID 图定制人像，支持风格化与多身份混合。",
+  "tags": [
+   "人像",
+   "身份定制",
+   "风格化",
+   "腾讯"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "与 InstantID 场景重叠，按风格选型。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "sd-webui-forge",
+  "name": "SD WebUI Forge",
+  "zh": "SD WebUI 优化分支",
+  "repo": "lllyasviel/stable-diffusion-webui-forge",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Stable Diffusion WebUI 的性能优化分支，启动快、显存占用低，兼容主流插件。",
+  "tags": [
+   "SD",
+   "WebUI",
+   "低显存",
+   "插件"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "插件兼容性偶有差异，重插件环境先测。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "flux1-schnell",
+  "name": "FLUX.1 Schnell",
+  "zh": "快速文生图模型",
+  "repo": "black-forest-labs/FLUX.1-schnell",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Black Forest Labs 的 12B 整流流模型，4 步出图，Apache-2.0 可商用。",
+  "tags": [
+   "文生图",
+   "FLUX",
+   "少步",
+   "商用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "画质略逊 dev，适合低延迟场景。",
+  "alt": [],
+  "scene": "内容创作",
+  "source": "hf"
+ },
+ {
+  "id": "gaussian-splatting",
+  "name": "Gaussian Splatting",
+  "zh": "3D 高斯泼溅重建",
+  "repo": "graphdeco-inria/gaussian-splatting",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "用多视角照片重建实时可渲染的 3D 高斯场景，3DGS 的开山实现。",
+  "tags": [
+   "3DGS",
+   "重建",
+   "实时渲染",
+   "NeRF"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要 COLMAP 与 NVIDIA GPU。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "instantmesh",
+  "name": "InstantMesh",
+  "zh": "单图生成 3D 网格",
+  "repo": "TencentARC/InstantMesh",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "单张图片生成 3D 网格，结合多视图扩散与稀疏视图重建。",
+  "tags": [
+   "图生3D",
+   "网格",
+   "多视图",
+   "腾讯"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "拓扑与贴图质量有限，适合快速原型。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "audiocraft",
+  "name": "AudioCraft",
+  "zh": "Meta 音频生成工具箱",
+  "repo": "facebookresearch/audiocraft",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "MusicGen/AudioGen 音频生成工具箱，文本生成音乐、音效与短音频。",
+  "tags": [
+   "音乐生成",
+   "音效",
+   "AudioGen",
+   "MusicGen"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "商用前看模型卡与训练数据版权。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "piper-tts",
+  "name": "Piper",
+  "zh": "端侧神经 TTS",
+  "repo": "rhasspy/piper",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "轻量本地神经 TTS，树莓派可跑，多语言音色丰富。",
+  "tags": [
+   "TTS",
+   "端侧",
+   "多语言",
+   "树莓派"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "音质偏机械，适合离线播报。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "encodec",
+  "name": "Encodec",
+  "zh": "神经音频编解码",
+  "repo": "facebookresearch/encodec",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Meta 高压缩神经音频编解码器，常用于音频生成与语音模型的 token 化。",
+  "tags": [
+   "音频编解码",
+   "压缩",
+   "Token",
+   "Meta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是底层组件，不是成品 TTS。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "hyperframes",
+  "name": "Hyperframes",
+  "zh": "开源 AI 视频编辑器",
+  "repo": "heygen-com/hyperframes",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "HeyGen 开源 AI 视频编辑器，用 HTML 描述画面并渲染 MP4，可改拍已有素材。",
+  "tags": [
+   "视频编辑",
+   "HTML",
+   "MP4",
+   "HeyGen"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "渲染管线较重，复杂项目要调优。",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "open-design",
+  "name": "Open Design",
+  "zh": "协作式 AI 设计工作台",
+  "repo": "nexu-io/open-design",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "本地优先的协作 AI 设计工作台，生成动效、原型、网站、演示与图像视频。",
+  "tags": [
+   "设计",
+   "协作",
+   "原型",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "功能面广，深度设计仍要专业工具。",
+  "alt": [],
+  "scene": "内容创作"
  }
 ]
