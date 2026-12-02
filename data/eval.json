@@ -131,7 +131,7 @@
   "zh": "模型评测基准",
   "repo": "EleutherAI/lm-evaluation-harness",
   "type": "评测与观测",
-  "sub": "评测基准",
+  "sub": "评测框架",
   "summary": "跑 benchmark 的事实标准，论文里的分数大多出自它。",
   "tags": [
    "评测",
@@ -150,7 +150,7 @@
   "zh": "模型评测平台",
   "repo": "open-compass/opencompass",
   "type": "评测与观测",
-  "sub": "评测基准",
+  "sub": "评测框架",
   "summary": "上海 AI Lab 出的大模型评测平台，100+ 数据集覆盖知识、推理、代码与中文任务。",
   "tags": [
    "评测框架",
@@ -171,7 +171,7 @@
   "zh": "魔搭评测框架",
   "repo": "modelscope/evalscope",
   "type": "评测与观测",
-  "sub": "评测基准",
+  "sub": "评测框架",
   "summary": "ModelScope 社区的一站式评测框架，LLM、VLM、Embedding、AIGC 都能跑基准对比。",
   "tags": [
    "评测框架",
@@ -192,7 +192,7 @@
   "zh": "全景评测框架",
   "repo": "stanford-crfm/helm",
   "type": "评测与观测",
-  "sub": "评测基准",
+  "sub": "评测框架",
   "summary": "斯坦福 CRFM 的全景评测框架，从准确率、公平性、鲁棒性等多维度横向比较模型。",
   "tags": [
    "评测套件",
@@ -213,7 +213,7 @@
   "zh": "轻量评测工具",
   "repo": "huggingface/lighteval",
   "type": "评测与观测",
-  "sub": "评测基准",
+  "sub": "评测框架",
   "summary": "Hugging Face 出品的多后端评测工具，任务与模型解耦，方便批量跑基准出报告。",
   "tags": [
    "评测工具",
@@ -834,7 +834,15 @@
   "alt": [
    "Arize-ai/phoenix"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "evidently",
@@ -876,7 +884,15 @@
   "alt": [
    "langfuse/langfuse"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "superagent-sdk",
@@ -928,7 +944,7 @@
   "zh": "TTS 语音评测集",
   "repo": "BytedanceSpeech/seed-tts-eval",
   "type": "评测与观测",
-  "sub": "评测框架",
+  "sub": "评测基准",
   "summary": "零样本 TTS 与语音转换的客观测试集和脚本，按词错率与说话人相似度打分。",
   "tags": [
    "TTS",
@@ -986,7 +1002,15 @@
    "explodinggradients/ragas",
    "confident-ai/deepeval"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "nemo-guardrails",
@@ -1104,7 +1128,7 @@
   "zh": "代码严格评测",
   "repo": "evalplus/evalplus",
   "type": "评测与观测",
-  "sub": "评测框架",
+  "sub": "评测基准",
   "summary": "在 HumanEval/MBPP 上补边界测试用例，严格评判 LLM 合成代码，被多家 LLM 团队采用作基准。",
   "tags": [
    "代码评测",
@@ -1148,7 +1172,7 @@
   "zh": "免费编码模型测速",
   "repo": "vava-nessa/free-coding-models",
   "type": "评测与观测",
-  "sub": "评测框架",
+  "sub": "评测基准",
   "summary": "实时测速并评判 222 个免费编码模型的延迟、稳定性与结论，可把选中模型直接装进编码工具。",
   "tags": [
    "编码模型",
@@ -1855,7 +1879,15 @@
   "alt": [
    "truera/trulens"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "alpaca-eval",

@@ -79,7 +79,15 @@
   "alt": [
    "anthropics/claude-agent-sdk-python"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "claude-agent-sdk",
@@ -722,7 +730,12 @@
   "alt": [
    "langflow-ai/langflow"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
  },
  {
   "id": "langflow",
@@ -953,7 +966,15 @@
   "alt": [
    "HKUDS/nanobot"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ]
+   ]
+  }
  },
  {
   "id": "lotti",
@@ -995,7 +1016,18 @@
   "alt": [
    "agent0ai/agent-zero"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
  },
  {
   "id": "datagen",
@@ -1054,7 +1086,18 @@
   "doclang": "双语",
   "notes": "仅限授权环境使用，误扫真实目标有法律风险；工具链与靶场覆盖要自行补齐。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "gpt-researcher",
@@ -1075,7 +1118,12 @@
   "alt": [
    "dzhng/deep-research"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "llm-for-zotero",
@@ -1096,7 +1144,12 @@
   "alt": [
    "khoj-ai/khoj"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "arbor",
@@ -1115,7 +1168,12 @@
   "doclang": "双语",
   "notes": "需要能跑代码实验的环境，算力与数据集自备；科研之外的通用任务适配有限。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "deep-research",
@@ -1136,7 +1194,12 @@
   "alt": [
    "assafelovic/gpt-researcher"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "go-stock",
@@ -1199,7 +1262,18 @@
   "alt": [
    "kyegomez/swarms"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "agency-swarm",
@@ -1472,7 +1546,12 @@
   "alt": [
    "n8n-io/n8n"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
  },
  {
   "id": "griptape",
@@ -1619,7 +1698,18 @@
   "alt": [
    "labring/FastGPT"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "RAG 框架"
+    ]
+   ]
+  }
  },
  {
   "id": "simstudio",
@@ -1640,7 +1730,15 @@
   "alt": [
    "langflow-ai/langflow"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "ADE / 工作台"
+    ]
+   ]
+  }
  },
  {
   "id": "openai-swarm",
@@ -1662,7 +1760,15 @@
    "microsoft/autogen",
    "crewAIInc/crewAI"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "companyos",
@@ -1750,7 +1856,18 @@
    "huggingface/smolagents",
    "pydantic/pydantic-ai"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "评测框架"
+    ]
+   ]
+  }
  },
  {
   "id": "langchain4j",
@@ -1882,7 +1999,15 @@
    "simstudioai/sim",
    "PySpur-Dev/pyspur"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "camel-owl",
@@ -2146,7 +2271,19 @@
    "EKKOLearnAI/ekko-studio",
    "simstudioai/sim"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ],
+    [
+     "Agent",
+     "ADE / 工作台"
+    ]
+   ]
+  }
  },
  {
   "id": "deer-flow",
@@ -2297,7 +2434,12 @@
    "assafelovic/gpt-researcher",
    "K-Dense-AI/scientific-agent-skills"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "agent-native",
@@ -2605,7 +2747,15 @@
    "VRSEN/agency-swarm",
    "rowboatlabs/rowboat"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "ADE / 工作台"
+    ]
+   ]
+  }
  },
  {
   "id": "agent-squad",
@@ -2649,7 +2799,12 @@
    "assafelovic/gpt-researcher",
    "dzhng/deep-research"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "inkos",
@@ -2671,7 +2826,12 @@
    "zenstory-ai/oh-story-claudecode",
    "PenglongHuang/chinese-novelist-skill"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
  },
  {
   "id": "aide-ml",
@@ -2715,7 +2875,12 @@
    "RUC-NLPIR/Arbor",
    "yilewang/llm-for-zotero"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "chatbox",
@@ -2803,7 +2968,22 @@
    "xming521/WeClone",
    "Anil-matcha/suparagent"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "浏览器操作"
+    ],
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
  },
  {
   "id": "openai-agents-js",
@@ -2825,7 +3005,15 @@
    "openai/openai-agents-python",
    "mastra-ai/mastra"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "skywork-deepresearch-agent",
@@ -2847,7 +3035,15 @@
    "EvoMap/evolver",
    "dzhng/deep-research"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "evoagentx",
@@ -2935,7 +3131,18 @@
    "Fosowl/agenticSeek",
    "FoundationAgents/OpenManus"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "浏览器操作"
+    ]
+   ]
+  }
  },
  {
   "id": "gptme",
@@ -3001,7 +3208,12 @@
    "Narcooo/inkos",
    "PenglongHuang/chinese-novelist-skill"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
  },
  {
   "id": "stream-agents",
@@ -3065,7 +3277,18 @@
   "alt": [
    "n8n-io/n8n"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "nasiko",
@@ -3129,7 +3352,18 @@
   "alt": [
    "langchain-ai/langgraph"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "loopforge",
@@ -3272,7 +3506,12 @@
   "doclang": "英文",
   "notes": "教学效果依赖模型讲解能力与错题反馈数据，学科覆盖以实验场景为主；长期画像需要持续对话积累。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "学习与教学"
+   ]
+  }
  },
  {
   "id": "easel",
@@ -3291,7 +3530,12 @@
   "doclang": "双语",
   "notes": "发布到具体平台需要授权对应账号，平台接口变动可能影响自动发布；账号画像与内容风格需在使用中逐步校准。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
  },
  {
   "id": "ghostwright-phantom",
@@ -3350,7 +3594,12 @@
   "doclang": "英文",
   "notes": "AGPL-3.0 许可，闭源商用需谨慎合规；修改建议需作者结合领域判断，不替代导师与审稿意见。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "eve-agent-framework",
@@ -3569,7 +3818,15 @@
   "doclang": "英文",
   "notes": "生态偏加密与社交，企业场景需评估。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "flowise",

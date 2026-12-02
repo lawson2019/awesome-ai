@@ -1618,7 +1618,22 @@
    "OpenInterpreter/open-interpreter",
    "Sylinko/Everywhere"
   ],
-  "scene": "数据与自动化"
+  "scene": "数据与自动化",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "浏览器操作"
+    ],
+    [
+     "Agent",
+     "移动端 Agent"
+    ]
+   ]
+  }
  },
  {
   "id": "clawgui",
@@ -2109,7 +2124,18 @@
   "doclang": "英文",
   "notes": "依赖外部网站，复现要固定环境。",
   "alt": [],
-  "scene": "数据与自动化"
+  "scene": "数据与自动化",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "评测基准"
+    ]
+   ]
+  }
  },
  {
   "id": "self-operating-computer",
@@ -2137,7 +2163,7 @@
   "zh": "让软件变成 Agent 原生 CLI",
   "repo": "HKUDS/CLI-Anything",
   "type": "工具与协议",
-  "sub": "电脑操作",
+  "sub": "MCP 开发与生态",
   "summary": "把任意 CLI 软件封装成 Agent 可调用的原生工具，配套 CLI-Hub 索引。",
   "tags": [
    "CLI",
@@ -2149,15 +2175,15 @@
   "doclang": "英文",
   "notes": "封装质量看原 CLI 的交互设计。",
   "alt": [],
-  "scene": "数据与自动化"
+  "scene": "编程开发"
  },
  {
   "id": "rea",
   "name": "REA",
   "zh": "Agent 逆向工程",
   "repo": "morluto/rea",
-  "type": "工具与协议",
-  "sub": "电脑操作",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "用 Agent 从 App 行为一路逆向到原生二进制，覆盖抓包、反编译与动态调试。",
   "tags": [
    "逆向",

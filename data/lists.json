@@ -1662,7 +1662,7 @@
   "zh": "ChatGPT 仓库索引",
   "repo": "taishi-i/awesome-ChatGPT-repositories",
   "type": "清单",
-  "sub": "综合清单",
+  "sub": "垂直清单",
   "summary": "汇集 ChatGPT、OpenAI API、Codex 相关开源仓库，可被编码 Agent 技能检索调用。",
   "tags": [
    "ChatGPT",
@@ -2182,7 +2182,7 @@
   "zh": "谷歌生成式 AI 示例",
   "repo": "GoogleCloudPlatform/generative-ai",
   "type": "清单",
-  "sub": "垂直清单",
+  "sub": "中文与路线",
   "summary": "Google Cloud 官方生成式 AI 教程与可运行示例，覆盖 Gemini、Vertex 与 RAG。",
   "tags": [
    "Google",
@@ -2202,7 +2202,7 @@
   "zh": "NVIDIA 生成式 AI 示例",
   "repo": "NVIDIA/GenerativeAIExamples",
   "type": "清单",
-  "sub": "垂直清单",
+  "sub": "中文与路线",
   "summary": "NVIDIA 官方 GenAI 参考实现，覆盖 RAG、微调与 NIM 部署。",
   "tags": [
    "NVIDIA",

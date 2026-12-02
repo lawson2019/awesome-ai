@@ -1424,7 +1424,18 @@
     "u": "https://huggingface.co/deepseek-ai/Janus-Pro-7B"
    }
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  },
  {
   "id": "mplug-owl",
@@ -1505,7 +1516,22 @@
     "u": "https://huggingface.co/ChocoWu/nextgpt_7b_tiva_v0"
    }
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "internvideo",
@@ -1613,7 +1639,22 @@
     "u": "https://huggingface.co/showlab/show-o"
    }
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "llava-cot",
@@ -1769,7 +1810,22 @@
     "u": "https://huggingface.co/bytedance-research/Lance"
    }
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "tribev2",
@@ -2240,7 +2296,18 @@
     "u": "https://huggingface.co/ICTNLP/StreamSpeech_Models"
    }
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "transformers",
@@ -2558,7 +2625,18 @@
    "NVIDIA/NeMo",
    "wenet-e2e/wenet"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "vosk-api",
@@ -2841,7 +2919,18 @@
    "modelscope/FunASR",
    "m-bain/whisperX"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "moonshine-voice",
@@ -2863,7 +2952,18 @@
    "modelscope/FunASR",
    "ggml-org/whisper.cpp"
   ],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "model2vec-static-embed",
@@ -2929,7 +3029,18 @@
    "vllm-project/vllm-omni",
    "QwenLM/Qwen3-VL"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "qwen3-omni",
@@ -2951,7 +3062,18 @@
    "QwenLM/Qwen3-VL",
    "vllm-project/vllm-omni"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "open-flamingo",
@@ -2995,7 +3117,18 @@
    "QwenLM/Qwen2.5-VL",
    "k2-fsa/OmniVoice"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "vit-pytorch",
@@ -3039,7 +3172,18 @@
    "microsoft/OmniParser",
    "UMass-Embodied-AGI/3D-LLM"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "mmf",
@@ -3127,7 +3271,18 @@
    "rom1504/clip-retrieval",
    "QwenLM/Qwen2.5-VL"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  },
  {
   "id": "imgclsmob-vision-zoo",
@@ -3764,7 +3919,18 @@
    "QwenLM/Qwen3-VL",
    "OpenBMB/MiniCPM-V"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  },
  {
   "id": "deepseek-v4-1-flash",
@@ -4456,7 +4622,18 @@
   "alt": [
    "QwenLM/Qwen2.5-Omni"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "llama-32-11b-vision-instruct",
@@ -4561,7 +4738,18 @@
    "OpenBMB/MiniCPM-V",
    "OpenBMB/MiniCPM"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "smolvlm-instruct",
@@ -4691,7 +4879,18 @@
   "doclang": "英文",
   "notes": "LFM Open License v1.0 自定义条款；视频 2fps、默认 4–384 帧，帧越多显存越高；提供 llama.cpp 端侧部署路径。",
   "alt": [],
-  "scene": "模型与部署"
+  "scene": "模型与部署",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "smolvlm2-256m-video-instruct",
@@ -4892,7 +5091,18 @@
   "doclang": "英文",
   "notes": "CC-BY-NC-4.0 不可商用；同模型含语音合成输出，纯 ASR 场景偏重，Transformers 可加载。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "bge-m3",

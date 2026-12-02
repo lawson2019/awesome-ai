@@ -18,7 +18,15 @@
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "diffusers",
@@ -769,7 +777,18 @@
   "alt": [
    "HBAI-Ltd/Toonflow-app"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ]
+   ]
+  }
  },
  {
   "id": "allegro",
@@ -1251,7 +1270,18 @@
   "alt": [
    "bilibili/GPT-SoVITS"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "模型"
+   ],
+   "subs": [
+    [
+     "模型",
+     "语音识别"
+    ]
+   ]
+  }
  },
  {
   "id": "qwen3-tts",
@@ -1468,7 +1498,18 @@
    "modelscope/FunASR",
    "ggml-org/whisper.cpp"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "tortoise-tts",
@@ -1533,7 +1574,18 @@
    "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
    "Huanshere/VideoLingo"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "模型"
+   ],
+   "subs": [
+    [
+     "模型",
+     "语音识别"
+    ]
+   ]
+  }
  },
  {
   "id": "img2threejs",
@@ -1704,7 +1756,15 @@
    "comfyanonymous/ComfyUI",
    "AUTOMATIC1111/stable-diffusion-webui"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  },
  {
   "id": "hunyuanvideo-15",
@@ -1990,7 +2050,18 @@
    "Huanshere/VideoLingo",
    "RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "模型"
+   ],
+   "subs": [
+    [
+     "模型",
+     "语音识别"
+    ]
+   ]
+  }
  },
  {
   "id": "ltx-2",
@@ -2012,7 +2083,15 @@
    "Lightricks/LTX-Video",
    "Wan-Video/Wan2.2"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "krita-ai-diffusion",
@@ -2056,7 +2135,15 @@
    "AUTOMATIC1111/stable-diffusion-webui",
    "comfyanonymous/ComfyUI"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "omnigen",
@@ -2260,7 +2347,7 @@
   "zh": "无限长度数字人视频生成",
   "repo": "TMElyralab/MuseV",
   "type": "生成媒体",
-  "sub": "视频生成",
+  "sub": "3D 与数字人",
   "summary": "视觉条件并行去噪的虚拟人视频生成方案，可生成高保真、近乎无限时长的人物说话视频。",
   "tags": [
    "数字人",
@@ -2304,7 +2391,7 @@
   "zh": "代码驱动教学视频生成",
   "repo": "showlab/Code2Video",
   "type": "生成媒体",
-  "sub": "视频生成",
+  "sub": "代码生成视频",
   "summary": "以代码为中心的教学视频生成范式，用程序化描述编排画面元素，再合成讲解型短视频。",
   "tags": [
    "教学视频",
@@ -2777,7 +2864,18 @@
    "k2-fsa/OmniVoice",
    "openai/whisper"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "heartmula-music",
@@ -2993,7 +3091,18 @@
    "openai/whisper",
    "modelscope/FunASR"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "supir-restore",
@@ -3579,7 +3688,15 @@
    "Lightricks/LTX-2",
    "Lightricks/LTX-Video"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "ltx-2-3",
@@ -3602,7 +3719,15 @@
    "Lightricks/LTX-2",
    "Lightricks/LTX-2.5"
   ],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  },
  {
   "id": "mochi-1-preview",
@@ -4032,22 +4157,33 @@
  {
   "id": "hyperframes",
   "name": "Hyperframes",
-  "zh": "开源 AI 视频编辑器",
+  "zh": "HTML 即视频",
   "repo": "heygen-com/hyperframes",
   "type": "生成媒体",
-  "sub": "视频生成",
-  "summary": "HeyGen 开源 AI 视频编辑器，用 HTML 描述画面并渲染 MP4，可改拍已有素材。",
+  "sub": "代码生成视频",
+  "summary": "一个 HTML 文件 + data 属性定时间，直接渲染 MP4。",
   "tags": [
    "视频编辑",
    "HTML",
    "MP4",
+   "程序化视频",
    "HeyGen"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "渲染管线较重，复杂项目要调优。",
-  "alt": [],
-  "scene": "内容创作"
+  "notes": "要 Node 22+，FFmpeg 得单独装；0.x API 还常变，升级前锁版本。",
+  "alt": [
+   "remotion-dev/remotion"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "open-design",
@@ -4067,6 +4203,151 @@
   "doclang": "英文",
   "notes": "功能面广，深度设计仍要专业工具。",
   "alt": [],
+  "scene": "内容创作",
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "remotion",
+  "name": "Remotion",
+  "zh": "React 写视频",
+  "repo": "remotion-dev/remotion",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "用 React 组件写视频：时间轴就是帧，Studio 里预览，Lambda 批量渲染。",
+  "tags": [
+   "React",
+   "TypeScript",
+   "程序化视频",
+   "渲染"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "许可是按席位/渲染量收费的非标准条款：≤3 人免费，团队商用要付费，不是 OSI 开源。",
+  "alt": [
+   "heygen-com/hyperframes"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "motion-canvas",
+  "name": "Motion Canvas",
+  "zh": "代码驱动的动画",
+  "repo": "motion-canvas/motion-canvas",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "TypeScript generator 逐段 yield 动画，自带可视化编辑器，能读音频波形。",
+  "tags": [
+   "TypeScript",
+   "动画",
+   "程序化视频",
+   "编辑器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主线停在 2024-12 / v3.17，新项目更多转向 Revideo；选型先看分支还动不动。",
+  "alt": [
+   "redotvideo/revideo"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "revideo",
+  "name": "Revideo",
+  "zh": "Motion Canvas 分支",
+  "repo": "redotvideo/revideo",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "Motion Canvas 的 fork：程序化渲染 + React Player，适合把视频做成产品内组件。",
+  "tags": [
+   "TypeScript",
+   "React",
+   "程序化视频",
+   "渲染"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "0.x API 还会变，生态比上游小；升级前先锁版本。",
+  "alt": [
+   "motion-canvas/motion-canvas"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "editly",
+  "name": "Editly",
+  "zh": "JSON 剪视频",
+  "repo": "mifi/editly",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "一份 JSON 描述图层、字幕、转场和音频，交给 FFmpeg 出片。",
+  "tags": [
+   "Node.js",
+   "JSON",
+   "FFmpeg",
+   "剪辑"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "更新停在 2025 初，复杂时间线要自己补；胜在配置化、好批量跑。",
+  "alt": [
+   "Zulko/moviepy"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "manim",
+  "name": "Manim",
+  "zh": "数学动画引擎",
+  "repo": "3b1b/manim",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "3Blue1Brown 的数学动画引擎，公式、坐标系、几何变换最强。",
+  "tags": [
+   "Python",
+   "数学动画",
+   "教学",
+   "程序化视频"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "学习曲线陡、渲染慢；社区版 ManimCommunity/manim 更活跃，先看清跟哪个分支。",
+  "alt": [
+   "Zulko/moviepy"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "scenes": [
+    "学习与教学"
+   ]
+  }
+ },
+ {
+  "id": "moviepy",
+  "name": "MoviePy",
+  "zh": "Python 剪辑库",
+  "repo": "Zulko/moviepy",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "Python 脚本化剪辑：裁切、拼接、字幕、转场、转码一把梭。",
+  "tags": [
+   "Python",
+   "剪辑",
+   "字幕",
+   "FFmpeg"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "擅长剪辑合成，不擅长复杂动效；大文件注意内存和 FFmpeg 版本。",
+  "alt": [
+   "mifi/editly"
+  ],
   "scene": "内容创作"
  }
 ]

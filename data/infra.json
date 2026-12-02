@@ -18,7 +18,15 @@
   "alt": [
    "sgl-project/sglang"
   ],
-  "scene": "模型与部署"
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  },
  {
   "id": "sglang",
@@ -89,7 +97,7 @@
   "zh": "HF 推理服务",
   "repo": "huggingface/text-generation-inference",
   "type": "推理与训练",
-  "sub": "推理引擎",
+  "sub": "推理服务与部署",
   "summary": "Hugging Face 的推理服务，与 Hub 模型卡配合最顺。",
   "tags": [
    "推理",
@@ -208,7 +216,15 @@
    "sgl-project/sglang",
    "ModelTC/lightllm"
   ],
-  "scene": "模型与部署"
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  },
  {
   "id": "lightllm",
@@ -230,7 +246,15 @@
    "InternLM/lmdeploy",
    "vllm-project/vllm"
   ],
-  "scene": "模型与部署"
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  },
  {
   "id": "xorbits-inference",
@@ -238,7 +262,7 @@
   "zh": "异构推理平台",
   "repo": "xorbitsai/inference",
   "type": "推理与训练",
-  "sub": "推理引擎",
+  "sub": "推理服务与部署",
   "summary": "覆盖语言、视觉、嵌入等模型的推理平台，多引擎接异构硬件，从笔记本到分布式集群都能部署。",
   "tags": [
    "推理",
@@ -493,7 +517,7 @@
   "zh": "昇腾推理后端",
   "repo": "vllm-project/vllm-ascend",
   "type": "推理与训练",
-  "sub": "端侧推理",
+  "sub": "推理引擎",
   "summary": "vLLM 的昇腾 NPU 社区插件，补齐国产加速卡跑主流大模型的后端缺口。",
   "tags": [
    "昇腾",
@@ -1081,7 +1105,7 @@
   "zh": "MLX 连续批处理",
   "repo": "waybarrios/vllm-mlx",
   "type": "推理与训练",
-  "sub": "端侧推理",
+  "sub": "推理服务与部署",
   "summary": "社区版 Apple Silicon 服务，连续批处理，同时出 OpenAI 与 Anthropic API。",
   "tags": [
    "端侧",
@@ -1427,7 +1451,7 @@
   "zh": "分离式推理服务",
   "repo": "kvcache-ai/Mooncake",
   "type": "推理与训练",
-  "sub": "推理引擎",
+  "sub": "推理服务与部署",
   "summary": "Kimi 背后的 KV Cache 中心化分离式 LLM 服务平台，拆解预填充与解码，提升大模型在线服务吞吐。",
   "tags": [
    "推理服务",
@@ -1660,7 +1684,15 @@
    "InternLM/lmdeploy",
    "NVIDIA/TensorRT-LLM"
   ],
-  "scene": "模型与部署"
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  },
  {
   "id": "tensorrt-oss",

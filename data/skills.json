@@ -67,8 +67,8 @@
   "name": "Agentic Awesome Skills",
   "zh": "3000+ 技能索引",
   "repo": "sickn33/agentic-awesome-skills",
-  "type": "工具与协议",
-  "sub": "Skill",
+  "type": "清单",
+  "sub": "垂直清单",
   "summary": "跨 Claude Code、Codex、Cursor、Gemini CLI 的技能索引，规模是它最大的特点。",
   "tags": [
    "Skill",
@@ -172,7 +172,7 @@
   "zh": "技能开放规范",
   "repo": "agentskills/agentskills",
   "type": "工具与协议",
-  "sub": "Skill",
+  "sub": "交互协议",
   "summary": "Agent Skills 开放格式的标准仓库，定义 SKILL.md 元数据、触发时机与目录加载约定。",
   "tags": [
    "规范",
@@ -669,7 +669,18 @@
   "doclang": "英文",
   "notes": "结论是 LLM 启发式判断，误报漏报都需人工复核；不替代专业 SAST 引擎，复杂数据流追踪有限。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  }
  },
  {
   "id": "agent-vision-toolkit",
@@ -808,7 +819,7 @@
   "doclang": "中文",
   "notes": "榜单与题材判断依赖抓取到的公开数据；长篇伏笔一致性仍要人工维护，模板化文风可能雷同。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "内容创作"
  },
  {
   "id": "appllama-skills",
@@ -924,7 +935,18 @@
   "doclang": "双语",
   "notes": "形象需获授权，克隆边界要自行把关；视频生成后端可换，音色与口型同步效果因后端而异。",
   "alt": [],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ]
+  }
  },
  {
   "id": "patent-disclosure-skill",
@@ -969,8 +991,8 @@
   "name": "Atmosphere",
   "zh": "JVM 运行时",
   "repo": "Atmosphere/atmosphere",
-  "type": "工具与协议",
-  "sub": "交互协议",
+  "type": "Agent",
+  "sub": "编排架构",
   "summary": "JVM 上的实时 Agent 运行时，一条 SPI 接多家模型框架，出站讲 MCP、A2A 与 AG-UI。",
   "tags": [
    "协议",
@@ -988,8 +1010,8 @@
   "name": "tRPC-Agent-Go",
   "zh": "Go 协议框架",
   "repo": "trpc-group/trpc-agent-go",
-  "type": "工具与协议",
-  "sub": "交互协议",
+  "type": "Agent",
+  "sub": "编排架构",
   "summary": "Go 生产级 Agent 框架，图工作流、工具与记忆之外内置 A2A、AG-UI、MCP 适配。",
   "tags": [
    "协议",
@@ -1412,7 +1434,7 @@
   "alt": [
    "kaomei/stickman-video-director"
   ],
-  "scene": "工作与生活"
+  "scene": "内容创作"
  },
  {
   "id": "rust-anything-skill",
@@ -2107,7 +2129,18 @@
   "doclang": "英文",
   "notes": "需配合代码库与威胁模型。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  }
  },
  {
   "id": "instagram-agent-skill",

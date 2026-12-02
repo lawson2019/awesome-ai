@@ -197,7 +197,18 @@
   "alt": [
    "oraios/serena"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "GraphRAG"
+    ]
+   ]
+  }
  },
  {
   "id": "harnessrouter",
@@ -298,7 +309,18 @@
   "doclang": "英文",
   "notes": "靠读各工具本机配置与日志文件对账，工具改路径或格式就可能读失败；桌面端遥测默认开启，需手动关。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "agent-governance-toolkit",
@@ -1192,7 +1214,15 @@
    "herdrdev/herdr",
    "stablyai/orca"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "trail-code",
@@ -1258,7 +1288,18 @@
    "herdrdev/herdr",
    "pingdotgg/t3code"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "openrig",
@@ -1280,7 +1321,15 @@
    "stablyai/orca",
    "herdrdev/herdr"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "loopx",
@@ -1566,7 +1615,15 @@
    "OrchestratorInc/agent-orchestrator",
    "stablyai/orca"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
  },
  {
   "id": "open-slide",
@@ -2050,7 +2107,18 @@
   "doclang": "英文",
   "notes": "图谱与搜索本地可跑，完整 AI 助手仍需接一个模型提供商；作为 Obsidian 插件受宿主能力约束。",
   "alt": [],
-  "scene": "工作与生活"
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "GraphRAG"
+    ]
+   ]
+  }
  },
  {
   "id": "mini-swe-agent",

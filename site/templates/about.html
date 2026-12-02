@@ -16,14 +16,17 @@
     <div class="hero">
       <p class="kicker">ABOUT / RULES</p>
       <h1 class="px-xl">这不是一份<span>链接清单</span></h1>
-      <p>清单回答“有哪些”，这里回答“该用哪个、有什么坑”。差别不在长度，在每一条后面那行小字。</p>
+      <p class="zh-only">清单回答“有哪些”，这里回答“该用哪个、有什么坑”。差别不在长度，在每一条后面那行小字。</p>
+      <p class="en-only">A list tells you what exists. This index tells you what to use, and what will bite you. The difference is the small print under every entry.</p>
+      <div class="note en-only"><p>Long-form notes below stay in Chinese for now (the 1,618 summaries and pitfalls are editorial, not machine-translated). Header, filters and entry labels switch to English.</p></div>
     </div>
 
     <div class="block">
       <h2>定位</h2>
       <p style="font-size:14px;line-height:1.95;margin:0">
         中文优先的 AI 开源索引。8 个类型：模型、Agent、工具与协议、检索与知识、推理与训练、评测与观测、生成媒体、清单。
-        每个类型再分二级分类（比如「模型」下面是 LLM / 多模态模型 / 语音识别 / 嵌入与重排 / 端侧小模型），
+        每个类型再分二级分类（比如「模型」下面是 LLM / 多模态模型 / 语音识别 / 嵌入与重排 / 端侧小模型；
+        「生成媒体」下面把写代码渲染的 Remotion / Manim 单独拆成「代码生成视频」，不和 AI 文生视频混在一起），
         因为“模型”这个词对一个要做选型的人来说太大了。另有 7 个使用场景（编程开发 / 工作与生活 / 研究与分析 /
         内容创作 / 学习与教学 / 数据与自动化 / 模型与部署），回答“拿它干什么”。
         首页侧栏可以在「按类型」和「按场景」之间切换；场景是横切视图，选完场景还能继续叠加类型和硬指标条件。
@@ -44,6 +47,26 @@
       </div>
       <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
         「多智能体」按角色协作组织，保持独立；「编码与开发 Agent」只放具体编码 Agent 与 IDE 编码插件，不再混入 ADE。一个项目只按主用途归一个二级，不按名字里有没有 SDK / IDE 硬分。
+      </p>
+    </div>
+
+
+    <div class="block">
+      <h2>一个项目可以属于多个分类</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        选型时经常遇到“它到底算 A 还是 B”。与其二选一，不如让主分类保留身份、次归属表达跨界，但严格限量：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>主类型</dt><dd style="text-align:left">1 个，决定卡片图标、面包屑与默认排序</dd></div>
+          <div class="row"><dt>次类型</dt><dd style="text-align:left">最多 2 个，且该项目的次二级必须落在这些类型里</dd></div>
+          <div class="row"><dt>主二级</dt><dd style="text-align:left">1 个；次二级最多 2 个（例如 MCP Server 同时属于「MCP 服务 / MCP 开发与生态」）</dd></div>
+          <div class="row"><dt>主场景</dt><dd style="text-align:left">1 个；次场景最多 1 个（例如 Manim 主「内容创作」、次「学习与教学」）</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        只有确实服务两个选型决策才加，纯工具不硬塞。卡片只显示主分类，标签区用「+N」提示次归属；
+        档案页 SPEC 会把全部归属列出来。筛选、侧栏与统计按<b>归属数</b>计数，所以分类计数之和可以大于项目总数。页面只渲染一张卡片，不会重复出现。
       </p>
     </div>
 

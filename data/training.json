@@ -186,7 +186,15 @@
   "alt": [
    "volcengine/verl"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "分布式与数据"
+    ]
+   ]
+  }
  },
  {
   "id": "ms-swift",
@@ -1207,7 +1215,15 @@
    "ray-project/ray",
    "NVIDIA/Megatron-LM"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理引擎"
+    ]
+   ]
+  }
  },
  {
   "id": "flyte",

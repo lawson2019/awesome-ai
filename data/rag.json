@@ -60,7 +60,15 @@
   "alt": [
    "langgenius/dify"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "检索与知识",
+     "文档解析"
+    ]
+   ]
+  }
  },
  {
   "id": "dify",
@@ -957,7 +965,15 @@
   "alt": [
    "deepset-ai/haystack"
   ],
-  "scene": "研究与分析"
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "检索与知识",
+     "GraphRAG"
+    ]
+   ]
+  }
  },
  {
   "id": "rag-anything",
@@ -1867,8 +1883,8 @@
   "name": "Rerankers",
   "zh": "重排统一 API",
   "repo": "AnswerDotAI/rerankers",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "模型",
+  "sub": "嵌入与重排",
   "summary": "轻量低依赖的统一重排接口，本地跨编码器与 API 重排模型一套调用方式，含 ColBERT 晚交互支持。",
   "tags": [
    "重排",
@@ -1889,8 +1905,8 @@
   "name": "FastEmbed-rs",
   "zh": "本地嵌入重排",
   "repo": "anush008/fastembed-rs",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "模型",
+  "sub": "嵌入与重排",
   "summary": "Rust 编写的本地嵌入与重排库，走 ONNX Runtime 推理，无需 Tokio 运行时。",
   "tags": [
    "嵌入",
@@ -1911,8 +1927,8 @@
   "name": "FlashRank",
   "zh": "轻量重排",
   "repo": "PrithivirajDamodaran/FlashRank",
-  "type": "检索与知识",
-  "sub": "RAG 框架",
+  "type": "模型",
+  "sub": "嵌入与重排",
   "summary": "面向检索链路的轻量重排器，支持 SoTA Pairwise 与 Listwise 模型。",
   "tags": [
    "重排",

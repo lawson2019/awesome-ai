@@ -81,7 +81,15 @@
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
  },
  {
   "id": "mcp-registry",
@@ -131,7 +139,7 @@
   "zh": "文档检索 MCP",
   "repo": "upstash/context7",
   "type": "工具与协议",
-  "sub": "MCP 开发与生态",
+  "sub": "MCP 服务",
   "summary": "给编码 Agent 喂最新文档的 MCP server，解决库版本对不上的问题。",
   "tags": [
    "MCP",
@@ -192,7 +200,7 @@
   "zh": "语义代码检索 MCP",
   "repo": "oraios/serena",
   "type": "工具与协议",
-  "sub": "MCP 开发与生态",
+  "sub": "MCP 服务",
   "summary": "基于 LSP 的代码理解 MCP，按符号而不是按文本改代码。",
   "tags": [
    "MCP",
@@ -455,7 +463,18 @@
   "doclang": "英文",
   "notes": "扫描会按配置拉起 stdio server 并发出网络请求，评估第三方配置时务必先放进沙箱。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  }
  },
  {
   "id": "postgres-mcp",
@@ -699,7 +718,7 @@
   "doclang": "中文",
   "notes": "发布依赖公众号后台登录态，文章先进草稿箱，封面与摘要仍需人工在后台确认。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "内容创作"
  },
  {
   "id": "figma-context-mcp",
@@ -912,7 +931,22 @@
   "doclang": "英文",
   "notes": "必须自备 MiniMax API key，语音、图片、视频生成按量计费；工具返回的是云端产物链接。",
   "alt": [],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ],
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  },
  {
   "id": "markdownify-mcp",
@@ -931,7 +965,18 @@
   "doclang": "英文",
   "notes": "环境要装 Bun、Node 22、uv 与 Python 3.11+；音频转写另需转写模型，复杂表格易丢结构。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "文档解析"
+    ]
+   ]
+  }
  },
  {
   "id": "js-reverse-mcp",
@@ -1112,7 +1157,15 @@
   "doclang": "英文",
   "notes": "权限覆盖命令执行与文件写入，等于把本机 shell 交给模型；建议限目录并先审工具白名单。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
  },
  {
   "id": "zotero-mcp",
@@ -1131,7 +1184,12 @@
   "doclang": "英文",
   "notes": "依赖本机 Zotero 运行与本地数据库，换电脑要同步库文件；全文解析质量受 PDF 排版影响。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "n8n-mcp",
@@ -1150,7 +1208,12 @@
   "doclang": "英文",
   "notes": "通过 n8n API key 接入，能改流程定义，生产实例建议先给只读或指向测试环境。",
   "alt": [],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
  },
  {
   "id": "tradingview-mcp",
@@ -1338,7 +1401,15 @@
    "jae-jae/fetcher-mcp",
    "jina-ai/reader"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "爬虫与采集"
+    ]
+   ]
+  }
  },
  {
   "id": "fiveire",
@@ -1513,7 +1584,15 @@
    "exa-labs/exa-mcp-server",
    "tavily-ai/tavily-mcp"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "爬虫与采集"
+    ]
+   ]
+  }
  },
  {
   "id": "godot-ai-mcp",
@@ -1732,7 +1811,18 @@
    "czlonkowski/n8n-mcp",
    "googleapis/mcp-toolbox"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  },
  {
   "id": "laravel-boost-mcp",
@@ -1820,7 +1910,12 @@
    "Joooook/12306-mcp",
    "exa-labs/exa-mcp-server"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "工作与生活"
+   ]
+  }
  },
  {
   "id": "arxiv-mcp-server",
@@ -1842,7 +1937,12 @@
    "54yyyu/zotero-mcp",
    "Orchestra-Research/AI-Research-SKILLs"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "paper-search-mcp",
@@ -1863,7 +1963,12 @@
   "alt": [
    "54yyyu/zotero-mcp"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  },
  {
   "id": "dbhub-mcp",
@@ -2203,7 +2308,22 @@
   "doclang": "双语",
   "notes": "生图与生视频走外部模型接口，需自备对应 Key 并按调用计费；可交互界面随客户端支持程度不同。",
   "alt": [],
-  "scene": "内容创作"
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  },
  {
   "id": "godot-mcp",
@@ -2247,7 +2367,18 @@
    "GongRzhe/Office-Word-MCP-Server",
    "haris-musa/excel-mcp-server"
   ],
-  "scene": "编程开发"
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "文档解析"
+    ]
+   ]
+  }
  },
  {
   "id": "mcp-php-sdk",

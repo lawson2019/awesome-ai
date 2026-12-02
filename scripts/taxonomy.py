@@ -35,7 +35,7 @@ SUBS: dict[str, list[str]] = {
     "检索与知识": ["RAG 框架", "文档解析", "向量库", "GraphRAG"],
     "推理与训练": ["推理引擎", "推理服务与部署", "API 网关与路由", "端侧推理", "微调与对齐", "分布式与数据"],
     "评测与观测": ["评测基准", "评测框架", "安全与红队", "可观测与追踪"],
-    "生成媒体": ["图像生成", "视频生成", "语音音频", "3D 与数字人"],
+    "生成媒体": ["图像生成", "视频生成", "代码生成视频", "语音音频", "3D 与数字人"],
     "清单": ["综合清单", "垂直清单", "中文与路线"],
 }
 
@@ -144,3 +144,72 @@ def normalize(item: dict) -> tuple[str, str]:
     if sub not in SUBS[t]:
         sub = DEFAULT_SUB[t]
     return t, sub
+
+
+# ---------------------------------------------------------------------------
+# 英文显示名（只用于界面语言切换，不改数据、不改 URL、不影响 SEO 的中文正文）
+# 原则：短、可放进像素风按钮；不做机器翻译，摘要/坑仍保留中文。
+# ---------------------------------------------------------------------------
+EN_TYPE = {
+    "模型": "Models",
+    "Agent": "Agents",
+    "工具与协议": "Tools & Protocols",
+    "检索与知识": "RAG & Knowledge",
+    "推理与训练": "Inference & Training",
+    "评测与观测": "Eval & Observability",
+    "生成媒体": "Generative Media",
+    "清单": "Lists",
+}
+
+EN_SUB = {
+    "模型": {
+        "LLM": "LLM", "多模态模型": "Multimodal", "语音识别": "Speech Recognition",
+        "嵌入与重排": "Embedding & Rerank", "端侧小模型": "On-device Models",
+    },
+    "Agent": {
+        "编排架构": "Orchestration", "Agent Harness": "Agent Harness",
+        "ADE / 工作台": "ADE / Workbench", "多智能体": "Multi-agent",
+        "个人助理": "Personal Assistant", "编码与开发 Agent": "Coding Agent",
+        "移动端 Agent": "Mobile Agent", "垂直与办公 Agent": "Vertical & Office",
+    },
+    "工具与协议": {
+        "MCP 服务": "MCP Servers", "MCP 开发与生态": "MCP Dev & Ecosystem",
+        "Skill": "Skills", "交互协议": "Interaction Protocols",
+        "爬虫与采集": "Crawling", "浏览器操作": "Browser Automation",
+        "电脑操作": "Computer Use",
+    },
+    "检索与知识": {
+        "RAG 框架": "RAG Frameworks", "文档解析": "Doc Parsing",
+        "向量库": "Vector DBs", "GraphRAG": "GraphRAG",
+    },
+    "推理与训练": {
+        "推理引擎": "Inference Engines", "推理服务与部署": "Serving & Deploy",
+        "API 网关与路由": "API Gateway", "端侧推理": "On-device Inference",
+        "微调与对齐": "Fine-tuning", "分布式与数据": "Distributed & Data",
+    },
+    "评测与观测": {
+        "评测基准": "Benchmarks", "评测框架": "Eval Frameworks",
+        "安全与红队": "Security & Red Team", "可观测与追踪": "Observability",
+    },
+    "生成媒体": {
+        "图像生成": "Image", "视频生成": "Video", "代码生成视频": "Code-to-Video",
+        "语音音频": "Speech & Audio", "3D 与数字人": "3D & Avatars",
+    },
+    "清单": {
+        "综合清单": "General Lists", "垂直清单": "Niche Lists",
+        "中文与路线": "Chinese & Roadmaps",
+    },
+}
+
+EN_SCENE = {
+    "编程开发": "Coding",
+    "工作与生活": "Work & Life",
+    "研究与分析": "Research",
+    "内容创作": "Content",
+    "学习与教学": "Learning",
+    "数据与自动化": "Data & Automation",
+    "模型与部署": "Model & Deploy",
+}
+
+EN_HOST = {"yes": "Self-host", "partial": "Partial self-host", "no": "Cloud only"}
+EN_DOCLANG = {"英文": "English", "中文": "Chinese", "双语": "Bilingual"}

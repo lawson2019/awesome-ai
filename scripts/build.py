@@ -18,7 +18,10 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from taxonomy import HOST_LABEL, SCENES, SCENE_DESC, SUBS, SUB_ICON, TYPES, normalize
+from taxonomy import (
+    EN_DOCLANG, EN_HOST, EN_SCENE, EN_SUB, EN_TYPE,
+    HOST_LABEL, SCENES, SCENE_DESC, SUBS, SUB_ICON, TYPES, normalize,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -56,6 +59,25 @@ def stars_short(n) -> str:
     return str(n)
 
 
+PERMISSIVE = {"mit", "apache-2.0", "bsd-2-clause", "bsd-3-clause", "isc", "cc0-1.0",
+              "unlicense", "bsl-1.0", "zlib", "postgresql", "wtfpl"}
+COPYLEFT = {"agpl-3.0", "gpl-3.0", "gpl-2.0", "lgpl-3.0", "lgpl-2.1", "mpl-2.0", "epl-2.0", "cpl-1.0"}
+
+
+def lic_category(v: str | None) -> str:
+    """许可的选型语义：宽松 / 传染性 / 非商用 / 待查。只做粗分类，不替代法律判断。"""
+    s = (v or "").strip().lower()
+    if not s or s in {"noassertion", "other", "unknown"}:
+        return "unknown"
+    if "nc" in s.split("-") or "noncommercial" in s:
+        return "nc"
+    if s in COPYLEFT:
+        return "copyleft"
+    if s in PERMISSIVE:
+        return "permissive"
+    return "unknown"
+
+
 def delta_label(n) -> str:
     if n is None:
         return ""
@@ -80,6 +102,61 @@ def baseline(snaps: list[dict], generated: str, span: int) -> dict[str, int] | N
     target = datetime.fromisoformat(generated).date() - timedelta(days=span)
     past = [s for s in snaps if datetime.fromisoformat(s["date"]).date() <= target]
     return past[-1]["stars"] if past else None
+
+
+MAX_EXTRA_TYPES = 2
+MAX_EXTRA_SUBS = 2
+MAX_EXTRA_SCENES = 1
+
+
+def memberships(item: dict, etype: str, sub: str, scene: str) -> tuple[list[str], list[dict], list[str]]:
+    """主分类 + 可选次归属，校验后返回完整的多归属数组（主分类永远在第一位）。
+
+    源数据里的次归属写在条目的 `also` 字段：
+        "also": {"types": ["生成媒体"], "subs": [["生成媒体", "图像生成"]], "scenes": []}
+    主分类不写进 also；构建时组合，保证「主分类也在数组里」且无重复。
+    """
+    eid = item["id"]
+    also = item.get("also") or {}
+    if not isinstance(also, dict):
+        raise SystemExit(f"{eid}: `also` must be an object")
+
+    types = [etype]
+    for t in also.get("types") or []:
+        if t not in TYPES:
+            raise SystemExit(f"{eid}: unknown also type `{t}`")
+        if t not in types:
+            types.append(t)
+
+    subs = [{"type": etype, "sub": sub}]
+    for pair in also.get("subs") or []:
+        if not isinstance(pair, (list, tuple)) or len(pair) != 2:
+            raise SystemExit(f"{eid}: also.subs entries must be [type, sub]")
+        t, s = pair
+        if t not in TYPES or s not in SUBS.get(t, []):
+            raise SystemExit(f"{eid}: unknown also sub `{t}/{s}`")
+        if not any(x["type"] == t and x["sub"] == s for x in subs):
+            subs.append({"type": t, "sub": s})
+
+    scenes = [scene]
+    for s in also.get("scenes") or []:
+        if s not in SCENES:
+            raise SystemExit(f"{eid}: unknown also scene `{s}`")
+        if s not in scenes:
+            scenes.append(s)
+
+    if len(types) > 1 + MAX_EXTRA_TYPES:
+        raise SystemExit(f"{eid}: too many types ({len(types)})")
+    if len(subs) > 1 + MAX_EXTRA_SUBS:
+        raise SystemExit(f"{eid}: too many subs ({len(subs)})")
+    if len(scenes) > 1 + MAX_EXTRA_SCENES:
+        raise SystemExit(f"{eid}: too many scenes ({len(scenes)})")
+
+    type_set = set(types)
+    for pair in subs:
+        if pair["type"] not in type_set:
+            raise SystemExit(f"{eid}: sub `{pair['type']}/{pair['sub']}` needs its type in `types`")
+    return types, subs, scenes
 
 
 def load() -> tuple[list[dict], dict, str, list[dict]]:
@@ -114,13 +191,20 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             except ValueError:
                 age = 9999
             etype, sub = normalize(item)
+            scene = item.get("scene") or "工作与生活"
+            if scene not in SCENES:
+                scene = "工作与生活"
+            types, subs, scenes = memberships(item, etype, sub, scene)
             row = dict(item)
             is_hf = item.get("source") == "hf"
             stars = None if is_hf else m.get("stars")
             likes = m.get("likes") if is_hf else None
             downloads = m.get("downloads") if is_hf else None
             row.update(
-                type=etype, sub=sub, scene=item.get("scene") or "工作与生活", fresh=(age <= 30),
+                type=etype, sub=sub, scene=scene, types=types, subs=subs, scenes=scenes,
+                extra_types=len(types) - 1, extra_subs=len(subs) - 1, extra_scenes=len(scenes) - 1,
+                multi=(len(types) + len(subs) + len(scenes)) > 3,
+                fresh=(age <= 30),
                 stars=stars,
                 likes=likes,
                 downloads=downloads,
@@ -130,6 +214,7 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                 metric_label="likes" if is_hf else "stars",
                 updated=updated,
                 license=lic,
+                lic_cat=lic_category(lic),
                 age=age,
                 host_label=HOST_LABEL.get(item.get("host", ""), "—"),
                 repo_url=f"https://huggingface.co/{item['repo']}" if is_hf else f"https://github.com/{item['repo']}",
@@ -166,16 +251,67 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
     return rows, meta, generated, snaps
 
 
-def bars(items, color_map=None):
+def bars(items, color_map=None, cat=None):
     total = sum(v for _, v in items)
     peak = max((v for _, v in items), default=1)
     return [{
         "label": label,
+        "cat": cat,
         "value": value,
         "pct": round(value / peak * 100, 1) if peak else 0,
         "color": (color_map or {}).get(label, "#b8f45f"),
         "share": round(value / total * 100, 1) if total else 0,
     } for label, value in items]
+
+
+def cohort_metrics(rows: list[dict]) -> dict[str, dict]:
+    """同类坐标：只用真实抓取值算中位数、百分位与「前 5 名」条形。
+
+    GitHub 用 stars、HF 用 likes，两个口径分开算，绝不混在同一根轴上。
+    """
+    import statistics
+
+    gh = [r for r in rows if r["stars"] is not None]
+    median_all = statistics.median([r["stars"] for r in gh]) if gh else 0
+    out: dict[str, dict] = {}
+    for r in rows:
+        hf = r["stars"] is None
+        key = "likes" if hf else "stars"
+        value = r["likes"] if hf else r["stars"]
+        universe = [x for x in rows if (x["stars"] is None) == hf]
+        pool_sub = [x for x in universe if x["sub"] == r["sub"]]
+        pool_type = [x for x in universe if x["type"] == r["type"]]
+
+        def pct(pool):
+            if value is None or len(pool) < 3:
+                return None
+            below = sum(1 for x in pool if (x[key] or 0) < value)
+            return round(below / len(pool) * 100, 1)
+
+        peers = []
+        if len(pool_sub) >= 3 and value is not None:
+            ranked = sorted(pool_sub, key=lambda x: -(x[key] or 0))[:5]
+            if all(x["id"] != r["id"] for x in ranked):
+                ranked = ranked[:4] + [r]
+            peer_max = max((x[key] or 0) for x in ranked) or 1
+            peers = [{
+                "id": x["id"], "name": x["name"], "value": x[key],
+                "pct": round((x[key] or 0) / peer_max * 100, 1),
+                "self": x["id"] == r["id"],
+            } for x in ranked]
+
+        out[r["id"]] = {
+            "cohort_key": key,
+            "n_sub": len(pool_sub),
+            "n_type": len(pool_type),
+            "median_sub": statistics.median([x[key] or 0 for x in pool_sub]) if pool_sub else None,
+            "pct_sub": pct(pool_sub),
+            "pct_type": pct(pool_type),
+            "peers": peers,
+            "stale_high": bool(r["stars"] is not None and r["age"] > 365 and r["stars"] >= median_all),
+            "median_all": median_all,
+        }
+    return out
 
 
 def main() -> int:
@@ -186,9 +322,17 @@ def main() -> int:
     total = len(rows)
     by_id = {r["id"]: r for r in rows}
 
-    type_counts = {t: sum(1 for r in rows if r["type"] == t) for t in TYPES}
-    sub_counts = {t: {s: sum(1 for r in rows if r["type"] == t and r["sub"] == s) for s in SUBS[t]} for t in TYPES}
-    scene_counts = {s: sum(1 for r in rows if r["scene"] == s) for s in SCENES}
+    # 计数口径：分类归属数（一个项目可计入多个分类），total 仍是项目数。
+    type_counts = {t: sum(1 for r in rows if t in r["types"]) for t in TYPES}
+    sub_counts = {
+        t: {s: sum(1 for r in rows if any(x["type"] == t and x["sub"] == s for x in r["subs"])) for s in SUBS[t]}
+        for t in TYPES
+    }
+    scene_counts = {s: sum(1 for r in rows if s in r["scenes"]) for s in SCENES}
+    membership_total = sum(len(r["types"]) for r in rows)
+    membership_subs = sum(len(r["subs"]) for r in rows)
+    membership_scenes = sum(len(r["scenes"]) for r in rows)
+    multi_count = sum(1 for r in rows if r["multi"])
     fresh_count = sum(1 for r in rows if r["fresh"])
     activity = [
         ("近 30 天有提交", sum(1 for r in rows if r["age"] <= 30)),
@@ -236,14 +380,21 @@ def main() -> int:
         repo_name=repo,
         generated_at=generated,
         total=total,
+        by_id=by_id,
         types=TYPES,
         subs=SUBS,
         sub_icon=SUB_ICON,
         type_counts=type_counts,
         sub_counts=sub_counts,
+        submap={t: [{'s': x, 'n': sub_counts[t][x]} for x in SUBS[t]] for t in TYPES},
         scenes=SCENES,
         scene_desc=SCENE_DESC,
         scene_counts=scene_counts,
+        membership_total=membership_total,
+        membership_subs=membership_subs,
+        membership_scenes=membership_scenes,
+        multi_count=multi_count,
+        en={"type": EN_TYPE, "sub": EN_SUB, "scene": EN_SCENE, "host": EN_HOST, "doclang": EN_DOCLANG},
         fresh_count=fresh_count,
         high_star=high_star,
         high_star_line=HIGH_STAR // 1000,
@@ -271,15 +422,23 @@ def main() -> int:
     write("index.html", tpl.render(**common, nav="index", page_path="/", entries=rows))
 
     tpl = env.get_template("entry.html")
+    cohort = cohort_metrics(rows)
     for r in rows:
-        pool = [x for x in rows if x["id"] != r["id"] and x["sub"] == r["sub"]]
-        if len(pool) < 3:
-            pool += [x for x in rows if x["id"] != r["id"] and x["type"] == r["type"] and x not in pool]
-        pool.sort(key=lambda x: -(x.get("metric_value") or 0))
-        related = pool[:3]
+        mine = {(x["type"], x["sub"]) for x in r["subs"]}
+        alt_ids = {a["id"] for a in r["alts"]}
+        scored = []
+        for x in rows:
+            if x["id"] == r["id"] or x["id"] in alt_ids:
+                continue
+            shared = len(mine & {(y["type"], y["sub"]) for y in x["subs"]})
+            same_type = len(set(r["types"]) & set(x["types"]))
+            if shared or same_type:
+                scored.append((shared, same_type, x.get("metric_value") or 0, x))
+        scored.sort(key=lambda t: (-t[0], -t[1], -t[2]))
+        related = [t[3] for t in scored[:3]]
         write(
             f"entry/{r['id']}/index.html",
-            tpl.render(**common, nav="index", page_path=f"/entry/{r['id']}/", e=r, related=related),
+            tpl.render(**common, nav="index", page_path=f"/entry/{r['id']}/", e=r, related=related, co=cohort[r["id"]]),
         )
 
     lic_counts: dict[str, int] = {}
@@ -294,8 +453,8 @@ def main() -> int:
             **common, nav="stats", page_path="/stats/",
             total_stars=sum(r.get("stars") or 0 for r in rows),
             fresh=sum(1 for r in rows if r["age"] <= 30),
-            type_bars=bars([(t, type_counts[t]) for t in TYPES if type_counts[t]]),
-            scene_bars=bars([(sc, scene_counts[sc]) for sc in SCENES if scene_counts[sc]]),
+            type_bars=bars([(t, type_counts[t]) for t in TYPES if type_counts[t]], cat="type"),
+            scene_bars=bars([(sc, scene_counts[sc]) for sc in SCENES if scene_counts[sc]], cat="scene"),
             activity_bars=bars(activity, color_map={"近 30 天有提交": "#b8f45f", "30–180 天": "#5ee7ff", "半年以上": "#ffc857"}),
             license_bars=bars([(lic_label(k), v) for k, v in sorted(lic_counts.items(), key=lambda kv: -kv[1])[:8]]),
             top_bars=bars([(r["name"], r["stars"] or 0) for r in top]),

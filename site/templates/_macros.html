@@ -67,20 +67,22 @@
 
 {% macro card(e, base) -%}
 <a class="card" href="{{ base }}/entry/{{ e.id }}/"
-   data-type="{{ e.type }}" data-sub="{{ e.sub }}" data-scene="{{ e.scene }}" data-fresh="{{ '1' if e.fresh else '0' }}"
+   data-types='{{ e.types|tojson }}' data-subs='{{ e.subs|tojson }}' data-scenes='{{ e.scenes|tojson }}'
+   data-fresh="{{ '1' if e.fresh else '0' }}"
    data-stars="{{ e.stars or 0 }}" data-updated="{{ e.updated or '' }}"
    data-d7="{{ e.d7 or 0 }}" data-trend="{{ '1' if e.trend else '0' }}"
    data-name="{{ e.name|lower }}" data-s="{{ e.search }}">
   <div class="card-top">
     {{ logo(e, base) }}
-    <span class="ctype">{{ icon(e.type) }}{{ e.type }}</span>
-    <span class="cscene">{{ e.scene }}</span>
+    <span class="ctype">{{ icon(e.type) }}<span data-cat="type" data-val="{{ e.type }}">{{ e.type }}</span></span>
+    <span class="cscene" data-cat="scene" data-val="{{ e.scene }}">{{ e.scene }}</span>
   </div>
   <h3>{{ e.name }}{% if e.zh %}<small>{{ e.zh }}</small>{% endif %}</h3>
   <p class="summary">{{ e.summary }}</p>
   <div class="tags">
-    {%- if e.sub not in e.tags %}<span class="tag sub">{{ e.sub }}</span>{% endif %}
+    {%- if e.sub not in e.tags %}<span class="tag sub" data-cat="sub" data-val="{{ e.sub }}">{{ e.sub }}</span>{% endif %}
     {%- for t in e.tags %}<span class="tag">{{ t }}</span>{% endfor -%}
+    {%- if e.extra_types or e.extra_subs %}<span class="tag more" title="次归属">+{{ e.extra_types + e.extra_subs }}</span>{% endif -%}
   </div>
   <div class="card-foot">
     <span class="star">{{ e.metric_icon }} {{ e.metric_value|stars_short }}</span>

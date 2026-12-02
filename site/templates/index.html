@@ -1,100 +1,124 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, icon, scene_icon %}
-{% from "_macros.html" import ghmark %}
+{% from "_macros.html" import card, icon, scene_icon, ghmark %}
+
+{% block title %}awesome-ai · 中文优先的 AI 开源索引（{{ total }} 条）{% endblock %}
+{% block description %}中文优先的 AI 开源索引：{{ total }} 条，覆盖模型、Agent Harness / ADE / 编排架构、MCP 与 Skill、检索、推理、评测、生成媒体。每条标注 star、最后提交、许可与已知的坑，支持多分类归属。{% endblock %}
 
 {% block content %}
 <div class="wrap">
+  {# ---------- 左栏：分类 ---------- #}
   <aside>
-    <div class="side-tabs" role="tablist" aria-label="侧栏视图">
-      <button class="side-tab on" data-mode="type" role="tab" aria-selected="true">按类型</button>
-      <button class="side-tab" data-mode="scene" role="tab" aria-selected="false">按场景</button>
+    <div class="side-tabs">
+      <button class="side-tab on" data-tab="type" type="button" data-i18n="idx.tab.type">按类型</button>
+      <button class="side-tab" data-tab="scene" type="button" data-i18n="idx.tab.scene">按场景</button>
     </div>
-    <div class="side-group" id="side-types">
-      <div class="side-item on" data-type="all">全部类型 <i>{{ total }}</i></div>
+
+    <div class="side-group" id="side-type">
+      <p class="side-title"><span data-i18n="idx.side.type">全部类型</span> · <span class="mono">{{ type_counts.values()|sum }}</span></p>
+      <div class="side-item on" data-type="all">
+        <span data-i18n="idx.all">全部</span><i>{{ total }}</i>
+      </div>
       {% for t in types %}
-      <div class="side-item" data-type="{{ t }}">{{ icon(t) }} {{ t }} <i>{{ type_counts[t] }}</i></div>
+      <div class="side-item{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}">
+        {{ icon(t) }}<span data-cat="type" data-val="{{ t }}">{{ t }}</span><i>{{ type_counts[t] }}</i>
+      </div>
       {% endfor %}
     </div>
-    <div class="side-group" id="side-scenes" hidden>
-      <div class="side-item on" data-scene="all">全部场景 <i>{{ total }}</i></div>
+
+    <div class="side-group" id="side-scene" hidden>
+      <p class="side-title"><span data-i18n="idx.side.scene">使用场景</span></p>
+      <div class="side-item on" data-scene="all"><span data-i18n="idx.all">全部</span><i>{{ total }}</i></div>
       {% for sc in scenes %}
-      <div class="side-item" data-scene="{{ sc }}">{{ scene_icon(sc) }} {{ sc }} <i>{{ scene_counts[sc] }}</i></div>
+      <div class="side-item{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}">
+        {{ scene_icon(sc) }}<span data-cat="scene" data-val="{{ sc }}">{{ sc }}</span><i>{{ scene_counts[sc] }}</i>
+      </div>
       {% endfor %}
     </div>
-    <div class="side-group side-note">
-      <h4 class="side-title">怎么用</h4>
-      <p>侧栏可切换「按类型 / 按场景」；场景是横切视图，可与类型、硬指标叠加。选类型后出现二级分类。三个硬指标：近 30 天更新、1 万星以上、上过日/周/月增速榜前 30。</p>
-    </div>
+
+      <p class="side-note zh-only">类型/场景/二级显示的是<b>归属数</b>：一个项目可同时属于多个分类，所以计数之和会大于 {{ total }}。</p>
+      <p class="side-note en-only">Counts are <b>memberships</b>: a project can belong to several categories, so the sum can exceed {{ total }}.</p>
+    <p class="side-foot zh-only">共 {{ total }} 条 · {{ multi_count }} 条跨分类 · 最后抓取 {{ generated_at }}</p>
+    <p class="side-foot en-only">{{ total }} entries · {{ multi_count }} multi-category · fetched {{ generated_at }}</p>
   </aside>
 
+  {# ---------- 右栏：主内容 ---------- #}
   <main>
-    <div class="hero">
-      <img class="hero-art" src="{{ base }}/assets/hero-pixel.svg" alt="" width="288" height="224" loading="eager">
-      <p class="kicker">PIXEL INDEX / v3.0</p>
-      <h1 class="px-xl">从<span>「有哪些」</span>到<span>「该用哪个」</span></h1>
-      <p>8 个类型、每个类型再分二级，外加 7 个使用场景。star 过千就收，筛选只留三个硬指标：最近有没有动、star 有没有量、涨得快不快。每条都标注许可、最后提交和已知的坑。</p>
+    <section class="hero">
+      <p class="kicker" data-i18n="idx.kicker">AWESOME-AI · 选型索引</p>
+      <h1><span class="zh-only">从「有哪些」<br>到<b class="hl">「该用哪个」</b></span><span class="en-only">From "what exists"<br>to <b class="hl">"what to use"</b></span></h1>
+      <p class="zh-only">按你要解决的问题找项目：能力、活跃度、许可、部署形态，还有别人踩过的坑。star 只是热度，不是可用性。</p>
+      <p class="en-only">Find projects by the problem you are solving: capability, maintenance, license and deployment, plus known pitfalls. Stars measure attention, not usability.</p>
       <div class="hero-meta">
-        <div class="readout"><b>{{ total }}</b><span>PROJECTS</span></div>
-        <div class="readout"><b>{{ types|length }}</b><span>TYPES</span></div>
-        <div class="readout"><b>{{ fresh_count }}</b><span>FRESH 30D</span></div>
-        <div class="readout"><b>{{ high_star }}</b><span>{{ high_star_line }}K+ STARS</span></div>
+        <div class="readout"><b>{{ total }}</b><span data-i18n="idx.readout.total">个项目</span></div>
+        <div class="readout"><b>{{ type_counts.values()|sum }}</b><span data-i18n="idx.readout.types">类型归属</span></div>
+        <div class="readout"><b>{{ fresh_count }}</b><span data-i18n="idx.readout.fresh">近 30 天有提交</span></div>
+        <div class="readout"><b>{{ high_star }}</b><span data-i18n="idx.readout.hot">1 万星以上</span></div>
       </div>
-    </div>
+    </section>
 
-    <button class="filter-toggle" id="ftog" aria-controls="filters" aria-expanded="false">
-      <span>筛选</span><b id="fcount">0</b>
+    <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false">
+      <span data-i18n="idx.filter">筛选</span> <b id="filterCount">0</b> <span class="caret">▾</span>
     </button>
 
-    <section class="filters no-sub" id="filters" aria-label="筛选">
-      <div class="frow wide">
-        <div class="flabel">使用场景</div>
-        <div class="chips" data-key="scene" id="scenechips">
-          <button class="chip on" data-v="all">全部</button>
-          {% for sc in scenes %}<button class="chip" data-v="{{ sc }}" title="{{ scene_desc[sc] }}">{{ sc }}<em>{{ scene_counts[sc] }}</em></button>{% endfor %}
+    <section class="filters" id="filters" aria-label="筛选">
+      <div class="frow" id="typerow">
+        <span class="flabel" data-i18n="idx.label.type">类型</span>
+        <div class="chips" id="typechips">
+          <button class="chip on" data-type="all" type="button"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
+          {% for t in types %}
+          <button class="chip{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}" type="button"><span data-cat="type" data-val="{{ t }}">{{ t }}</span><em>{{ type_counts[t] }}</em></button>
+          {% endfor %}
         </div>
       </div>
-      <div class="frow" id="subrow" hidden>
-        <div class="flabel">二级分类</div>
-        <div class="chips" data-key="sub" id="subchips">
-          <button class="chip on" data-v="all">全部</button>
+      <div class="frow" id="subrow">
+        <span class="flabel" data-i18n="idx.label.sub">二级</span>
+        <div class="chips" id="subchips"></div>
+      </div>
+      <div class="frow" id="scenerow">
+        <span class="flabel" data-i18n="idx.label.scene">场景</span>
+        <div class="chips" id="scenechips">
+          <button class="chip on" data-scene="all" type="button"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
+          {% for sc in scenes %}
+          <button class="chip{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}" type="button"><span data-cat="scene" data-val="{{ sc }}">{{ sc }}</span><em>{{ scene_counts[sc] }}</em></button>
+          {% endfor %}
         </div>
       </div>
-      <div class="frow" id="qualityrow">
-        <div class="flabel" title="三个客观硬指标，不是主观评分">硬指标</div>
-        <div class="chips" data-key="quality">
-          <button class="chip on" data-v="all">全部</button>
-          <button class="chip" data-v="recent">近 30 天更新</button>
-          <button class="chip" data-v="star">1 万星以上</button>
-          <button class="chip" data-v="trend">上过榜 TOP 30</button>
+      <div class="frow wide" id="qualityrow">
+        <span class="flabel" data-i18n="idx.label.quality">硬指标</span>
+        <div class="chips">
+          <button class="chip" data-quality="fresh" type="button"><span data-i18n="idx.q.fresh">近 30 天更新</span><em>{{ fresh_count }}</em></button>
+          <button class="chip" data-quality="hot" type="button"><span data-i18n="idx.q.hot">1 万星以上</span><em>{{ high_star }}</em></button>
+          <button class="chip" data-quality="trend" type="button"><span data-i18n="idx.q.trend">上过榜 TOP30</span><em>{{ trend_count }}</em></button>
         </div>
       </div>
     </section>
 
     <div class="toolbar">
-      <div class="count">MATCH <b><em id="shown">{{ total }}</em> / {{ total }}</b></div>
-      <button class="ghost" id="reset">清除筛选</button>
-      <div class="sortwrap">
-        SORT
+      <span class="count"><b id="matchCount">{{ total }}</b> <span data-i18n="idx.match">项匹配</span> · <span data-i18n="idx.total">总计</span> <em>{{ total }}</em></span>
+      <button class="ghost" id="clearFilters" type="button" data-i18n="idx.reset">清除筛选</button>
+      <span class="sortwrap">
+        <span data-i18n="idx.sort">排序</span>
         <select id="sort" aria-label="排序">
-          <option value="stars">星数</option>
-          <option value="growth">7 日增速</option>
-          <option value="updated">最近更新</option>
-          <option value="name">名称</option>
+          <option value="stars" data-i18n="idx.sort.stars">星数</option>
+          <option value="growth" data-i18n="idx.sort.growth">7 日增速</option>
+          <option value="updated" data-i18n="idx.sort.updated">最后提交</option>
+          <option value="name" data-i18n="idx.sort.name">名称</option>
         </select>
-      </div>
+      </span>
     </div>
 
-    <div class="grid" id="grid">
+    <section class="grid" id="grid">
       {% for e in entries %}{{ card(e, base) }}{% endfor %}
-    </div>
+    </section>
 
-    <div class="empty hidden" id="empty">
-      <b>NO MATCH</b>
-      没有符合条件的条目。减少筛选，或换个更短的关键词。
+    <div class="empty" id="empty" hidden>
+      <b data-i18n="idx.empty.title">没有匹配的条目</b>
+      <span data-i18n="idx.empty.text">换成更宽的条件，或清除筛选重新看。</span>
     </div>
   </main>
 </div>
+{% endblock %}
 
-<script id="submap" type="application/json">{{ subs|tojson }}</script>
-<script id="subcount" type="application/json">{{ sub_counts|tojson }}</script>
+{% block body_extra %}
+<script type="application/json" id="submap">{{ submap|tojson }}</script>
 {% endblock %}

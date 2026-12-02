@@ -1,7 +1,26 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+{% from "_macros.html" import ghmark %}
+<html lang="zh-CN" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<script>
+/* 主题/语言在首屏前定好，避免闪一下再变。URL 参数优先，其次 localStorage。 */
+(function () {
+  try {
+    var u = new URLSearchParams(location.search);
+    var t = u.get('theme') || localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') {
+      document.documentElement.setAttribute('data-theme', t);
+      localStorage.setItem('theme', t);
+    }
+    var l = u.get('lang') || localStorage.getItem('lang');
+    if (l === 'en' || l === 'zh') {
+      document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+      localStorage.setItem('lang', l);
+    }
+  } catch (e) {}
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}awesome-ai · 中文优先的 AI 开源索引{% endblock %}</title>
 <meta name="description" content="{% block description %}中文优先的 AI 开源索引：模型、Agent 框架、MCP、Skill 与协议、浏览器与操作、检索增强、推理与网关、训练微调、评测观测、生成媒体、开发工具、清单。每条都标注 star、最后提交、许可与已知的坑。{% endblock %}">
@@ -25,16 +44,27 @@
       <b>AWESOME<em>.AI</em><span class="caret"></span></b>
     </a>
     <nav class="hud-nav">
-      <a href="{{ base }}/" class="{% if nav == 'index' %}on{% endif %}">目录</a>
-      <a href="{{ base }}/stats/" class="{% if nav == 'stats' %}on{% endif %}">数据</a>
-      <a href="{{ base }}/about/" class="{% if nav == 'about' %}on{% endif %}">关于</a>
+      <a href="{{ base }}/" class="{% if nav == 'index' %}on{% endif %}" data-i18n="nav.index">目录</a>
+      <a href="{{ base }}/stats/" class="{% if nav == 'stats' %}on{% endif %}" data-i18n="nav.stats">数据</a>
+      <a href="{{ base }}/about/" class="{% if nav == 'about' %}on{% endif %}" data-i18n="nav.about">关于</a>
     </nav>
     <div class="search">
       <svg class="sicon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
-      <input id="q" type="search" placeholder="搜项目 / 能力 / 标签" autocomplete="off" aria-label="搜索">
+      <input id="q" type="search" placeholder="搜项目 / 能力 / 标签" autocomplete="off" aria-label="搜索" data-i18n-ph="search.ph">
       <kbd>/</kbd>
     </div>
-    <div class="hud-stat">INDEX <b>{{ total }}</b> · UPDATED {{ generated_at }}</div>
+    <div class="hud-tools">
+      <button class="tool-btn" id="langBtn" type="button" aria-label="切换界面语言 / Switch language">EN</button>
+      <button class="tool-btn" id="themeBtn" type="button" aria-label="切换深浅色 / Toggle theme" aria-pressed="false">
+        <svg class="ico-sun" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="3" y="0" width="2" height="1"/><rect x="3" y="7" width="2" height="1"/><rect x="0" y="3" width="1" height="2"/><rect x="7" y="3" width="1" height="2"/><rect x="2" y="2" width="4" height="4"/></svg>
+        <svg class="ico-moon" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="4" y="1" width="3" height="1"/><rect x="3" y="2" width="1" height="4"/><rect x="4" y="6" width="3" height="1"/><rect x="6" y="2" width="1" height="4"/></svg>
+        <span id="themeLabel">LIGHT</span>
+      </button>
+      <a class="hud-gh" href="{{ repo_url }}" target="_blank" rel="noopener" aria-label="去 GitHub 点 Star / Star on GitHub">
+        {{ ghmark() }}<span data-i18n="hud.star">STAR</span>
+      </a>
+    </div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>{{ total }}</b> · <span data-i18n="hud.updated">UPDATED</span> {{ generated_at }}</div>
   </div>
 </header>
 
@@ -43,20 +73,21 @@
 <footer class="foot">
   <div class="foot-in">
     <div>
-      AWESOME.AI　·　中文优先的 AI 开源索引<br>
-      数据更新 {{ generated_at }}　·　{{ total }} 条　·　星数为抓取值，非实时
+      AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
+      <span data-i18n="foot.updated">数据更新</span> {{ generated_at }}　·　{{ total }} <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
-      <a href="{{ base }}/about/">收录标准</a>　·　
-      <a href="{{ repo_url }}/issues/new" rel="noopener">提名条目</a>　·　
+      <a href="{{ base }}/about/" data-i18n="foot.rules">收录标准</a>　·　
+      <a href="{{ repo_url }}/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
       <a href="{{ repo_url }}" rel="noopener">GitHub</a>　·　
-      <a href="{{ base }}/data/entries.json">数据 JSON</a>　·　内容 CC0-1.0 / 代码 MIT<br>
-      star 不等于可用，请结合最后提交与「已知的坑」判断
+      <a href="{{ base }}/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
     </div>
   </div>
 </footer>
 
 <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script id="i18n-tax" type="application/json">{{ en|tojson }}</script>
 <script src="{{ base }}/assets/app.js" defer></script>
 {% block body_extra %}{% endblock %}
 </body>
