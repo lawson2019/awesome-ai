@@ -1,7 +1,8 @@
 name: sync-v12
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [sync-v12-run]
 
 permissions:
   contents: write
