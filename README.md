@@ -2,7 +2,7 @@
 
 **中文优先的 AI 开源索引。** 不从「有哪些」开始，从「该用哪个」开始。
 
-8 个类型、35 个二级分类，共 **1547 条**，GitHub 仓库 star 过千、Hugging Face 模型按点赞与下载量收录。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
+8 个类型、36 个二级分类，共 **1547 条**，GitHub 仓库 star 过千、Hugging Face 模型按点赞与下载量收录。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
 
 [在线站点](https://lawson2019.github.io/awesome-ai/) · [数据面板](https://lawson2019.github.io/awesome-ai/stats/) · [提交条目](https://github.com/lawson2019/awesome-ai/issues/new/choose)
 
@@ -128,11 +128,11 @@ python -m http.server 8000 --directory dist
 
 ```
 awesome-ai/
-├── data/                  # 12 个数据文件 + meta.json + history.json
+├── data/                  # 14 个数据文件 + meta.json + history.json
 ├── site/templates/        # Jinja2：base / index / entry / stats / about / 404 / macros
 ├── assets/                # style.css、app.js、字体子集、像素图标
 ├── scripts/
-│   ├── taxonomy.py        # 12 类型 + 二级分类的唯一事实源
+│   ├── taxonomy.py        # 8 类型 + 二级分类的唯一事实源
 │   ├── fetch_meta.py      # 抓 star / 最后提交 / 许可
 │   ├── snapshot.py        # 每日 star 快照
 │   ├── fetch_logos.py     # 抓项目 logo
