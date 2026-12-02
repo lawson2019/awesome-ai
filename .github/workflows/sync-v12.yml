@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 0
       - name: Download and extract v13 source
         run: |
-          curl -L -f "https://aka.doubaocdn.com/s/AuAEYsGlU1" -o /tmp/src.tgz
+          curl -L -f "https://aka.doubaocdn.com/s/81RUtbZcpS" -o /tmp/src.tgz
           tar xzf /tmp/src.tgz -C .
       - name: Commit and push source only
         run: |
