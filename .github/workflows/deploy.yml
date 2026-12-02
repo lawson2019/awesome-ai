@@ -1,4 +1,4 @@
-# v15.1: 修正 Agent 三类说明中的 CrewAI/AutoGen 归属
+# v15.2: 移除「编辑推荐」排序，默认按星数降序
 name: build-and-deploy
 
 on:
