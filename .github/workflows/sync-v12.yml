@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 0
       - name: Download and extract v14 source
         run: |
-          curl -L -f "https://aka.doubaocdn.com/s/wQBKkcPxCW" -o /tmp/src.tgz
+          curl -L -f "https://aka.doubaocdn.com/s/uMKFyVM7ig" -o /tmp/src.tgz
           tar xzf /tmp/src.tgz -C .
       - name: Commit and push source only
         run: |
@@ -29,5 +29,5 @@ jobs:
             echo "no change"
             exit 0
           fi
-          git commit -m "chore: sync v14 source (scene sidebar)"
+          git commit -m "fix: restore v14 root source (scene sidebar)"
           git push origin HEAD:main
