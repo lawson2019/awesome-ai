@@ -29,12 +29,15 @@
   try { SUBCOUNT = JSON.parse(document.getElementById('subcount').textContent); } catch (e) {}
 
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var state = { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' };
+  var DEFAULT_SORT = 'stars';
+  var SORTS = ['stars', 'growth', 'updated', 'name'];
+  var state = { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: DEFAULT_SORT };
 
   var params = new URLSearchParams(location.search);
   ['q', 'type', 'sub', 'scene', 'quality', 'sort'].forEach(function (k) {
     if (params.get(k)) state[k] = params.get(k);
   });
+  if (SORTS.indexOf(state.sort) === -1) state.sort = DEFAULT_SORT;
   if (state.type === 'all') state.sub = 'all';
   var sideMode = (state.scene !== 'all' && state.type === 'all') ? 'scene' : 'type';
   if (qInput) qInput.value = state.q;
@@ -75,16 +78,14 @@
 
   function sortCards(list) {
     var copy = list.slice();
-    if (state.sort === 'stars') {
-      copy.sort(function (a, b) { return (+b.dataset.stars) - (+a.dataset.stars); });
-    } else if (state.sort === 'growth') {
+    if (state.sort === 'growth') {
       copy.sort(function (a, b) { return (+b.dataset.d7) - (+a.dataset.d7); });
     } else if (state.sort === 'updated') {
       copy.sort(function (a, b) { return (b.dataset.updated || '').localeCompare(a.dataset.updated || ''); });
     } else if (state.sort === 'name') {
       copy.sort(function (a, b) { return (a.dataset.name || '').localeCompare(b.dataset.name || ''); });
     } else {
-      copy.sort(function (a, b) { return (+a.dataset.rank) - (+b.dataset.rank); });
+      copy.sort(function (a, b) { return (+b.dataset.stars) - (+a.dataset.stars); });
     }
     copy.forEach(function (c) { grid.appendChild(c); });
   }
@@ -148,7 +149,7 @@
     if (state.sub !== 'all') p.set('sub', state.sub);
     if (state.scene !== 'all') p.set('scene', state.scene);
     if (state.quality !== 'all') p.set('quality', state.quality);
-    if (state.sort !== 'rec') p.set('sort', state.sort);
+    if (state.sort !== DEFAULT_SORT) p.set('sort', state.sort);
     var qs = p.toString();
     try { history.replaceState(null, '', qs ? '?' + qs : location.pathname); } catch (e) {}
   }
@@ -344,9 +345,9 @@
   var reset = document.getElementById('reset');
   if (reset) {
     reset.addEventListener('click', function () {
-      Object.assign(state, { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: 'rec' });
+      Object.assign(state, { q: '', type: 'all', sub: 'all', scene: 'all', quality: 'all', sort: DEFAULT_SORT });
       if (qInput) qInput.value = '';
-      if (sortSel) sortSel.value = 'rec';
+      if (sortSel) sortSel.value = DEFAULT_SORT;
       setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode('type');
       render();
     });
@@ -361,8 +362,6 @@
       qInput.value = ''; state.q = ''; render(); qInput.blur();
     }
   });
-
-  cards.forEach(function (c, i) { c.dataset.rank = i; });
 
   setChips('quality'); setChips('scene'); setSide(); setSceneSide(); setSideMode(sideMode);
   render();
