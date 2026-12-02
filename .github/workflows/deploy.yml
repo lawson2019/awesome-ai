@@ -1,3 +1,4 @@
+# v13: 39 二级；build.py 校验 meta 与 entries 一致
 name: build-and-deploy
 
 on:
