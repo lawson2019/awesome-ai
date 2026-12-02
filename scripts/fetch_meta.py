@@ -61,12 +61,14 @@ def fetch_one(repo: str) -> dict:
 
 def main() -> int:
     entries = []
+    all_repos: set[str] = set()
     for path in sorted(DATA.glob("*.json")):
         if path.name in {"meta.json", "history.json"}:
             continue
         rows = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(rows, list):
             continue
+        all_repos.update(r["repo"] for r in rows if isinstance(r, dict) and r.get("repo"))
         entries.extend(r for r in rows if isinstance(r, dict) and r.get("repo") and r.get("source") != "hf")
 
     repos = sorted({e["repo"] for e in entries})
@@ -88,7 +90,7 @@ def main() -> int:
                   file=sys.stderr)
 
     # 清掉已删除条目遗留的幽灵记录，保证 meta 与 data 一一对应
-    valid = {e["repo"] for e in entries}
+    valid = all_repos
     meta = {k: v for k, v in meta.items() if k in valid}
     out = {
         "generated_at": time.strftime("%Y-%m-%d"),
