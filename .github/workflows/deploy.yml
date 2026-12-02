@@ -1,4 +1,4 @@
-# v15: Agent Harness / ADE / 编排架构三分；二级 41
+# v15.1: 修正 Agent 三类说明中的 CrewAI/AutoGen 归属
 name: build-and-deploy
 
 on:
