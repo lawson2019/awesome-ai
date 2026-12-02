@@ -1,4 +1,4 @@
-# v13: 39 二级；build.py 校验 meta 与 entries 一致
+# v14: 侧栏按类型/按场景双视图；数据仍为 v13 的 1612 条
 name: build-and-deploy
 
 on:
