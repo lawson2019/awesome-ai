@@ -1,4 +1,4 @@
-name: sync-v12
+name: sync-v13
 
 on:
   push:
@@ -14,9 +14,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Download and extract v12 source
+      - name: Download and extract v13 source
         run: |
-          curl -L -f "https://aka.doubaocdn.com/s/C987OcoKpv" -o /tmp/src.tgz
+          curl -L -f "https://aka.doubaocdn.com/s/AuAEYsGlU1" -o /tmp/src.tgz
           tar xzf /tmp/src.tgz -C .
       - name: Commit and push source only
         run: |
@@ -29,5 +29,5 @@ jobs:
             echo "no change"
             exit 0
           fi
-          git commit -m "chore: sync v12 source (1612 entries + scenes)"
+          git commit -m "chore: sync v13 source (39 subs + meta consistency)"
           git push origin HEAD:main
