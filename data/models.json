@@ -65,7 +65,7 @@
   "zh": "深度求索 R1",
   "repo": "deepseek-ai/DeepSeek-R1",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "把长链推理做成开源权重，蒸馏小模型才是多数人的实际选择。",
   "tags": [
    "中文团队",
@@ -407,7 +407,7 @@
   "zh": "千问代码版",
   "repo": "QwenLM/Qwen3-Coder",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "阿里 Qwen3 家族的代码专用模型，长仓库理解与工具调用是主打方向。",
   "tags": [
    "代码模型",
@@ -507,7 +507,7 @@
   "zh": "GLM4.5",
   "repo": "zai-org/GLM-4.5",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "智谱 ARC 方向底座，推理、编码与 Agent 能力合一，MoE 结构。",
   "tags": [
    "中文团队",
@@ -587,7 +587,7 @@
   "zh": "求索代码二代",
   "repo": "deepseek-ai/DeepSeek-Coder-V2",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "DeepSeek 的 MoE 代码模型，代码智能对齐闭源商用模型。",
   "tags": [
    "代码模型",
@@ -607,7 +607,7 @@
   "zh": "MiniMax M2",
   "repo": "MiniMax-AI/MiniMax-M2",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "MiniMax 的紧凑型 MoE，230B 总参 10B 激活，主打编码与 Agent。",
   "tags": [
    "代码模型",
@@ -627,7 +627,7 @@
   "zh": "小米推理模型",
   "repo": "XiaomiMiMo/MiMo",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "小米从零训练的 7B 推理模型系列，数学与代码 RL 对齐 o1-mini 级别。",
   "tags": [
    "推理模型",
@@ -647,7 +647,7 @@
   "zh": "智谱代码四",
   "repo": "THUDM/CodeGeeX4",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "智谱 9B 多语言代码模型，补全、解释器、函数调用与仓库问答一体。",
   "tags": [
    "代码模型",
@@ -725,7 +725,7 @@
   "zh": "代码二代",
   "repo": "bigcode-project/starcoder2",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "BigCode 的开源代码模型家族，3B/7B/15B，训练自 600 多种编程语言。",
   "tags": [
    "代码模型",
@@ -1191,7 +1191,7 @@
   "zh": "Kimi 代码模型",
   "repo": "MoonshotAI/Kimi-Dev",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "月之暗面 72B 编码模型，RL 阶段在 Docker 内真实改仓库跑通测试，主打 Issue 修复。",
   "tags": [
    "代码模型",
@@ -1217,7 +1217,7 @@
   "zh": "代码生成模型",
   "repo": "salesforce/CodeT5",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "Salesforce 开源代码理解与生成模型家族，编码器-解码器结构，含 CodeT5+ 多尺寸权重。",
   "tags": [
    "代码模型",
@@ -1243,7 +1243,7 @@
   "zh": "开放代码模型",
   "repo": "OpenCoder-llm/OpenCoder-llm",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "从零训练的中英代码模型家族，1.5B/8B 基座与指令版，数据与清洗流程一并公开。",
   "tags": [
    "代码模型",
@@ -1269,7 +1269,7 @@
   "zh": "二进制反编译模型",
   "repo": "albertan017/LLM4Decompile",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "把二进制函数反编译成可读源码，6.7B/22B 代码 LLM，配套反编译评测集。",
   "tags": [
    "代码模型",
@@ -1923,7 +1923,7 @@
   "zh": "MiniMax 推理",
   "repo": "MiniMax-AI/MiniMax-M1",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "MiniMax 开源混合注意力推理模型，长思考链解数学与代码，提供 40k/80k 两档权重。",
   "tags": [
    "推理模型",
@@ -1949,7 +1949,7 @@
   "zh": "工具推理模型",
   "repo": "microsoft/ToRA",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "微软工具集成推理模型，数学题中调用计算器、代码解释器等工具，7B 到 70B 多档。",
   "tags": [
    "推理模型",
@@ -2196,7 +2196,7 @@
   "zh": "分层推理模型",
   "repo": "sapientinc/HRM",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "双模块循环架构做分层规划与细粒度计算，2700 万参数在数独迷宫等推理任务上对标大模型。",
   "tags": [
    "循环架构",
@@ -2216,7 +2216,7 @@
   "zh": "马可推理模型",
   "repo": "ATH-MaaS/Marco-o1",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "阿里国际出品的开源 o1 式推理模型，RL 训练强化长链推理，权重与数据流程一并公开。",
   "tags": [
    "开源权重",
@@ -2236,7 +2236,7 @@
   "zh": "网页深思模型",
   "repo": "RUC-NLPIR/WebThinker",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "给开源推理模型接上联网检索与浏览流程，按不确定性动态查资料再作答，放出多尺寸权重。",
   "tags": [
    "深度研究",
@@ -2256,7 +2256,7 @@
   "zh": "代码生成模型一代",
   "repo": "zai-org/CodeGeeX",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "智谱初代多语言代码模型 13B，覆盖补全、翻译与生成，配套 HumanEval-X 多语评测集。",
   "tags": [
    "多语言",
@@ -2277,7 +2277,7 @@
   "zh": "代码模型二代",
   "repo": "zai-org/CodeGeeX2",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "基于 ChatGLM2 架构加代码预训练的 6B 模型，六语种代码生成，量化后约 6GB 显存可跑。",
   "tags": [
    "6B",
@@ -3045,7 +3045,7 @@
   "zh": "代码合成模型家族",
   "repo": "ise-uiuc/magicoder",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "基于 OSS-Instruct 合成数据训练的代码生成模型家族，含 6B 检查点，支持补全与指令式代码生成。",
   "tags": [
    "代码生成",
@@ -3066,7 +3066,7 @@
   "zh": "开放代码解释器模型",
   "repo": "OpenCodeInterpreter/OpenCodeInterpreter",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "面向代码生成的开源模型与系统，在多种代码基准上评测，覆盖指令跟随、工具调用与代码补全任务。",
   "tags": [
    "代码生成",
@@ -3087,7 +3087,7 @@
   "zh": "深度求索初代代码模型",
   "repo": "deepseek-ai/deepseek-coder",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "DeepSeek-Coder 初代代码语言模型，多尺寸检查点开放，支持代码补全、注释生成与指令式编程。",
   "tags": [
    "代码补全",
@@ -3108,7 +3108,7 @@
   "zh": "星际代码模型初代",
   "repo": "bigcode-project/starcoder",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "BigCode 训练的开源代码大模型，基于 Stack 数据集，支持多语言代码补全与填充中间空缺。",
   "tags": [
    "代码补全",
@@ -3129,7 +3129,7 @@
   "zh": "Salesforce 程序合成模型",
   "repo": "salesforce/codegen",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "Salesforce 程序合成模型家族，提供 350M 到 16B 多尺寸检查点，用于从自然语言生成可运行代码。",
   "tags": [
    "程序合成",
@@ -3401,7 +3401,7 @@
   "zh": "深度求索数学推理模型",
   "repo": "deepseek-ai/DeepSeek-Math",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "DeepSeekMath 数学推理模型，检索增强预训练加数学指令微调，在 GSM8K、MATH 等基准上评测。",
   "tags": [
    "数学推理",
@@ -3723,7 +3723,7 @@
   "repo": "deepseek-ai/DeepSeek-R1-0528",
   "source": "hf",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "685B MoE 长思考推理模型，0528 升级版，数学代码逻辑推理增强。",
   "tags": [
    "MoE",
@@ -3767,7 +3767,7 @@
   "repo": "moonshotai/Kimi-K2-Thinking",
   "source": "hf",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "1T MoE 思考版模型，32B 激活，256K 上下文，长链推理与工具调用。",
   "tags": [
    "MoE",
@@ -3811,7 +3811,7 @@
   "repo": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
   "source": "hf",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "480B MoE 代码模型，35B 激活，原生 256K 仓库级理解，Apache-2.0。",
   "tags": [
    "MoE",
@@ -3833,7 +3833,7 @@
   "repo": "Qwen/QwQ-32B",
   "source": "hf",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "32.5B 稠密推理模型，128K 上下文，面向数学与代码的长思考。",
   "tags": [
    "稠密",
@@ -4064,7 +4064,7 @@
   "repo": "mistralai/Codestral-22B-v0.1",
   "source": "hf",
   "type": "模型",
-  "sub": "代码模型",
+  "sub": "LLM",
   "summary": "22B 稠密代码模型，覆盖 80+ 编程语言，MNPL-0.1 许可发布。",
   "tags": [
    "代码",
@@ -4126,7 +4126,7 @@
   "repo": "baidu/ERNIE-4.5-21B-A3B-Thinking",
   "source": "hf",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "21B MoE 思考模型，3B 激活，128K 上下文，支持函数调用。",
   "tags": [
    "MoE",
@@ -4208,7 +4208,7 @@
   "repo": "Alibaba-NLP/Tongyi-DeepResearch-30B-A3B",
   "source": "hf",
   "type": "模型",
-  "sub": "推理模型",
+  "sub": "LLM",
   "summary": "30B MoE 深度研究模型，3B 激活，面向长程检索与智能体调研任务。",
   "tags": [
    "MoE",

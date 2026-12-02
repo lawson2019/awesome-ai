@@ -4,7 +4,7 @@
   "name": "LlamaIndex",
   "zh": "数据框架",
   "repo": "run-llama/llama_index",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "把私有数据接进模型的完整工具箱，索引、检索、Agent 都覆盖。",
   "tags": [
@@ -24,7 +24,7 @@
   "name": "Haystack",
   "zh": "生产级 RAG 框架",
   "repo": "deepset-ai/haystack",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "偏工程化的 RAG 框架，管道清晰，企业项目里常见。",
   "tags": [
@@ -44,7 +44,7 @@
   "name": "RAGFlow",
   "zh": "文档理解 RAG",
   "repo": "infiniflow/ragflow",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "带深度文档解析的 RAG 引擎，表格和扫描件处理是它的强项。",
   "tags": [
@@ -64,7 +64,7 @@
   "name": "Dify",
   "zh": "LLM 应用平台",
   "repo": "langgenius/dify",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "可视化编排 Agent 与知识库，非工程团队最快出成品的路径。",
   "tags": [
@@ -84,7 +84,7 @@
   "name": "GraphRAG",
   "zh": "图谱增强检索",
   "repo": "microsoft/graphrag",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "先用 LLM 抽实体关系建图，再回答全局性问题，适合长文档集。",
   "tags": [
@@ -104,7 +104,7 @@
   "name": "LightRAG",
   "zh": "轻量图谱 RAG",
   "repo": "HKUDS/LightRAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "比 GraphRAG 轻得多的图增强检索，增量更新友好。",
   "tags": [
@@ -124,7 +124,7 @@
   "name": "Qdrant",
   "zh": "向量数据库",
   "repo": "qdrant/qdrant",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Rust 写的向量库，过滤与混合检索做得好，自托管体验佳。",
   "tags": [
@@ -144,7 +144,7 @@
   "name": "Milvus",
   "zh": "分布式向量库",
   "repo": "milvus-io/milvus",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "为十亿级向量设计的分布式库，国内生产环境最常见。",
   "tags": [
@@ -164,7 +164,7 @@
   "name": "Chroma",
   "zh": "轻量向量库",
   "repo": "chroma-core/chroma",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "原型阶段最省事的向量库，几行代码就能跑起来。",
   "tags": [
@@ -184,7 +184,7 @@
   "name": "Weaviate",
   "zh": "混合检索库",
   "repo": "weaviate/weaviate",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "内置向量化模块与混合检索，开箱即用的功能最多。",
   "tags": [
@@ -203,7 +203,7 @@
   "name": "pgvector",
   "zh": "Postgres 向量扩展",
   "repo": "pgvector/pgvector",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "在现有 Postgres 上加向量检索，少一个组件的诱惑很难拒绝。",
   "tags": [
@@ -223,7 +223,7 @@
   "name": "Faiss",
   "zh": "向量检索库",
   "repo": "facebookresearch/faiss",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "向量检索的底层标准库，几乎所有向量库都在它之上做封装。",
   "tags": [
@@ -243,7 +243,7 @@
   "name": "Unstructured",
   "zh": "文档解析",
   "repo": "Unstructured-IO/unstructured",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把 PDF、Office、HTML 等杂乱文档抽成结构化文本，供 RAG 入库。",
   "tags": [
@@ -263,7 +263,7 @@
   "name": "Docling",
   "zh": "文档转换引擎",
   "repo": "docling-project/docling",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "IBM 开源的文档转结构化工具，PDF、表格、图片统一转成 LLM 友好格式。",
   "tags": [
@@ -283,7 +283,7 @@
   "name": "MarkItDown",
   "zh": "格式转换",
   "repo": "microsoft/markitdown",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "微软出的文件转 Markdown 工具，Word、PPT、Excel、音频都能一键转换。",
   "tags": [
@@ -303,7 +303,7 @@
   "name": "MinerU",
   "zh": "PDF解析",
   "repo": "opendatalab/MinerU",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "面向中文复杂文档的解析工具，把论文、教材、表格 PDF 转成干净 Markdown。",
   "tags": [
@@ -323,7 +323,7 @@
   "name": "Chonkie",
   "zh": "轻量切分库",
   "repo": "chonkie-inc/chonkie",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "面向 RAG 的轻量文本切分包，按句子、语义、文档结构切块，速度快。",
   "tags": [
@@ -341,7 +341,7 @@
   "name": "Kotaemon",
   "zh": "文档对话台",
   "repo": "Cinnamon/kotaemon",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "开源的文档问答前端，自带检索链路与多文档对话界面，部署即可用。",
   "tags": [
@@ -361,7 +361,7 @@
   "name": "Onyx",
   "zh": "企业知识检索",
   "repo": "onyx-dot-app/onyx",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "企业内部知识库问答平台，连接器接 Slack、Confluence、Drive 等数据源。",
   "tags": [
@@ -381,7 +381,7 @@
   "name": "AnythingLLM",
   "zh": "本地知识库",
   "repo": "Mintplex-Labs/anything-llm",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "本地优先的知识库问答工具，文档入库后直接对话，单机即可跑完整链路。",
   "tags": [
@@ -401,7 +401,7 @@
   "name": "Langchain-Chatchat",
   "zh": "知识库问答",
   "repo": "chatchat-space/Langchain-Chatchat",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "国内较早的本地知识库 RAG 项目，接 Qwen、ChatGLM 等模型做文档问答。",
   "tags": [
@@ -421,7 +421,7 @@
   "name": "QAnything",
   "zh": "有道问答系统",
   "repo": "netease-youdao/QAnything",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "网易有道开源的中文问答系统，本地模型加向量检索，开箱答私有文档。",
   "tags": [
@@ -441,7 +441,7 @@
   "name": "OpenSearch",
   "zh": "开源搜索引擎",
   "repo": "opensearch-project/OpenSearch",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Elasticsearch 的开源分叉，装 k-NN 插件后可做文本加向量混合检索。",
   "tags": [
@@ -461,7 +461,7 @@
   "name": "Vespa",
   "zh": "搜索平台",
   "repo": "vespa-engine/vespa",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "老牌分布式搜索平台，文本、向量、结构化字段可在同一查询里混合召回。",
   "tags": [
@@ -481,7 +481,7 @@
   "name": "Marqo",
   "zh": "电商向量搜索",
   "repo": "marqo-ai/marqo",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "开源的端到端向量搜索引擎，内置向量化与混合检索，偏向电商商品发现。",
   "tags": [
@@ -501,7 +501,7 @@
   "name": "txtai",
   "zh": "内嵌语义搜索",
   "repo": "neuml/txtai",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "纯 Python 的嵌入式 AI 框架，语义检索、流水线与工作流都在一个库内完成。",
   "tags": [
@@ -521,7 +521,7 @@
   "name": "LanceDB",
   "zh": "嵌入式向量库",
   "repo": "lancedb/lancedb",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "基于 Lance 列式格式的嵌入式向量库，多模态数据检索与本地文件友好。",
   "tags": [
@@ -541,7 +541,7 @@
   "name": "HNSWlib",
   "zh": "近邻检索库",
   "repo": "nmslib/hnswlib",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "高性能 HNSW 近邻检索算法库，C++ 加 Python 接口，适合内嵌进服务。",
   "tags": [
@@ -561,7 +561,7 @@
   "name": "sqlite-vec",
   "zh": "向量扩展",
   "repo": "asg017/sqlite-vec",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "给 SQLite 加向量检索能力的扩展，单文件数据库即可存向量并做近邻查询。",
   "tags": [
@@ -581,7 +581,7 @@
   "name": "nano-graphrag",
   "zh": "极简图谱",
   "repo": "gusye1234/nano-graphrag",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "精简可读的 GraphRAG 实现，用最少代码演示实体抽取与图谱召回流程。",
   "tags": [
@@ -601,7 +601,7 @@
   "name": "Fast-GraphRAG",
   "zh": "轻量图谱",
   "repo": "circlemind-ai/fast-graphrag",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "轻量 GraphRAG 方案，按查询与数据自适应调整图检索策略，代码比官方版薄。",
   "tags": [
@@ -620,7 +620,7 @@
   "name": "FastGPT",
   "zh": "知识库平台",
   "repo": "labring/FastGPT",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "国产知识库问答平台，RAG 检索加可视化工作流编排开箱即用。",
   "tags": [
@@ -640,7 +640,7 @@
   "name": "PaddleOCR",
   "zh": "OCR工具包",
   "repo": "PaddlePaddle/PaddleOCR",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "百度系 OCR 全家桶，识别、版面分析、表格识别与文档结构化齐全。",
   "tags": [
@@ -660,7 +660,7 @@
   "name": "surya",
   "zh": "版面 OCR",
   "repo": "VikParuchuri/surya",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "90+ 语言的 OCR、版面分析、阅读顺序与表格识别一体方案。",
   "tags": [
@@ -680,7 +680,7 @@
   "name": "olmOCR",
   "zh": "文档转写",
   "repo": "allenai/olmocr",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把 PDF 线性化成干净 Markdown 的离线工具包，面向 LLM 数据集提纯。",
   "tags": [
@@ -700,7 +700,7 @@
   "name": "CLIP Retrieval",
   "zh": "图文检索",
   "repo": "rom1504/clip-retrieval",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "计算 CLIP 嵌入并搭图文检索系统，开箱跑向量化与索引流程。",
   "tags": [
@@ -718,7 +718,7 @@
   "name": "ColPali",
   "zh": "页面检索",
   "repo": "illuin-tech/ColPali",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "按页面图像做多模态检索，把文档截图直接当向量库内容。",
   "tags": [
@@ -738,7 +738,7 @@
   "name": "FalkorDB",
   "zh": "图数据库",
   "repo": "FalkorDB/FalkorDB",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "GraphBLAS 稀疏邻接矩阵实现的高性能图数据库，面向 LLM 知识图谱与 GraphRAG 查询。",
   "tags": [
@@ -758,7 +758,7 @@
   "name": "Memgraph",
   "zh": "内存图数据库",
   "repo": "memgraph/memgraph",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "C++ 内存图数据库，Cypher 兼容，为 GraphRAG、Agent 记忆与实时图分析提供图存储。",
   "tags": [
@@ -778,7 +778,7 @@
   "name": "Neo4j GraphRAG Python",
   "zh": "Neo4j 图谱 RAG",
   "repo": "neo4j/neo4j-graphrag-python",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "Neo4j 官方 Python 包，在已有图库上做向量检索加图遍历增强的 GraphRAG 应用。",
   "tags": [
@@ -798,7 +798,7 @@
   "name": "KAG",
   "zh": "知识增强推理",
   "repo": "OpenSPG/KAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "基于 OpenSPG 引擎与 LLM 的逻辑引导式推理检索，用图谱约束缓解向量相似度的事实偏差。",
   "tags": [
@@ -818,7 +818,7 @@
   "name": "EdgeQuake",
   "zh": "Rust 图谱 RAG",
   "repo": "raphaelmansuy/edgequake",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "Rust 写的 GraphRAG，单二进制加一个 Postgres，文档转图谱并带来源回答。",
   "tags": [
@@ -838,7 +838,7 @@
   "name": "ApeRAG",
   "zh": "生产图谱 RAG",
   "repo": "apecloud/ApeRAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "生产级 GraphRAG 平台，图谱、向量与全文混合检索加多模态入库，K8s 部署。",
   "tags": [
@@ -858,7 +858,7 @@
   "name": "Graphiti",
   "zh": "时序知识图谱",
   "repo": "getzep/graphiti",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "构建带时间属性的实时知识图谱，从对话与文档抽实体关系并支持图加向量混合查询。",
   "tags": [
@@ -878,7 +878,7 @@
   "name": "RAGapp",
   "zh": "企业 RAG 容器",
   "repo": "ragapp/ragapp",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "基于 LlamaIndex 封装的 Docker 化企业 RAG，配好文档与模型即可出问答接口与界面。",
   "tags": [
@@ -898,7 +898,7 @@
   "name": "WeKnora",
   "zh": "企管知识框架",
   "repo": "Tencent/WeKnora",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "同一知识库上跑 RAG 问答、多步 Agent 与 Wiki 沉淀，连接器接国内外文档源。",
   "tags": [
@@ -918,7 +918,7 @@
   "name": "R2R",
   "zh": "生产检索系统",
   "repo": "SciPhi-AI/R2R",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "带 RESTful API 的生产级检索系统，多模态入库、混合检索与知识图谱一体提供。",
   "tags": [
@@ -938,7 +938,7 @@
   "name": "RAG-Anything",
   "zh": "多模态 RAG",
   "repo": "HKUDS/RAG-Anything",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "基于 LightRAG 的多模态 RAG，文本、图片、表格与公式可一起进检索与提问。",
   "tags": [
@@ -958,7 +958,7 @@
   "name": "llmware",
   "zh": "本地 RAG 套件",
   "repo": "llmware-ai/llmware",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "面向本地与边缘部署的 RAG 管线，自带小模型目录与嵌入、解析、检索高层接口。",
   "tags": [
@@ -978,7 +978,7 @@
   "name": "UltraRAG",
   "zh": "低代码 RAG 管线",
   "repo": "OpenBMB/UltraRAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "低代码拼装复杂 RAG 管线，组件可替换，带 MCP 接入与多模态检索示例。",
   "tags": [
@@ -998,7 +998,7 @@
   "name": "TrustRAG",
   "zh": "可信 RAG 框架",
   "repo": "gomate-community/TrustRAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "可配置模块化 RAG 框架，围绕输入可靠与输出可信组织检索、校验与深研链路。",
   "tags": [
@@ -1018,7 +1018,7 @@
   "name": "SAG",
   "zh": "事件实体检索",
   "repo": "Zleap-AI/SAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "用事件实体索引与查询时动态超边做检索，向量召回与关系推理走同一条链路。",
   "tags": [
@@ -1038,7 +1038,7 @@
   "name": "document.ai",
   "zh": "可溯源时效 RAG",
   "repo": "GanymedeNil/document.ai",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "按文档版本与有效期做问答，每条结论回指具体版本、段落与当时是否生效。",
   "tags": [
@@ -1058,7 +1058,7 @@
   "name": "SWIRL",
   "zh": "联邦检索 RAG",
   "repo": "swirlai/swirl-search",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "不动现有数据，实时跨 100+ 应用检索并排序，汇总带来源的答案。",
   "tags": [
@@ -1078,7 +1078,7 @@
   "name": "PageIndex",
   "zh": "无向量库文档索引",
   "repo": "VectifyAI/PageIndex",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "不建向量库也不切分，按页面树索引做推理式召回，本地或云端均可。",
   "tags": [
@@ -1098,7 +1098,7 @@
   "name": "Orama",
   "zh": "轻量混合检索库",
   "repo": "oramasearch/orama",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "浏览器、服务端与边缘可跑的 JS 检索库，全文、向量与混合检索打包在轻量内核里。",
   "tags": [
@@ -1118,7 +1118,7 @@
   "name": "Moss",
   "zh": "实时检索层",
   "repo": "usemoss/moss",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "面向实时对话的检索层，索引存云端、查询在本地进程完成，宣称单次查询十毫秒内。",
   "tags": [
@@ -1138,7 +1138,7 @@
   "name": "ColiVara",
   "zh": "视觉文档检索",
   "repo": "tjmlabs/ColiVara",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "按页面视觉嵌入存文档，不做 OCR 与文本切分，图文页面直接入库检索。",
   "tags": [
@@ -1158,7 +1158,7 @@
   "name": "PyMuPDF",
   "zh": "PDF 文档引擎",
   "repo": "pymupdf/PyMuPDF",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "老牌 PDF 引擎，带 ML 版面分析，把 PDF 与 Office 文件转成 RAG 用 Markdown。",
   "tags": [
@@ -1178,7 +1178,7 @@
   "name": "OpenDataLoader PDF",
   "zh": "PDF 结构化解析",
   "repo": "opendataloader-project/opendataloader-pdf",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "PDF 抽成 Markdown、带框 JSON 与 HTML，本地确定性模式加 AI 混合模式处理复杂版面。",
   "tags": [
@@ -1198,7 +1198,7 @@
   "name": "LLM-Aided OCR",
   "zh": "LLM 校正 OCR",
   "repo": "Dicklesworthstone/llm_aided_ocr",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "先用 Tesseract 出原始文字，再交 LLM 纠错、智能分段并整理成扫描件 Markdown。",
   "tags": [
@@ -1218,7 +1218,7 @@
   "name": "Knowhere",
   "zh": "文档入库管线",
   "repo": "Ontos-AI/knowhere",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "按原生层级解析脏文件，重建标题结构、多模态结构化并连到来源页，供 Agentic RAG 检索。",
   "tags": [
@@ -1238,7 +1238,7 @@
   "name": "PDFMathTranslate",
   "zh": "PDF 论文排版翻译",
   "repo": "PDFMathTranslate/PDFMathTranslate",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "保留 PDF 原版式的全文双语翻译，公式表格不打散，接多家翻译模型与本地 Ollama。",
   "tags": [
@@ -1258,7 +1258,7 @@
   "name": "Umi-OCR",
   "zh": "离线批量 OCR",
   "repo": "hiroi-sora/Umi-OCR",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "免费离线 OCR 软件，支持截屏、批量图片与 PDF 识别，可排除水印页眉并出二维码。",
   "tags": [
@@ -1278,7 +1278,7 @@
   "name": "Zerox",
   "zh": "视觉模型 OCR",
   "repo": "getomni-ai/zerox",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把 PDF、DOCX、图片逐页转图像交给视觉模型，输出聚合后的 Markdown。",
   "tags": [
@@ -1298,7 +1298,7 @@
   "name": "docTR",
   "zh": "深度学习 OCR 库",
   "repo": "mindee/doctr",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "PyTorch 实现的文本检测、识别与表格结构识别库，可嵌进自己的解析管线。",
   "tags": [
@@ -1318,8 +1318,8 @@
   "name": "FlashRAG",
   "zh": "RAG 检索研究工具包",
   "repo": "RUC-NLPIR/FlashRAG",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "汇集 36 个预处理 RAG 数据集与多种检索、重排算法，复现基线并跑检索质量对比实验。",
   "tags": [
    "检索基准",
@@ -1338,8 +1338,8 @@
   "name": "MTEB",
   "zh": "嵌入检索基准",
   "repo": "embeddings-benchmark/mteb",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "跨语言与多模态的嵌入模型评测工具箱，检索、聚类、重排等任务有现成基准与榜单口径。",
   "tags": [
    "嵌入评测",
@@ -1358,7 +1358,7 @@
   "name": "Marker",
   "zh": "PDF 转 Markdown",
   "repo": "datalab-to/marker",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把 PDF 和扫描件转成干净的 Markdown 与 JSON，公式表格也保得住。",
   "tags": [
@@ -1379,7 +1379,7 @@
   "name": "Graphify",
   "zh": "代码知识图谱",
   "repo": "Graphify-Labs/graphify",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "把代码库、文档、SQL 表结构与 PDF 解析成可查询知识图谱，AST 确定性解析，边都带来源解释。",
   "tags": [
@@ -1400,7 +1400,7 @@
   "name": "Understand Anything",
   "zh": "代码图谱探索",
   "repo": "Egonex-AI/Understand-Anything",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "以 Claude Code 插件形式用多 Agent 分析项目，把文件、函数、类节点连成可点击检索的交互图谱。",
   "tags": [
@@ -1421,7 +1421,7 @@
   "name": "Code-Graph-RAG",
   "zh": "代码图谱检索",
   "repo": "vitali87/code-graph-rag",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "Tree-sitter 解析多语言代码库，抽取函数、类与调用关系存入图谱，自然语言问答回挂源码位置。",
   "tags": [
@@ -1442,7 +1442,7 @@
   "name": "DeepKE",
   "zh": "知识抽取工具包",
   "repo": "zjunlp/DeepKE",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "面向图谱构建的深度学习抽取工具包，提供 NER、关系抽取与三元组抽取，另接 LLM 版本做开放抽取。",
   "tags": [
@@ -1463,7 +1463,7 @@
   "name": "claude-obsidian",
   "zh": "笔记知识图谱",
   "repo": "AgriciDaniel/claude-obsidian",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "Obsidian 本地 AI 第二大脑，素材由 Claude 阅读、链接、归档成 Markdown wiki。",
   "tags": [
@@ -1484,7 +1484,7 @@
   "name": "LangExtract",
   "zh": "结构化信息抽取",
   "repo": "google/langextract",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "用 LLM 从非结构化文本抽结构化字段，输出带原文位置定位，附交互式可视化核对抽取结果。",
   "tags": [
@@ -1505,7 +1505,7 @@
   "name": "OCRmyPDF",
   "zh": "扫描 PDF 加文字层",
   "repo": "ocrmypdf/OCRmyPDF",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "给扫描件 PDF 补一层可检索可复制的 OCR 文本，顺手纠偏旋转、去畸变，命令行可批量处理。",
   "tags": [
@@ -1526,7 +1526,7 @@
   "name": "EasyOCR",
   "zh": "多语言 OCR",
   "repo": "JaidedAI/EasyOCR",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "开箱即用的深度学习 OCR，支持 80+ 语言与多种文字体系，两行代码出检测框与识别文本。",
   "tags": [
@@ -1547,7 +1547,7 @@
   "name": "LaTeX-OCR",
   "zh": "公式识别",
   "repo": "lukas-blecher/LaTeX-OCR",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "用 ViT 把数学公式图片转成 LaTeX 源码，带 GUI 与命令行，适合论文公式入库前的结构化。",
   "tags": [
@@ -1568,7 +1568,7 @@
   "name": "LiteParse",
   "zh": "轻量文档解析",
   "repo": "run-llama/liteparse",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "LlamaIndex 快速文档解析器，提供 Python/Rust/npm/WASM 接口。",
   "tags": [
@@ -1589,7 +1589,7 @@
   "name": "Chandra",
   "zh": "文档智能模型",
   "repo": "datalab-to/chandra",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "面向复杂表格、表单与手写场景的版面理解模型，输出完整版面结构供下游检索与归档使用。",
   "tags": [
@@ -1610,7 +1610,7 @@
   "name": "Tesseract",
   "zh": "经典 OCR 引擎",
   "repo": "tesseract-ocr/tesseract",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "老牌开源 OCR 引擎，内置 LSTM 识别，配合语言包可处理多语种图片文字，常做 RAG 入库前文字抽取。",
   "tags": [
@@ -1631,7 +1631,7 @@
   "name": "Resume Matcher",
   "zh": "简历匹配",
   "repo": "srbhr/Resume-Matcher",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "自托管的简历处理与匹配工具，解析 PDF 简历并对接 100+ 本地或云端 LLM，按岗位描述做对齐打分。",
   "tags": [
@@ -1652,7 +1652,7 @@
   "name": "zvec",
   "zh": "进程内向量库",
   "repo": "alibaba/zvec",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "轻量进程内向量数据库，嵌入程序直接读写，免去独立服务部署，适合单机中小规模向量检索。",
   "tags": [
@@ -1673,7 +1673,7 @@
   "name": "SPTAG",
   "zh": "分布式 ANN 库",
   "repo": "microsoft/SPTAG",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "微软研究院的分布式近似最近邻检索库，提供高质量向量索引构建、检索与在线服务工具链。",
   "tags": [
@@ -1694,7 +1694,7 @@
   "name": "USearch",
   "zh": "邻近图向量检索",
   "repo": "unum-cloud/USearch",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "一套邻近图索引同时覆盖稠密向量、稀疏向量与注意力检索，可跑在内存、显存与 NVMe，多语言绑定。",
   "tags": [
@@ -1715,7 +1715,7 @@
   "name": "Apache Pinot",
   "zh": "实时分析向量库",
   "repo": "apache/pinot",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "实时分析型数据库，低延迟 SQL 查询并原生支持向量检索，面向用户端与 Agent 的在线应用。",
   "tags": [
@@ -1736,7 +1736,7 @@
   "name": "LEANN",
   "zh": "端侧个人 RAG",
   "repo": "StarTrail-org/LEANN",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "面向个人设备的本地 RAG，图结构选择性重算加高度剪枝，按需算嵌入，省约 97% 存储仍可检索百万级文档。",
   "tags": [
@@ -1757,7 +1757,7 @@
   "name": "Trieve",
   "zh": "搜索 RAG 平台",
   "repo": "devflowinc/trieve",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "一体化搜索、推荐与 RAG 平台，提供 API 与仪表盘，可自托管在 VPC 或本地。",
   "tags": [
@@ -1778,7 +1778,7 @@
   "name": "Serviette",
   "zh": "无代码 RAG 服务",
   "repo": "pathwaycom/serviette",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "基于 Pathway 的无代码 RAG 服务，一份 YAML 选向量库与嵌入模型，文档变动后答案实时同步并带引用。",
   "tags": [
@@ -1799,8 +1799,8 @@
   "name": "Rerankers",
   "zh": "重排统一 API",
   "repo": "AnswerDotAI/rerankers",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "轻量低依赖的统一重排接口，本地跨编码器与 API 重排模型一套调用方式，含 ColBERT 晚交互支持。",
   "tags": [
    "重排",
@@ -1820,8 +1820,8 @@
   "name": "FastEmbed-rs",
   "zh": "本地嵌入重排",
   "repo": "anush008/fastembed-rs",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "Rust 编写的本地嵌入与重排库，走 ONNX Runtime 推理，无需 Tokio 运行时。",
   "tags": [
    "嵌入",
@@ -1841,8 +1841,8 @@
   "name": "FlashRank",
   "zh": "轻量重排",
   "repo": "PrithivirajDamodaran/FlashRank",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "面向检索链路的轻量重排器，支持 SoTA Pairwise 与 Listwise 模型。",
   "tags": [
    "重排",
@@ -1862,7 +1862,7 @@
   "name": "RapidOCR",
   "zh": "多后端 OCR 工具包",
   "repo": "RapidAI/RapidOCR",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "多后端 OCR 工具包，封装检测识别管线，支持 ONNX/OpenVINO/MNN。",
   "tags": [
@@ -1883,7 +1883,7 @@
   "name": "Infinity",
   "zh": "AI 原生混合检索库",
   "repo": "infiniflow/infinity",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "面向 LLM 应用的 AI 原生数据库，稠密/稀疏向量、张量与全文混合检索一体支持。",
   "tags": [
@@ -1904,7 +1904,7 @@
   "name": "Vearch",
   "zh": "分布式向量数据库",
   "repo": "vearch/vearch",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "云原生分布式向量数据库，为 AI 应用做嵌入向量相似度检索，带分片与高可用。",
   "tags": [
@@ -1925,7 +1925,7 @@
   "name": "VectorChord",
   "zh": "PG 十亿级向量检索",
   "repo": "supervc-stack/VectorChord",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Postgres 上的向量检索扩展，面向亿级向量规模，单实例可扛上亿向量并平滑扩容。",
   "tags": [
@@ -1946,7 +1946,7 @@
   "name": "JVector",
   "zh": "Java 嵌入式 ANN 引擎",
   "repo": "datastax/jvector",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Java 库实现的 ANN 图索引，HNSW 层级加 Vamana 分层，支持磁盘检索与压缩向量。",
   "tags": [
@@ -1967,7 +1967,7 @@
   "name": "turbovec",
   "zh": "低比特压缩向量索引",
   "repo": "RyanCodrai/turbovec",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "进程内向量索引，按 TurboQuant 把向量压到 2 或 4 bit，压缩态直接 SIMD 检索，省内存更快。",
   "tags": [
@@ -1988,7 +1988,7 @@
   "name": "Vane",
   "zh": "隐私优先问答引擎",
   "repo": "ItzCrazyKns/Vane",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "跑在自有硬件上的隐私问答引擎，接本地 Ollama 或云端模型，联网检索后带引用来源作答。",
   "tags": [
@@ -2009,7 +2009,7 @@
   "name": "DB-GPT",
   "zh": "数据智能体平台",
   "repo": "eosphoros-ai/DB-GPT",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "面向受控数据智能体的开源产品，从数据问题到可核对查询、分析报表与可复用看板。",
   "tags": [
@@ -2030,7 +2030,7 @@
   "name": "Semantica",
   "zh": "图谱原生语义层",
   "repo": "semantica-agi/semantica",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "图谱原生的企业语义层，沉淀知识图谱、推理链路与出处，可自托管且不锁单一后端。",
   "tags": [
@@ -2051,7 +2051,7 @@
   "name": "OpenKB",
   "zh": "开源 LLM 知识库",
   "repo": "VectifyAI/OpenKB",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "本地优先的开源 LLM 知识库，自带工作台与检索编排，可接 Ollama、LM Studio 等本地运行时。",
   "tags": [
@@ -2072,7 +2072,7 @@
   "name": "Ragent",
   "zh": "Java 企业级 Agentic RAG",
   "repo": "nageoffer/ragent",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "Java 技术栈的 Agentic RAG 平台，混合向量/关键词/图谱/联网召回，带问题重写、路由与会话记忆。",
   "tags": [
@@ -2093,7 +2093,7 @@
   "name": "CocoIndex",
   "zh": "增量上下文索引引擎",
   "repo": "cocoindex-io/cocoindex",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "把代码库、笔记、收件箱、PDF、视频转成持续新鲜的代理上下文，只处理增量变更。",
   "tags": [
@@ -2114,7 +2114,7 @@
   "name": "Unstract",
   "zh": "非结构化数据抽取",
   "repo": "Zipstack/unstract",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "LLM 驱动的非结构化文档抽取平台，把合同、票据等解析成结构化字段，面向 API 与 ETL 部署。",
   "tags": [
@@ -2135,7 +2135,7 @@
   "name": "PDF Craft",
   "zh": "扫描书转 EPUB",
   "repo": "oomol-lab/pdf-craft",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把扫描版 PDF 识别成可编辑 Markdown 或 EPUB，识别正文、目录、脚注、表格公式与图，还能翻译回写。",
   "tags": [
@@ -2156,7 +2156,7 @@
   "name": "Potpie",
   "zh": "代码库上下文图谱",
   "repo": "potpie-ai/potpie",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "把代码库与研发生命周期织成活的上下文图谱，代理据此答问、规划改动、定位缺陷并写代码。",
   "tags": [
@@ -2177,7 +2177,7 @@
   "name": "TrustGraph",
   "zh": "本体超图运行时",
   "repo": "trustgraph-ai/trustgraph",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "面向代理的开源本体超图运行时，按自有本体、规则组织知识并供代理检索推理。",
   "tags": [
@@ -2198,7 +2198,7 @@
   "name": "LLM Graph Builder",
   "zh": "文档转 Neo4j 图谱",
   "repo": "neo4j-labs/llm-graph-builder",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "用 LLM 与 LangChain 把 PDF、文档、视频、网页抽成结构化知识图，存入 Neo4j。",
   "tags": [
@@ -2219,7 +2219,7 @@
   "name": "AutoFlow",
   "zh": "TiDB 图 RAG 知识库",
   "repo": "pingcap/autoflow",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "基于 TiDB Vector、LlamaIndex、DSPy 的图 RAG 知识库，带对话检索、站点爬虫与多路召回。",
   "tags": [
@@ -2240,7 +2240,7 @@
   "name": "GraphRAG SDK",
   "zh": "FalkorDB 图 RAG 框架",
   "repo": "FalkorDB/GraphRAG-SDK",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "建在 FalkorDB 上的图 RAG 框架，加载分块 lexical 图到抽取精炼持久化，多路检索出答案。",
   "tags": [
@@ -2261,7 +2261,7 @@
   "name": "Korvus",
   "zh": "Postgres 统一检索 SDK",
   "repo": "postgresml/korvus",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "基于 Postgres 把嵌入、检索、重排整条 RAG 管线收进一次查询，提供 Python/JS/Rust 绑定。",
   "tags": [
@@ -2282,7 +2282,7 @@
   "name": "AingDesk",
   "zh": "自托管知识库助手",
   "repo": "aingdesk/AingDesk",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "Electron 桌面助手，自带知识库、模型 API 接入、联网搜索与智能体，可分享对话与文档。",
   "tags": [
@@ -2303,7 +2303,7 @@
   "name": "RAGLite",
   "zh": "轻量 RAG 工具包",
   "repo": "superlinear-ai/raglite",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "Python RAG 工具包，支持 DuckDB/Postgres，经 LiteLLM 接本地或云端模型并评测。",
   "tags": [
@@ -2324,7 +2324,7 @@
   "name": "PaperQA2",
   "zh": "科研文献 RAG",
   "repo": "Future-House/paper-qa",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "面向科研论文与技术文档的高精度 RAG，多轮检索后给出带引用的问答、摘要与矛盾点比对。",
   "tags": [
@@ -2345,7 +2345,7 @@
   "name": "HelixDB",
   "zh": "图向量混合数据库",
   "repo": "HelixDB/helix-db",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Rust 编写、构建在对象存储上的图数据库，原生带向量检索与 BM25 全文，存实体、关系与嵌入。",
   "tags": [
@@ -2366,7 +2366,7 @@
   "name": "Riot",
   "zh": "Go 文本向量检索",
   "repo": "vcaesar/riot",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Go 实现的分布式检索引擎，支持数值/日期/地理字段与 HNSW int8 向量 KNN，图索引落盘内存映射。",
   "tags": [
@@ -2387,7 +2387,7 @@
   "name": "chromem-go",
   "zh": "Go 嵌入式向量库",
   "repo": "philippgille/chromem-go",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Go 语言可嵌入向量库，接口贴近 Chroma、零第三方依赖，内存存储可选持久化，随进程一起部署。",
   "tags": [
@@ -2408,7 +2408,7 @@
   "name": "MyScaleDB",
   "zh": "ClickHouse 向量库",
   "repo": "myscale/MyScaleDB",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "基于 ClickHouse 的 SQL 向量数据库，向量检索、过滤与 SQL-向量联接都用熟悉的 SQL 函数完成。",
   "tags": [
@@ -2429,7 +2429,7 @@
   "name": "DocETL",
   "zh": "代理式文档 ETL",
   "repo": "ucbepic/docetl",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "用自然语言写地图-归约算子，由 LLM 流水线清洗文档，提供 Python API、YAML 与 Web UI。",
   "tags": [
@@ -2449,7 +2449,7 @@
   "name": "Xberg",
   "zh": "多格式文档解析引擎",
   "repo": "xberg-io/xberg",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "一个引擎统一识别 PDF、扫描图、表格、音频、网页与源码树，抽回正文、表格、元数据与结构化数据。",
   "tags": [
@@ -2470,7 +2470,7 @@
   "name": "OmniParse",
   "zh": "多模态数据解析平台",
   "repo": "adithya-s-k/omniparse",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "把文档、表格、图片、视频、音频与网页统一摄入并解析成结构化数据，供 RAG 与微调直接使用。",
   "tags": [
@@ -2491,7 +2491,7 @@
   "name": "Youtu-GraphRAG",
   "zh": "统一代理图谱 RAG",
   "repo": "TencentCloudADP/youtu-graphrag",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "用垂直统一的代理架构做图谱检索增强复杂推理，论文宣称较 SOTA 降 token 成本并提升准确率。",
   "tags": [
@@ -2512,8 +2512,8 @@
   "name": "VectorDBBench",
   "zh": "向量库基准测试",
   "repo": "zilliztech/VectorDBBench",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "可复现的向量数据库与云服务基准工具，在统一负载下对比性能、成本效益与易用性，供选型复测。",
   "tags": [
    "基准评测",
@@ -2530,7 +2530,7 @@
   "name": "Local Deep Research",
   "zh": "本地深度研究代理",
   "repo": "LearningCircuit/local-deep-research",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "离线跑的深度研究代理，本地模型检索与整理资料生成报告，支持 Docker 部署，隐私不出本机。",
   "tags": [
@@ -2550,7 +2550,7 @@
   "name": "PapersGPT",
   "zh": "Zotero 论文研究代理",
   "repo": "papersgpt/papersgpt-for-zotero",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "Zotero 插件，跨整库检索、多篇论文对比、夜间批量精读并回写笔记；可接云端模型或内置本地模型离线用。",
   "tags": [
@@ -2570,7 +2570,7 @@
   "name": "SAG-Wiki",
   "zh": "轻量知识库检索",
   "repo": "Zleap-AI/SAG-Wiki",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "面向人与代理的轻量知识库，本地文件先建索引，检索不调用模型，问答答案可回溯到原文出处。",
   "tags": [
@@ -2590,7 +2590,7 @@
   "name": "Lumos",
   "zh": "本地网页阅读副驾",
   "repo": "andrewnguonly/Lumos",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "RAG 框架",
   "summary": "Chrome 扩展，靠本机 Ollama 跑本地 LLM，在浏览网页时做 RAG 问答，不依赖远端服务器。",
   "tags": [
@@ -2610,7 +2610,7 @@
   "name": "pgvecto.rs",
   "zh": "Postgres 向量扩展",
   "repo": "tensorchord/pgvecto.rs",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "向量库",
   "summary": "Rust 写的 Postgres 向量检索扩展，支持高维向量与过滤下推；官方已推继任者 VectorChord。",
   "tags": [
@@ -2630,7 +2630,7 @@
   "name": "AI Knowledge Graph",
   "zh": "文档知识图谱",
   "repo": "robert-mcdermott/ai-knowledge-graph",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "把文档转成可浏览、追问与修正的知识图谱，关系带来源段落与页码，可选 LLM，本地存文件并导出交互 HTML。",
   "tags": [
@@ -2650,7 +2650,7 @@
   "name": "OpenSPG",
   "zh": "语义可编程图谱引擎",
   "repo": "OpenSPG/openspg",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "蚂蚁集团联合 OpenKG 开源的 SPG 知识图谱引擎，面向金融等领域构建与应用领域图谱，可服务图谱检索场景。",
   "tags": [
@@ -2670,7 +2670,7 @@
   "name": "kg-gen",
   "zh": "文本图谱抽取",
   "repo": "stair-lab/kg-gen",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "从任意纯文本抽取知识图谱，支持长文本与对话格式，提供 Python 包与 MCP 接入；仓库未声明明确许可证。",
   "tags": [
@@ -2690,7 +2690,7 @@
   "name": "IWE",
   "zh": "Markdown 知识图谱",
   "repo": "iwe-org/iwe",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "GraphRAG",
   "summary": "把文件夹 Markdown 变成知识图谱，编辑器内经 LSP 浏览，代理经 CLI 与 MCP 查询，无需数据库。",
   "tags": [
@@ -2710,8 +2710,8 @@
   "name": "BEIR",
   "zh": "异构检索基准",
   "repo": "beir-cellar/beir",
-  "type": "检索增强",
-  "sub": "检索评测",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
   "summary": "覆盖多种异构 IR 任务的检索基准，统一框架评测 NLP 检索模型，附带十余个数据集便于复现对比。",
   "tags": [
    "IR 基准",
@@ -2730,7 +2730,7 @@
   "name": "Parsr",
   "zh": "文档解析工具链",
   "repo": "axa-group/Parsr",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "轻量文档解析抽取工具链，把图片、PDF、docx、eml 整理成 JSON、Markdown、CSV 结构化数据。",
   "tags": [
@@ -2748,7 +2748,7 @@
   "name": "deepdoctection",
   "zh": "文档理解流水线库",
   "repo": "deepdoctection/deepdoctection",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "Python 文档理解库，编排扫描件与 PDF 版式分析、OCR 与抽取流水线，可接 LayoutLM 等模型。",
   "tags": [
@@ -2766,7 +2766,7 @@
   "name": "text-extract-api",
   "zh": "文档转 Markdown 服务",
   "repo": "CatchTheTornado/text-extract-api",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "文档解析 API，图片/PDF/Office 转 Markdown，含表格公式，Docker 本地部署。",
   "tags": [
@@ -2784,7 +2784,7 @@
   "name": "Sparrow",
   "zh": "企业文档智能抽取",
   "repo": "katanaml/sparrow",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "API 优先的企业文档智能平台，用 ML、LLM 与视觉模型把发票、对账单、表单抽成结构化数据，自带工作流代理。",
   "tags": [
@@ -2802,7 +2802,7 @@
   "name": "paperless-gpt",
   "zh": "文档库 LLM 助手",
   "repo": "icereed/paperless-gpt",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "paperless-ngx 的 LLM/OCR 助手，归档文档问答整理，Docker 部署，支持本地 Ollama。",
   "tags": [
@@ -2820,7 +2820,7 @@
   "name": "Layout Parser",
   "zh": "文档图像分析工具包",
   "repo": "Layout-Parser/layout-parser",
-  "type": "检索增强",
+  "type": "检索与知识",
   "sub": "文档解析",
   "summary": "基于深度学习的文档图像分析统一工具包，封装版面检测模型与数据结构，供文档抽取流水线调用。",
   "tags": [

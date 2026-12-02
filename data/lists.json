@@ -25,7 +25,7 @@
   "zh": "生成式 AI 指南",
   "repo": "aishwaryanr/awesome-generative-ai-guide",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "研究进展、面试题、Notebook 混在一起，偏学习路径而非选型。",
   "tags": [
    "清单",
@@ -102,7 +102,7 @@
   "zh": "大模型课程",
   "repo": "mlabonne/llm-course",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "从数学基础到微调部署的路线图，配 Colab 能直接练。",
   "tags": [
    "课程",
@@ -122,7 +122,7 @@
   "zh": "生成式 AI 入门课",
   "repo": "microsoft/generative-ai-for-beginners",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "微软的 21 节课，概念、代码、练习都齐，适合零基础。",
   "tags": [
    "课程",
@@ -142,7 +142,7 @@
   "zh": "Agent 入门课",
   "repo": "microsoft/ai-agents-for-beginners",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "18 节课讲清 Agent 的基本构件与常见模式。",
   "tags": [
    "课程",
@@ -182,7 +182,7 @@
   "zh": "中文 MCP 精选",
   "repo": "yzfly/Awesome-MCP-ZH",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文社区维护的 MCP 资源精选，含指南与客户端说明。",
   "tags": [
    "清单",
@@ -202,7 +202,7 @@
   "zh": "模型食用指南",
   "repo": "datawhalechina/self-llm",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文手把手教程，覆盖开源 LLM/MLLM 的微调与本地部署，面向国内环境。",
   "tags": [
    "教程",
@@ -223,7 +223,7 @@
   "zh": "大模型入门课",
   "repo": "datawhalechina/llm-cookbook",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "吴恩达大模型系列课程的中文译本与配套练习，零基础补概念的常用入口。",
   "tags": [
    "课程",
@@ -244,7 +244,7 @@
   "zh": "应用开发教程",
   "repo": "datawhalechina/llm-universe",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "面向小白的大模型应用开发教程，从知识库问答讲到完整 RAG 项目落地。",
   "tags": [
    "教程",
@@ -265,7 +265,7 @@
   "zh": "从零造大模型",
   "repo": "datawhalechina/happy-llm",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文系统化课程，从基础概念讲到预训练、对齐与应用构建，配套代码。",
   "tags": [
    "课程",
@@ -285,7 +285,7 @@
   "zh": "中文模型索引",
   "repo": "HqWu-HITCS/Awesome-Chinese-LLM",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "汇总可私有化部署的中文底座、垂直微调模型、数据集与教程，按规模分类。",
   "tags": [
    "清单",
@@ -305,7 +305,7 @@
   "zh": "面试知识笔记",
   "repo": "wdndev/llm_interview_note",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文整理的 LLM 算法与应用岗知识体系和面试题，适合查漏补缺式复习。",
   "tags": [
    "面试",
@@ -325,7 +325,7 @@
   "zh": "提示工程指南",
   "repo": "dair-ai/Prompt-Engineering-Guide",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "提示工程、上下文工程、RAG 与 Agent 方法的系统指南，配论文与 Notebook。",
   "tags": [
    "提示工程",
@@ -441,7 +441,7 @@
   "zh": "OpenAI 示例库",
   "repo": "openai/openai-cookbook",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "官方 API 用法示例与指南，覆盖结构化输出、RAG、函数调用等常见任务。",
   "tags": [
    "官方示例",
@@ -461,7 +461,7 @@
   "zh": "Gemini 示例库",
   "repo": "google-gemini/cookbook",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Google 官方 Gemini API 示例集，含多模态、RAG 与函数调用的可运行 Notebook。",
   "tags": [
    "官方示例",
@@ -481,7 +481,7 @@
   "zh": "Mistral 示例库",
   "repo": "mistralai/cookbook",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Mistral 官方与社区贡献的示例 Notebook，覆盖聊天、RAG、工具调用与审核。",
   "tags": [
    "官方示例",
@@ -501,7 +501,7 @@
   "zh": "Anthropic 提示课",
   "repo": "anthropics/prompt-eng-interactive-tutorial",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Anthropic 官方交互式提示工程教程，分章节讲清指令设计与结构化输出。",
   "tags": [
    "官方教程",
@@ -521,7 +521,7 @@
   "zh": "从零写大模型",
   "repo": "rasbt/LLMs-from-scratch",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "配套图书的 PyTorch 代码，逐步实现分词、训练、微调与推理，讲透原理。",
   "tags": [
    "从零实现",
@@ -541,7 +541,7 @@
   "zh": "极简 GPT 训练",
   "repo": "karpathy/nanoGPT",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "极简可读的 GPT 训练与微调代码，几百行讲清训练循环，适合精读源码。",
   "tags": [
    "从零实现",
@@ -559,7 +559,7 @@
   "zh": "神经网络入门",
   "repo": "karpathy/nn-zero-to-hero",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Karpathy 经典系列视频配套代码，从反向传播讲到 GPT，配 Notebook 可复现。",
   "tags": [
    "课程",
@@ -579,7 +579,7 @@
   "zh": "机器学习课",
   "repo": "microsoft/ML-For-Beginners",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "微软 12 周经典机器学习课程，概念、代码与测验齐全，补传统 ML 基础。",
   "tags": [
    "课程",
@@ -599,7 +599,7 @@
   "zh": "RAG 技巧集",
   "repo": "NirDiamant/RAG_Techniques",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "逐个讲解 RAG 进阶技巧的 Notebook 合集，每个技术点配可运行示例与讲解。",
   "tags": [
    "教程",
@@ -619,7 +619,7 @@
   "zh": "Agent 技巧教程",
   "repo": "NirDiamant/GenAI_Agents",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "50+ Agent 技术的教程与实现，从对话机器人到多智能体协作，按难度递进。",
   "tags": [
    "教程",
@@ -639,7 +639,7 @@
   "zh": "人格 Skills 合集",
   "repo": "momozi1996/awesome-ai-persona-skills",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "100+ 中文人格蒸馏 Skills 合集，覆盖名人、作家、古籍、二次元、职场与情感等角色扮演方向。",
   "tags": [
    "中文",
@@ -657,7 +657,7 @@
   "zh": "Llama 中文社区",
   "repo": "LlamaChinese/Llama-Chinese",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "Llama 中文社区索引，汇总中文学习资料、基于 Llama 的开源模型与预训练、微调、部署教程。",
   "tags": [
    "中文",
@@ -677,7 +677,7 @@
   "zh": "Agent 开发指南",
   "repo": "adongwanai/AgentGuide",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "汇总 Agent 框架、上下文工程、RAG、MCP 与面试题的中文学习材料。",
   "tags": [
    "Agent",
@@ -697,7 +697,7 @@
   "zh": "大模型资源汇总",
   "repo": "WangRongsheng/awesome-LLM-resources",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "按模型、Agent、编程、训练推理等方向整理 LLM 项目与资料链接。",
   "tags": [
    "资源索引",
@@ -717,7 +717,7 @@
   "zh": "中文 NLP 资源库",
   "repo": "fighting41love/funNLP",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "汇总中文 NLP 词库、语料、工具与算法项目，按场景分类收录。",
   "tags": [
    "NLP",
@@ -737,7 +737,7 @@
   "zh": "大模型工程实战笔记",
   "repo": "liguodongiot/llm-action",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "整理大模型训练、推理与应用落地的原理笔记与实战代码片段。",
   "tags": [
    "工程实践",
@@ -965,7 +965,7 @@
   "zh": "HF Agent 课",
   "repo": "huggingface/agents-course",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Hugging Face 官方 Agent 课程，4 个单元从基础讲到框架选型，期末配一个带基准评测的作业。",
   "tags": [
    "课程",
@@ -985,7 +985,7 @@
   "zh": "氛围编程实战课",
   "repo": "datawhalechina/easy-vibe",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Datawhale 的 Vibe Coding 实战教程，从想法到上线，配路线讲解、演示与多个完整项目。",
   "tags": [
    "课程",
@@ -1005,7 +1005,7 @@
   "zh": "生产级 LLM 系统课",
   "repo": "itsdecodingai/llm-twin-course",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "12 节动手课，从零搭一个生产级 LLM 与 RAG 系统，覆盖数据采集、向量库到 LLMOps 部署。",
   "tags": [
    "课程",
@@ -1025,7 +1025,7 @@
   "zh": "生成式 AI 路线",
   "repo": "genieincodebottle/generative-ai",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "生成式 AI 综合学习资源：路线图、项目案例、应用场景与面试/编码准备，按主题分章整理。",
   "tags": [
    "路线图",
@@ -1045,7 +1045,7 @@
   "zh": "RAG 全栈指南",
   "repo": "datawhalechina/all-in-rag",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Datawhale 的 RAG 实战教程，从文档切分检索讲到评测与系统优化。",
   "tags": [
    "RAG",
@@ -1065,7 +1065,7 @@
   "zh": "从零构建智能体",
   "repo": "datawhalechina/hello-agents",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Datawhale 出品的智能体原理与实战教程，从基础概念讲到框架落地。",
   "tags": [
    "Agent",
@@ -1085,7 +1085,7 @@
   "zh": "深入理解智能体",
   "repo": "bojieli/ai-agent-book",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "开源 Agent 工程书籍，讲设计原理、记忆规划与多智能体协作实践。",
   "tags": [
    "Agent",
@@ -1103,7 +1103,7 @@
   "zh": "动手学深度学习",
   "repo": "d2l-ai/d2l-zh",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "《动手学深度学习》中文版，可运行代码配合教材，覆盖建模到部署基础。",
   "tags": [
    "深度学习",
@@ -1183,7 +1183,7 @@
   "zh": "智能体学习地图",
   "repo": "WenyuChiou/awesome-agentic-ai-zh",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "繁简中英三语的 Agent 学习路线，从 LLM 基础排到多智能体系统，配精选资源与动手示例。",
   "tags": [
    "学习路线",
@@ -1288,7 +1288,7 @@
   "zh": "AI 专家路线图",
   "repo": "AMAI-GmbH/AI-Expert-Roadmap",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "从基础数学、机器学习到深度学习方向的 AI 专家成长图表，按阶段列出要掌握的技术栈。",
   "tags": [
    "学习路线",
@@ -1561,7 +1561,7 @@
   "zh": "中文预训练模型集",
   "repo": "lonePatient/awesome-pretrained-chinese-nlp-models",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "汇集公开的高质量中文预训练、中文多模态与中文大语言模型，附下载与论文线索，持续更新。",
   "tags": [
    "中文模型",
@@ -1582,7 +1582,7 @@
   "zh": "ChatGPT 中文指南",
   "repo": "EmbraceAGI/awesome-chatgpt-zh",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "面向中文用户的 ChatGPT 与前沿 AI 指南，收录资源、应用开发与生产力工具，带网站检索导航。",
   "tags": [
    "中文指南",
@@ -1803,7 +1803,7 @@
   "zh": "中文 NLP 清单",
   "repo": "crownpku/Awesome-Chinese-NLP",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文自然语言处理资源目录，收录工具包、语料、预训练模型、数据集与各任务方向上的中文社区开源项目。",
   "tags": [
    "中文",
@@ -1823,7 +1823,7 @@
   "zh": "中文医学资源清单",
   "repo": "GanjinZero/awesome_Chinese_medical_NLP",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中文医学 NLP 公开资源整理，含术语集、语料、预训练模型、知识图谱、NER 与问答评测等条目。",
   "tags": [
    "中文",
@@ -1861,7 +1861,7 @@
   "zh": "推理服务路线",
   "repo": "patchy631/time-to-first-token",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "十周每日半小时的路线图，围绕 vLLM、SGLang、量化与投机解码，动手跑通一个推理服务。",
   "tags": [
    "推理部署",
@@ -1941,7 +1941,7 @@
   "zh": "中国大模型清单",
   "repo": "wgwang/awesome-LLMs-In-China",
   "type": "清单",
-  "sub": "中文清单",
+  "sub": "中文与路线",
   "summary": "中国大模型大全，按机构与方向收录有明确来源的国产大模型、垂直微调与开源项目，持续更新线索。",
   "tags": [
    "中文",
@@ -2021,7 +2021,7 @@
   "zh": "Llama 官方指南",
   "repo": "meta-llama/llama-cookbook",
   "type": "清单",
-  "sub": "学习路线",
+  "sub": "中文与路线",
   "summary": "Llama 官方指南，覆盖推理、微调与端到端用例，带可运行示例帮助开发者上手 Llama 系列模型。",
   "tags": [
    "官方教程",

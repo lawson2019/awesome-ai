@@ -4,7 +4,7 @@
   "name": "LangGraph",
   "zh": "图式 Agent 编排",
   "repo": "langchain-ai/langgraph",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "用状态图描述 Agent，生产环境里最常被选中的编排框架。",
   "tags": [
@@ -24,7 +24,7 @@
   "name": "CrewAI",
   "zh": "角色协作框架",
   "repo": "crewAIInc/crewAI",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "角色分工式多 Agent 框架，上手快，适合流程明确的任务。",
   "tags": [
@@ -43,7 +43,7 @@
   "name": "AutoGen",
   "zh": "多 Agent 对话框架",
   "repo": "microsoft/autogen",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "微软的多 Agent 对话框架，研究味重，能力全面。",
   "tags": [
@@ -62,7 +62,7 @@
   "name": "OpenAI Agents SDK",
   "zh": "OpenAI Agent 开发套件",
   "repo": "openai/openai-agents-python",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "官方 Agent SDK，handoff、guardrail、tracing 都给齐了。",
   "tags": [
@@ -82,7 +82,7 @@
   "name": "Claude Agent SDK",
   "zh": "Claude Agent 开发套件",
   "repo": "anthropics/claude-agent-sdk-python",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Claude 官方 Agent SDK，技能、子 Agent、沙箱、权限一次给全。",
   "tags": [
@@ -102,7 +102,7 @@
   "name": "smolagents",
   "zh": "极简 Agent 库",
   "repo": "huggingface/smolagents",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "HF 的极简 Agent 库，核心思路是让模型直接写 Python 代码当动作。",
   "tags": [
@@ -122,7 +122,7 @@
   "name": "PydanticAI",
   "zh": "类型安全 Agent 框架",
   "repo": "pydantic/pydantic-ai",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "把类型系统带进 Agent，结构化输出与依赖注入做得很干净。",
   "tags": [
@@ -142,7 +142,7 @@
   "name": "Agno",
   "zh": "轻量 Agent 运行时",
   "repo": "agno-agi/agno",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "强调性能与内置记忆的 Agent 框架，多模态是一等公民。",
   "tags": [
@@ -162,7 +162,7 @@
   "name": "Mastra",
   "zh": "TypeScript Agent 框架",
   "repo": "mastra-ai/mastra",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "TS 侧的 Agent 框架，工作流、RAG、评测一套带走。",
   "tags": [
@@ -179,8 +179,8 @@
   "name": "OpenHands",
   "zh": "自主软件工程师",
   "repo": "All-Hands-AI/OpenHands",
-  "type": "开发工具",
-  "sub": "ADE",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "开源版自主软件工程师，在沙箱里跑完整个开发闭环。",
   "tags": [
    "编码 Agent",
@@ -199,8 +199,8 @@
   "name": "Aider",
   "zh": "终端结对编程",
   "repo": "Aider-AI/aider",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "终端里的结对编程工具，git 集成是它最舒服的地方。",
   "tags": [
    "编码 Agent",
@@ -219,8 +219,8 @@
   "name": "Cline",
   "zh": "VS Code 编码 Agent",
   "repo": "cline/cline",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "VS Code 里的自主编码 Agent，计划与执行分离，权限可控。",
   "tags": [
    "编码 Agent",
@@ -238,8 +238,8 @@
   "name": "OpenCode",
   "zh": "开源编码 Agent",
   "repo": "sst/opencode",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "开源编码 Agent，多模型可切换，TUI 体验完整。",
   "tags": [
    "编码 Agent",
@@ -258,8 +258,8 @@
   "name": "Gemini CLI",
   "zh": "Gemini 终端 Agent",
   "repo": "google-gemini/gemini-cli",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "Google 的终端 Agent，长上下文与免费额度是主要卖点。",
   "tags": [
    "编码 Agent",
@@ -278,8 +278,8 @@
   "name": "Codex CLI",
   "zh": "OpenAI 编码 Agent",
   "repo": "openai/codex",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "OpenAI 的编码 Agent CLI，沙箱与审批机制做得很细。",
   "tags": [
    "编码 Agent",
@@ -298,8 +298,8 @@
   "name": "Goose",
   "zh": "本地可扩展 Agent",
   "repo": "block/goose",
-  "type": "开发工具",
-  "sub": "编码 Agent",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
   "summary": "Block 开源的本地 Agent，扩展机制清晰，桌面端可用。",
   "tags": [
    "编码 Agent",
@@ -318,7 +318,7 @@
   "name": "Agent Development Kit",
   "zh": "Google Agent 套件",
   "repo": "google/adk-python",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Google 的 Agent 开发套件，多 Agent 编排与部署一体。",
   "tags": [
@@ -338,7 +338,7 @@
   "name": "LangChain",
   "zh": "LLM 应用框架",
   "repo": "langchain-ai/langchain",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "LLM 应用的老牌框架，生态最全，抽象层也最厚。",
   "tags": [
@@ -358,7 +358,7 @@
   "name": "AgentGPT",
   "zh": "浏览器里的自主 Agent",
   "repo": "reworkd/AgentGPT",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "填个目标它自己拆任务、搜资料、给结论，早期 AutoGPT 那波的代表作。",
   "tags": [
@@ -378,7 +378,7 @@
   "name": "Khoj",
   "zh": "个人 AI 助手",
   "repo": "khoj-ai/khoj",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "接自己的笔记、文档和邮件做检索问答，能自托管也能用桌面端。",
   "tags": [
@@ -396,7 +396,7 @@
   "name": "AutoGPT",
   "zh": "自主 Agent",
   "repo": "Significant-Gravitas/AutoGPT",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "老牌自主任务 Agent，把目标拆成计划并循环调用工具推进。",
   "tags": [
@@ -415,7 +415,7 @@
   "name": "MetaGPT",
   "zh": "多 Agent 公司",
   "repo": "FoundationAgents/MetaGPT",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "多 Agent 模拟软件公司，产品经理、工程师等角色分工协作交付方案。",
   "tags": [
@@ -435,7 +435,7 @@
   "name": "ChatDev",
   "zh": "开发协作模拟",
   "repo": "OpenBMB/ChatDev",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "多 Agent 模拟软件开发全流程，从需求到代码由分工对话推进。",
   "tags": [
@@ -455,7 +455,7 @@
   "name": "AgentScope",
   "zh": "多 Agent 框架",
   "repo": "agentscope-ai/agentscope",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "阿里出品的多 Agent 框架，内置角色、消息与工具编排，偏研究原型。",
   "tags": [
@@ -475,7 +475,7 @@
   "name": "CAMEL",
   "zh": "角色协作研究",
   "repo": "camel-ai/camel",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "角色扮演式多 Agent 研究框架，对话驱动两个或多个 Agent 协作。",
   "tags": [
@@ -495,7 +495,7 @@
   "name": "XAgent",
   "zh": "长任务 Agent",
   "repo": "OpenBMB/XAgent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "面向复杂长任务的自主 Agent，带分层规划与工具调用的研究原型。",
   "tags": [
@@ -514,7 +514,7 @@
   "name": "Semantic Kernel",
   "zh": "微软插件框架",
   "repo": "microsoft/semantic-kernel",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "微软的 Agent 开发框架，插件与函数调用体系成熟，主走 .NET。",
   "tags": [
@@ -534,7 +534,7 @@
   "name": "DeepAgents",
   "zh": "深度 Agent",
   "repo": "langchain-ai/deepagents",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "LangChain 出品的深度 Agent 框架，内置子任务拆解与长期记忆。",
   "tags": [
@@ -554,7 +554,7 @@
   "name": "Strands SDK",
   "zh": "亚马逊 Agent 套件",
   "repo": "strands-agents/harness-sdk",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "亚马逊开源的生产级 Agent SDK，Python 与 TypeScript 双语言。",
   "tags": [
@@ -574,7 +574,7 @@
   "name": "MCP Agent",
   "zh": "MCP 工具编排",
   "repo": "lastmile-ai/mcp-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "基于 MCP 工具协议的轻量编排层，用简单工作流模式组装 Agent。",
   "tags": [
@@ -594,8 +594,8 @@
   "name": "TaskWeaver",
   "zh": "数据分析 Agent",
   "repo": "microsoft/TaskWeaver",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。",
   "tags": [
    "代码优先",
@@ -614,7 +614,7 @@
   "name": "Letta",
   "zh": "记忆型 Agent",
   "repo": "letta-ai/letta",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "有状态 Agent 平台，自带可编辑的长期记忆，能随对话自我更新。",
   "tags": [
@@ -634,7 +634,7 @@
   "name": "Mem0",
   "zh": "Agent 记忆层",
   "repo": "mem0ai/mem0",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Agent 记忆层，给应用挂上可持久化、可检索的上下文记忆。",
   "tags": [
@@ -654,7 +654,7 @@
   "name": "Cognee",
   "zh": "长期记忆引擎",
   "repo": "topoteretes/cognee",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "面向 Agent 的长期记忆平台，小模型抽取并构建可检索知识。",
   "tags": [
@@ -674,7 +674,7 @@
   "name": "n8n",
   "zh": "可视化工作流",
   "repo": "n8n-io/n8n",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "带原生 AI 节点的可视化工作流平台，400+ 集成可自托管。",
   "tags": [
@@ -694,7 +694,7 @@
   "name": "Langflow",
   "zh": "拖拽式 Agent",
   "repo": "langflow-ai/langflow",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "拖拽式搭建与部署 Agent 和工作流，原型验证速度快。",
   "tags": [
@@ -714,7 +714,7 @@
   "name": "Bisheng",
   "zh": "企业 Agent 平台",
   "repo": "dataelement/bisheng",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "国产企业级 Agent 平台，集成 Agent、工作流、知识库与桌面接入。",
   "tags": [
@@ -734,7 +734,7 @@
   "name": "Coze Studio",
   "zh": "扣子开源版",
   "repo": "coze-dev/coze-studio",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "扣子平台核心引擎开源版，低代码可视化搭建、调试与部署 Agent。",
   "tags": [
@@ -754,7 +754,7 @@
   "name": "Trigger.dev",
   "zh": "持久化工作流",
   "repo": "triggerdotdev/trigger.dev",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "持久化执行的 Agent 与工作流运行时，失败可恢复、步骤可追溯。",
   "tags": [
@@ -774,7 +774,7 @@
   "name": "OpenManus",
   "zh": "Manus 复刻",
   "repo": "FoundationAgents/OpenManus",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "MetaGPT 团队的 Manus 轻量复刻，单仓可跑的自主 Agent 原型。",
   "tags": [
@@ -794,7 +794,7 @@
   "name": "ZeroClaw",
   "zh": "Rust 个人助理",
   "repo": "zeroclaw-labs/zeroclaw",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "单 Rust 二进制的个人 Agent 运行时，接 20+ 模型、30+ 渠道，工具与 MCP 本地执行。",
   "tags": [
@@ -814,7 +814,7 @@
   "name": "Inbox Zero",
   "zh": "AI 邮件助理",
   "repo": "elie222/inbox-zero",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "专注邮箱的 AI 助理，整理收件箱、起草回复、管理日历与附件，可从 Slack/Telegram 指挥。",
   "tags": [
@@ -834,7 +834,7 @@
   "name": "Hope Agent",
   "zh": "跨端桌面助理",
   "repo": "shiwenwen/hope-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "跨设备桌面 AI 助理，带记忆与自主目标，可 headless 常驻 NAS 或云端，各聊天应用可达。",
   "tags": [
@@ -854,7 +854,7 @@
   "name": "nanobot",
   "zh": "轻量个人 Agent",
   "repo": "HKUDS/nanobot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "轻量自托管 Python 个人 Agent，接 15+ 聊天应用、MCP 工具、长期记忆与定时任务。",
   "tags": [
@@ -874,7 +874,7 @@
   "name": "QwenPaw",
   "zh": "多渠道个人助理",
   "repo": "agentscope-ai/QwenPaw",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "AgentScope 出品的个人助理，定时播报、文档处理、网页订阅与自定义工作流跨渠道推送。",
   "tags": [
@@ -894,7 +894,7 @@
   "name": "CowAgent",
   "zh": "自进化个人 Agent",
   "repo": "zhayujie/CowAgent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "开源个人 Agent 兼可扩展 Harness，长期记忆、知识库与自进化支持多模型多渠道。",
   "tags": [
@@ -914,7 +914,7 @@
   "name": "Lotti",
   "zh": "加密日志第二大脑",
   "repo": "matthiasn/lotti",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "本地端到端加密的任务、工时与日志本，Agent 读记录提建议，改动由你确认后落库。",
   "tags": [
@@ -934,7 +934,7 @@
   "name": "Cindy",
   "zh": "跨设备个人 Agent",
   "repo": "makecindy/cindy",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "开源个人 Agent，电脑与手机共享同一会话，可远程操作桌面并接入自备模型。",
   "tags": [
@@ -954,8 +954,8 @@
   "name": "DATAGEN",
   "zh": "数据分析多 Agent",
   "repo": "zi-yue-1129/DATAGEN",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "多 Agent 分工完成数据分析、可视化与报告生成，基于 LangChain 与 LangGraph 搭建。",
   "tags": [
    "数据分析",
@@ -974,8 +974,8 @@
   "name": "TradingAgents",
   "zh": "金融投研多 Agent",
   "repo": "TauricResearch/TradingAgents",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "面向金融投研的多 Agent 系统，分析师、交易员、风控等角色辩论协作产出研究结论。",
   "tags": [
    "金融",
@@ -992,8 +992,8 @@
   "name": "ARTEX",
   "zh": "多 Agent 渗透测试",
   "repo": "jiwoochris/artex-global",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "LLM 多 Agent 驱动的自主渗透测试系统，从侦察到后渗透流程化推进并生成报告。",
   "tags": [
    "安全",
@@ -1010,8 +1010,8 @@
   "name": "GPT Researcher",
   "zh": "深度研究报告 Agent",
   "repo": "assafelovic/gpt-researcher",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "规划与执行 Agent 拆分研究问题，并行检索、筛选上下文并产出带引用的研究报告。",
   "tags": [
    "深度研究",
@@ -1030,8 +1030,8 @@
   "name": "LLM-for-Zotero",
   "zh": "文献库阅读 Agent",
   "repo": "yilewang/llm-for-zotero",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "嵌入 Zotero 阅读器，围绕你的文献库提问、总结论文、对比图表并直接存笔记。",
   "tags": [
    "文献",
@@ -1050,8 +1050,8 @@
   "name": "Arbor",
   "zh": "自主实验科研 Agent",
   "repo": "RUC-NLPIR/Arbor",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "给定基准与目标后自主提假设、改代码、跑真实实验，只保留在验证集上站住的改进。",
   "tags": [
    "科研",
@@ -1068,8 +1068,8 @@
   "name": "Open Deep Research",
   "zh": "极简深度研究实现",
   "repo": "dzhng/deep-research",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "代码精简的深度研究参考实现，搜索查询与结果处理循环迭代，逐步收敛研究方向。",
   "tags": [
    "深度研究",
@@ -1088,8 +1088,8 @@
   "name": "go-stock",
   "zh": "AI 股票分析工具",
   "repo": "ArvinLovegood/go-stock",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "接大模型做行情、资讯与财务分析的股票助手，数据留本地，支持多市场。",
   "tags": [
    "金融",
@@ -1108,7 +1108,7 @@
   "name": "Swarms",
   "zh": "企业级多Agent编排",
   "repo": "kyegomez/swarms",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "Python 企业级多 Agent 编排框架，顺序、并发与层级三种 Harness，接 MCP 与技能。",
   "tags": [
@@ -1128,7 +1128,7 @@
   "name": "Raven",
   "zh": "DAG 多Agent主机",
   "repo": "EverMind-AI/Raven",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "生成 DAG 编排多个专长 Agent，自带研究、编码、设计、值班 Agent，轨迹按时间线回放。",
   "tags": [
@@ -1148,7 +1148,7 @@
   "name": "Agency Swarm",
   "zh": "组织架构式 Swarm",
   "repo": "VRSEN/agency-swarm",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "在 OpenAI Agents SDK 上扩展，按现实公司组织结构定义角色并编排协作 swarm。",
   "tags": [
@@ -1168,7 +1168,7 @@
   "name": "Hive",
   "zh": "Agent 集群运行时",
   "repo": "aden-hive/hive",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "女王 Agent 先试做摸清任务，再把平行子任务分给 worker，结果进共享台账可审计续跑。",
   "tags": [
@@ -1188,7 +1188,7 @@
   "name": "OMA",
   "zh": "Agent 审批运行时",
   "repo": "open-multi-agent/open-multi-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "自托管 TypeScript Agent 运行时，带人工审批门，运行记录可离线检查，无遥测。",
   "tags": [
@@ -1208,7 +1208,7 @@
   "name": "Langroid",
   "zh": "多 Agent 编程框架",
   "repo": "langroid/langroid",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "成熟的 Python 多 Agent 编程框架，消息驱动角色协作，工具与任务组合方式直接。",
   "tags": [
@@ -1228,7 +1228,7 @@
   "name": "agentUniverse",
   "zh": "蚂蚁多 Agent 工厂",
   "repo": "agentuniverse-ai/agentUniverse",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "蚂蚁开源的多 Agent 框架，内置多种协作模式组件，便于把领域经验沉淀进角色。",
   "tags": [
@@ -1248,7 +1248,7 @@
   "name": "LazyLLM",
   "zh": "低代码多Agent搭建",
   "repo": "LazyAGI/LazyLLM",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "低代码搭建多 Agent 应用，主打原型快速验证、坏例回流与迭代优化的工作流。",
   "tags": [
@@ -1268,7 +1268,7 @@
   "name": "Yuxi",
   "zh": "企业智能体基座",
   "repo": "xerrors/Yuxi",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "可私有部署的企业智能体基座，知识库、子 Agent、沙盒与权限分级一套管理。",
   "tags": [
@@ -1288,7 +1288,7 @@
   "name": "Edict",
   "zh": "六部制多智能体编排",
   "repo": "cft0808/edict",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "按三省六部制度拆分的 12 角色多 Agent 系统，带规划审核与实时看板。",
   "tags": [
@@ -1308,7 +1308,7 @@
   "name": "Octop",
   "zh": "自托管多Agent助理",
   "repo": "TencentCloud/Octop",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "腾讯开源的自托管助理，单进程启动，多用户、多 Agent 并行且彼此协作。",
   "tags": [
@@ -1328,7 +1328,7 @@
   "name": "Flue",
   "zh": "TS Harness",
   "repo": "withastro/flue",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "可编程 TypeScript Harness 框架，Agent 即函数，模型、沙箱、技能与工具显式组合。",
   "tags": [
@@ -1348,7 +1348,7 @@
   "name": "VoltAgent",
   "zh": "TS Agent 平台",
   "repo": "VoltAgent/voltagent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "开源 TypeScript Agent 框架，记忆、护栏、工具、语音与工作流一体，配 Ops 控制台。",
   "tags": [
@@ -1368,7 +1368,7 @@
   "name": "RuoYi AI",
   "zh": "若依系 Agent 平台",
   "repo": "ageerle/ruoyi-ai",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Java 全栈企业 Agent 平台，多 Agent 协作、主管模式编排、RAG 与可视化工作流。",
   "tags": [
@@ -1388,7 +1388,7 @@
   "name": "Activepieces",
   "zh": "开源自动化集成",
   "repo": "activepieces/activepieces",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "类 Zapier 的开源自动化平台，连接器按类型安全 Pieces 开发，可直接暴露为 MCP。",
   "tags": [
@@ -1408,7 +1408,7 @@
   "name": "Griptape",
   "zh": "模块化 Agent 框架",
   "repo": "griptape-ai/griptape",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Python 模块化框架，Agent、管线、工作流与 RAG 抽象分层清晰，便于逐步组装。",
   "tags": [
@@ -1428,7 +1428,7 @@
   "name": "LangBot",
   "zh": "多平台机器人平台",
   "repo": "langbot-app/LangBot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "生产级 IM 机器人开发平台，把 LLM 接到微信、Telegram、飞书等聊天渠道。",
   "tags": [
@@ -1448,7 +1448,7 @@
   "name": "PraisonAI",
   "zh": "离线 Agent 框架",
   "repo": "MervinPraison/PraisonAI",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "可完全离线运行的 Python Agent 框架，团队、工作流、记忆与工具一套带齐。",
   "tags": [
@@ -1468,7 +1468,7 @@
   "name": "FlowGram",
   "zh": "工作流平台前端框架",
   "repo": "bytedance/flowgram.ai",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "带画布、表单与变量作用域的工作流开发框架，帮你快速搭出自己的 AI 工作流平台。",
   "tags": [
@@ -1488,7 +1488,7 @@
   "name": "Qwen-Agent",
   "zh": "通义 Agent 框架",
   "repo": "QwenLM/Qwen-Agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "通义官方 Agent 框架，覆盖函数调用、规划、记忆、代码解释器与浏览器助手。",
   "tags": [
@@ -1508,7 +1508,7 @@
   "name": "PySpur",
   "zh": "工作流可视化调试场",
   "repo": "PySpur-Dev/pyspur",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "面向 Agent 工作流的可视化迭代场，测试用例、节点交互与输出在一处调试。",
   "tags": [
@@ -1528,7 +1528,7 @@
   "name": "MaxKB",
   "zh": "企业智能体平台",
   "repo": "1Panel-dev/MaxKB",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "开源企业级智能体平台，内置 RAG 知识库、工作流编排与 MCP 工具调用。",
   "tags": [
@@ -1548,7 +1548,7 @@
   "name": "Conductor",
   "zh": "持久化工作流引擎",
   "repo": "conductor-oss/conductor",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Netflix 血统的持久化执行引擎，循环、分支、审批、重试都可追溯重放。",
   "tags": [
@@ -1568,7 +1568,7 @@
   "name": "Sim",
   "zh": "Agent 工作台",
   "repo": "simstudioai/sim",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "可视化搭建、部署并监控 Agent 与工作流，原型到上线在同一工作台完成。",
   "tags": [
@@ -1588,7 +1588,7 @@
   "name": "Swarm",
   "zh": "OpenAI 编排实验件",
   "repo": "openai/swarm",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "OpenAI 出的轻量多 Agent 编排实验件，靠 Agent 间交接函数串起会话流程。",
   "tags": [
@@ -1609,7 +1609,7 @@
   "name": "Kortix CompanyOS",
   "zh": "AI 公司操作系统",
   "repo": "kortix-ai/CompanyOS",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "把数据源、Agent、技能、记忆与连接器收进自有 Git 仓库，定时与事件触发并行跑 Agent。",
   "tags": [
@@ -1630,7 +1630,7 @@
   "name": "SoduWork",
   "zh": "团队多 Agent 引擎",
   "repo": "mdiri-ai/SoduWork",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "多 Harness 自托管团队引擎，一个 Agent 干活、另一个按验收标准评审，人签字后才收尾。",
   "tags": [
@@ -1651,7 +1651,7 @@
   "name": "golutra",
   "zh": "CLI Agent 编队台",
   "repo": "golutra/golutra",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Tauri 桌面端把现有编码 CLI 收进一个面板，并行执行、注入指令、跟踪日志，可存工作流模板。",
   "tags": [
@@ -1672,7 +1672,7 @@
   "name": "fast-agent",
   "zh": "快 Agent 开发框架",
   "repo": "evalstate/fast-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "命令行里搭、跑、评 Agent 的轻量框架，内置子 Agent、技能注册表与 MCP/ACP/A2A 接入。",
   "tags": [
@@ -1693,7 +1693,7 @@
   "name": "LangChain4j",
   "zh": "Java LLM 应用框架",
   "repo": "langchain4j/langchain4j",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "JVM 上对齐 LangChain 的开发库，一套接口接 20+ 模型与向量库，工具调用、RAG、护栏齐全。",
   "tags": [
@@ -1714,7 +1714,7 @@
   "name": "MemOS",
   "zh": "Agent 记忆操作系统",
   "repo": "MemTensor/MemOS",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "给 Agent 做长期记忆的 OS，记忆按图组织可查改，支持多模态、多知识库隔离与异步写入。",
   "tags": [
@@ -1735,7 +1735,7 @@
   "name": "OpenViking",
   "zh": "Agent 上下文库",
   "repo": "volcengine/OpenViking",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "把知识、记忆和技能统一成 viking:// 虚拟文件系统，Agent 按目录检索，先读摘要再看原文。",
   "tags": [
@@ -1756,7 +1756,7 @@
   "name": "TencentDB Agent Memory",
   "zh": "团队 Agent 记忆中枢",
   "repo": "TencentCloud/TencentDB-Agent-Memory",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "团队级记忆服务，把对话、文档、代码沉淀成聊天记忆、技能、Wiki 与代码图谱，多 Agent 共用。",
   "tags": [
@@ -1777,7 +1777,7 @@
   "name": "Spacebot",
   "zh": "多线程团队 Agent",
   "repo": "spacedriveapp/spacebot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "单 Rust 二进制常驻 Agent 骨架，消息线程化不阻塞，跨聊天平台共享记忆与任务队列。",
   "tags": [
@@ -1798,7 +1798,7 @@
   "name": "Ekko Studio",
   "zh": "多 Agent 工作室",
   "repo": "EKKOLearnAI/ekko-studio",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "本地优先的桌面与 Web 工作室，串起多个 Agent 运行时，可视化编排流程并设人工审批闸门。",
   "tags": [
@@ -1819,7 +1819,7 @@
   "name": "OWL",
   "zh": "CAMEL 办公多智能体",
   "repo": "camel-ai/owl",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "基于 CAMEL 的多智能体协作框架，面向真实任务自动化，GAIA 等开放榜单上跑分靠前。",
   "tags": [
@@ -1840,7 +1840,7 @@
   "name": "DevOpsGPT",
   "zh": "研发多 Agent 系统",
   "repo": "kuafuai/DevOpsGPT",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "把自然语言需求拆成任务并驱动 DevOps 工具链产出可运行软件，多 Agent 协作完成开发与校验。",
   "tags": [
@@ -1861,7 +1861,7 @@
   "name": "AstrBot",
   "zh": "多渠道 IM 助理平台",
   "repo": "AstrBotDevs/AstrBot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "接 QQ、企微、飞书、钉钉、Telegram 等 IM 的开源自建助理，带插件、MCP、技能、知识库与沙箱。",
   "tags": [
@@ -1882,7 +1882,7 @@
   "name": "NextChat",
   "zh": "多模型聊天前端",
   "repo": "ChatGPTNextWeb/NextChat",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "自托管的多模型对话界面，接各家大模型与 Ollama，支持插件、MCP 工具和企业知识库权限管理。",
   "tags": [
@@ -1903,7 +1903,7 @@
   "name": "Leon",
   "zh": "开源个人助理",
   "repo": "leon-ai/leon",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "演进多年的开源个人助理，技能模块化，2.0 桌面端重做中，可本地起 Web 预览先体验。",
   "tags": [
@@ -1924,7 +1924,7 @@
   "name": "WeClone",
   "zh": "个人数字分身",
   "repo": "xming521/WeClone",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "从聊天记录与数字生活提炼人物画像、偏好与说话风格，作为记忆供个人助理和分身调用。",
   "tags": [
@@ -1945,7 +1945,7 @@
   "name": "AIChat",
   "zh": "全能 LLM 命令行",
   "repo": "sigoden/aichat",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "Rust 写的 LLM CLI，REPL 对话、Shell 助手、RAG 与工具 Agent 一体。",
   "tags": [
@@ -1966,7 +1966,7 @@
   "name": "nanoMuse",
   "zh": "跨设备个人 Agent",
   "repo": "nano-muse/nanoMuse",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "手机、桌面、Web 与中继同仓的开源个人 Agent，带记忆与撤销前确认，模型和中继都可自建。",
   "tags": [
@@ -1987,8 +1987,8 @@
   "name": "OpenSRE",
   "zh": "CI 可靠性 Agent",
   "repo": "Tracer-Cloud/opensre",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "读失败的 CI 运行记录，定位根因并给出待你复核的修复补丁，自带模型即可自托管。",
   "tags": [
    "SRE",
@@ -2008,8 +2008,8 @@
   "name": "Vibe-Trading",
   "zh": "个人交易 Agent",
   "repo": "HKUDS/Vibe-Trading",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "一条命令给 Agent 接上行情、回测、期权与研报能力，多因子归因并出交易观点，只读工具起步。",
   "tags": [
    "交易",
@@ -2029,8 +2029,8 @@
   "name": "TradingAgents-Astock",
   "zh": "A 股投研多 Agent",
   "repo": "simonlin1212/TradingAgents-astock",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "TradingAgents 的 A 股深度改造，七位分析师按 A 股规则辩论决策，接东财新浪等免费数据源。",
   "tags": [
    "A股",
@@ -2050,7 +2050,7 @@
   "name": "OpenBot",
   "zh": "持久 Agent 工作台",
   "repo": "nightly-labs/openbot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "本地优先桌面工作台，给每个 Agent 独立会话与工作区，带队列、压缩、Agent 间消息与文件互传。",
   "tags": [
@@ -2071,7 +2071,7 @@
   "name": "DeerFlow",
   "zh": "长程 SuperAgent",
   "repo": "bytedance/deer-flow",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "字节开源的 SuperAgent harness，编排子 Agent、记忆与沙箱，把调研、编码到产出串成长程任务。",
   "tags": [
@@ -2092,7 +2092,7 @@
   "name": "MemPalace",
   "zh": "本地优先记忆库",
   "repo": "MemPalace/mempalace",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "本地优先的 Agent 记忆系统，原文存储、后端可插拔，LongMemEval 上零 API 调用取得较高召回。",
   "tags": [
@@ -2113,7 +2113,7 @@
   "name": "Pocket Flow",
   "zh": "极简 LLM 框架",
   "repo": "The-Pocket/PocketFlow",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "百行代码的极简 LLM 框架，用节点与流水线定义 Agent 流程，也支持 Agent 动态搭建子流程。",
   "tags": [
@@ -2134,7 +2134,7 @@
   "name": "Spring AI Alibaba",
   "zh": "Spring AI 阿里框架",
   "repo": "alibaba/spring-ai-alibaba",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "面向 Java 的 Agentic AI 框架，模型调用、工具、RAG 与编排按 Starter 组装。",
   "tags": [
@@ -2155,7 +2155,7 @@
   "name": "Rowboats",
   "zh": "群聊多 Agent 团队",
   "repo": "rowboatlabs/rowboat",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "把多个 Agent 拉进同一群聊协作完成目标，服务端可自托管，Agent 经 MCP 接入。",
   "tags": [
@@ -2176,8 +2176,8 @@
   "name": "WrenAI",
   "zh": "GenBI 文本取数",
   "repo": "Canner/WrenAI",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "面向 Agent 的开源 GenBI，在治理过的语义层上生成受控 SQL、部署看板，接 22+ 数据源，可离线部署。",
   "tags": [
    "BI",
@@ -2194,8 +2194,8 @@
   "name": "PaperOrchestra",
   "zh": "论文写作多 Agent",
   "repo": "google-research/paper-orchestra",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "Google 研究的多 Agent 论文写作框架，提纲、综述、分节撰写、润色与绘图分工协作产出 LaTeX 稿件。",
   "tags": [
    "多Agent",
@@ -2215,7 +2215,7 @@
   "name": "Agent-Native",
   "zh": "Agent 应用框架",
   "repo": "BuilderIO/agent-native",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "TypeScript Agent 应用框架，能力定义为 action 并配套专用 UI，自主执行与界面渲染一套组装。",
   "tags": [
@@ -2236,7 +2236,7 @@
   "name": "Upsonic",
   "zh": "自主 Agent 框架",
   "repo": "Upsonic/Upsonic",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Python 自主 Agent 框架，既搭传统工作流 Agent，也做带工具与监控的自主协作体。",
   "tags": [
@@ -2257,7 +2257,7 @@
   "name": "Koog",
   "zh": "JVM Agent 框架",
   "repo": "JetBrains/koog",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "JetBrains 出的 Kotlin/JVM Agent 框架，可预测地编排模型调用、工具与多步流程。",
   "tags": [
@@ -2278,7 +2278,7 @@
   "name": "ADK for Go",
   "zh": "Go 版 Agent 开发包",
   "repo": "google/adk-go",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Google ADK 的 Go 工具包，代码优先构建、评测并部署多步 AI Agent 应用。",
   "tags": [
@@ -2299,7 +2299,7 @@
   "name": "Astron Agent",
   "zh": "讯飞 Agent 工作流平台",
   "repo": "iflytek/astron-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "讯飞企业级 Agentic 工作流平台，可视化编排工具、知识与人审节点，商业友好可私有化。",
   "tags": [
@@ -2320,7 +2320,7 @@
   "name": "EverOS",
   "zh": "跨 Agent 记忆层",
   "repo": "EverMind-AI/EverOS",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "本地优先的跨 Agent 记忆层，Markdown 原生存储，给不同助手共享同一套长期记忆。",
   "tags": [
@@ -2341,7 +2341,7 @@
   "name": "obsidian-wiki",
   "zh": "Agent 数字大脑",
   "repo": "Ar9av/obsidian-wiki",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "和 Agent 一起长大的数字大脑，把讨论结论沉淀成双链知识，提问时按既有认知作答。",
   "tags": [
@@ -2362,7 +2362,7 @@
   "name": "Nexent",
   "zh": "零代码 Agent 平台",
   "repo": "ModelEngine-Group/nexent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "零代码生成生产级 Agent 的平台，统一工具、技能、记忆与编排，带约束、反馈回路与控制面。",
   "tags": [
@@ -2383,7 +2383,7 @@
   "name": "Solace Agent Mesh",
   "zh": "事件总线 Agent 网格",
   "repo": "SolaceProducts/solace-agent-mesh",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "以事件 Broker 为中枢的 Agent 开发运行时，托管 Agent、工具调用与会话、评估与观测。",
   "tags": [
@@ -2404,7 +2404,7 @@
   "name": "Evolver",
   "zh": "Agent 自进化引擎",
   "repo": "EvoMap/evolver",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Agent 自进化引擎，从运行表现里沉淀记忆、技能与演化资产，过程可审计回放。",
   "tags": [
@@ -2425,7 +2425,7 @@
   "name": "QuantDinger",
   "zh": "量化研究 Agent 系统",
   "repo": "OpenByteInc/QuantDinger",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "自托管量化研究 Agent 操作系统，把交易想法、回测与研究流程串成多 Agent 协作链路。",
   "tags": [
@@ -2446,7 +2446,7 @@
   "name": "DS Bot",
   "zh": "长驻 Bot 团队",
   "repo": "Fei-Craft/DS-Bot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "基于 DeepSeek Harness 的长驻 Bot 团队，主从 Bot 分工，可作桌面应用或插件运行。",
   "tags": [
@@ -2467,7 +2467,7 @@
   "name": "Open Executive",
   "zh": "虚拟高管团队",
   "repo": "ForeactLabs/OpenExecutive",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "虚拟高管团队多 Agent 系统，带审批层级、额度范围与知识系统对接，规范人与 Agent 协作。",
   "tags": [
@@ -2488,7 +2488,7 @@
   "name": "Suparagent",
   "zh": "AI 同事工作台",
   "repo": "Anil-matcha/suparagent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "AI 同事工作台，给每个 Agent 命名、分配工作区，共享会话、记忆、例行任务与审批。",
   "tags": [
@@ -2509,7 +2509,7 @@
   "name": "Agent Squad",
   "zh": "跨端多 Agent 框架",
   "repo": "2FastLabs/agent-squad",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "轻量多 Agent 框架，Python/TS 云端编排、Swift 端侧运行，按决策模型路由分工。",
   "tags": [
@@ -2530,8 +2530,8 @@
   "name": "Tongyi DeepResearch",
   "zh": "通义深度研究 Agent",
   "repo": "Alibaba-NLP/DeepResearch",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "通义深度研究 Agent，放出 30B-A3B 配套模型，多轮检索、综述与引用核对产出研究报告。",
   "tags": [
    "深度研究",
@@ -2551,8 +2551,8 @@
   "name": "InkOS",
   "zh": "故事创作 Agent",
   "repo": "Narcooo/inkos",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "面向小说、剧本、互动影游与翻译的故事创作 Agent，管理人设、情节与多语言产出。",
   "tags": [
    "故事创作",
@@ -2572,8 +2572,8 @@
   "name": "AIDE ML",
   "zh": "机器学习工程 Agent",
   "repo": "WecoAI/aideml",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "树搜索式机器学习工程 Agent，自主起草、调试并 benchmark 模型代码，迭代改进方案。",
   "tags": [
    "AutoML",
@@ -2593,8 +2593,8 @@
   "name": "MedRAX",
   "zh": "胸片医学推理 Agent",
   "repo": "bowang-lab/MedRAX",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "面向胸片的医学推理 Agent，结合影像解读与文献证据给出诊断思路，附工具调用链路。",
   "tags": [
    "医疗影像",
@@ -2614,7 +2614,7 @@
   "name": "Chatbox",
   "zh": "多模型对话客户端",
   "repo": "chatboxai/chatbox",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "多模型 AI 对话客户端社区版，桌面与移动端统一接入各家 API，管理会话与参数。",
   "tags": [
@@ -2635,7 +2635,7 @@
   "name": "AgenticSeek",
   "zh": "本地自主 Manus 替代",
   "repo": "Fosowl/agenticSeek",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "全本地私有 Manus 替代，不调付费 API，在本机沙箱里自主完成检索、写文件与操作任务。",
   "tags": [
@@ -2656,7 +2656,7 @@
   "name": "OpenJarvis",
   "zh": "设备端个人 AI",
   "repo": "open-jarvis/OpenJarvis",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "装在个人设备上的私人 AI，本地调度语音、工具与设备能力，做日常任务助手。",
   "tags": [
@@ -2677,7 +2677,7 @@
   "name": "Rakazo",
   "zh": "自托管 AI 队友",
   "repo": "elie222/rakazo",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "可自托管的 AI 队友，带记忆、例行任务、浏览器与电脑操作、沙箱和子 Agent 委派。",
   "tags": [
@@ -2698,7 +2698,7 @@
   "name": "OpenAI Agents SDK (JS/TS)",
   "zh": "TS 版 Agents SDK",
   "repo": "openai/openai-agents-js",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "OpenAI Agents SDK 的 JS/TS 实现，编排多 Agent 工作流与语音 Agent，后端可换。",
   "tags": [
@@ -2719,7 +2719,7 @@
   "name": "DeepResearchAgent",
   "zh": "自进化研究 Agent",
   "repo": "SkyworkAI/DeepResearchAgent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "分层多 Agent 系统，用资源协议层与自进化协议层管理生命周期、版本追踪与可审计回滚的改进闭环。",
   "tags": [
@@ -2740,7 +2740,7 @@
   "name": "EvoAgentX",
   "zh": "自进化 Agent 生态",
   "repo": "ANative-Lab/EvoAgentX",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "面向自进化 Agent 生态的框架，组织角色、记忆与演化算子，让 Agent 在运行中迭代改进自身策略。",
   "tags": [
@@ -2761,7 +2761,7 @@
   "name": "Squad",
   "zh": "人主导 Agent 团队",
   "repo": "github/squad",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "人主导的 AI 专家团队，在仓库里跨会话保留上下文，经 Copilot 等客户端分工推进项目并留审批节点。",
   "tags": [
@@ -2782,7 +2782,7 @@
   "name": "Autonomous Company",
   "zh": "自主公司 Agent 群",
   "repo": "MaxMiksa/Autonomous-Company",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "PC 上 24/7 运转的自主公司框架，定义十四个角色 Agent，按工作流分工研究、产出与跟进任务。",
   "tags": [
@@ -2803,7 +2803,7 @@
   "name": "Nod",
   "zh": "自带电脑个人 Agent",
   "repo": "n8n-io/nod",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "n8n 出品的开源个人 Agent，在本机浏览器里处理账单、通话准备与退订试用，动作前先向你确认。",
   "tags": [
@@ -2824,7 +2824,7 @@
   "name": "gptme",
   "zh": "终端本地工具 Agent",
   "repo": "gptme/gptme",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "终端里的个人 Agent，可写文件、跑命令、浏览网页，接入 MCP 与 ACP 工具并带护栏与自主模式。",
   "tags": [
@@ -2845,7 +2845,7 @@
   "name": "MIRIX",
   "zh": "屏幕记忆助理",
   "repo": "Mirix-AI/MIRIX",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "多 Agent 个人助理，六类记忆组件分工管理，通过屏幕观察与日常对话沉淀长期记忆，本地存储并支持检索。",
   "tags": [
@@ -2866,8 +2866,8 @@
   "name": "Biz Novel Studio",
   "zh": "长篇小说工作台",
   "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "AI 原生长篇小说系统，用 Agent、世界观与写法引擎加 RAG，从一句灵感走到分章完稿与存稿。",
   "tags": [
    "网文写作",
@@ -2887,7 +2887,7 @@
   "name": "Stream Agents",
   "zh": "Go 对话后端 SDK",
   "repo": "GetStream/Agents",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Stream 的 Go 后端 SDK，用于构建文本、语音与视频 Agent，提供会话、工具与工作流等后端能力支撑。",
   "tags": [
@@ -2908,7 +2908,7 @@
   "name": "GenericAgent",
   "zh": "精简自进化 Agent 框架",
   "repo": "lsdefine/GenericAgent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "精简自进化自主 Agent 框架，约三百行种子代码与九个原子工具，循环本体不到一百行，便于二次改造。",
   "tags": [
@@ -2928,7 +2928,7 @@
   "name": "Mission Control",
   "zh": "Agent 任务控制面",
   "repo": "builderz-labs/mission-control",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "自托管 Agent 控制面，本地 SQLite 后端，集中派发任务、查看运行、复盘失败并追踪运行花费。",
   "tags": [
@@ -2948,7 +2948,7 @@
   "name": "Nasiko",
   "zh": "Agent 开放运行时",
   "repo": "Nasiko-Labs/nasiko",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "团队 Agent 开放运行时，统一查看编码 Agent 运行情况与成本，按所选模型路由并部署治理。",
   "tags": [
@@ -2968,7 +2968,7 @@
   "name": "Antigravity SDK Python",
   "zh": "Antigravity Agent SDK",
   "repo": "google-antigravity/antigravity-sdk-python",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Antigravity 的 Python SDK，封装有状态基础设施与 Agent 循环，业务层无需自己搭建运行时。",
   "tags": [
@@ -2989,7 +2989,7 @@
   "name": "Heym",
   "zh": "自托管 Agent 运行平台",
   "repo": "heymrun/heym",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "可自托管的 Agent 系统运行时与平台，支持可视化编排、运行观测、评测与管控，接入模型、工具、MCP 与知识库。",
   "tags": [
@@ -3009,7 +3009,7 @@
   "name": "LoopForge",
   "zh": "编码交付工作流框架",
   "repo": "Tencent/LoopForge",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "腾讯出品的自托管工作区，以 LOOP 流程组织编码 Agent 交付软件，支持两种工作模式与本地/云端部署。",
   "tags": [
@@ -3029,7 +3029,7 @@
   "name": "nanocode",
   "zh": "嵌入式 Agent SDK",
   "repo": "nanocodexyz/nanocode",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Rust 编写的嵌入式 Agent SDK，单一运行时把编码能力集成进应用，供上层产品内嵌自主执行 Agent。",
   "tags": [
@@ -3049,7 +3049,7 @@
   "name": "Tutti",
   "zh": "多人多 Agent 协作空间",
   "repo": "tutti-os/tutti",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "多人多 Agent 实时协作空间，连接既有 Agent 与订阅额度，人和 Agent 在同一环境内分工协作完成项目。",
   "tags": [
@@ -3069,7 +3069,7 @@
   "name": "AgenticX",
   "zh": "统一 Agent 技术栈",
   "repo": "DemonDamon/AgenticX",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "统一 Agent 技术栈，横跨 Python 运行时、桌面端与企业侧，提供基础能力、示例与可扩展的多组件架构。",
   "tags": [
@@ -3089,7 +3089,7 @@
   "name": "Agent Teams",
   "zh": "分层团队多智能体",
   "repo": "777genius/agent-teams-ai",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "分层团队式多智能体系统，给每个成员分配角色、团队负责人统筹层级，Agent 间分工、委派、沟通并互审产出。",
   "tags": [
@@ -3109,8 +3109,8 @@
   "name": "Career Ops",
   "zh": "求职 Agent",
   "repo": "career-ops-hq/career-ops",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "开源求职 Agent，自动梳理简历、岗位匹配与投递跟进流程，辅助求职者系统化推进职位搜寻。",
   "tags": [
    "求职",
@@ -3127,8 +3127,8 @@
   "name": "DeepTutor",
   "zh": "个性化辅导 Agent",
   "repo": "HKUDS/DeepTutor",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "终身个性化辅导 Agent，围绕学习者知识画像规划讲解、练习与复盘，提供 CLI 与本地可跑的教学流程。",
   "tags": [
    "教育辅导",
@@ -3145,8 +3145,8 @@
   "name": "Easel",
   "zh": "社媒运营助手",
   "repo": "ZJU-REAL/Easel",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "面向社媒创作者的开源内容工作台，串联 Agent、账号画像、内容技能与媒体工具，完成选题、创作、发布与复盘。",
   "tags": [
    "社媒运营",
@@ -3163,7 +3163,7 @@
   "name": "Ghostwright Phantom",
   "zh": "持久桌面协作者",
   "repo": "ghostwright/phantom",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "自带一台电脑的 AI 同事，为 Agent 保留持久记忆与桌面会话，接手任务时无需每次从零交代背景。",
   "tags": [
@@ -3183,7 +3183,7 @@
   "name": "WeChat Bot",
   "zh": "多平台 IM 接入 Agent",
   "repo": "wangrongding/wechat-bot",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "个人助理",
   "summary": "基于 Wechaty 的 IM Agent，把微信、Telegram、WhatsApp 消息转给多家大模型回复。",
   "tags": [
@@ -3201,8 +3201,8 @@
   "name": "PaperDebugger",
   "zh": "论文写作多智能体",
   "repo": "PaperDebugger/paperdebugger",
-  "type": "Agent 框架",
-  "sub": "垂直 Agent",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "插件化多智能体学术写作助手，对接 Overleaf 检查论文论证与表达，给出修改建议辅助投稿打磨。",
   "tags": [
    "科研写作",
@@ -3219,7 +3219,7 @@
   "name": "eve",
   "zh": "Eve Agent 框架",
   "repo": "vercel/eve",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Vercel 开源的 Agent 框架，以文件系统为创作界面组织指令、工具、技能与定时任务，本地起终端 UI 调试。",
   "tags": [
@@ -3237,7 +3237,7 @@
   "name": "Embabel",
   "zh": "Embabel Agent",
   "repo": "embabel/embabel-agent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "JVM 上的 Agent 流编排框架，混合 LLM 提示交互、代码与领域模型，提供可复用的流程抽象。",
   "tags": [
@@ -3255,7 +3255,7 @@
   "name": "ADK for Java",
   "zh": "ADK Java",
   "repo": "google/adk-java",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "Google 官方 Java 版 Agent 开发套件，代码优先构建、评测与部署 Agent，支持工具与会话编排。",
   "tags": [
@@ -3275,7 +3275,7 @@
   "name": "LangGraph JS",
   "zh": "LangGraph JS",
   "repo": "langchain-ai/langgraphjs",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "LangGraph 的 JS 实现，以图结构构建可恢复、有状态的语言 Agent，支持节点、边与中断恢复。",
   "tags": [
@@ -3295,7 +3295,7 @@
   "name": "GitHub Agentic Workflows",
   "zh": "GH Agentic Workflows",
   "repo": "github/gh-aw",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "GitHub 官方 Agent 工作流，基于 Actions 编排任务与安全校验，issue、PR 或定时触发执行。",
   "tags": [
@@ -3313,7 +3313,7 @@
   "name": "FrontierAgent",
   "zh": "FrontierAgent",
   "repo": "ApodexAI/FrontierAgent",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "编排框架",
   "summary": "自带命令行 TUI 的 ReAct Agent 框架，提供工具调用、记忆与多步推理编排，可对接在线服务能力。",
   "tags": [
@@ -3331,7 +3331,7 @@
   "name": "AG2",
   "zh": "AG2 AgentOS",
   "repo": "ag2ai/ag2",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "AG2（原 AutoGen）开源 AgentOS，支持多 Agent 对话协作、工具调用与会话编排。",
   "tags": [
@@ -3351,7 +3351,7 @@
   "name": "BotSharp",
   "zh": "BotSharp",
   "repo": "SciSharp/BotSharp",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": ".NET 生态的开源多智能体应用框架，把大模型接入现有业务系统，编排对话、工具与插件能力。",
   "tags": [
@@ -3369,7 +3369,7 @@
   "name": "LangGraph Swarm",
   "zh": "LangGraph Swarm",
   "repo": "langchain-ai/langgraph-swarm-py",
-  "type": "Agent 框架",
+  "type": "Agent",
   "sub": "多智能体",
   "summary": "基于 LangGraph 的 Python 群集式多智能体库，Agent 间按角色动态交接任务并共享状态协作。",
   "tags": [
