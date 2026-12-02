@@ -2,7 +2,7 @@
 
 **中文优先的 AI 开源索引。** 不从「有哪些」开始，从「该用哪个」开始。
 
-12 个类型、50 个二级分类，共 **1470 条**，GitHub 仓库 star 过千、Hugging Face 模型按点赞与下载量收录。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
+12 个类型、50 个二级分类，共 **1547 条**，GitHub 仓库 star 过千、Hugging Face 模型按点赞与下载量收录。每条都带真实抓取的 star / 最后提交 / 许可，以及人工写的「已知的坑」。
 
 [在线站点](https://lawson2019.github.io/awesome-ai/) · [数据面板](https://lawson2019.github.io/awesome-ai/stats/) · [提交条目](https://github.com/lawson2019/awesome-ai/issues/new/choose)
 

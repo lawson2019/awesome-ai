@@ -1,3 +1,10 @@
+# 2026-12-02 · v9 · 1547 条（HF 模型 80 条）
+
+- 新增 **77 条** Hugging Face 开放权重模型（第三批 HF 候选 80 条，3 条与既有 GitHub 条目重复已剔除）。
+- HF 条目累计 80 条，覆盖 DeepSeek V4-Pro/V3.2、Kimi K2、Qwen3.8-2.4T、GLM-5.2、Llama 3.3、Gemma 3/4、gpt-oss、FLUX、SD3.5、Wan、LTX、Whisper、Kokoro、BGE 等官方权重。
+- 合并时统一 `alt` 为 repo 字符串并全库校验，0 条悬空。
+- 全库 **1547 条**。
+
 # 2026-12-01 · v8 · 1470 条 + Hugging Face 模型
 
 - 新增 **250 条**（第三批）：逐条独立核验 HTTP 200 / star ≥1000 / 未归档，250/250 通过，与 1217 条基线零重复。

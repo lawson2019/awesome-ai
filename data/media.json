@@ -3170,5 +3170,467 @@
    "xxlong0/Wonder3D",
    "Tencent-Hunyuan/Hunyuan3D-2"
   ]
+ },
+ {
+  "id": "flux1-dev",
+  "name": "FLUX.1 [dev]",
+  "zh": "FLUX.1 开发版",
+  "repo": "black-forest-labs/FLUX.1-dev",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "11.9B 流匹配 Transformer 文生图模型，dev 非商用许可，高分辨率写实出图。",
+  "tags": [
+   "文生图",
+   "12B",
+   "非商用",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权，需在 HF 页面同意条款后下载；flux-1-dev 非商用许可，商用需另行授权；bf16 全量权重约 24GB，建议 24GB 以上显存。",
+  "alt": [
+   "black-forest-labs/flux",
+   "stabilityai/stable-diffusion-xl-base-1.0"
+  ]
+ },
+ {
+  "id": "flux1-kontext-dev",
+  "name": "FLUX.1 Kontext [dev]",
+  "zh": "Kontext 编辑版",
+  "repo": "black-forest-labs/FLUX.1-Kontext-dev",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "11.9B 指令式图文编辑模型，dev 非商用许可，按提示改图并保留原图构图。",
+  "tags": [
+   "图生图",
+   "图像编辑",
+   "非商用",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权；与 dev 同属 flux-1-dev 非商用许可；基于 FLUX.1 权重做编辑训练，bf16 部署显存与 dev 同级。",
+  "alt": [
+   "black-forest-labs/flux",
+   "Qwen/Qwen-Image-Edit"
+  ]
+ },
+ {
+  "id": "flux2-dev",
+  "name": "FLUX.2 [dev]",
+  "zh": "FLUX.2 开发版",
+  "repo": "black-forest-labs/FLUX.2-dev",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "32.2B 新一代图像扩散模型，flux 非商用许可，覆盖文生图与图生图编辑。",
+  "tags": [
+   "文生图",
+   "32B",
+   "非商用",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权；flux-non-commercial-license 仅限研究与非商用；32B 权重体积大，单机部署需多卡或走官方量化方案。",
+  "alt": [
+   "black-forest-labs/flux",
+   "stabilityai/stable-diffusion-3.5-large"
+  ]
+ },
+ {
+  "id": "sd35-large",
+  "name": "Stable Diffusion 3.5 Large",
+  "zh": "SD3.5 大模型",
+  "repo": "stabilityai/stable-diffusion-3.5-large",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "8.15B 多文本编码器图文扩散模型，Stability 社区许可，开源旗舰文生图权重。",
+  "tags": [
+   "文生图",
+   "8B",
+   "社区许可",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权；stabilityai-ai-community 社区许可，年营收达到门槛后商用需另购授权；fp16 权重建议 24GB 显存加载。",
+  "alt": [
+   "CompVis/stable-diffusion",
+   "stabilityai/stable-diffusion-xl-base-1.0"
+  ]
+ },
+ {
+  "id": "sdxl-base-1-0",
+  "name": "SDXL 1.0 Base",
+  "zh": "SDXL 1.0 基座",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "2.57B 潜空间扩散文生图模型，OpenRAIL++ 许可，双 CLIP 编码器可配精炼器流水线。",
+  "tags": [
+   "文生图",
+   "2.6B",
+   "OpenRAIL++"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "OpenRAIL++ 条款允许商用但需遵守使用限制；fp16 变体约 6.5GB，单张 8GB 卡可跑；可再接 refiner 做两阶段高分辨率出图。",
+  "alt": [
+   "CompVis/stable-diffusion",
+   "stabilityai/stable-diffusion-3.5-large"
+  ]
+ },
+ {
+  "id": "qwen-image-edit",
+  "name": "Qwen-Image-Edit",
+  "zh": "Qwen-Image 编辑版",
+  "repo": "Qwen/Qwen-Image-Edit",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "20.4B 指令式图像编辑模型，挂接 Qwen2.5-VL 做语义控制，支持中英文字改图。",
+  "tags": [
+   "图生图",
+   "图像编辑",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；同时输入参考图与 VAE 编码，显存门槛与 Qwen-Image 同级；默认 50 步采样，编辑长图耗时偏高。",
+  "alt": [
+   "black-forest-labs/FLUX.1-Kontext-dev"
+  ]
+ },
+ {
+  "id": "kolors",
+  "name": "Kolors",
+  "zh": "可图 Kolors",
+  "repo": "Kwai-Kolors/Kolors",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "2.58B 潜空间扩散文生图模型，快手出品，中英双语语义理解与汉字渲染见长。",
+  "tags": [
+   "文生图",
+   "2.6B",
+   "商用需授权"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重供学术研究使用，商用需填写授权问卷并邮件报备；代码 Apache-2.0；推理走官方仓库脚本，diffusers 版本另见 Kolors-diffusers 仓。",
+  "alt": [
+   "QwenLM/Qwen-Image",
+   "zai-org/GLM-Image"
+  ]
+ },
+ {
+  "id": "glm-image",
+  "name": "GLM-Image",
+  "zh": "GLM-Image 绘图",
+  "repo": "zai-org/GLM-Image",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "9B 自回归生成器加 7B 扩散解码器混合架构，MIT 许可，文字与知识密集出图突出。",
+  "tags": [
+   "文生图",
+   "混合架构",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT 可商用；该架构推理优化有限，开 CPU offload 后仍需约 23GB 显存；输出边长须被 32 整除，采样默认 50 步。",
+  "alt": [
+   "QwenLM/Qwen-Image",
+   "Kwai-Kolors/Kolors"
+  ]
+ },
+ {
+  "id": "wan21-t2v-14b",
+  "name": "Wan2.1-T2V-14B",
+  "zh": "万相2.1 文生视频",
+  "repo": "Wan-AI/Wan2.1-T2V-14B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "14.3B 文生视频扩散 Transformer，Apache-2.0，支持 480P/720P 与视频内中英文字。",
+  "tags": [
+   "文生视频",
+   "14B",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；14B 推荐多卡推理，单卡需开 offload 与 t5_cpu；720P 长片段显存压力大，采样默认 50 步。",
+  "alt": [
+   "Wan-Video/Wan2.1",
+   "Tencent-Hunyuan/HunyuanVideo"
+  ]
+ },
+ {
+  "id": "wan22-ti2v-5b",
+  "name": "Wan2.2-TI2V-5B",
+  "zh": "万相2.2 文图生视频",
+  "repo": "Wan-AI/Wan2.2-TI2V-5B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "5B 稠密文图统一视频模型，高压缩 VAE，720P@24fps，单张 4090 可跑。",
+  "tags": [
+   "文生视频",
+   "图生视频",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；720P 输出 1280×704，单卡至少 24GB 显存，5 秒片约 9 分钟；80GB 卡可关闭 offload 提速。",
+  "alt": [
+   "Wan-Video/Wan2.2",
+   "Wan-AI/Wan2.1-T2V-14B"
+  ]
+ },
+ {
+  "id": "ltx-2-5",
+  "name": "LTX-2.5",
+  "zh": "LTX-2.5 音视频模型",
+  "repo": "Lightricks/LTX-2.5",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "DiT 联合音视频基础模型旗舰版，开放权重，单模型同步生成画面与对齐音频。",
+  "tags": [
+   "图生视频",
+   "音视频联合",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权；ltx-2.x 社区许可协议，商用受限需读条款；权重以单文件格式发布，本地部署前需核对官方显存与帧率要求。",
+  "alt": [
+   "Lightricks/LTX-2",
+   "Lightricks/LTX-Video"
+  ]
+ },
+ {
+  "id": "ltx-2-3",
+  "name": "LTX-2.3",
+  "zh": "LTX-2.3 音视频模型",
+  "repo": "Lightricks/LTX-2.3",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "22B DiT 音视频联合模型，社区许可，单模型同步产出视频与对齐音频。",
+  "tags": [
+   "图生视频",
+   "22B",
+   "音视频联合"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "ltx-2 社区许可协议，商用需对照 GitHub 条款；宽高须被 32 整除、帧数为 8n+1；无语音的环境音频片段质量偏低。",
+  "alt": [
+   "Lightricks/LTX-2",
+   "Lightricks/LTX-2.5"
+  ]
+ },
+ {
+  "id": "mochi-1-preview",
+  "name": "Mochi 1 Preview",
+  "zh": "Mochi 1 预览版",
+  "repo": "genmo/mochi-1-preview",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "10B 非对称扩散 Transformer 视频模型，Apache-2.0，从零训练，提示遵循与运动质量突出。",
+  "tags": [
+   "文生视频",
+   "10B",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；当前仅 480P，bf16 约 22GB 显存、全精度约 42GB；研究预览版，动画风格表现偏弱，极端运动可能出现形变。",
+  "alt": [
+   "hpcaitech/Open-Sora",
+   "zai-org/CogVideo"
+  ]
+ },
+ {
+  "id": "svd-img2vid-xt",
+  "name": "Stable Video Diffusion Image-to-Video XT",
+  "zh": "SVD 图生视频 XT",
+  "repo": "stabilityai/stable-video-diffusion-img2vid-xt",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "1.52B 图生视频扩散模型，输入首帧生成 25 帧 576×1024 视频片段。",
+  "tags": [
+   "图生视频",
+   "1.5B",
+   "社区许可"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "stable-video-diffusion 社区许可，商用需查 stability.ai/license；A100 80GB 生成约 180 秒；由 14 帧 SVD 版本微调而来。",
+  "alt": [
+   "Lightricks/LTX-Video",
+   "zai-org/CogVideo"
+  ]
+ },
+ {
+  "id": "kokoro-82m",
+  "name": "Kokoro-82M",
+  "zh": "Kokoro 轻量语音合成",
+  "repo": "hexgrad/Kokoro-82M",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "82M 参数开源 TTS，Apache-2.0，小体积低延迟，音质接近更大体量模型。",
+  "tags": [
+   "TTS",
+   "82M",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；模型卡注明训练基座参考 StyleTTS2-LJSpeech；发音人与语音包按仓内 VOICES.md 取用，CPU 即可实时推理。",
+  "alt": [
+   "hexgrad/kokoro",
+   "myshell-ai/MeloTTS-English"
+  ]
+ },
+ {
+  "id": "stable-audio-open-1-0",
+  "name": "Stable Audio Open 1.0",
+  "zh": "稳定音频 1.0",
+  "repo": "stabilityai/stable-audio-open-1.0",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "1.21B 文本到音频扩散模型，开放权重，按提示生成音乐与音效片段。",
+  "tags": [
+   "音频生成",
+   "1.2B",
+   "社区许可"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated 自动授权；stable-audio 社区许可，商用需核对条款；基于 stable-audio-tools 推理栈，显存占用随音频时长上升。",
+  "alt": []
+ },
+ {
+  "id": "xtts-v2",
+  "name": "XTTS-v2",
+  "zh": "XTTS v2 语音克隆",
+  "repo": "coqui/XTTS-v2",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "多语言语音合成与克隆模型，6 秒参考音频跨语种复刻音色，支持 17 种语言 24kHz。",
+  "tags": [
+   "TTS",
+   "语音克隆",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Coqui 公共模型许可（CPML），非 OSI 标准开源，商用前需读条款；克隆音色受参考音频授权约束；推理依赖 coqui TTS 代码栈。",
+  "alt": [
+   "myshell-ai/MeloTTS-English",
+   "OpenBMB/VoxCPM"
+  ]
+ },
+ {
+  "id": "parler-tts-mini-v0-1",
+  "name": "Parler-TTS Mini v0.1",
+  "zh": "Parler TTS 迷你",
+  "repo": "parler-tts/parler_tts_mini_v0.1",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "647M 提示词可控 TTS，Apache-2.0，用文本描述音色、语速、音高与背景噪声。",
+  "tags": [
+   "TTS",
+   "647M",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 可商用；仅英文，训练数据来自 MLS 与标注版 LibriTTS-R；推理需 parler-tts 库，不自带跨说话人克隆能力。",
+  "alt": [
+   "huggingface/parler-tts",
+   "OpenBMB/VoxCPM"
+  ]
+ },
+ {
+  "id": "melotts-english",
+  "name": "MeloTTS English",
+  "zh": "MeloTTS 英文",
+  "repo": "myshell-ai/MeloTTS-English",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "多语言 TTS 库的英文发音模型，MIT 许可，CPU 即可做实时语音合成。",
+  "tags": [
+   "TTS",
+   "MIT",
+   "端侧可跑"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT 可商用；仓内仅 checkpoint.pth 权重，推理需配合 MeloTTS 代码库；英文含多种口音，中文等语种在对应语言分仓发布。",
+  "alt": [
+   "hexgrad/kokoro",
+   "parler-tts/parler_tts_mini_v0.1"
+  ]
+ },
+ {
+  "id": "trellis2-4b",
+  "name": "TRELLIS.2-4B",
+  "zh": "TRELLIS.2 重建",
+  "repo": "microsoft/TRELLIS.2-4B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "4B 流匹配 Transformer 图生 3D 模型，O-Voxel 稀疏体素表示，输出带 PBR 材质网格。",
+  "tags": [
+   "图生 3D",
+   "4B",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT 可商用；需 24GB 以上显存，仅在 Linux 环境验证；1536³ 体素在 H100 约 60 秒，支持透明与半透明材质。",
+  "alt": [
+   "microsoft/TRELLIS",
+   "Tencent-Hunyuan/Hunyuan3D-2"
+  ]
+ },
+ {
+  "id": "triposr",
+  "name": "TripoSR",
+  "zh": "TripoSR 3D 重建",
+  "repo": "stabilityai/TripoSR",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "单图前馈 3D 重建模型，LRM 架构改进版，Stability 与 Tripo AI 联合开发。",
+  "tags": [
+   "图生 3D",
+   "前馈",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT 可商用；前馈单次前向出网格，速度快但细节上限低于扩散式方案；训练数据来自 Objaverse 增强渲染集。",
+  "alt": [
+   "VAST-AI-Research/TripoSG",
+   "microsoft/TRELLIS"
+  ]
  }
 ]
