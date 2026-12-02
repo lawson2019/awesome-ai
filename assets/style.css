@@ -207,6 +207,8 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
   color:var(--dim);padding-top:6px;
 }
 .chips{display:flex;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%}
+#subchips{gap:4px}
+#subchips .chip{padding:5px 6px}
 .chip{
   font-family:var(--font-px);font-size:11px;color:var(--body);
   border:2px solid var(--line);background:#0e111b;padding:5px 9px;

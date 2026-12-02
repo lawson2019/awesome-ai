@@ -81,7 +81,7 @@
   "zh": "开源 AI 编辑器",
   "repo": "voideditor/void",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "VS Code 分支，内置补全和 Agent 模式，可以完全接本地模型跑。",
   "tags": [
    "编辑器",
@@ -142,7 +142,7 @@
   "zh": "人审控制面",
   "repo": "humanlayer/humanlayer",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "编码 Agent 的团队协作控制面，任务、会话与审批统一管理。",
   "tags": [
    "人审",
@@ -224,7 +224,7 @@
   "zh": "本地 Agent 控制台",
   "repo": "zeronsh/zeron",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "本地优先桌面控制台，统一驾驶 Claude Code、Codex、Cursor 等多套 Agent。",
   "tags": [
    "控制台",
@@ -365,7 +365,7 @@
   "zh": "云端桌面 IDE 框架",
   "repo": "eclipse-theia/theia",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "可扩展的云与桌面 IDE 框架，Theia AI 扩展提供 Agent 编码能力，兼容 VS Code 插件。",
   "tags": [
    "IDE 框架",
@@ -426,7 +426,7 @@
   "zh": "智能编码 IDE",
   "repo": "JetBrains/thinkrail",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "围绕 pi 编码 Agent 的桌面 IDE，分工作树会话、规格图谱与子代理编排，成本可回溯。",
   "tags": [
    "桌面 IDE",
@@ -771,7 +771,7 @@
   "zh": "多端 Agent 工作区",
   "repo": "openBitFun/OpenBitFun",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "开源 Agent 工作区桌面/移动端，四种 Harness 模式分工，支持跨设备远程驾驶会话。",
   "tags": [
    "桌面工作区",
@@ -937,7 +937,7 @@
   "zh": "开源全功能编码平台",
   "repo": "Kilo-Org/kilocode",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "开源的 Agentic 工程平台，终端与界面内规划、改码、跑测试，多模型可切。",
   "tags": [
    "编码 Agent",
@@ -1046,7 +1046,7 @@
   "zh": "编码代理控制面",
   "repo": "pingdotgg/t3code",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "本机统一界面控制 Claude Code、Codex、Cursor 等多家代理，桌面网页手机同一线程接力。",
   "tags": [
    "多代理",
@@ -1156,7 +1156,7 @@
   "zh": "多代理编排台",
   "repo": "getpaseo/paseo",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "桌面与手机端编排多个编码代理并行干活，统一查看任务、分支与评审状态。",
   "tags": [
    "多代理",
@@ -1310,7 +1310,7 @@
   "zh": "Claude Code 桌面台",
   "repo": "winfunc/opcode",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "Tauri 桌面 GUI 管理 Claude Code 会话与自定义代理，带用量统计、MCP 管理与时间线检查点。",
   "tags": [
    "桌面 GUI",
@@ -1376,7 +1376,7 @@
   "zh": "开源代理协作台",
   "repo": "iOfficeAI/AionUi",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "跨平台开源 Cowork 桌面应用，内置代理、零配置接任意 Key，支持多代理、远程访问与定时自动化。",
   "tags": [
    "桌面应用",
@@ -1420,7 +1420,7 @@
   "zh": "开源模型 Agent IDE",
   "repo": "stagewise-io/stagewise",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "面向开源模型的 Agentic IDE，创建并编排编码代理，在编辑器内跟踪任务、变更与代理状态。",
   "tags": [
    "Agent IDE",
@@ -1640,7 +1640,7 @@
   "zh": "本地优先 AI 工作台",
   "repo": "KunAgent/Kun",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "桌面端本地优先工作台，把写代码、文档和与代理协作收在同一界面，跨 macOS/Windows/Linux。",
   "tags": [
    "本地优先",
@@ -1662,7 +1662,7 @@
   "zh": "多代理编排看板环境",
   "repo": "kdlbs/kandev",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "看板与流水线视图里并行调度多个代理，集成文件编辑、终端、浏览器预览与改动评审门禁。",
   "tags": [
    "多代理",
@@ -1684,7 +1684,7 @@
   "zh": "Rust 代理工作台",
   "repo": "thClaws/thClaws",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "单个 Rust 二进制同时提供终端与桌面代理工作区，能写代码、自动化、记忆并协调多个任务。",
   "tags": [
    "Rust",
@@ -1938,7 +1938,7 @@
   "zh": "AI 原生 IDE 框架",
   "repo": "opensumi/core",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "搭建 AI 原生 IDE 产品的框架，内置 MCP 客户端，编辑器、Electron 壳与模型接入可自行组装。",
   "tags": [
    "IDE 框架",
@@ -1959,7 +1959,7 @@
   "zh": "并发编码 IDE",
   "repo": "hanshuaikang/nezha",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "面向 AI 编程的跨平台轻量 IDE，多项目切换多路代理会话，自带终端、Worktree 与 Skill 管理。",
   "tags": [
    "多会话",
@@ -1980,7 +1980,7 @@
   "zh": "去 Electron 编码 IDE",
   "repo": "Sidenai/sidex",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "去 Electron 的 VS Code 工作台，内置编码代理与本地服务，可接 Ollama、vLLM 等本地模型。",
   "tags": [
    "轻量工作台",
@@ -2079,7 +2079,7 @@
   "zh": "代理桌面工作区",
   "repo": "vastsa/PI-Desktop",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "本地优先的模块化代理桌面工作区，把项目、代理、模型、插件与流程收进同一持久环境，模型可替换、跨平台。",
   "tags": [
    "桌面工作区",
@@ -2294,7 +2294,7 @@
   "zh": "Agent 计划评审工作台",
   "repo": "backnotprop/plannotator",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "面向编码 Agent 的计划、批注、代码评审与反馈工作台。",
   "tags": [
    "计划评审",

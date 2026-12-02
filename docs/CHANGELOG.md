@@ -1,3 +1,12 @@
+# 2026-12-03 · v15 · 区分 Harness / ADE / 编排架构
+
+- Agent 下新增 `Agent Harness`（10 条）与 `ADE / 工作台`（20 条），原 `编排框架` 改名 `编排架构`（77 条）；二级 39 → 41。
+- Harness 迁入 DeepSeek Harness、Claude Agent SDK、Strands SDK、Flue、DeerFlow、smolagents、PydanticAI、nanocode、Antigravity SDK、RocketRide；它们是单 Agent 运行外壳，不再算编排架构。
+- ADE / 工作台迁入 Stagewise、ThinkRail、OpenSumi、Void、Nezha、SideX、Kilo Code、OpenBitFun、cc-haha、Zeron、opcode、AionUi、Kun、PI-Desktop、Kandev、Theia、T3 Code、Paseo、thClaws、Plannotator；`编码与开发 Agent` 只留具体编码 Agent 与 IDE 编码插件。
+- `多智能体` 保持独立；README 与关于页补了三个概念的分界：编排架构管怎么流转，Harness 管单 Agent 怎么跑，ADE 管在哪里建/跑/审。
+- 只迁移了明确条目；编排架构里的低代码平台、记忆层、控制面没有在这次硬拆，避免为了整齐把边界项目塞错。
+- 条目总数仍 1612，id 与详情页 URL 不变。
+
 # 2026-12-02 · v14.1 · 筛选标签优化
 
 - 场景、二级分类、侧栏类型/场景的计数改为分面计数：随当前类型、场景、硬指标和搜索词实时变化；零结果标签弱化。

@@ -222,7 +222,7 @@
   "zh": "本地沙箱 Agent",
   "repo": "agent0ai/agent-zero",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "自带 Linux 工作区的开源 Agent，终端、浏览器、桌面应用都能操作。",
   "tags": [
    "桌面",
@@ -1120,7 +1120,7 @@
   "zh": "Agent 桌面工作台",
   "repo": "NanmiCoder/cc-haha",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "本地 Claude Code 工作台，管多会话 Worktree、审 Diff、自选模型。",
   "tags": [
    "桌面工作台",

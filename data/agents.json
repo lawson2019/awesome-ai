@@ -5,7 +5,7 @@
   "zh": "图式 Agent 编排",
   "repo": "langchain-ai/langgraph",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "用状态图描述 Agent，生产环境里最常被选中的编排框架。",
   "tags": [
    "编排",
@@ -66,7 +66,7 @@
   "zh": "OpenAI Agent 开发套件",
   "repo": "openai/openai-agents-python",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "官方 Agent SDK，handoff、guardrail、tracing 都给齐了。",
   "tags": [
    "官方",
@@ -87,7 +87,7 @@
   "zh": "Claude Agent 开发套件",
   "repo": "anthropics/claude-agent-sdk-python",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "Claude 官方 Agent SDK，技能、子 Agent、沙箱、权限一次给全。",
   "tags": [
    "官方",
@@ -108,7 +108,7 @@
   "zh": "极简 Agent 库",
   "repo": "huggingface/smolagents",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "HF 的极简 Agent 库，核心思路是让模型直接写 Python 代码当动作。",
   "tags": [
    "轻量",
@@ -129,7 +129,7 @@
   "zh": "类型安全 Agent 框架",
   "repo": "pydantic/pydantic-ai",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "把类型系统带进 Agent，结构化输出与依赖注入做得很干净。",
   "tags": [
    "类型安全",
@@ -171,7 +171,7 @@
   "zh": "TypeScript Agent 框架",
   "repo": "mastra-ai/mastra",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "TS 侧的 Agent 框架，工作流、RAG、评测一套带走。",
   "tags": [
    "TypeScript",
@@ -335,7 +335,7 @@
   "zh": "Google Agent 套件",
   "repo": "google/adk-python",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Google 的 Agent 开发套件，多 Agent 编排与部署一体。",
   "tags": [
    "编排",
@@ -356,7 +356,7 @@
   "zh": "LLM 应用框架",
   "repo": "langchain-ai/langchain",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "LLM 应用的老牌框架，生态最全，抽象层也最厚。",
   "tags": [
    "框架",
@@ -541,7 +541,7 @@
   "zh": "微软插件框架",
   "repo": "microsoft/semantic-kernel",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "微软的 Agent 开发框架，插件与函数调用体系成熟，主走 .NET。",
   "tags": [
    "微软",
@@ -562,7 +562,7 @@
   "zh": "深度 Agent",
   "repo": "langchain-ai/deepagents",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "LangChain 出品的深度 Agent 框架，内置子任务拆解与长期记忆。",
   "tags": [
    "深度 Agent",
@@ -583,7 +583,7 @@
   "zh": "亚马逊 Agent 套件",
   "repo": "strands-agents/harness-sdk",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "亚马逊开源的生产级 Agent SDK，Python 与 TypeScript 双语言。",
   "tags": [
    "Agent SDK",
@@ -604,7 +604,7 @@
   "zh": "MCP 工具编排",
   "repo": "lastmile-ai/mcp-agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "基于 MCP 工具协议的轻量编排层，用简单工作流模式组装 Agent。",
   "tags": [
    "MCP",
@@ -625,7 +625,7 @@
   "zh": "数据分析 Agent",
   "repo": "microsoft/TaskWeaver",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。",
   "tags": [
    "代码优先",
@@ -667,7 +667,7 @@
   "zh": "Agent 记忆层",
   "repo": "mem0ai/mem0",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Agent 记忆层，给应用挂上可持久化、可检索的上下文记忆。",
   "tags": [
    "记忆层",
@@ -688,7 +688,7 @@
   "zh": "长期记忆引擎",
   "repo": "topoteretes/cognee",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "面向 Agent 的长期记忆平台，小模型抽取并构建可检索知识。",
   "tags": [
    "记忆层",
@@ -709,7 +709,7 @@
   "zh": "可视化工作流",
   "repo": "n8n-io/n8n",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "带原生 AI 节点的可视化工作流平台，400+ 集成可自托管。",
   "tags": [
    "可视化",
@@ -730,7 +730,7 @@
   "zh": "拖拽式 Agent",
   "repo": "langflow-ai/langflow",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "拖拽式搭建与部署 Agent 和工作流，原型验证速度快。",
   "tags": [
    "可视化",
@@ -751,7 +751,7 @@
   "zh": "企业 Agent 平台",
   "repo": "dataelement/bisheng",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "国产企业级 Agent 平台，集成 Agent、工作流、知识库与桌面接入。",
   "tags": [
    "国产",
@@ -772,7 +772,7 @@
   "zh": "扣子开源版",
   "repo": "coze-dev/coze-studio",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "扣子平台核心引擎开源版，低代码可视化搭建、调试与部署 Agent。",
   "tags": [
    "国产",
@@ -793,7 +793,7 @@
   "zh": "持久化工作流",
   "repo": "triggerdotdev/trigger.dev",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "持久化执行的 Agent 与工作流运行时，失败可恢复、步骤可追溯。",
   "tags": [
    "持久化",
@@ -1396,7 +1396,7 @@
   "zh": "TS Harness",
   "repo": "withastro/flue",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "可编程 TypeScript Harness 框架，Agent 即函数，模型、沙箱、技能与工具显式组合。",
   "tags": [
    "TypeScript",
@@ -1417,7 +1417,7 @@
   "zh": "TS Agent 平台",
   "repo": "VoltAgent/voltagent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "开源 TypeScript Agent 框架，记忆、护栏、工具、语音与工作流一体，配 Ops 控制台。",
   "tags": [
    "TypeScript",
@@ -1438,7 +1438,7 @@
   "zh": "若依系 Agent 平台",
   "repo": "ageerle/ruoyi-ai",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Java 全栈企业 Agent 平台，多 Agent 协作、主管模式编排、RAG 与可视化工作流。",
   "tags": [
    "国产",
@@ -1459,7 +1459,7 @@
   "zh": "开源自动化集成",
   "repo": "activepieces/activepieces",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "类 Zapier 的开源自动化平台，连接器按类型安全 Pieces 开发，可直接暴露为 MCP。",
   "tags": [
    "自动化",
@@ -1480,7 +1480,7 @@
   "zh": "模块化 Agent 框架",
   "repo": "griptape-ai/griptape",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Python 模块化框架，Agent、管线、工作流与 RAG 抽象分层清晰，便于逐步组装。",
   "tags": [
    "Python",
@@ -1501,7 +1501,7 @@
   "zh": "多平台机器人平台",
   "repo": "langbot-app/LangBot",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "生产级 IM 机器人开发平台，把 LLM 接到微信、Telegram、飞书等聊天渠道。",
   "tags": [
    "IM 机器人",
@@ -1522,7 +1522,7 @@
   "zh": "离线 Agent 框架",
   "repo": "MervinPraison/PraisonAI",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "可完全离线运行的 Python Agent 框架，团队、工作流、记忆与工具一套带齐。",
   "tags": [
    "本地",
@@ -1543,7 +1543,7 @@
   "zh": "工作流平台前端框架",
   "repo": "bytedance/flowgram.ai",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "带画布、表单与变量作用域的工作流开发框架，帮你快速搭出自己的 AI 工作流平台。",
   "tags": [
    "可视化",
@@ -1564,7 +1564,7 @@
   "zh": "通义 Agent 框架",
   "repo": "QwenLM/Qwen-Agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "通义官方 Agent 框架，覆盖函数调用、规划、记忆、代码解释器与浏览器助手。",
   "tags": [
    "国产",
@@ -1585,7 +1585,7 @@
   "zh": "工作流可视化调试场",
   "repo": "PySpur-Dev/pyspur",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "面向 Agent 工作流的可视化迭代场，测试用例、节点交互与输出在一处调试。",
   "tags": [
    "可视化",
@@ -1606,7 +1606,7 @@
   "zh": "企业智能体平台",
   "repo": "1Panel-dev/MaxKB",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "开源企业级智能体平台，内置 RAG 知识库、工作流编排与 MCP 工具调用。",
   "tags": [
    "知识库",
@@ -1627,7 +1627,7 @@
   "zh": "Agent 工作台",
   "repo": "simstudioai/sim",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "可视化搭建、部署并监控 Agent 与工作流，原型到上线在同一工作台完成。",
   "tags": [
    "可视化",
@@ -1648,7 +1648,7 @@
   "zh": "OpenAI 编排实验件",
   "repo": "openai/swarm",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "OpenAI 出的轻量多 Agent 编排实验件，靠 Agent 间交接函数串起会话流程。",
   "tags": [
    "多Agent",
@@ -1670,7 +1670,7 @@
   "zh": "AI 公司操作系统",
   "repo": "kortix-ai/CompanyOS",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "把数据源、Agent、技能、记忆与连接器收进自有 Git 仓库，定时与事件触发并行跑 Agent。",
   "tags": [
    "编排",
@@ -1692,7 +1692,7 @@
   "zh": "团队多 Agent 引擎",
   "repo": "mdiri-ai/SoduWork",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "多 Harness 自托管团队引擎，一个 Agent 干活、另一个按验收标准评审，人签字后才收尾。",
   "tags": [
    "多Agent",
@@ -1714,7 +1714,7 @@
   "zh": "CLI Agent 编队台",
   "repo": "golutra/golutra",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Tauri 桌面端把现有编码 CLI 收进一个面板，并行执行、注入指令、跟踪日志，可存工作流模板。",
   "tags": [
    "编排",
@@ -1736,7 +1736,7 @@
   "zh": "快 Agent 开发框架",
   "repo": "evalstate/fast-agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "命令行里搭、跑、评 Agent 的轻量框架，内置子 Agent、技能注册表与 MCP/ACP/A2A 接入。",
   "tags": [
    "Agent框架",
@@ -1758,7 +1758,7 @@
   "zh": "Java LLM 应用框架",
   "repo": "langchain4j/langchain4j",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "JVM 上对齐 LangChain 的开发库，一套接口接 20+ 模型与向量库，工具调用、RAG、护栏齐全。",
   "tags": [
    "Java",
@@ -1780,7 +1780,7 @@
   "zh": "Agent 记忆操作系统",
   "repo": "MemTensor/MemOS",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "给 Agent 做长期记忆的 OS，记忆按图组织可查改，支持多模态、多知识库隔离与异步写入。",
   "tags": [
    "记忆",
@@ -1802,7 +1802,7 @@
   "zh": "Agent 上下文库",
   "repo": "volcengine/OpenViking",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "把知识、记忆和技能统一成 viking:// 虚拟文件系统，Agent 按目录检索，先读摘要再看原文。",
   "tags": [
    "上下文",
@@ -1824,7 +1824,7 @@
   "zh": "团队 Agent 记忆中枢",
   "repo": "TencentCloud/TencentDB-Agent-Memory",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "团队级记忆服务，把对话、文档、代码沉淀成聊天记忆、技能、Wiki 与代码图谱，多 Agent 共用。",
   "tags": [
    "团队记忆",
@@ -1846,7 +1846,7 @@
   "zh": "多线程团队 Agent",
   "repo": "spacedriveapp/spacebot",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "单 Rust 二进制常驻 Agent 骨架，消息线程化不阻塞，跨聊天平台共享记忆与任务队列。",
   "tags": [
    "常驻",
@@ -1868,7 +1868,7 @@
   "zh": "多 Agent 工作室",
   "repo": "EKKOLearnAI/ekko-studio",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "本地优先的桌面与 Web 工作室，串起多个 Agent 运行时，可视化编排流程并设人工审批闸门。",
   "tags": [
    "工作室",
@@ -2132,7 +2132,7 @@
   "zh": "持久 Agent 工作台",
   "repo": "nightly-labs/openbot",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "本地优先桌面工作台，给每个 Agent 独立会话与工作区，带队列、压缩、Agent 间消息与文件互传。",
   "tags": [
    "多Agent",
@@ -2154,7 +2154,7 @@
   "zh": "长程 SuperAgent",
   "repo": "bytedance/deer-flow",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "字节开源的 SuperAgent harness，编排子 Agent、记忆与沙箱，把调研、编码到产出串成长程任务。",
   "tags": [
    "编排",
@@ -2176,7 +2176,7 @@
   "zh": "本地优先记忆库",
   "repo": "MemPalace/mempalace",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "本地优先的 Agent 记忆系统，原文存储、后端可插拔，LongMemEval 上零 API 调用取得较高召回。",
   "tags": [
    "记忆",
@@ -2198,7 +2198,7 @@
   "zh": "极简 LLM 框架",
   "repo": "The-Pocket/PocketFlow",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "百行代码的极简 LLM 框架，用节点与流水线定义 Agent 流程，也支持 Agent 动态搭建子流程。",
   "tags": [
    "LLM框架",
@@ -2220,7 +2220,7 @@
   "zh": "Spring AI 阿里框架",
   "repo": "alibaba/spring-ai-alibaba",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "面向 Java 的 Agentic AI 框架，模型调用、工具、RAG 与编排按 Starter 组装。",
   "tags": [
    "Java",
@@ -2305,7 +2305,7 @@
   "zh": "Agent 应用框架",
   "repo": "BuilderIO/agent-native",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "TypeScript Agent 应用框架，能力定义为 action 并配套专用 UI，自主执行与界面渲染一套组装。",
   "tags": [
    "TypeScript",
@@ -2327,7 +2327,7 @@
   "zh": "自主 Agent 框架",
   "repo": "Upsonic/Upsonic",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Python 自主 Agent 框架，既搭传统工作流 Agent，也做带工具与监控的自主协作体。",
   "tags": [
    "Python",
@@ -2349,7 +2349,7 @@
   "zh": "JVM Agent 框架",
   "repo": "JetBrains/koog",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "JetBrains 出的 Kotlin/JVM Agent 框架，可预测地编排模型调用、工具与多步流程。",
   "tags": [
    "Kotlin",
@@ -2371,7 +2371,7 @@
   "zh": "Go 版 Agent 开发包",
   "repo": "google/adk-go",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Google ADK 的 Go 工具包，代码优先构建、评测并部署多步 AI Agent 应用。",
   "tags": [
    "Go",
@@ -2393,7 +2393,7 @@
   "zh": "讯飞 Agent 工作流平台",
   "repo": "iflytek/astron-agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "讯飞企业级 Agentic 工作流平台，可视化编排工具、知识与人审节点，商业友好可私有化。",
   "tags": [
    "企业级",
@@ -2415,7 +2415,7 @@
   "zh": "跨 Agent 记忆层",
   "repo": "EverMind-AI/EverOS",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "本地优先的跨 Agent 记忆层，Markdown 原生存储，给不同助手共享同一套长期记忆。",
   "tags": [
    "记忆层",
@@ -2437,7 +2437,7 @@
   "zh": "Agent 数字大脑",
   "repo": "Ar9av/obsidian-wiki",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "和 Agent 一起长大的数字大脑，把讨论结论沉淀成双链知识，提问时按既有认知作答。",
   "tags": [
    "记忆",
@@ -2459,7 +2459,7 @@
   "zh": "零代码 Agent 平台",
   "repo": "ModelEngine-Group/nexent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "零代码生成生产级 Agent 的平台，统一工具、技能、记忆与编排，带约束、反馈回路与控制面。",
   "tags": [
    "低代码",
@@ -2481,7 +2481,7 @@
   "zh": "事件总线 Agent 网格",
   "repo": "SolaceProducts/solace-agent-mesh",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "以事件 Broker 为中枢的 Agent 开发运行时，托管 Agent、工具调用与会话、评估与观测。",
   "tags": [
    "事件驱动",
@@ -2503,7 +2503,7 @@
   "zh": "Agent 自进化引擎",
   "repo": "EvoMap/evolver",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Agent 自进化引擎，从运行表现里沉淀记忆、技能与演化资产，过程可审计回放。",
   "tags": [
    "自进化",
@@ -2811,7 +2811,7 @@
   "zh": "TS 版 Agents SDK",
   "repo": "openai/openai-agents-js",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "OpenAI Agents SDK 的 JS/TS 实现，编排多 Agent 工作流与语音 Agent，后端可换。",
   "tags": [
    "TypeScript",
@@ -2833,7 +2833,7 @@
   "zh": "自进化研究 Agent",
   "repo": "SkyworkAI/DeepResearchAgent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "分层多 Agent 系统，用资源协议层与自进化协议层管理生命周期、版本追踪与可审计回滚的改进闭环。",
   "tags": [
    "自进化",
@@ -2855,7 +2855,7 @@
   "zh": "自进化 Agent 生态",
   "repo": "ANative-Lab/EvoAgentX",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "面向自进化 Agent 生态的框架，组织角色、记忆与演化算子，让 Agent 在运行中迭代改进自身策略。",
   "tags": [
    "自进化",
@@ -3009,7 +3009,7 @@
   "zh": "Go 对话后端 SDK",
   "repo": "GetStream/Agents",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Stream 的 Go 后端 SDK，用于构建文本、语音与视频 Agent，提供会话、工具与工作流等后端能力支撑。",
   "tags": [
    "Go",
@@ -3031,7 +3031,7 @@
   "zh": "精简自进化 Agent 框架",
   "repo": "lsdefine/GenericAgent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "精简自进化自主 Agent 框架，约三百行种子代码与九个原子工具，循环本体不到一百行，便于二次改造。",
   "tags": [
    "极简框架",
@@ -3052,7 +3052,7 @@
   "zh": "Agent 任务控制面",
   "repo": "builderz-labs/mission-control",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "自托管 Agent 控制面，本地 SQLite 后端，集中派发任务、查看运行、复盘失败并追踪运行花费。",
   "tags": [
    "控制面",
@@ -3073,7 +3073,7 @@
   "zh": "Agent 开放运行时",
   "repo": "Nasiko-Labs/nasiko",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "团队 Agent 开放运行时，统一查看编码 Agent 运行情况与成本，按所选模型路由并部署治理。",
   "tags": [
    "运行时",
@@ -3094,7 +3094,7 @@
   "zh": "Antigravity Agent SDK",
   "repo": "google-antigravity/antigravity-sdk-python",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "Antigravity 的 Python SDK，封装有状态基础设施与 Agent 循环，业务层无需自己搭建运行时。",
   "tags": [
    "Python SDK",
@@ -3116,7 +3116,7 @@
   "zh": "自托管 Agent 运行平台",
   "repo": "heymrun/heym",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "可自托管的 Agent 系统运行时与平台，支持可视化编排、运行观测、评测与管控，接入模型、工具、MCP 与知识库。",
   "tags": [
    "自托管",
@@ -3137,7 +3137,7 @@
   "zh": "编码交付工作流框架",
   "repo": "Tencent/LoopForge",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "腾讯出品的自托管工作区，以 LOOP 流程组织编码 Agent 交付软件，支持两种工作模式与本地/云端部署。",
   "tags": [
    "工作流",
@@ -3158,7 +3158,7 @@
   "zh": "嵌入式 Agent SDK",
   "repo": "nanocodexyz/nanocode",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "Rust 编写的嵌入式 Agent SDK，单一运行时把编码能力集成进应用，供上层产品内嵌自主执行 Agent。",
   "tags": [
    "Rust",
@@ -3358,7 +3358,7 @@
   "zh": "Eve Agent 框架",
   "repo": "vercel/eve",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Vercel 开源的 Agent 框架，以文件系统为创作界面组织指令、工具、技能与定时任务，本地起终端 UI 调试。",
   "tags": [
    "Agent 框架",
@@ -3377,7 +3377,7 @@
   "zh": "Embabel Agent",
   "repo": "embabel/embabel-agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "JVM 上的 Agent 流编排框架，混合 LLM 提示交互、代码与领域模型，提供可复用的流程抽象。",
   "tags": [
    "JVM",
@@ -3396,7 +3396,7 @@
   "zh": "ADK Java",
   "repo": "google/adk-java",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Google 官方 Java 版 Agent 开发套件，代码优先构建、评测与部署 Agent，支持工具与会话编排。",
   "tags": [
    "Java",
@@ -3417,7 +3417,7 @@
   "zh": "LangGraph JS",
   "repo": "langchain-ai/langgraphjs",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "LangGraph 的 JS 实现，以图结构构建可恢复、有状态的语言 Agent，支持节点、边与中断恢复。",
   "tags": [
    "LangGraph",
@@ -3438,7 +3438,7 @@
   "zh": "GH Agentic Workflows",
   "repo": "github/gh-aw",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "GitHub 官方 Agent 工作流，基于 Actions 编排任务与安全校验，issue、PR 或定时触发执行。",
   "tags": [
    "GitHub Actions",
@@ -3457,7 +3457,7 @@
   "zh": "FrontierAgent",
   "repo": "ApodexAI/FrontierAgent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "自带命令行 TUI 的 ReAct Agent 框架，提供工具调用、记忆与多步推理编排，可对接在线服务能力。",
   "tags": [
    "ReAct",
@@ -3557,7 +3557,7 @@
   "zh": "多 Agent 运行时",
   "repo": "elizaOS/eliza",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "面向社交与自主 Agent 的多 Agent 运行时，插件、记忆与链上能力齐全。",
   "tags": [
    "多Agent",
@@ -3577,7 +3577,7 @@
   "zh": "低代码 Agent 编排",
   "repo": "FlowiseAI/Flowise",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "拖拽式 LLM/Agent 流程编排，节点覆盖模型、工具、RAG 与条件分支。",
   "tags": [
    "低代码",
@@ -3597,7 +3597,7 @@
   "zh": "应用内 Agent UI 框架",
   "repo": "CopilotKit/CopilotKit",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "把 Agent 对话、工具调用与状态同步嵌进 React 应用的 UI 与运行时框架。",
   "tags": [
    "React",
@@ -3617,7 +3617,7 @@
   "zh": "TS Agent 应用底座",
   "repo": "vercel/ai",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "TypeScript 侧 Agent、工具调用与流式输出的统一 SDK，前端 Agent 应用常用底座。",
   "tags": [
    "TypeScript",
@@ -3737,7 +3737,7 @@
   "zh": "插件化 Agent 运行框架",
   "repo": "deepseek-ai/deepseek-harness",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "Agent Harness",
   "summary": "DeepSeek 官方插件化 Agent 运行框架，强调一切皆插件与可组合。",
   "tags": [
    "DeepSeek",
@@ -3757,7 +3757,7 @@
   "zh": "可成长 Agent 框架",
   "repo": "NousResearch/hermes-agent",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "Nous Research 的 Agent 框架，强调记忆、技能与随使用持续成长。",
   "tags": [
    "Agent",
@@ -3777,7 +3777,7 @@
   "zh": "团队 Agent 管理台",
   "repo": "paperclipai/paperclip",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "编排架构",
   "summary": "开源团队 Agent 管理应用，统一分配、监督与追踪多个工作 Agent。",
   "tags": [
    "Agent管理",

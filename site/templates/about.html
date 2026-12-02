@@ -31,6 +31,23 @@
     </div>
 
     <div class="block">
+      <h2>Agent 下三个容易混的二级</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        Harness、ADE 和编排架构不是一回事，站内按主用途分开归：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>编排架构</dt><dd style="text-align:left">定义 Agent / 多 Agent 怎么流转：图、角色、handoff、状态机、工作流。LangGraph、CrewAI、AutoGen、Google ADK 属于这类。</dd></div>
+          <div class="row"><dt>Agent Harness</dt><dd style="text-align:left">包在模型外面的单 Agent 运行外壳：循环、上下文、工具、权限、沙箱、会话。DeepSeek Harness、Claude Agent SDK、Strands SDK、Flue、DeerFlow 属于这类。</dd></div>
+          <div class="row"><dt>ADE / 工作台</dt><dd style="text-align:left">创建、运行、检查 Agent 的开发环境：Agentic IDE、桌面工作台、控制台。Stagewise、ThinkRail、OpenSumi、Void、Nezha、SideX 属于这类。</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        「多智能体」按角色协作组织，保持独立；「编码与开发 Agent」只放具体编码 Agent 与 IDE 编码插件，不再混入 ADE。一个项目只按主用途归一个二级，不按名字里有没有 SDK / IDE 硬分。
+      </p>
+    </div>
+
+    <div class="block">
       <h2>筛选只有三个硬指标</h2>
       <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
         类型和二级分类负责“找什么”，剩下三个硬指标负责“值不值得看”：
