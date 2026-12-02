@@ -44,7 +44,7 @@
 
 ### Agent 下三个容易混的二级
 
-- **编排架构**：定义 Agent / 多 Agent 怎么流转，重点是图、角色、handoff、状态机与工作流。LangGraph、CrewAI、AutoGen、Google ADK 属于这类。
+- **编排架构**：定义 Agent / 多 Agent 怎么流转，重点是图、角色、handoff、状态机与工作流。LangGraph、Google ADK 属于这类；CrewAI、AutoGen 归「多智能体」。
 - **Agent Harness**：包在模型外面的单 Agent 运行外壳，重点是循环、上下文、工具、权限、沙箱与会话。DeepSeek Harness、Claude Agent SDK、Strands SDK、Flue、DeerFlow 属于这类。
 - **ADE / 工作台**：创建、运行、检查 Agent 的开发环境，包含 Agentic IDE、桌面工作台与控制台。Stagewise、ThinkRail、OpenSumi、Void、Nezha、SideX 属于这类。
 
