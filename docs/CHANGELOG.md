@@ -1,21 +1,3 @@
-# 2026-12-02 · v13 · 39 二级 + 数据一致性
-
-- 二级 37 → 39：拆「评测与观测/安全与可观测」为「安全与红队」（28）与「可观测与追踪」（19）；拆「推理与训练/服务化与网关」为「推理服务与部署」（22）与「API 网关与路由」（32）。
-- 服务化杂项外迁：LibreChat → Agent/个人助理；RocketRide、Memori、Memvid → Agent/编排框架；Metaflow → 分布式与数据；Helicone、OrcaReplay → 可观测与追踪；PrivateGPT → 检索与知识/RAG 框架；Gradio、GPTCache 留在推理服务侧。
-- 统一 ASR 判据：whisper.cpp、faster-whisper、FunASR、SenseVoice，以及 ASR 优先的全栈工具 sherpa-onnx、ESPnet、GPA 共 7 条回迁「模型/语音识别」；TTS/克隆/音乐继续留在「生成媒体/语音音频」。
-- 检索基准归位：MTEB、BEIR、VectorDBBench 从 RAG 框架迁「评测与观测/评测基准」；LIT 从微调与对齐迁「可观测与追踪」。
-- 数据一致性：`meta.json` 清掉 7 条已删除条目的幽灵记录，count 1619 → 1612；`build.py` 增加 count 与条目总数、meta 与 entries 仓库集合的双重校验；`fetch_meta.py` 自动清理幽灵记录。
-- 归位后的场景同步微调：LibreChat → 工作与生活，RocketRide / Memori / Memvid → 编程开发，PrivateGPT → 研究与分析；场景变为编程 400、研究 390、工作生活 166、模型部署 172。
-- 条目总数保持 1612，id 与详情页 URL 不变。
-
-# 2026-12-02 · v12 · 1612 条 + 使用场景
-
-- 收录 **1612 条**，8 类型 / 37 二级不变，新增 7 个「使用场景」横切维度：编程开发 397、研究与分析 389、内容创作 281、模型与部署 177、工作与生活 165、学习与教学 115、数据与自动化 88。
-- 按独立评估团队的结论修正分类：internet-court-skill / guizang-ppt-skill / huashu-design / kami 归 Skill；taskweaver 归编排框架；openserp 归爬虫与采集；casdoor 归服务化与网关；skillspector / skill-evaluator 归评测与观测；dev-browser 归浏览器操作；claude-code-templates / awesome-openclaw-skills / wshobson-agents / claude-cookbooks 归清单；composio 归 MCP 开发与生态；humanlayer 归编排框架；agent-governance-toolkit / artex-global 归安全与可观测。
-- 修正数据：surya 与 surya-ocr 合并；neutts、vieneu-tts 移到语音音频；移出 appium、conductor、robotgo、spider-flow、cot-hub 等 5 条不含 AI 的通用项目，以及与 weekly 清单重复的 awesome-ai-tools。
-- 新增 **72 条**：补覆盖缺口 52 条（Open WebUI、Eliza、Flowise、LobeChat、Cherry Studio、Tabby、Kimi CLI、OpenBB、GUI Agent 基线、HumanEval / MMLU / MMMU / GAIA、ControlNet / Fooocus / InstantID / FLUX.1-schnell / 3DGS、Elasticsearch / Pathway / Quivr 等），趋势榜与主题页 20 条（CLI-Anything、Plannotator、DeepSeek Harness、Hermes Agent、REA、Paperclip、Hyperframes、Superpowers 中文版等）。
-- 场景维度接入首页筛选、URL `?scene=`、卡片角标、详情页 SPEC 与数据面板柱状图。
-
 # 2026-12-02 · v11 · 浏览器操作 / 电脑操作拆到「工具与协议」
 
 - 「浏览器操作」与「电脑操作」从 Agent 拆出，各成一个二级，归入「工具与协议」：浏览器操作 24 条、电脑操作 33 条。

@@ -5,7 +5,7 @@
   "zh": "多模型 API 聚合",
   "repo": "songquanpeng/one-api",
   "type": "推理与训练",
-  "sub": "API 网关与路由",
+  "sub": "服务化与网关",
   "summary": "把各家模型统一成 OpenAI 接口，带额度、渠道和令牌管理，国内团队用得最多。",
   "tags": [
    "网关",
@@ -17,8 +17,7 @@
   "notes": "主干更新放缓，新功能基本都在 new-api 分支上，长期项目要评估换不换。",
   "alt": [
    "Calcium-Ion/new-api"
-  ],
-  "scene": "模型与部署"
+  ]
  },
  {
   "id": "new-api",
@@ -26,7 +25,7 @@
   "zh": "One API 活跃分支",
   "repo": "Calcium-Ion/new-api",
   "type": "推理与训练",
-  "sub": "API 网关与路由",
+  "sub": "服务化与网关",
   "summary": "在 One API 上加多协议、计费和更好用的后台，社区更新快，默认选这个。",
   "tags": [
    "网关",
@@ -38,8 +37,7 @@
   "notes": "功能多导致配置项很重，升级前先备份数据库，迁移脚本偶尔要手改。",
   "alt": [
    "songquanpeng/one-api"
-  ],
-  "scene": "模型与部署"
+  ]
  },
  {
   "id": "portkey-gateway",
@@ -47,7 +45,7 @@
   "zh": "AI 网关",
   "repo": "Portkey-AI/gateway",
   "type": "推理与训练",
-  "sub": "API 网关与路由",
+  "sub": "服务化与网关",
   "summary": "统一 1600 多个模型的路由、回退、缓存和重试，OpenAI 协议直接兼容。",
   "tags": [
    "网关",
@@ -57,8 +55,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "高级可观测和 guardrails 在云版，开源自托管只覆盖基础转发能力。",
-  "alt": [],
-  "scene": "模型与部署"
+  "alt": []
  },
  {
   "id": "higress",
@@ -66,7 +63,7 @@
   "zh": "阿里 AI 网关",
   "repo": "alibaba/higress",
   "type": "推理与训练",
-  "sub": "API 网关与路由",
+  "sub": "服务化与网关",
   "summary": "基于 Envoy 的云原生网关，能代理大模型流量并做 token 限流、语义缓存。",
   "tags": [
    "网关",
@@ -76,16 +73,15 @@
   "host": "yes",
   "doclang": "中文",
   "notes": "整套是 K8s 加 Envoy 体系，没有集群的小团队接进来偏重，不如轻量网关。",
-  "alt": [],
-  "scene": "模型与部署"
+  "alt": []
  },
  {
   "id": "helicone",
   "name": "Helicone",
   "zh": "LLM 可观测网关",
   "repo": "Helicone/helicone",
-  "type": "评测与观测",
-  "sub": "可观测与追踪",
+  "type": "推理与训练",
+  "sub": "服务化与网关",
   "summary": "改一行 base_url 就记录请求、成本、延迟，还带缓存和会话追踪。",
   "tags": [
    "可观测",
@@ -95,8 +91,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "自托管要 ClickHouse，数据量一大运维成本就上来了，先算存储。",
-  "alt": [],
-  "scene": "模型与部署"
+  "alt": []
  },
  {
   "id": "agent-router",
@@ -104,7 +99,7 @@
   "zh": "AI 模型网关",
   "repo": "theagentrouter/agent-router",
   "type": "推理与训练",
-  "sub": "API 网关与路由",
+  "sub": "服务化与网关",
   "summary": "Envoy 生态的 AI 流量控制面，OpenAI 兼容入口统一路由多家模型，带配额、限流与故障转移。",
   "tags": [
    "网关",
@@ -116,7 +111,6 @@
   "notes": "自身不带推理引擎，必须外接 vLLM、Ollama 等后端；刚从 Envoy 迁出更名，文档与版本仍在切换。",
   "alt": [
    "berriai/litellm"
-  ],
-  "scene": "模型与部署"
+  ]
  }
 ]

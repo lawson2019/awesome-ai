@@ -1,0 +1,92 @@
+# 2026-12-02 · v13.1 · 侧栏按场景浏览
+
+- 首页侧栏增加「按类型 / 按场景」双视图：类型视图保留 8 类导航，场景视图列出 7 个使用场景与计数。
+- 场景视图点选场景会清空类型/二级，切到纯场景浏览；切回类型视图后，场景筛选保留，可继续叠加类型与质量条件。
+- 顶部场景 chips 与侧栏联动；URL 仍用 `?scene=` 表达场景，移动端侧栏改为「标签行 + 单行横滑」。
+- 场景图标补齐；390px 移动端无横向溢出，当前选中项自动滚入视野。
+
+# 2026-12-02 · v13 · 39 二级 + 数据一致性
+
+- 二级 37 → 39：拆「评测与观测/安全与可观测」为「安全与红队」（28）与「可观测与追踪」（19）；拆「推理与训练/服务化与网关」为「推理服务与部署」（22）与「API 网关与路由」（32）。
+- 服务化杂项外迁：LibreChat → Agent/个人助理；RocketRide、Memori、Memvid → Agent/编排框架；Metaflow → 分布式与数据；Helicone、OrcaReplay → 可观测与追踪；PrivateGPT → 检索与知识/RAG 框架；Gradio、GPTCache 留在推理服务侧。
+- 统一 ASR 判据：whisper.cpp、faster-whisper、FunASR、SenseVoice，以及 ASR 优先的全栈工具 sherpa-onnx、ESPnet、GPA 共 7 条回迁「模型/语音识别」；TTS/克隆/音乐继续留在「生成媒体/语音音频」。
+- 检索基准归位：MTEB、BEIR、VectorDBBench 从 RAG 框架迁「评测与观测/评测基准」；LIT 从微调与对齐迁「可观测与追踪」。
+- 数据一致性：`meta.json` 清掉 7 条已删除条目的幽灵记录，count 1619 → 1612；`build.py` 增加 count 与条目总数、meta 与 entries 仓库集合的双重校验；`fetch_meta.py` 自动清理幽灵记录。
+- 归位后的场景同步微调：LibreChat → 工作与生活，RocketRide / Memori / Memvid → 编程开发，PrivateGPT → 研究与分析；场景变为编程 400、研究 390、工作生活 166、模型部署 172。
+- 条目总数保持 1612，id 与详情页 URL 不变。
+
+# 2026-12-02 · v12 · 1612 条 + 使用场景
+
+- 收录 **1612 条**，8 类型 / 37 二级不变，新增 7 个「使用场景」横切维度：编程开发 397、研究与分析 389、内容创作 281、模型与部署 177、工作与生活 165、学习与教学 115、数据与自动化 88。
+- 按独立评估团队的结论修正分类：internet-court-skill / guizang-ppt-skill / huashu-design / kami 归 Skill；taskweaver 归编排框架；openserp 归爬虫与采集；casdoor 归服务化与网关；skillspector / skill-evaluator 归评测与观测；dev-browser 归浏览器操作；claude-code-templates / awesome-openclaw-skills / wshobson-agents / claude-cookbooks 归清单；composio 归 MCP 开发与生态；humanlayer 归编排框架；agent-governance-toolkit / artex-global 归安全与可观测。
+- 修正数据：surya 与 surya-ocr 合并；neutts、vieneu-tts 移到语音音频；移出 appium、conductor、robotgo、spider-flow、cot-hub 等 5 条不含 AI 的通用项目，以及与 weekly 清单重复的 awesome-ai-tools。
+- 新增 **72 条**：补覆盖缺口 52 条（Open WebUI、Eliza、Flowise、LobeChat、Cherry Studio、Tabby、Kimi CLI、OpenBB、GUI Agent 基线、HumanEval / MMLU / MMMU / GAIA、ControlNet / Fooocus / InstantID / FLUX.1-schnell / 3DGS、Elasticsearch / Pathway / Quivr 等），趋势榜与主题页 20 条（CLI-Anything、Plannotator、DeepSeek Harness、Hermes Agent、REA、Paperclip、Hyperframes、Superpowers 中文版等）。
+- 场景维度接入首页筛选、URL `?scene=`、卡片角标、详情页 SPEC 与数据面板柱状图。
+
+# 2026-12-02 · v11 · 浏览器操作 / 电脑操作拆到「工具与协议」
+
+- 「浏览器操作」与「电脑操作」从 Agent 拆出，各成一个二级，归入「工具与协议」：浏览器操作 24 条、电脑操作 33 条。
+- 顺带纠正少数放进来的通用 Agent：Agent Zero、Memoh、OpenAgent、cc-haha 回到 Agent 对应二级；autoMate 归 MCP 服务；Crawlee、闲鱼监控归爬虫与采集。
+- Agent 357 → 297；工具与协议 258 → 318；全库仍 1547 条，二级 36 → 37。
+
+# 2026-12-02 · v10 · 分类重构为 8 类
+
+- 类型 12 → 8：**模型 / Agent / 工具与协议 / 检索与知识 / 推理与训练 / 评测与观测 / 生成媒体 / 清单**。
+- **Agent** 吸收原「Agent 框架」「浏览器与操作」「开发工具」中的 Agent 形态：编排 75、多智能体 34、个人助理 29、编码与开发 Agent 91、浏览器与电脑操作 64、移动端 Agent 17、垂直与办公 Agent 47，共 357 条。
+- MCP 与 Skill 合并为「工具与协议」，爬虫与采集从浏览器类挪入（22 条）；推理与网关、训练微调合并为「推理与训练」。
+- 二级分类 50 → 36；条目 id 与详情页 URL 不变。
+- 全库 1547 条，`scripts/migrate_v4.py` 可重复执行。
+
+# 2026-12-02 · v10 · 分类重构为 8 类
+
+- 12 类型 / 50 二级 → **8 类型 / 35 二级**。
+- 把散在「Agent 框架 / 浏览器与操作 / 开发工具」里的 Agent 类项目合并为 **Agent**（379 条）：编排 75、多智能体 34、个人助理 29、编码与开发 Agent 91（编码 Agent 46 + AI IDE 15 + ADE 30）、浏览器与电脑操作 64、移动端与采集 39、垂直与办公 47。
+- MCP 与 Skill 合并为 **工具与协议**（236）；推理与网关、训练微调合并为 **推理与训练**（200）；检索增强改名 **检索与知识**；「清单」二级收成 3 个。
+- 迁移 1125 条，0 条非法类型；条目 id 与详情页 URL 不变。
+
+# 2026-12-02 · v9 · 1547 条（HF 模型 80 条）
+
+- 新增 **77 条** Hugging Face 开放权重模型（第三批 HF 候选 80 条，3 条与既有 GitHub 条目重复已剔除）。
+- HF 条目累计 80 条，覆盖 DeepSeek V4-Pro/V3.2、Kimi K2、Qwen3.8-2.4T、GLM-5.2、Llama 3.3、Gemma 3/4、gpt-oss、FLUX、SD3.5、Wan、LTX、Whisper、Kokoro、BGE 等官方权重。
+- 合并时统一 `alt` 为 repo 字符串并全库校验，0 条悬空。
+- 全库 **1547 条**。
+
+# 2026-12-01 · v8 · 1470 条 + Hugging Face 模型
+
+- 新增 **250 条**（第三批）：逐条独立核验 HTTP 200 / star ≥1000 / 未归档，250/250 通过，与 1217 条基线零重复。
+- 新增 **Hugging Face 条目支持**：模型条目可无 GitHub 仓库，`source: hf`，元数据走 HF API（点赞 / 下载量 / 最后更新 / 许可），卡片显示 ♥，详情页显示下载量与模型卡直链。
+- 首批 HF 模型：DeepSeek-V4.1-Flash、Kimi K3、Qwen3.8-27B（均按模型卡核实参数与许可）。
+- 全库 **1470 条**；`fetch_meta.py` 跳过 HF 条目并保留其元数据，新增 `fetch_hf.py` 专抓 HF。
+
+# 2026-12-01 · v7 · 扩到 1217 条
+
+- 新增 **249 条**（第二批）：候选池 6,489 → 逐条核验 1,307 → 收录 249，全部 star ≥1000、HTTP 200、未归档，与 968 条基线零重复。
+- 全库 **1217 条**，12 类型 / 50 二级分类；Logo 覆盖全部 owner，`meta.json` 覆盖 1217。
+- 修数据：`alt` 备选引用统一按 repo 匹配并全量校验，1217 条中 1076 条有有效备选，0 条悬空。
+- 修摘要：36 条超过 58 字的摘要压到 58 字内，其中 10 条重新撰写；全库 0 条超长。
+- 性能：卡片加 `content-visibility:auto`（首屏只渲染可见区域），清掉已废弃的状态徽章 CSS。
+
+# 2026-12-01 · v6 · 扩到 968 条
+
+- 新增 **245 条**（第一批）：候选池 5,625 → 逐条核验 1,242 → 收录 245，全部 star ≥1000、HTTP 200、未归档。
+- 全库 **968 条**，12 类型 / 50 二级分类；Logo 覆盖 751/751 个 owner。
+- 剔除 5 条与存量重复的候选（a2a、new-api、one-api、higress、helicone），未计入。
+- 新增 `scripts/fetch_meta_inc.py`：只补 meta 缺失仓库，245 个约 4 分钟，失败自动重试一轮。
+- 榜单（日/周/月）暂停推进，`d1/d7/d30` 仍为空。
+
+# 2026-12-01 更新
+
+- 条目扩到 **723**：新增 385 条，全部 star ≥1000、仓库可访问、未归档、与原 338 条零重复。
+- 分类体系升到 v3：拆开臃肿的「Agent 协议」——**MCP**（服务 / 开发 / 生态）与 **Skill 与协议** 各自成类；「AI 网关」并入「推理与网关」。12 个类型、50 个二级分类。
+- 删掉「生产 / 有坑 / 观察 / 归档」标签：卡片、详情页、数据面板全部移除，改成陈述事实（star、最后提交、许可、坑）。
+- 筛选换成客观口径：**近 30 天更新 / 1 万星以上 / 上过榜 TOP 30**；收录门槛降到 **1000 star**。
+- 移动端标题自适应，不再被裁；版本号 v3.0。
+
+# 2026-11-30 更新
+
+- 条目从 131 扩到 **338**：新增 207 个仓库，全部联网核验（仓库可访问、无归档、star 达标）。
+- 信息架构定格为 12 个类型 + 二级分类；筛选只留「生产可用 / 2 万星以上 / 上过日周月增速榜 TOP 30」。
+- 每条项目加了 Logo（构建时抓 GitHub 头像，缺失回落内置图标）。
+- 开源模型条目直挂 Hugging Face / ModelScope 权重入口。
+- 档案页有了 star 的 7 日 / 30 日变化，数据面板出日榜、周榜、月榜 TOP 30。
+- 修了 `fetch_meta.py` 把 `data/history.json` 当条目读取的问题。

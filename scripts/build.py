@@ -18,7 +18,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from taxonomy import HOST_LABEL, SCENES, SCENE_DESC, SUBS, SUB_ICON, TYPES, normalize
+from taxonomy import HOST_LABEL, SUBS, SUB_ICON, TYPES, normalize
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -88,9 +88,6 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
     if meta_path.exists():
         payload = json.loads(meta_path.read_text(encoding="utf-8"))
         meta = payload.get("repos", {})
-        declared = payload.get("count")
-        if declared is not None and int(declared) != len(meta):
-            raise SystemExit(f"meta count mismatch: declared={declared}, repos={len(meta)}")
         generated = payload.get("generated_at", generated)
 
     today = datetime.fromisoformat(generated).date()
@@ -120,7 +117,7 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             likes = m.get("likes") if is_hf else None
             downloads = m.get("downloads") if is_hf else None
             row.update(
-                type=etype, sub=sub, scene=item.get("scene") or "工作与生活", fresh=(age <= 30),
+                type=etype, sub=sub,fresh=(age <= 30),
                 stars=stars,
                 likes=likes,
                 downloads=downloads,
@@ -149,17 +146,10 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             row["d30"] = (row["stars"] - base30[row["repo"]]) if (row["stars"] is not None and row["repo"] in base30) else None
             row["search"] = " ".join(
                 [row["name"], row.get("zh", ""), row.get("summary", ""), row.get("notes", ""),
-                 row.get("type", ""), row.get("sub", ""), row.get("scene", ""), row.get("repo", ""),
+                 row.get("type", ""), row.get("sub", ""), row.get("repo", ""),
                  " ".join(row.get("tags", []))]
             ).lower().replace('"', " ")
             rows.append(row)
-
-    known = {r["repo"] for r in rows}
-    missing = known - set(meta)
-    stale = set(meta) - known
-    if missing or stale:
-        detail = f"missing={sorted(missing)[:5]}, stale={sorted(stale)[:5]}"
-        raise SystemExit(f"meta entries mismatch: entries={len(rows)}, meta={len(meta)}; {detail}")
 
     # 单仓库粒度：用 meta 里上一份快照算单条增量（d7/d30 由 history 提供时更准）
     rows.sort(key=lambda r: -(r.get("metric_value") or 0))
@@ -188,7 +178,6 @@ def main() -> int:
 
     type_counts = {t: sum(1 for r in rows if r["type"] == t) for t in TYPES}
     sub_counts = {t: {s: sum(1 for r in rows if r["type"] == t and r["sub"] == s) for s in SUBS[t]} for t in TYPES}
-    scene_counts = {s: sum(1 for r in rows if r["scene"] == s) for s in SCENES}
     fresh_count = sum(1 for r in rows if r["fresh"])
     activity = [
         ("近 30 天有提交", sum(1 for r in rows if r["age"] <= 30)),
@@ -241,9 +230,6 @@ def main() -> int:
         sub_icon=SUB_ICON,
         type_counts=type_counts,
         sub_counts=sub_counts,
-        scenes=SCENES,
-        scene_desc=SCENE_DESC,
-        scene_counts=scene_counts,
         fresh_count=fresh_count,
         high_star=high_star,
         high_star_line=HIGH_STAR // 1000,
@@ -295,7 +281,6 @@ def main() -> int:
             total_stars=sum(r.get("stars") or 0 for r in rows),
             fresh=sum(1 for r in rows if r["age"] <= 30),
             type_bars=bars([(t, type_counts[t]) for t in TYPES if type_counts[t]]),
-            scene_bars=bars([(sc, scene_counts[sc]) for sc in SCENES if scene_counts[sc]]),
             activity_bars=bars(activity, color_map={"近 30 天有提交": "#b8f45f", "30–180 天": "#5ee7ff", "半年以上": "#ffc857"}),
             license_bars=bars([(lic_label(k), v) for k, v in sorted(lic_counts.items(), key=lambda kv: -kv[1])[:8]]),
             top_bars=bars([(r["name"], r["stars"] or 0) for r in top]),

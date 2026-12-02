@@ -53,16 +53,6 @@
         </div>
         {% endfor %}
       </div>
-      <div class="panel">
-        <h2>按使用场景</h2>
-        {% for row in scene_bars %}
-        <div class="bar-row">
-          <div class="bar-label">{{ row.label }}</div>
-          <div class="bar"><i style="width:{{ row.pct }}%;background:{{ row.color }}"></i></div>
-          <div class="bar-val">{{ row.value }}</div>
-        </div>
-        {% endfor %}
-      </div>
     </div>
 
     <div class="stat-grid">

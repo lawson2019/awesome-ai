@@ -17,8 +17,7 @@
   "notes": "灵活换来的心智负担，简单任务会显得重。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "crewai",
@@ -37,8 +36,7 @@
   "notes": "复杂分支与错误恢复不如图模型可控。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "autogen",
@@ -57,8 +55,7 @@
   "notes": "处在向 Agent Framework 合并的迁移期，教程容易对不上代码。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "openai-agents",
@@ -78,8 +75,7 @@
   "notes": "深度绑定 OpenAI 生态，换模型要适配。",
   "alt": [
    "anthropics/claude-agent-sdk-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "claude-agent-sdk",
@@ -99,8 +95,7 @@
   "notes": "能力与 Claude 生态强绑定，换模型基本要重写。",
   "alt": [
    "openai/openai-agents-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "smolagents",
@@ -120,8 +115,7 @@
   "notes": "代码执行必须配沙箱，安全边界要自己兜。",
   "alt": [
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "pydantic-ai",
@@ -141,8 +135,7 @@
   "notes": "生态比 LangGraph 小，复杂编排要自己补。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agno",
@@ -162,8 +155,7 @@
   "notes": "迭代很快，API 偶有破坏性变更。",
   "alt": [
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "mastra",
@@ -180,8 +172,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "JS 生态，Python 团队慎入。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "openhands",
@@ -201,8 +192,7 @@
   "notes": "资源消耗大，任务成功率仍高度依赖底层模型。",
   "alt": [
    "cline/cline"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "aider",
@@ -222,8 +212,7 @@
   "notes": "偏改现有代码，不适合从零生成大项目。",
   "alt": [
    "cline/cline"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "cline",
@@ -242,8 +231,7 @@
   "notes": "长任务容易跑偏，token 消耗要盯紧。",
   "alt": [
    "All-Hands-AI/OpenHands"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "opencode",
@@ -263,8 +251,7 @@
   "notes": "仓库地址迁移过，认准新地址。",
   "alt": [
    "google-gemini/gemini-cli"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "gemini-cli",
@@ -284,8 +271,7 @@
   "notes": "免费额度与配额策略变化频繁。",
   "alt": [
    "sst/opencode"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "codex",
@@ -305,8 +291,7 @@
   "notes": "与 ChatGPT 订阅绑定较深。",
   "alt": [
    "cline/cline"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "goose",
@@ -326,8 +311,7 @@
   "notes": "中文资料少，生态仍在早期。",
   "alt": [
    "cline/cline"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "adk-python",
@@ -347,8 +331,7 @@
   "notes": "文档更新快于示例代码。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langchain",
@@ -368,8 +351,7 @@
   "notes": "新项目建议直接用 LangGraph，别从链式 API 起步。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agentgpt",
@@ -389,8 +371,7 @@
   "notes": "更新基本停了，任务一长就跑偏，只能当 Demo 看，别接生产。",
   "alt": [
    "khoj-ai/khoj"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "khoj",
@@ -408,8 +389,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "索引质量和文档格式强相关，PDF 表格多的库效果会明显掉。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "autogpt",
@@ -428,8 +408,7 @@
   "notes": "平台与模板体量重，真实业务要自己拆工作流；部分市场模板依赖官方托管环境。",
   "alt": [
    "FoundationAgents/OpenManus"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "metagpt",
@@ -449,8 +428,7 @@
   "notes": "角色协作演示味重，长程工程的错误恢复与真实代码落地能力偏弱。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "chatdev",
@@ -470,8 +448,7 @@
   "notes": "基于论文的流程模拟，真实仓库交付与工程维护能力有限，不建议直接上生产。",
   "alt": [
    "FoundationAgents/MetaGPT"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agentscope",
@@ -491,8 +468,7 @@
   "notes": "框架偏研究原型，生产级部署、权限与监控文档不如商业平台齐全。",
   "alt": [
    "camel-ai/camel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "camel",
@@ -512,8 +488,7 @@
   "notes": "研究导向，生产所需的记忆、观测与工具链要自己补，示例偏论文场景。",
   "alt": [
    "agentscope-ai/agentscope"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "xagent",
@@ -532,8 +507,7 @@
   "notes": "实验室原型，长任务规划稳定性一般，工具生态与工程化配套有限。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "semantic-kernel",
@@ -553,8 +527,7 @@
   "notes": "主生态在 .NET/C#，Python 侧功能与更新节奏明显滞后。",
   "alt": [
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "deepagents",
@@ -574,8 +547,7 @@
   "notes": "建立在 LangChain 工具与模型适配层上，脱离该生态后收益打折。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "strands-sdk",
@@ -595,8 +567,7 @@
   "notes": "文档示例围绕 AWS Bedrock 语境，接入其他模型要自行配置凭证与适配层。",
   "alt": [
    "openai/openai-agents-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "mcp-agent",
@@ -616,8 +587,7 @@
   "notes": "迭代节奏慢于一线框架，复杂编排与生产部署的示例较少。",
   "alt": [
    "langchain-ai/deepagents"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "taskweaver",
@@ -625,7 +595,7 @@
   "zh": "数据分析 Agent",
   "repo": "microsoft/TaskWeaver",
   "type": "Agent",
-  "sub": "编排框架",
+  "sub": "垂直与办公 Agent",
   "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。",
   "tags": [
    "代码优先",
@@ -637,8 +607,7 @@
   "notes": "定位偏数据分析任务，通用对话 Agent 与多轮工具协作不是主战场。",
   "alt": [
    "microsoft/semantic-kernel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "letta",
@@ -658,8 +627,7 @@
   "notes": "记忆与工具调用强依赖模型的函数调用能力，长对话 token 随记忆增长较快。",
   "alt": [
    "mem0ai/mem0"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "mem0",
@@ -679,8 +647,7 @@
   "notes": "生产记忆后端要自备向量库与效果评测，高级分析与团队协作功能在商业版。",
   "alt": [
    "topoteretes/cognee"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "cognee",
@@ -700,8 +667,7 @@
   "notes": "记忆管线含抽取与图谱构建，小模型抽取质量不稳，部署链路偏重。",
   "alt": [
    "mem0ai/mem0"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "n8n",
@@ -721,8 +687,7 @@
   "notes": "主身份是通用工作流自动化，Agent 能力靠节点拼装；fair-code 许可，商用与白名单有条款限制。",
   "alt": [
    "langflow-ai/langflow"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langflow",
@@ -742,8 +707,7 @@
   "notes": "拖拽搭原型快，复杂业务逻辑落到代码后可维护性一般。",
   "alt": [
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "bisheng",
@@ -763,8 +727,7 @@
   "notes": "企业级组件多，部署链路长，轻量单 Agent 场景显得偏重。",
   "alt": [
    "labring/FastGPT"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "coze-studio",
@@ -784,8 +747,7 @@
   "notes": "开源版不含云端插件商店与部分托管能力，部署依赖数据库、对象存储等组件。",
   "alt": [
    "dataelement/bisheng"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "trigger-dev",
@@ -805,8 +767,7 @@
   "notes": "TypeScript 技术栈，Python 团队无法直接复用；自托管文档与示例偏少。",
   "alt": [
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "openmanus",
@@ -826,8 +787,7 @@
   "notes": "轻量复刻原型，工具与记忆从简，复杂任务落地需要二次开发。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "zeroclaw",
@@ -847,8 +807,7 @@
   "notes": "配置驱动，复杂对话流程要自己写工具与规则；文档以英文为主，社区资料少。",
   "alt": [
    "HKUDS/nanobot"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "inbox-zero",
@@ -868,8 +827,7 @@
   "notes": "AGPL-3.0 且附额外条款，商用分发需谨慎；深度绑定 Gmail/Outlook 授权，iOS 端未开源。",
   "alt": [
    "khoj-ai/khoj"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "hope-agent",
@@ -889,8 +847,7 @@
   "notes": "桌面端体验为主，headless 常驻的文档较少；自主目标跑偏时需要人工及时回收。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "nanobot",
@@ -910,8 +867,7 @@
   "notes": "渠道与插件多，长对话记忆膨胀后 token 开销要盯；配置项分散，初次梳理费时。",
   "alt": [
    "zhayujie/CowAgent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "qwenpaw",
@@ -931,8 +887,7 @@
   "notes": "偏渠道运营与定时任务，深度长程规划能力一般；技能插件生态仍在扩充。",
   "alt": [
    "agentscope-ai/agentscope"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "cowagent",
@@ -952,8 +907,7 @@
   "notes": "记忆与自进化模块偏重，隐私数据留存策略要自己配；渠道接入文档较分散。",
   "alt": [
    "HKUDS/nanobot"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "lotti",
@@ -973,8 +927,7 @@
   "notes": "单人自用体系，团队协作与外部工具集成少；GPL-3.0 许可，嵌入产品需注意传染。",
   "alt": [
    "letta-ai/letta"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "cindy",
@@ -994,8 +947,7 @@
   "notes": "模型用量仍走所接供应商账号计费；远程桌面与设备同步要开启相应权限，跨端稳定性依赖网络。",
   "alt": [
    "agent0ai/agent-zero"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "datagen",
@@ -1015,8 +967,7 @@
   "notes": "演示味较重，真实数据接入与图表口径要自己校验；分析结论需人工复核后再使用。",
   "alt": [
    "microsoft/TaskWeaver"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "tradingagents",
@@ -1034,16 +985,15 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "结论不构成投资建议，行情与新闻源质量决定输出；辩论轮次多，token 成本随深度上升。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "artex-global",
   "name": "ARTEX",
   "zh": "多 Agent 渗透测试",
   "repo": "jiwoochris/artex-global",
-  "type": "评测与观测",
-  "sub": "安全与红队",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
   "summary": "LLM 多 Agent 驱动的自主渗透测试系统，从侦察到后渗透流程化推进并生成报告。",
   "tags": [
    "安全",
@@ -1053,8 +1003,7 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "仅限授权环境使用，误扫真实目标有法律风险；工具链与靶场覆盖要自行补齐。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "gpt-researcher",
@@ -1074,8 +1023,7 @@
   "notes": "报告质量受搜索源与抓取限制，引用仍需人工核对；并行检索一多，API 账单上涨明显。",
   "alt": [
    "dzhng/deep-research"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "llm-for-zotero",
@@ -1095,8 +1043,7 @@
   "notes": "绑定 Zotero 工作流，脱离文献库价值有限；AGPL-3.0 许可，商用分发需留意条款。",
   "alt": [
    "khoj-ai/khoj"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "arbor",
@@ -1114,8 +1061,7 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "需要能跑代码实验的环境，算力与数据集自备；科研之外的通用任务适配有限。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "deep-research",
@@ -1135,8 +1081,7 @@
   "notes": "便于二次开发，但生产所需的记忆、重试与报告排版要自己补；默认工具链有限。",
   "alt": [
    "assafelovic/gpt-researcher"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "go-stock",
@@ -1156,8 +1101,7 @@
   "notes": "AI 解读不构成投资建议；行情与资讯来自第三方接口，GPLv3 协议分发与商用需注意传染条款。",
   "alt": [
    "TauricResearch/TradingAgents"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "swarms",
@@ -1177,8 +1121,7 @@
   "notes": "迭代快，API 与文档偶有错位；图加速等可选依赖要额外安装配置。",
   "alt": [
    "VRSEN/agency-swarm"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "raven",
@@ -1198,8 +1141,7 @@
   "notes": "自改进叙事重，长程自主跑演示项目 token 成本高，稳定性仍依赖底层模型。",
   "alt": [
    "kyegomez/swarms"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agency-swarm",
@@ -1219,8 +1161,7 @@
   "notes": "建立在 OpenAI Agents SDK 之上，换模型生态要适配；v0.x 到新版有迁移成本。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "aden-hive",
@@ -1240,8 +1181,7 @@
   "notes": "长任务的失败恢复与结果持久化要自己接存储；分工模式偏固定套路。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "open-multi-agent",
@@ -1261,8 +1201,7 @@
   "notes": "TS 技术栈，Python 团队无法直接复用；生产部署与高可用示例偏少。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langroid",
@@ -1282,8 +1221,7 @@
   "notes": "贡献以邀请制为主，文档偏研究项目，生产记忆与观测要自行补齐。",
   "alt": [
    "camel-ai/camel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agentuniverse",
@@ -1303,8 +1241,7 @@
   "notes": "协作模式偏模板化，要定制非常规流程需深入框架内部改造。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "lazyllm",
@@ -1324,8 +1261,7 @@
   "notes": "每环节只精选少量工具，特殊工具链要自行接入；低代码抽象下复杂分支控制力有限。",
   "alt": [
    "agentscope-ai/agentscope"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "yuxi",
@@ -1345,8 +1281,7 @@
   "notes": "初始化要外部模型 API Key，知识库与沙盒组件部署链路长；偏内部团队场景。",
   "alt": [
    "dataelement/bisheng"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "edict",
@@ -1366,8 +1301,7 @@
   "notes": "流程角色按固定剧本拆分，灵活度不如通用编排框架；演示看板可用模拟数据，真实跑通需配模型接口。",
   "alt": [
    "camel-ai/camel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "octop",
@@ -1387,8 +1321,7 @@
   "notes": "多用户权限隔离与生产部署细节需对照文档，默认配置偏个人与小团队。",
   "alt": [
    "FoundationAgents/OpenManus"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "flue",
@@ -1408,8 +1341,7 @@
   "notes": "新项目示例与踩坑资料少；Agent 即函数的范式与传统 SDK 写法差别大，上手陡。",
   "alt": [
    "anthropics/claude-agent-sdk-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "voltagent",
@@ -1429,8 +1361,7 @@
   "notes": "框架本身开源，部署、评测、成本等 Ops 能力集中在 VoltOps 控制台。",
   "alt": [
    "mastra-ai/mastra"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "ruoyi-ai",
@@ -1450,8 +1381,7 @@
   "notes": "若依系 Java 工程栈，Python 团队接入成本高；组件多，轻量单 Agent 场景偏重。",
   "alt": [
    "dataelement/bisheng"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "activepieces",
@@ -1471,8 +1401,7 @@
   "notes": "社区版 MIT，企业级功能走商业许可；连接器数量与成熟度仍不及 n8n。",
   "alt": [
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "griptape",
@@ -1492,8 +1421,7 @@
   "notes": "抽象偏保守，新 Agent 范式跟进慢于一线框架；深度定制要吃透其结构模型。",
   "alt": [
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langbot",
@@ -1513,8 +1441,7 @@
   "notes": "渠道接入受各平台风控与协议限制，部分平台需要自建号或企业资质；复杂编排仍要写插件代码。",
   "alt": [
    "coze-dev/coze-studio"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "praisonai",
@@ -1534,8 +1461,7 @@
   "notes": "发版迭代很快，API 偶有变动；合规私有等高级能力在商业早期版。",
   "alt": [
    "agno-agi/agno"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "flowgram-ai",
@@ -1555,8 +1481,7 @@
   "notes": "它是造平台的工具包，不是开箱即用的 Agent 产品；二次开发要懂前端工程。",
   "alt": [
    "langflow-ai/langflow"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "qwen-agent",
@@ -1576,8 +1501,7 @@
   "notes": "围绕 Qwen 模型能力设计，换其他模型时部分工具链要自行适配。",
   "alt": [
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "pyspur",
@@ -1597,8 +1521,7 @@
   "notes": "偏原型调试，生产部署、权限与治理能力有限；节点一多维护成本上升。",
   "alt": [
    "simstudioai/sim"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "maxkb",
@@ -1618,8 +1541,27 @@
   "notes": "平台依赖后端数据库与向量组件，私有化部署要预留运维成本；深度定制需二次开发前端。",
   "alt": [
    "labring/FastGPT"
+  ]
+ },
+ {
+  "id": "conductor",
+  "name": "Conductor",
+  "zh": "持久化工作流引擎",
+  "repo": "conductor-oss/conductor",
+  "type": "Agent",
+  "sub": "编排框架",
+  "summary": "Netflix 血统的持久化执行引擎，循环、分支、审批、重试都可追溯重放。",
+  "tags": [
+   "持久化",
+   "工作流",
+   "编排"
   ],
-  "scene": "编程开发"
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "服务端依赖 Java 运行时，持久化与可观测还要自备后端存储。",
+  "alt": [
+   "n8n-io/n8n"
+  ]
  },
  {
   "id": "simstudio",
@@ -1639,8 +1581,7 @@
   "notes": "复杂业务逻辑落到代码后可维护性一般，团队协作与部署能力云版更全。",
   "alt": [
    "langflow-ai/langflow"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "openai-swarm",
@@ -1661,8 +1602,7 @@
   "alt": [
    "microsoft/autogen",
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "companyos",
@@ -1683,8 +1623,7 @@
   "alt": [
    "coze-dev/coze-studio",
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "soduwork",
@@ -1705,8 +1644,7 @@
   "alt": [
    "crewAIInc/crewAI",
    "PySpur-Dev/pyspur"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "golutra",
@@ -1727,8 +1665,7 @@
   "alt": [
    "conductor-oss/conductor",
    "simstudioai/sim"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "fast-agent",
@@ -1749,8 +1686,7 @@
   "alt": [
    "huggingface/smolagents",
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langchain4j",
@@ -1771,8 +1707,7 @@
   "alt": [
    "langchain-ai/langchain",
    "microsoft/semantic-kernel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "memos",
@@ -1793,8 +1728,7 @@
   "alt": [
    "mem0ai/mem0",
    "letta-ai/letta"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "openviking",
@@ -1815,8 +1749,7 @@
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "tencentdb-agent-memory",
@@ -1837,8 +1770,7 @@
   "alt": [
    "mem0ai/mem0",
    "doobidoo/mcp-memory-service"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "spacebot",
@@ -1859,8 +1791,7 @@
   "alt": [
    "n8n-io/n8n",
    "activepieces/activepieces"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "ekko-studio",
@@ -1881,8 +1812,7 @@
   "alt": [
    "simstudioai/sim",
    "PySpur-Dev/pyspur"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "camel-owl",
@@ -1903,8 +1833,7 @@
   "alt": [
    "camel-ai/camel",
    "microsoft/autogen"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "devopsgpt",
@@ -1925,8 +1854,7 @@
   "alt": [
    "OpenBMB/ChatDev",
    "FoundationAgents/MetaGPT"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "astrbot",
@@ -1947,8 +1875,7 @@
   "alt": [
    "langbot-app/LangBot",
    "HKUDS/nanobot"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "nextchat",
@@ -1969,8 +1896,7 @@
   "alt": [
    "khoj-ai/khoj",
    "HKUDS/nanobot"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "leon",
@@ -1991,8 +1917,7 @@
   "alt": [
    "khoj-ai/khoj",
    "shiwenwen/hope-agent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "weclone",
@@ -2013,8 +1938,7 @@
   "alt": [
    "letta-ai/letta",
    "mem0ai/mem0"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "aichat",
@@ -2035,8 +1959,7 @@
   "alt": [
    "HKUDS/nanobot",
    "google-gemini/gemini-cli"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "nanomuse",
@@ -2057,8 +1980,7 @@
   "alt": [
    "zeroclaw-labs/zeroclaw",
    "shiwenwen/hope-agent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "opensre",
@@ -2079,8 +2001,7 @@
   "alt": [
    "microsoft/TaskWeaver",
    "SWE-agent/SWE-agent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "vibe-trading",
@@ -2101,8 +2022,7 @@
   "alt": [
    "TauricResearch/TradingAgents",
    "ArvinLovegood/go-stock"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "tradingagents-astock",
@@ -2123,8 +2043,7 @@
   "alt": [
    "TauricResearch/TradingAgents",
    "ArvinLovegood/go-stock"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "openbot",
@@ -2145,8 +2064,7 @@
   "alt": [
    "EKKOLearnAI/ekko-studio",
    "simstudioai/sim"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "deer-flow",
@@ -2167,8 +2085,7 @@
   "alt": [
    "evalstate/fast-agent",
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "mempalace",
@@ -2189,8 +2106,7 @@
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "pocketflow",
@@ -2211,8 +2127,7 @@
   "alt": [
    "huggingface/smolagents",
    "pydantic/pydantic-ai"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "spring-ai-alibaba",
@@ -2233,8 +2148,7 @@
   "alt": [
    "langchain4j/langchain4j",
    "microsoft/semantic-kernel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "rowboat",
@@ -2255,8 +2169,7 @@
   "alt": [
    "camel-ai/owl",
    "VRSEN/agency-swarm"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "wrenai",
@@ -2274,8 +2187,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "仓库按路径分 Apache/CC/AGPL 多许可；语义模型要先绑定目录建模，数据源连接器按 extras 按需安装。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "paper-orchestra",
@@ -2296,8 +2208,7 @@
   "alt": [
    "assafelovic/gpt-researcher",
    "K-Dense-AI/scientific-agent-skills"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "agent-native",
@@ -2318,8 +2229,7 @@
   "alt": [
    "mastra-ai/mastra",
    "VoltAgent/voltagent"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "upsonic",
@@ -2340,8 +2250,7 @@
   "alt": [
    "pydantic/pydantic-ai",
    "griptape-ai/griptape"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "koog",
@@ -2362,8 +2271,7 @@
   "alt": [
    "langchain4j/langchain4j",
    "microsoft/semantic-kernel"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "adk-go",
@@ -2384,8 +2292,7 @@
   "alt": [
    "openai/openai-agents-python",
    "lastmile-ai/mcp-agent"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "astron-agent",
@@ -2406,8 +2313,7 @@
   "alt": [
    "dataelement/bisheng",
    "1Panel-dev/MaxKB"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "everos",
@@ -2428,8 +2334,7 @@
   "alt": [
    "mem0ai/mem0",
    "MemPalace/mempalace"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "obsidian-wiki",
@@ -2450,8 +2355,7 @@
   "alt": [
    "volcengine/OpenViking",
    "topoteretes/cognee"
-  ],
-  "scene": "研究与分析"
+  ]
  },
  {
   "id": "nexent",
@@ -2472,8 +2376,7 @@
   "alt": [
    "coze-dev/coze-studio",
    "dataelement/bisheng"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "solace-agent-mesh",
@@ -2494,8 +2397,7 @@
   "alt": [
    "crewAIInc/crewAI",
    "VRSEN/agency-swarm"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "evolver",
@@ -2516,8 +2418,7 @@
   "alt": [
    "langchain-ai/deepagents",
    "kyegomez/swarms"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "quantdinger",
@@ -2538,8 +2439,7 @@
   "alt": [
    "TauricResearch/TradingAgents",
    "HKUDS/Vibe-Trading"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "ds-bot",
@@ -2560,8 +2460,7 @@
   "alt": [
    "VRSEN/agency-swarm",
    "open-multi-agent/open-multi-agent"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "open-executive",
@@ -2582,8 +2481,7 @@
   "alt": [
    "kortix-ai/CompanyOS",
    "VRSEN/agency-swarm"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "suparagent",
@@ -2604,8 +2502,7 @@
   "alt": [
    "VRSEN/agency-swarm",
    "rowboatlabs/rowboat"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agent-squad",
@@ -2626,8 +2523,7 @@
   "alt": [
    "langroid/langroid",
    "agentuniverse-ai/agentUniverse"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "tongyi-deepresearch",
@@ -2648,8 +2544,7 @@
   "alt": [
    "assafelovic/gpt-researcher",
    "dzhng/deep-research"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "inkos",
@@ -2670,8 +2565,7 @@
   "alt": [
    "zenstory-ai/oh-story-claudecode",
    "PenglongHuang/chinese-novelist-skill"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "aide-ml",
@@ -2692,8 +2586,7 @@
   "alt": [
    "microsoft/TaskWeaver",
    "zi-yue-1129/DATAGEN"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "medrax",
@@ -2714,8 +2607,7 @@
   "alt": [
    "RUC-NLPIR/Arbor",
    "yilewang/llm-for-zotero"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "chatbox",
@@ -2736,8 +2628,7 @@
   "alt": [
    "ChatGPTNextWeb/NextChat",
    "sigoden/aichat"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "agentic-seek",
@@ -2758,8 +2649,7 @@
   "alt": [
    "FoundationAgents/OpenManus",
    "zeroclaw-labs/zeroclaw"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "openjarvis",
@@ -2780,8 +2670,7 @@
   "alt": [
    "leon-ai/leon",
    "shiwenwen/hope-agent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "rakazo",
@@ -2802,8 +2691,7 @@
   "alt": [
    "xming521/WeClone",
    "Anil-matcha/suparagent"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "openai-agents-js",
@@ -2824,8 +2712,7 @@
   "alt": [
    "openai/openai-agents-python",
    "mastra-ai/mastra"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "skywork-deepresearch-agent",
@@ -2846,8 +2733,7 @@
   "alt": [
    "EvoMap/evolver",
    "dzhng/deep-research"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "evoagentx",
@@ -2868,8 +2754,7 @@
   "alt": [
    "EvoMap/evolver",
    "langchain-ai/deepagents"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "github-squad",
@@ -2890,8 +2775,7 @@
   "alt": [
    "VRSEN/agency-swarm",
    "2FastLabs/agent-squad"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "autonomous-company",
@@ -2912,8 +2796,7 @@
   "alt": [
    "kortix-ai/CompanyOS",
    "ForeactLabs/OpenExecutive"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "n8n-nod",
@@ -2934,8 +2817,7 @@
   "alt": [
    "Fosowl/agenticSeek",
    "FoundationAgents/OpenManus"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "gptme",
@@ -2956,8 +2838,7 @@
   "alt": [
    "sigoden/aichat",
    "open-jarvis/OpenJarvis"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "mirix",
@@ -2978,8 +2859,7 @@
   "alt": [
    "mem0ai/mem0",
    "EverMind-AI/EverOS"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "ai-novel-studio",
@@ -3000,8 +2880,7 @@
   "alt": [
    "Narcooo/inkos",
    "PenglongHuang/chinese-novelist-skill"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "stream-agents",
@@ -3022,8 +2901,7 @@
   "alt": [
    "openai/openai-agents-python",
    "huggingface/smolagents"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "generic-agent",
@@ -3043,8 +2921,7 @@
   "notes": "框架刻意保持精简，生产所需的权限隔离、记忆持久化与观测都要自行补上；官方站点外的商业合作方勿混淆。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "mission-control",
@@ -3064,8 +2941,7 @@
   "notes": "面向本地团队调度编码类运行时，跨团队权限与长期留存能力有限；花费统计依赖接入运行时回传的数据。",
   "alt": [
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "nasiko",
@@ -3085,8 +2961,7 @@
   "notes": "文档与部分能力围绕托管服务展开，自部署可用范围需对照官方说明；模型路由与账单数据要自行核对口径。",
   "alt": [
    "n8n-io/nod"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "antigravity-sdk-python",
@@ -3107,8 +2982,7 @@
   "alt": [
    "openai/openai-agents-python",
    "anthropics/claude-agent-sdk-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "heym",
@@ -3128,8 +3002,7 @@
   "notes": "平台覆盖面广意味着配置项较多，初次部署要梳理模型、工具与知识库接入；部分模块成熟度仍在快速迭代。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "loopforge",
@@ -3149,8 +3022,7 @@
   "notes": "本地模式已标注弃用，新部署更偏云端工作区；流程模板与企业内工具的打通需要按文档另行配置。",
   "alt": [
    "n8n-io/n8n"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "nanocode",
@@ -3170,8 +3042,7 @@
   "notes": "定位被产品内嵌的底层运行时，上层对话界面与业务编排仍需自行开发；周边语言绑定与文档相对有限。",
   "alt": [
    "huggingface/smolagents"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "tutti",
@@ -3191,8 +3062,7 @@
   "notes": "开源版与托管 VM 版能力有差异，部分内置应用与账号额度走托管服务；自部署可用范围以开源仓库为准。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agenticx",
@@ -3212,8 +3082,7 @@
   "notes": "组件跨桌面与企业多个层次，上手前需按架构文档厘清各模块边界；示例覆盖度随开发进度逐步完善。",
   "alt": [
    "microsoft/autogen"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "agent-teams-ai",
@@ -3233,8 +3102,7 @@
   "notes": "AGPL-3.0 许可，SaaS 或闭源分发需谨慎合规；层级越深协调开销越大，任务拆解质量直接影响产出。",
   "alt": [
    "crewAIInc/crewAI"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "career-ops",
@@ -3252,8 +3120,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "岗位信息与投递渠道依赖接入的来源，命中率受简历与岗位描述质量影响；不同地区招聘平台覆盖并不均衡。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "deeptutor",
@@ -3271,8 +3138,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "教学效果依赖模型讲解能力与错题反馈数据，学科覆盖以实验场景为主；长期画像需要持续对话积累。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "easel",
@@ -3290,8 +3156,7 @@
   "host": "partial",
   "doclang": "双语",
   "notes": "发布到具体平台需要授权对应账号，平台接口变动可能影响自动发布；账号画像与内容风格需在使用中逐步校准。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "ghostwright-phantom",
@@ -3311,8 +3176,7 @@
   "notes": "同时提供托管版与自托管路径，托管功能与额度以官网为准；长期积累的记忆与文件需自行备份与清理。",
   "alt": [
    "letta-ai/letta"
-  ],
-  "scene": "工作与生活"
+  ]
  },
  {
   "id": "wechat-bot",
@@ -3330,8 +3194,7 @@
   "host": "yes",
   "doclang": "双语",
   "notes": "个人微信扫码登录存在账号风控风险，生产环境建议优先用官方 Bot API 渠道；渠道连接稳定性随平台政策波动。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "paperdebugger",
@@ -3349,8 +3212,7 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "AGPL-3.0 许可，闭源商用需谨慎合规；修改建议需作者结合领域判断，不替代导师与审稿意见。",
-  "alt": [],
-  "scene": "工作与生活"
+  "alt": []
  },
  {
   "id": "eve-agent-framework",
@@ -3368,8 +3230,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "默认模型走内置 AI 网关，更换 Provider 需自行配置；框架聚焦本地工程结构，生产部署另接运行环境。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "embabel-agent-framework",
@@ -3387,8 +3248,7 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "框架本体可自托管，配套 hub.embabel.com 托管目录为可选；JVM 技术栈接入需对应语言生态。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "adk-java",
@@ -3408,8 +3268,7 @@
   "notes": "与官方 Python / Go ADK 同口径；企业部署的模型接入与凭据配置需按文档自行管理。",
   "alt": [
    "google/adk-python"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "langgraphjs",
@@ -3429,8 +3288,7 @@
   "notes": "与 Python 版 LangGraph 能力对齐情况以官方文档为准；图状态与持久化需自行配置存储后端。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "gh-aw-workflows",
@@ -3448,8 +3306,7 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "流程定义在仓库内，执行运行于 GitHub Actions 平台；权限与 Secrets 需按最小范围配置。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "frontier-agent",
@@ -3467,8 +3324,7 @@
   "host": "partial",
   "doclang": "英文",
   "notes": "同时提供 Apodex 在线服务，自托管范围以开源仓库为准；工具与模型接入需对照文档配置。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "ag2-agentos",
@@ -3488,8 +3344,7 @@
   "notes": "由 AutoGen 分支演进，接口与历史版本存在差异；复杂多 Agent 拓扑的稳定性需结合业务压测。",
   "alt": [
    "microsoft/autogen"
-  ],
-  "scene": "编程开发"
+  ]
  },
  {
   "id": "botsharp",
@@ -3507,8 +3362,7 @@
   "host": "yes",
   "doclang": "英文",
   "notes": "面向 .NET 技术栈落地，模型 Provider 与工具插件需按框架约定接入；文档完整度低于主流 Python 框架。",
-  "alt": [],
-  "scene": "编程开发"
+  "alt": []
  },
  {
   "id": "langgraph-swarm",
@@ -3528,267 +3382,6 @@
   "notes": "属于 LangGraph 生态的多 Agent 模式库，生产调度与状态持久化仍需自行补齐。",
   "alt": [
    "langchain-ai/langgraph"
-  ],
-  "scene": "编程开发"
- },
- {
-  "id": "open-webui",
-  "name": "Open WebUI",
-  "zh": "自托管 LLM 对话台",
-  "repo": "open-webui/open-webui",
-  "type": "Agent",
-  "sub": "个人助理",
-  "summary": "最流行的自托管 LLM 对话界面，多模型、RAG、工具与权限一应俱全。",
-  "tags": [
-   "自托管",
-   "对话界面",
-   "多模型",
-   "RAG"
-  ],
-  "host": "yes",
-  "doclang": "双语",
-  "notes": "功能多、资源占用高，生产要配鉴权。",
-  "alt": [],
-  "scene": "工作与生活"
- },
- {
-  "id": "eliza",
-  "name": "Eliza",
-  "zh": "多 Agent 运行时",
-  "repo": "elizaOS/eliza",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "面向社交与自主 Agent 的多 Agent 运行时，插件、记忆与链上能力齐全。",
-  "tags": [
-   "多Agent",
-   "运行时",
-   "插件",
-   "社交"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "生态偏加密与社交，企业场景需评估。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "flowise",
-  "name": "Flowise",
-  "zh": "低代码 Agent 编排",
-  "repo": "FlowiseAI/Flowise",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "拖拽式 LLM/Agent 流程编排，节点覆盖模型、工具、RAG 与条件分支。",
-  "tags": [
-   "低代码",
-   "可视化",
-   "LLM",
-   "工作流"
-  ],
-  "host": "yes",
-  "doclang": "双语",
-  "notes": "复杂逻辑仍要写代码，版本升级注意迁移。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "copilotkit",
-  "name": "CopilotKit",
-  "zh": "应用内 Agent UI 框架",
-  "repo": "CopilotKit/CopilotKit",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "把 Agent 对话、工具调用与状态同步嵌进 React 应用的 UI 与运行时框架。",
-  "tags": [
-   "React",
-   "Agent UI",
-   "应用集成",
-   "SDK"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "前端耦合较深，非 React 栈要另选。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "vercel-ai-sdk",
-  "name": "Vercel AI SDK",
-  "zh": "TS Agent 应用底座",
-  "repo": "vercel/ai",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "TypeScript 侧 Agent、工具调用与流式输出的统一 SDK，前端 Agent 应用常用底座。",
-  "tags": [
-   "TypeScript",
-   "SDK",
-   "流式",
-   "工具调用"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "偏应用层，复杂编排要配其他框架。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "lobe-chat",
-  "name": "LobeChat",
-  "zh": "开源聊天助手",
-  "repo": "lobehub/lobe-chat",
-  "type": "Agent",
-  "sub": "个人助理",
-  "summary": "现代开源聊天助手，多模型、插件、知识库与角色市场一体。",
-  "tags": [
-   "聊天助手",
-   "多模型",
-   "插件",
-   "知识库"
-  ],
-  "host": "yes",
-  "doclang": "双语",
-  "notes": "功能多，部署资源与配置成本不低。",
-  "alt": [],
-  "scene": "工作与生活"
- },
- {
-  "id": "cherry-studio",
-  "name": "Cherry Studio",
-  "zh": "中文桌面 AI 客户端",
-  "repo": "CherryHQ/cherry-studio",
-  "type": "Agent",
-  "sub": "个人助理",
-  "summary": "中文桌面 AI 助手客户端，聚合多模型、知识库、MCP 与写作场景。",
-  "tags": [
-   "桌面",
-   "中文",
-   "多模型",
-   "MCP"
-  ],
-  "host": "yes",
-  "doclang": "中文",
-  "notes": "桌面客户端，团队协作与权限较弱。",
-  "alt": [],
-  "scene": "工作与生活"
- },
- {
-  "id": "appagent",
-  "name": "AppAgent",
-  "zh": "手机 GUI Agent 基线",
-  "repo": "mnotgod96/AppAgent",
-  "type": "Agent",
-  "sub": "移动端 Agent",
-  "summary": "让多模态模型直接操作手机 App 的学术与工程基线，支持探索与回放。",
-  "tags": [
-   "移动端",
-   "GUI",
-   "多模态",
-   "基线"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "依赖 ADB 与模拟器，稳定性有限。",
-  "alt": [],
-  "scene": "数据与自动化"
- },
- {
-  "id": "openbb",
-  "name": "OpenBB",
-  "zh": "开源投研分析平台",
-  "repo": "OpenBB-finance/OpenBB",
-  "type": "Agent",
-  "sub": "垂直与办公 Agent",
-  "summary": "开源金融数据与研究平台，聚合行情、基本面与宏观数据，可接 AI 分析。",
-  "tags": [
-   "金融",
-   "投研",
-   "数据平台",
-   "行情"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "数据源许可各异，商用要逐项核对。",
-  "alt": [],
-  "scene": "工作与生活"
- },
- {
-  "id": "julep",
-  "name": "Julep",
-  "zh": "可持久化多 Agent 编排",
-  "repo": "Julep-ai/julep",
-  "type": "Agent",
-  "sub": "多智能体",
-  "summary": "带持久状态、可回放与定时触发的多 Agent 编排框架。",
-  "tags": [
-   "多Agent",
-   "持久化",
-   "回放",
-   "工作流"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "概念多，简单任务会显得重。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "deepseek-harness",
-  "name": "DeepSeek Harness",
-  "zh": "插件化 Agent 运行框架",
-  "repo": "deepseek-ai/deepseek-harness",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "DeepSeek 官方插件化 Agent 运行框架，强调一切皆插件与可组合。",
-  "tags": [
-   "DeepSeek",
-   "插件化",
-   "Agent运行时",
-   "官方"
-  ],
-  "host": "yes",
-  "doclang": "双语",
-  "notes": "生态较新，文档与示例在补。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "hermes-agent",
-  "name": "Hermes Agent",
-  "zh": "可成长 Agent 框架",
-  "repo": "NousResearch/hermes-agent",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "Nous Research 的 Agent 框架，强调记忆、技能与随使用持续成长。",
-  "tags": [
-   "Agent",
-   "记忆",
-   "技能",
-   "成长"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "需长期使用才体现记忆优势。",
-  "alt": [],
-  "scene": "编程开发"
- },
- {
-  "id": "paperclip",
-  "name": "Paperclip",
-  "zh": "团队 Agent 管理台",
-  "repo": "paperclipai/paperclip",
-  "type": "Agent",
-  "sub": "编排框架",
-  "summary": "开源团队 Agent 管理应用，统一分配、监督与追踪多个工作 Agent。",
-  "tags": [
-   "Agent管理",
-   "团队",
-   "协作",
-   "监督"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "偏团队流程，个人使用会重。",
-  "alt": [],
-  "scene": "工作与生活"
+  ]
  }
 ]
