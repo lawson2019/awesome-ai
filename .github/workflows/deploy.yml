@@ -23,19 +23,17 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Apply content pack (one-off, self-removing)
-        if: ${{ hashFiles('pack.url') != '' }}
+      # 一次性：删掉历史内容包机制残留的文件（不存在则跳过；失败不阻塞）
+      - name: Drop one-off artifacts
+        continue-on-error: true
         run: |
-          curl -fsSL "$(cat pack.url)" -o /tmp/pack.tgz
-          tar xzf /tmp/pack.tgz -C .
-          rm -f pack.url
-          git rm -f tun.log 2>/dev/null || true
-          git rm -rf scripts/migrate_v*.py 2>/dev/null || true
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -m "feat: v17 OG/搜索/瘦身/记忆二级/历史参考/RSS/对比/埋点/文档 [skip ci]" || echo "nothing to commit"
-          git push || echo "push skipped"
+          if [ -f pack.url ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git rm -f pack.url
+            git commit -m "chore: 移除一次性内容包文件 [skip ci]" || true
+            git push || true
+          fi
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -65,9 +63,10 @@ jobs:
         run: |
           python scripts/fetch_hf.py 2>&1 | tee /tmp/hf-fetch.log
           echo "## HF metadata" >> "$GITHUB_STEP_SUMMARY"
-          grep -o "failed=[0-9]*" /tmp/fetch_hf.log /tmp/hf-fetch.log 2>/dev/null | tail -1 >> "$GITHUB_STEP_SUMMARY"
+          grep -o "failed=[0-9]*" /tmp/hf-fetch.log | tail -1 >> "$GITHUB_STEP_SUMMARY" || true
 
       - name: Snapshot stars
+        continue-on-error: true
         run: python scripts/snapshot.py
 
       - name: Fetch project logos
@@ -87,7 +86,9 @@ jobs:
       - name: Build site
         run: python scripts/build.py
 
+      # meta / history 回写失败不影响发布（发布只看 dist）
       - name: Commit meta & history back
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -99,7 +100,9 @@ jobs:
             git push
           fi
 
+      # 只要 dist 构出来了就发布，不被前面的抓取/回写步骤拖死
       - name: Publish to gh-pages branch
+        if: ${{ always() && hashFiles('dist/index.html') != '' }}
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

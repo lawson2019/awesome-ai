@@ -76,7 +76,7 @@
         <span id="themeLabel">LIGHT</span>
       </button>
       <a class="hud-gh" href="{{ repo_url }}" target="_blank" rel="noopener" aria-label="去 GitHub 点 Star / Star on GitHub">
-        {{ ghmark() }}<span data-i18n="hud.star">STAR</span>
+        {{ ghmark() }}<span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
     <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>{{ total }}</b> · <span data-i18n="hud.updated">UPDATED</span> {{ generated_at }}</div>
@@ -104,6 +104,24 @@
 
 <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
 <script id="i18n-tax" type="application/json">{{ en|tojson }}</script>
+<script>
+/* 页头 Star 数：构建期拿不到本仓库自身 star，改为访问时向 GitHub 公共 API 取一次，
+   失败就保持「STAR」文案，不写死、不缓存、不伪造。 */
+(function () {
+  var el = document.getElementById('starCount');
+  if (!el || !window.fetch) return;
+  fetch('https://api.github.com/repos/lawson2019/awesome-ai', { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.stargazers_count !== 'number') return;
+      var n = d.stargazers_count;
+      el.textContent = n >= 1000 ? (n / 1000 >= 10 ? Math.round(n / 1000) + 'k' : (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k') : String(n);
+      el.title = 'GitHub stars: ' + n + '（访问时取值）';
+      el.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
 <script src="{{ base }}/assets/app.js" defer></script>
 {% block body_extra %}{% endblock %}
 </body>
