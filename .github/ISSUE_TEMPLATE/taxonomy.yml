@@ -1,0 +1,41 @@
+---
+name: 建议分类调整
+description: 认为某个条目归错了类型 / 二级 / 场景，建议调整归属（对应 type / sub / scene / also 字段）
+title: "[分类] 条目 id：建议调整归属"
+labels: ["taxonomy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        归类有争议很正常。请说明当前归属、建议归属和判断依据；维护者会对照条目实际用途核对，不按名字里有没有 SDK / IDE 硬分。
+
+  - type: input
+    id: entry
+    attributes:
+      label: 条目 id 或 repo
+      placeholder: deepseek-r1 或 deepseek-ai/DeepSeek-R1
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: 当前归属（type / sub / scene）
+      placeholder: Agent / 编排架构 / 编程开发
+  - type: input
+    id: proposed
+    attributes:
+      label: 建议归属（type / sub / scene；需要次归属也请注明）
+      placeholder: Agent / 多智能体 / 编程开发；次场景：研究与分析
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 判断依据
+      placeholder: 它实际解决什么问题、主用途是什么；为什么现在的分类会误导选型。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据（README 段落 / 功能列表 / 演示链接，可选）

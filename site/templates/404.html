@@ -4,15 +4,15 @@
 
 {% block content %}
 <div class="wrap">
-  <aside>
+  <aside aria-label="系统导航">
     <div class="side-group">
       <h4 class="side-title">系统</h4>
       <div class="side-item on">404</div>
-      <div class="side-item" onclick="location.href='{{ base }}/'">← 回到目录</div>
+      <a class="side-item" href="{{ base }}/">← 回到目录</a>
     </div>
   </aside>
 
-  <main>
+  <main id="main">
     <div class="hero">
       <p class="kicker">ERROR / SIGNAL LOST</p>
       <h1 class="px-xl">404 <span>信号丢失</span></h1>

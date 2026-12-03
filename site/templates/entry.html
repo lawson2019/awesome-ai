@@ -2,21 +2,27 @@
 {% from "_macros.html" import icon, card, logo %}
 {% block title %}{{ e.name }}{% if e.zh %}（{{ e.zh }}）{% endif %} · awesome-ai{% endblock %}
 {% block description %}{{ e.summary }}{% endblock %}
+{% block og_meta %}
+<meta property="og:type" content="article">
+{% endblock %}
+
 {% block head_extra %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication",
  "name":"{{ e.name }}","description":{{ e.summary|tojson }},"url":"{{ e.repo_url }}",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
- "license":"{{ e.license_label }}"}
+ "license":"{{ e.lic_norm or e.license_label }}"}
 </script>
 {% endblock %}
 
 {% block content %}
+{% set hist = e.hist_ref or e.age > 365 %}
+{% set lic = e.lic_norm or e.license_label %}
 <div class="wrap solo">
-  <main>
+  <main id="main">
     <div class="crumb">
-      <a href="{{ base }}/" data-i18n="entry.crumb">目录</a> /
+      <a id="backIndex" href="{{ base }}/" data-i18n="entry.crumb">目录</a> /
       <a href="{{ base }}/?type={{ e.type|urlencode }}"><span data-cat="type" data-val="{{ e.type }}">{{ e.type }}</span></a> /
       {{ e.name }}
     </div>
@@ -33,7 +39,9 @@
         <p class="dsum">{{ e.summary }}</p>
 
         <div class="meta-strip">
-          {% if e.age <= 30 %}
+          {% if hist %}
+          <span class="badge bad" data-i18n="card.hist">历史参考</span>
+          {% elif e.age <= 30 %}
           <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
           {% elif e.age <= 180 %}
           <span class="badge info" data-i18n="entry.badge.half">半年内更新</span>
@@ -59,9 +67,11 @@
         </div>
 
         <div class="entry-cta">
-          <a class="btn" href="{{ e.repo_url }}" target="_blank" rel="noopener"><span data-i18n="{{ 'entry.open.model' if e.source == 'hf' else 'entry.open.repo' }}">{{ "打开模型卡" if e.source == "hf" else "打开仓库" }}</span> ↗</a>
+          <a class="btn" href="{{ e.repo_url }}" target="_blank" rel="noopener"
+             data-entry-id="{{ e.id }}" data-target="{{ 'model' if e.source == 'hf' else 'repo' }}"><span data-i18n="{{ 'entry.open.model' if e.source == 'hf' else 'entry.open.repo' }}">{{ "打开模型卡" if e.source == "hf" else "打开仓库" }}</span> ↗</a>
           {% for h in e.hubs %}
-          <a class="btn ghostbtn" href="{{ h.u }}" target="_blank" rel="noopener">{% if h.k == 'hf' %}Hugging Face{% elif h.k == 'ms' %}ModelScope{% else %}模型主页{% endif %} ↗</a>
+          <a class="btn ghostbtn" href="{{ h.u }}" target="_blank" rel="noopener"
+             data-entry-id="{{ e.id }}" data-target="hub">{% if h.k == 'hf' %}Hugging Face{% elif h.k == 'ms' %}ModelScope{% else %}模型主页{% endif %} ↗</a>
           {% endfor %}
         </div>
 
@@ -159,7 +169,7 @@
             <div class="row"><dt>AGE</dt><dd class="mono">{% if e.age <= 30 %}<span data-i18n="entry.badge.fresh">近 30 天有提交</span>{% elif e.age <= 180 %}<span data-i18n="entry.badge.half">半年内更新</span>{% elif e.age <= 365 %}<span data-i18n="entry.badge.stale">半年以上未更新</span>{% else %}<span data-i18n="entry.badge.dead">超过一年未提交</span>{% endif %}</dd></div>
 
             <div class="grp" data-i18n="entry.spec.lic">许可与部署</div>
-            <div class="row"><dt>LICENSE</dt><dd><span class="mono">{{ e.license|lic_label }}</span>{% if e.lic_cat == 'permissive' %} · <span data-i18n="entry.lic.free">宽松</span>{% elif e.lic_cat == 'copyleft' %} · <span data-i18n="entry.lic.short.copyleft">传染性</span>{% elif e.lic_cat == 'nc' %} · <span data-i18n="entry.lic.short.nc">非商用</span>{% else %} · <span data-i18n="entry.lic.short.unknown">待查</span>{% endif %}</dd></div>
+            <div class="row"><dt>LICENSE</dt><dd><span class="mono">{{ lic }}</span>{% if e.lic_cat == 'permissive' %} · <span data-i18n="entry.lic.free">宽松</span>{% elif e.lic_cat == 'copyleft' %} · <span data-i18n="entry.lic.short.copyleft">传染性</span>{% elif e.lic_cat == 'nc' %} · <span data-i18n="entry.lic.short.nc">非商用</span>{% else %} · <span data-i18n="entry.lic.short.unknown">待查</span>{% endif %}</dd></div>
             <div class="row"><dt>DEPLOY</dt><dd><span data-cat="host" data-val="{{ e.host }}">{{ e.host_label }}</span></dd></div>
             <div class="row"><dt>DOCS</dt><dd><span data-cat="doclang" data-val="{{ e.doclang }}">{{ e.doclang }}</span></dd></div>
 
@@ -174,12 +184,12 @@
               <span><span data-cat="scene" data-val="{{ s }}">{{ s }}</span>{% if not loop.first %}<i data-i18n="entry.spec.secondary">次归属</i>{% endif %}</span>
               {% endfor %}
             </dd></div>
-            <div class="row"><dt>REPO</dt><dd class="mono"><a class="repo-link" href="{{ e.repo_url }}" target="_blank" rel="noopener">{{ e.repo }}</a></dd></div>
+            <div class="row"><dt>REPO</dt><dd class="mono"><a class="repo-link" href="{{ e.repo_url }}" target="_blank" rel="noopener" data-entry-id="{{ e.id }}" data-target="{{ 'model' if e.source == 'hf' else 'repo' }}">{{ e.repo }}</a></dd></div>
           </dl>
           <div class="spec-actions">
-            <a class="btn" href="{{ e.repo_url }}" target="_blank" rel="noopener"><span data-i18n="{{ 'entry.open.model' if e.source == 'hf' else 'entry.open.repo' }}">{{ "打开模型卡" if e.source == "hf" else "打开仓库" }}</span> ↗</a>
+            <a class="btn" href="{{ e.repo_url }}" target="_blank" rel="noopener" data-entry-id="{{ e.id }}" data-target="{{ 'model' if e.source == 'hf' else 'repo' }}"><span data-i18n="{{ 'entry.open.model' if e.source == 'hf' else 'entry.open.repo' }}">{{ "打开模型卡" if e.source == "hf" else "打开仓库" }}</span> ↗</a>
             {% if e.type == '模型' and not e.hubs %}
-            <a class="btn ghostbtn" href="https://huggingface.co/models?search={{ e.name|urlencode }}" target="_blank" rel="noopener">HF 搜索 ↗</a>
+            <a class="btn ghostbtn" href="https://huggingface.co/models?search={{ e.name|urlencode }}" target="_blank" rel="noopener" data-entry-id="{{ e.id }}" data-target="hub">HF 搜索 ↗</a>
             {% endif %}
           </div>
         </div>

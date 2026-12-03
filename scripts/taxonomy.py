@@ -12,6 +12,9 @@ v5 的改动：
 - v15：Agent 下把三个容易混的概念拆开——「编排架构」（多 Agent / 工作流怎么流转）、
   「Agent Harness」（单 Agent 的运行外壳：循环、上下文、工具、权限、沙箱）、
   「ADE / 工作台」（创建、运行、检查 Agent 的开发环境）。二级 39 → 41。
+- v16：Agent 下新增「记忆」二级。记忆基础设施（长期记忆存储、记忆检索、上下文持久化）
+  只负责「记住与取回信息」，不负责多 Agent / 工作流的流转编排，因此不算编排框架，
+  从「编排架构」迁到「记忆」。二级 42 → 43。
 """
 from __future__ import annotations
 
@@ -29,7 +32,8 @@ TYPES = [
 SUBS: dict[str, list[str]] = {
     "模型": ["LLM", "多模态模型", "语音识别", "嵌入与重排", "端侧小模型"],
     "Agent": ["编排架构", "Agent Harness", "ADE / 工作台", "多智能体",
-              "个人助理", "编码与开发 Agent", "移动端 Agent", "垂直与办公 Agent"],
+              "个人助理", "编码与开发 Agent", "移动端 Agent", "垂直与办公 Agent",
+              "记忆"],
     "工具与协议": ["MCP 服务", "MCP 开发与生态", "Skill", "交互协议", "爬虫与采集",
               "浏览器操作", "电脑操作"],
     "检索与知识": ["RAG 框架", "文档解析", "向量库", "GraphRAG"],
@@ -171,6 +175,7 @@ EN_SUB = {
         "ADE / 工作台": "ADE / Workbench", "多智能体": "Multi-agent",
         "个人助理": "Personal Assistant", "编码与开发 Agent": "Coding Agent",
         "移动端 Agent": "Mobile Agent", "垂直与办公 Agent": "Vertical & Office",
+        "记忆": "Memory",
     },
     "工具与协议": {
         "MCP 服务": "MCP Servers", "MCP 开发与生态": "MCP Dev & Ecosystem",
@@ -213,3 +218,69 @@ EN_SCENE = {
 
 EN_HOST = {"yes": "Self-host", "partial": "Partial self-host", "no": "Cloud only"}
 EN_DOCLANG = {"英文": "English", "中文": "Chinese", "双语": "Bilingual"}
+
+# ---------------------------------------------------------------------------
+# 许可 SPDX 归一：GitHub 来源给规范名（Apache-2.0），HF 来源给小写裸标识
+# （apache-2.0 / mit / other）。这里统一成规范展示名，统计柱子与前端筛选
+# 都按归一口径合并，避免 Apache-2.0 与 apache-2.0 被算成两根柱子。
+# ---------------------------------------------------------------------------
+LICENSE_NORM: dict[str, str] = {
+    "apache-2.0": "Apache-2.0",
+    "apache-2.0-llama-3.0": "Apache-2.0",
+    "mit": "MIT",
+    "gpl-3.0": "GPL-3.0",
+    "gpl-2.0": "GPL-2.0",
+    "agpl-3.0": "AGPL-3.0",
+    "lgpl-3.0": "LGPL-3.0",
+    "lgpl-2.1": "LGPL-2.1",
+    "bsd-3-clause": "BSD-3-Clause",
+    "bsd-2-clause": "BSD-2-Clause",
+    "isc": "ISC",
+    "cc0-1.0": "CC0-1.0",
+    "unlicense": "Unlicense",
+    "cc-by-4.0": "CC-BY-4.0",
+    "cc-by-sa-4.0": "CC-BY-SA-4.0",
+    "cc-by-nc-4.0": "CC-BY-NC-4.0",
+    "mpl-2.0": "MPL-2.0",
+    "epl-2.0": "EPL-2.0",
+    "bsl-1.0": "BSL-1.0",
+    "zlib": "Zlib",
+    "postgresql": "PostgreSQL",
+    "wtfpl": "WTFPL",
+}
+
+# 非标准 / 社区自定义许可：同一系列合并到一根桶，避免版本号拆成碎桶。
+LICENSE_FAMILY: dict[str, str] = {
+    "llama": "Llama 社区许可",
+    "llama2": "Llama 社区许可",
+    "llama3": "Llama 社区许可",
+    "llama3.1": "Llama 社区许可",
+    "llama3.2": "Llama 社区许可",
+    "llama3.3": "Llama 社区许可",
+    "llama4": "Llama 社区许可",
+    "gemma": "Gemma 许可",
+    "gemma2": "Gemma 许可",
+    "openrail++": "OpenRAIL++",
+    "openrail": "OpenRAIL",
+}
+
+# 未标注 / 无法识别：统一归到「未标注」。
+LICENSE_UNMARKED = {
+    "", "unknown", "noassertion", "not identifiable by github", "not specified",
+    "not found", "other", "n/a", "none", "no license", "not licensed",
+}
+
+
+def normalize_license(v: str | None) -> str:
+    """把原始许可标识归一成规范展示名；识别不出的归「未标注」。"""
+    s = (v or "").strip()
+    low = s.lower()
+    if low in LICENSE_UNMARKED:
+        return "未标注"
+    if low in LICENSE_NORM:
+        return LICENSE_NORM[low]
+    if low in LICENSE_FAMILY:
+        return LICENSE_FAMILY[low]
+    if low.startswith("llama"):
+        return "Llama 社区许可"
+    return s

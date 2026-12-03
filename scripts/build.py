@@ -14,13 +14,16 @@ import json
 import os
 import shutil
 from datetime import date, datetime, timedelta
+from email.utils import formatdate
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from taxonomy import (
     EN_DOCLANG, EN_HOST, EN_SCENE, EN_SUB, EN_TYPE,
     HOST_LABEL, SCENES, SCENE_DESC, SUBS, SUB_ICON, TYPES, normalize,
+    normalize_license,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +37,8 @@ SITE_URL = os.environ.get("SITE_URL", "https://example.github.io").rstrip("/")
 
 HIGH_STAR = 10000
 TOP_N = 30
+APP_VERSION = 16
+FEED_N = 30
 
 
 def lic_label(v) -> str:
@@ -200,11 +205,17 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             stars = None if is_hf else m.get("stars")
             likes = m.get("likes") if is_hf else None
             downloads = m.get("downloads") if is_hf else None
+            archived = bool(m.get("archived") or item.get("archived"))
+            is_dataset = m.get("kind") == "dataset"
+            hf_url = (f"https://huggingface.co/datasets/{item['repo']}" if is_dataset
+                      else f"https://huggingface.co/{item['repo']}")
             row.update(
                 type=etype, sub=sub, scene=scene, types=types, subs=subs, scenes=scenes,
                 extra_types=len(types) - 1, extra_subs=len(subs) - 1, extra_scenes=len(scenes) - 1,
                 multi=(len(types) + len(subs) + len(scenes)) > 3,
                 fresh=(age <= 30),
+                hist_ref=(age > 365 or archived),
+                archived=archived,
                 stars=stars,
                 likes=likes,
                 downloads=downloads,
@@ -214,10 +225,11 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                 metric_label="likes" if is_hf else "stars",
                 updated=updated,
                 license=lic,
+                lic_norm=normalize_license(lic),
                 lic_cat=lic_category(lic),
                 age=age,
                 host_label=HOST_LABEL.get(item.get("host", ""), "—"),
-                repo_url=f"https://huggingface.co/{item['repo']}" if is_hf else f"https://github.com/{item['repo']}",
+                repo_url=hf_url if is_hf else f"https://github.com/{item['repo']}",
                 verified=item.get("verified", generated),
                 owner=item["repo"].split("/")[0],
             )
@@ -340,6 +352,26 @@ def main() -> int:
         ("半年以上", sum(1 for r in rows if r["age"] > 180)),
     ]
     high_star = sum(1 for r in rows if (r.get("stars") or 0) >= HIGH_STAR)
+    hist_ref_count = sum(1 for r in rows if r["hist_ref"])
+
+    # 快照积累状态：历史不足时 growth_state=accumulating，不伪造增速数字。
+    if snaps:
+        first_d = datetime.fromisoformat(snaps[0]["date"]).date()
+        last_d = datetime.fromisoformat(snaps[-1]["date"]).date()
+        accumulated = (last_d - first_d).days
+        growth = {
+            "snapshots": len(snaps),
+            "first": snaps[0]["date"],
+            "latest": snaps[-1]["date"],
+            "accumulated_days": accumulated,
+            "state": "ready" if len(snaps) >= 2 and accumulated >= 7 else "accumulating",
+            "need_d1": max(0, 1 - accumulated),
+            "need_d7": max(0, 7 - accumulated),
+            "need_d30": max(0, 30 - accumulated),
+        }
+    else:
+        growth = {"snapshots": 0, "first": "", "latest": "", "accumulated_days": 0,
+                  "state": "accumulating", "need_d1": 1, "need_d7": 7, "need_d30": 30}
 
     # 榜单：按近 1 / 7 / 30 天 star 增量
     ranks = {"d1": [], "d7": [], "d30": []}
@@ -403,6 +435,8 @@ def main() -> int:
         has_history=bool(snaps),
         history_days=len(snaps),
         history_from=snaps[0]["date"] if snaps else "",
+        growth=growth,
+        hist_ref_count=hist_ref_count,
     )
 
     if DIST.exists():
@@ -443,7 +477,7 @@ def main() -> int:
 
     lic_counts: dict[str, int] = {}
     for r in rows:
-        lic_counts[r["license"]] = lic_counts.get(r["license"], 0) + 1
+        lic_counts[r["lic_norm"]] = lic_counts.get(r["lic_norm"], 0) + 1
     top = sorted(rows, key=lambda r: -(r.get("metric_value") or 0))[:12]
 
     tpl = env.get_template("stats.html")
@@ -456,7 +490,7 @@ def main() -> int:
             type_bars=bars([(t, type_counts[t]) for t in TYPES if type_counts[t]], cat="type"),
             scene_bars=bars([(sc, scene_counts[sc]) for sc in SCENES if scene_counts[sc]], cat="scene"),
             activity_bars=bars(activity, color_map={"近 30 天有提交": "#b8f45f", "30–180 天": "#5ee7ff", "半年以上": "#ffc857"}),
-            license_bars=bars([(lic_label(k), v) for k, v in sorted(lic_counts.items(), key=lambda kv: -kv[1])[:8]]),
+            license_bars=bars([(k, v) for k, v in sorted(lic_counts.items(), key=lambda kv: -kv[1])[:8]], cat="license"),
             top_bars=bars([(r["name"], r["stars"] or 0) for r in top]),
         ),
     )
@@ -469,12 +503,57 @@ def main() -> int:
 
     api = [{k: v for k, v in r.items() if k not in {"search"}} for r in rows]
     (DIST / "data").mkdir(exist_ok=True)
+
+    def compact(obj) -> str:
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
     (DIST / "data" / "entries.json").write_text(
-        json.dumps({"generated_at": generated, "count": total, "entries": api}, ensure_ascii=False, indent=1),
+        compact({"version": APP_VERSION, "generated_at": generated, "count": total,
+                  "growth": growth, "entries": api}),
         encoding="utf-8",
     )
 
-    urls = ["/", "/stats/", "/about/"] + [f"/entry/{r['id']}/" for r in rows]
+    LITE_FIELDS = ["id", "name", "zh", "repo", "type", "sub", "types", "subs",
+                   "scene", "scenes", "tags", "summary", "notes", "alt", "updated",
+                   "stars", "fresh", "trend", "hist_ref", "lic_norm", "doclang", "host"]
+    lite = [{k: r.get(k) for k in LITE_FIELDS} for r in rows]
+    (DIST / "data" / "entries-lite.json").write_text(
+        compact({"version": APP_VERSION, "generated_at": generated, "count": total,
+                 "entries": lite}),
+        encoding="utf-8",
+    )
+
+    # RSS 2.0：按最后更新时间取最近 FEED_N 条；pubDate 只用真实 updated，不虚构。
+    feed_rows = sorted(rows, key=lambda r: r.get("updated") or "", reverse=True)[:FEED_N]
+    feed_items = []
+    for r in feed_rows:
+        title = xml_escape(r.get("zh") or r["name"])
+        link = f"{SITE_URL}{BASE}/entry/{r['id']}/"
+        desc = xml_escape(r.get("summary") or "")
+        pub = ""
+        if r.get("updated"):
+            try:
+                stamp = datetime.fromisoformat(r["updated"]).timestamp()
+                pub = f"<pubDate>{formatdate(stamp, usegmt=True)}</pubDate>"
+            except ValueError:
+                pub = ""
+        feed_items.append(
+            f"<item><title>{title}</title><link>{link}</link><guid>{link}</guid>"
+            f"{pub}<description>{desc}</description></item>"
+        )
+    feed = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0"><channel>',
+        "<title>awesome-ai 最新收录</title>",
+        f"<link>{SITE_URL}{BASE}/</link>",
+        "<description>AI 工具、框架、模型与清单索引的最新更新。</description>",
+        f"<lastBuildDate>{formatdate(datetime.fromisoformat(generated).timestamp(), usegmt=True)}</lastBuildDate>",
+        *feed_items,
+        "</channel></rss>",
+    ]
+    (DIST / "feed.xml").write_text("\n".join(feed), encoding="utf-8")
+
+    urls = ["/", "/stats/", "/about/", "/feed.xml"] + [f"/entry/{r['id']}/" for r in rows]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:

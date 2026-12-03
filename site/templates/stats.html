@@ -4,11 +4,11 @@
 
 {% block content %}
 <div class="wrap">
-  <aside>
+  <aside aria-label="数据面板导航">
     <div class="side-group">
       <h4 class="side-title" data-i18n="stats.title">数据面板</h4>
       <div class="side-item on">总览 <i>{{ total }}</i></div>
-      <div class="side-item" onclick="location.href='{{ base }}/'" data-i18n="stats.back">← 回到目录</div>
+      <a class="side-item" href="{{ base }}/" data-i18n="stats.back">← 回到目录</a>
     </div>
     <div class="side-group">
       <h4 class="side-title" data-i18n="stats.snapshot">快照</h4>
@@ -18,7 +18,7 @@
     </div>
   </aside>
 
-  <main>
+  <main id="main">
     <div class="hero">
       <p class="kicker">DATA SNAPSHOT</p>
       <h1 class="px-xl zh-only">索引的<span>体检报告</span></h1>
@@ -106,9 +106,10 @@
         </div>
         {% endfor %}
       {% else %}
+        {% set need = growth.need_d1 if key == 'd1' else (growth.need_d7 if key == 'd7' else growth.need_d30) %}
         <p style="font-size:13px;line-height:1.9;color:var(--dim);margin:0">
-          还没有 {{ span }} 的两次快照可对比。Star 变化由每日抓取积累，首份快照 {{ history_from or generated_at }}，
-          {% if key == 'd1' %}明天{% elif key == 'd7' %}满 7 天{% else %}满 30 天{% endif %}后这里会出现真实增量排名。
+          快照仍在积累：已留存 {{ growth.snapshots }} 次、覆盖 {{ growth.accumulated_days }} 天；还需 {{ need }} 天、满 {{ span }}后出增量榜。
+          当前增量为 null，暂不显示 0；Star 热度仍以总星数与最后提交时间为准。
         </p>
       {% endif %}
     </div>

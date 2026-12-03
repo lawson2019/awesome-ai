@@ -66,12 +66,18 @@
 {%- endmacro %}
 
 {% macro card(e, base) -%}
+{%- set hist = e.hist_ref or e.age > 365 %}
+{%- set lic = e.lic_norm or e.license_label %}
+{%- set kind = 'likes' if e.source == 'hf' else 'stars' %}
+<div class="card-wrap" data-id="{{ e.id }}">
 <a class="card" href="{{ base }}/entry/{{ e.id }}/"
+   data-id="{{ e.id }}"
    data-types='{{ e.types|tojson }}' data-subs='{{ e.subs|tojson }}' data-scenes='{{ e.scenes|tojson }}'
    data-fresh="{{ '1' if e.fresh else '0' }}"
    data-stars="{{ e.stars or 0 }}" data-updated="{{ e.updated or '' }}"
-   data-d7="{{ e.d7 or 0 }}" data-trend="{{ '1' if e.trend else '0' }}"
-   data-name="{{ e.name|lower }}" data-s="{{ e.search }}">
+   data-d7="{{ e.d7 if e.d7 is not none else '' }}" data-trend="{{ '1' if e.trend else '0' }}"
+   data-name="{{ e.name|lower }}" data-s="{{ e.search }}"
+   data-hist="{{ '1' if hist else '0' }}">
   <div class="card-top">
     {{ logo(e, base) }}
     <span class="ctype">{{ icon(e.type) }}<span data-cat="type" data-val="{{ e.type }}">{{ e.type }}</span></span>
@@ -85,10 +91,18 @@
     {%- if e.extra_types or e.extra_subs %}<span class="tag more" title="次归属">+{{ e.extra_types + e.extra_subs }}</span>{% endif -%}
   </div>
   <div class="card-foot">
-    <span class="star">{{ e.metric_icon }} {{ e.metric_value|stars_short }}</span>
+    <span class="metric" title="{{ 'Hugging Face 点赞' if e.source == 'hf' else 'GitHub Star' }}">
+      <span class="metric-ico" aria-hidden="true">{{ e.metric_icon }}</span>
+      <span class="metric-num">{{ e.metric_value|stars_short }}</span>
+      <span class="metric-kind">{{ kind }}</span>
+    </span>
     {%- if e.d7 is not none %}<span class="growth {% if e.d7 > 0 %}up{% endif %}">{{ e.d7|delta }}/7d</span>{% endif %}
-    <span class="{% if e.age > 365 %}stale{% endif %}">{{ e.date_short }}</span>
-    <span class="lic">{{ e.license|lic_label }}</span>
+    <span class="date">{{ e.updated[:10] if e.updated else '—' }}</span>
+    <span class="lic">{{ lic }}</span>
+    {%- if hist %}<span class="hist-badge" data-i18n="card.hist">历史参考</span>{% endif %}
   </div>
 </a>
+<button class="cmp-toggle" type="button" data-cmp="{{ e.id }}" aria-pressed="false"
+        aria-label="加入对比：{{ e.name }}" title="对比">＋</button>
+</div>
 {%- endmacro %}

@@ -1,3 +1,31 @@
+# 2026-12-03 · v17 · 前端瘦身 + 搜索增强 + 数据口径修复
+
+- **OG/Twitter 卡片**：base/entry 输出 `og:image`（assets/og.png，1200×630）、`og:image:width/height`、`twitter:image`、`twitter:card=summary_large_image`、`og:site_name`、`og:locale`、`og:url`；条目页 `og:type=article`。此前全站 og:image 为 0，分享只有纯文字卡片。
+- **首页瘦身**：首屏 SSR 从 1618 张卡降到 100 张，其余由客户端 fetch `data/entries-lite.json` 渐进追加（「加载更多」），筛选/排序/计数/空态一律基于全量索引。首屏 HTML 3,210,897 B（gzip 472,935 B）→ 269,617 B（gzip 38,013 B），降幅 91.6% / 92.0%。
+- **搜索增强**：同义词/别名词典（工作流↔workflow、聊天机器人↔chatbot、视频生成↔生成视频↔text-to-video、RAG↔检索增强、TTS、coding agent、multi-agent、记忆↔memory 等）、多词空格 OR 且命中越多越靠前、词序无关、命中 `<mark>` 高亮（TreeWalker 包文本节点，无 innerHTML 注入）、空态给「清除全部筛选」+ 5 个热门词。实测：生成视频 124 条、聊天机器人 196 条、RAG 299 条。
+- **详情页保留来源**：卡片链接带 `?from=<当前筛选串>`，条目页「目录」回拼 q/type/sub/scene/quality/sort/lang/theme；手工构造 `?from=` 同样可用；无来源串退回裸首页。
+- **可访问性**：内页 `div onclick` 改 `<a href>`（含 about 侧栏、stats/404 内联跳转）、`--dim` 两套主题提到 ≥4.5:1、全局 `:focus-visible`、skip link、导航 landmark、筛选 `aria-pressed`、计数 `aria-live=polite`。
+- **历史参考标记**：构建期产出 `hist_ref`（>365 天未提交或归档，共 275 条），卡片徽标 + 条目页徽章 + 筛选栏「排除历史参考」开关（默认不排除）。
+- **许可与指标**：SPDX 归一到 `lic_norm`（许可桶 28 → 18，Apache-2.0 663、MIT 562、未标注 251），统计页按归一口径合并；GitHub ★ 与 HF ♥ 分槽标注，日期补年份。
+- **新增「记忆」二级**：Agent 下加 `记忆`（EN: Memory），mem0、cognee、MemOS、TencentDB-Agent-Memory、MemPalace、everos、obsidian-wiki、Memori、memvid 共 9 条从「编排架构」迁入；二级 42 → 43，归属总数口径不变。
+- **HF 数据集链接修复**：`cais/mmlu`、`MMMU/MMMU`、`gaia-benchmark/GAIA` 三条按 `/datasets/` 生成（此前按模型路径 401）；`fetch_hf.py` 加模型/数据集命名空间探测；全量 138 条 HF 链接实测 200/0 个 4xx。
+- **HF 数据进 CI**：`deploy.yml` 在抓仓库元数据之后插入 Fetch HF metadata（continue-on-error，失败条数写 step summary）。
+- **RSS**：构建产出 `dist/feed.xml`（最近 30 条，pubDate 只用真实 updated），head 加 `rel=alternate`，页脚加入口，sitemap 收录。
+- **数据产物**：`entries.json` 去 indent 改紧凑（2,556,938 → 2,090,704 B）；新增 `data/entries-lite.json`（1,178,813 B）供前端渐进加载；`validate_data.py` 增加 id 唯一、repo 唯一、分类取值、meta.count 一致、meta 覆盖五项断言。
+- **对比视图**：首页可勾选 2–3 条并排对比类型/二级、热度、许可、部署形态、文档语言、已知的坑、仓库链接（localStorage 记忆，缺字段显示「—」，不编造）。
+- **出站点击埋点**：默认关闭，配置 `meta[name=analytics-endpoint]` 或 `window.__AA_ANALYTICS__` 后对仓库/HF/站点外链发 `sendBeacon` 的 `outbound_click`（只含 entry_id/target/host/page）；未配置零请求零报错。
+- **增速榜诚实化**：history 仍只有 1 份快照，`growth.state=accumulating`、d7/d30 保持 null 不显示 0；统计页改为真实口径「已积累 N 天、还需 M 天」，可回填条数 0。
+- **工程清理**：删除根目录 `tun.log`；`migrate_v*.py` 移入 `scripts/legacy/` 并标注只作历史参考。
+
+# 2026-12-03 · v17 · 文档口径统一 + 社区流程 + 场景选型与提交材料
+
+- **README 口径对齐**：条目数对齐为 1618，写清「项目数 / 归属数」统计口径；分类口径改为 8 类型 / 43 二级 / 7 场景；补「记忆」二级边界（记忆基础设施不算编排框架）；写明多归属上限（类型 ≤3、二级 ≤3、场景 ≤2，主分类置首）、历史参考标记规则（>365 天未提交或已归档）、增速榜「积累中」与周榜满 7 天快照才出的说明；补 `/feed.xml`、`/stats/`、`/about/` 链接与首屏定位说明。
+- **CONTRIBUTING 重写**：删除已废弃的 Tier S/A/W/Z 体系与「十类之一 / 六场景之一」表述，改为现行 8/43/7 + 多归属规则；补充收录门槛、摘要与「已知的坑」写法（具体、可核验、不写空话）、提名流程（Issue 模板 → 维护者核对 → 合入 `data/*.json`），并明确不做付费收录、不堆条目。
+- **Issue 模板与社区流程**：`.github/ISSUE_TEMPLATE/` 新增 `nominate.yml`（提名）、`bug.yml`（错误 / 死链）、`taxonomy.yml`（分类调整），字段映射到 `id/name/zh/repo/type/sub/summary/notes/tags/host/doclang/scene/alt`；`config.yml` 关闭空白 Issue。新增 `docs/community.md`：提名 → 核对（star / 许可 / 活跃度 / 是否重复）→ 落库 → 署名规则 → 月度新收录 digest 做法。
+- **About 页口径对齐**：`site/templates/about.html` 与 README 对齐（1618、8/43/7、多归属、历史参考、增速说明、CC0 数据、不做付费收录），新增「数据口径与已知局限」一节（star 快照、HF likes 抓取时点、计数口径、历史参考含义、开放数据提醒），中英两版文案按现有 `zh-only` / `en-only` 机制补齐。
+- **文档补遗**：新增 `docs/known-issues.md`（HF likes 与 API 差异定论、artex 三仓库不重复、移动端首屏体积待复核）；新增 `docs/data-license.md`（CC0 数据字段含义、版本与更新频率、引用模板、非实时数据源提醒）。
+- **内容与材料**：`growth/scenes/` 补 7 篇场景选型短文；`growth/submissions/` 补 ecosyste.ms、HelloGitHub 与 V2EX / 即刻 / 知乎 / 公众号可直接粘贴的提交材料及发布前检查清单。
+
 # 2026-12-03 · v16.1 · 修复筛选不生效
 
 - 首页卡片 `.card` 自带 `display:flex`，覆盖了浏览器对 `hidden` 属性的默认隐藏，导致点类型/二级/场景/硬指标时计数在降、卡片却还在。补一条全局 `[hidden]{display:none!important}`，筛选现在真正隐藏不命中的条目（类型 1618 → 234、代码生成视频 8 条、Agent × 内容创作 4 条，均已实测）。

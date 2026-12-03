@@ -16,7 +16,7 @@
   --panel-2:#171a25;
   --ink:#ecebf5;
   --body:#a9a4bd;
-  --dim:#726d88;
+  --dim:#8f89a8;
   --line:#262a3a;
   --line-2:#1d2130;
   --lime:#b8f45f;
@@ -524,7 +524,7 @@ select:focus{border-color:var(--lime)}
 
 html[data-theme="light"]{
   --bg:#f4f1e4;--bg-2:#fbf8ec;--bg-3:#fffdf6;--panel:#fffdf4;--panel-2:#efeada;
-  --ink:#15161d;--body:#3e3c47;--dim:#6b6677;
+  --ink:#15161d;--body:#3e3c47;--dim:#57535f;
   --line:#c9c2ac;--line-2:#ded7c1;
   --lime:#3f6b0f;--lime-fill:#b8f45f;--on-accent:#101208;
   --cyan:#0f6f86;--pink:#b3307f;--amber:#8a6200;--violet:#5b3fb8;--red:#b32d2d;
@@ -669,3 +669,65 @@ html[lang="en"] .zh-only{display:none}
 .side-foot{font-family:var(--font-px);font-size:9px;color:var(--dim);line-height:1.9;margin:18px 0 0}
 .subtip{font-size:12px;color:var(--dim)}
 @media (max-width:1080px){.side-note{display:none!important}}
+
+/* ============ v17 · a11y / 搜索高亮 / 历史徽标 / 对比 / 渐进加载 ============ */
+
+/* 全局可见焦点：像素风 2px 实线 + 偏移，不用圆角 */
+:focus-visible{outline:2px solid var(--lime);outline-offset:2px;border-radius:0}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+
+/* 跳到主内容（skip link） */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--lime-fill);color:var(--on-accent);
+  font-family:var(--font-px);font-size:12px;padding:10px 14px;z-index:100;border:2px solid var(--line)}
+.skip-link:focus{left:12px;top:12px}
+
+/* 卡片包裹：链接 + 对比开关 */
+.card-wrap{position:relative;display:flex;flex-direction:column}
+.card-top{padding-right:30px}
+
+/* 对比勾选开关 */
+.cmp-toggle{position:absolute;top:8px;right:8px;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--bg-2);border:2px solid var(--line);color:var(--dim);font-family:var(--font-px);font-size:14px;z-index:2;cursor:pointer}
+.cmp-toggle:hover{color:var(--ink);border-color:var(--line)}
+.cmp-toggle[aria-pressed="true"]{background:var(--lime-fill);color:var(--on-accent);border-color:var(--lime)}
+
+/* 历史参考徽标 */
+.hist-badge{font-family:var(--font-px);font-size:9px;color:var(--amber);border:1px solid var(--note-line);padding:1px 4px;white-space:nowrap}
+
+/* 指标分槽：★/♥ 图标、数字、口径标签分开标注 */
+.metric{display:inline-flex;align-items:baseline;gap:4px;color:var(--ink)}
+.metric-ico{color:var(--dim)}
+.metric-kind{font-size:9px;color:var(--dim)}
+.card-foot .date{color:var(--dim)}
+
+/* 搜索命中高亮（文本节点包 <mark>） */
+mark{background:var(--lime-fill);color:var(--on-accent);padding:0 1px}
+
+/* 渐进加载 */
+.loadmore{margin:18px 0;text-align:center}
+.loadmore-hint{font-family:var(--font-px);font-size:10px;color:var(--dim);margin-left:10px}
+.noscript-note{font-size:12px;color:var(--dim);margin:16px 0}
+
+/* 空态热门词 */
+.empty-actions{margin:14px 0}
+.hotwords{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+
+/* 侧栏条目按钮化：重置为左对齐 */
+button.side-item{width:100%;text-align:left;background:none}
+
+/* 对比抽屉 */
+.cmp-drawer{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--panel);border-top:2px solid var(--line);
+  box-shadow:0 -6px 0 var(--shadow);max-height:60vh;display:flex;flex-direction:column}
+.cmp-head{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid var(--line-2);font-family:var(--font-px);font-size:12px}
+.cmp-count{color:var(--dim)}
+.cmp-close{margin-left:auto;width:28px;height:28px;border:2px solid var(--line);color:var(--dim);font-family:var(--font-px);font-size:14px;cursor:pointer}
+.cmp-body{overflow:auto;padding:12px 16px}
+.cmp-table{display:flex;flex-direction:column;gap:10px}
+.cmp-row{display:grid;grid-template-columns:140px repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.cmp-cell{font-size:12px;line-height:1.6;word-break:break-word}
+.cmp-dim{color:var(--dim);font-family:var(--font-px);font-size:10px}
+.cmp-head-row .cmp-cell a{color:var(--lime)}
+@media (max-width:760px){
+  .cmp-row{grid-template-columns:1fr}
+  .cmp-dim{margin-top:4px}
+}

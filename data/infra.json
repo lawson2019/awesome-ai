@@ -1320,7 +1320,7 @@
   "zh": "Agent 记忆基础设施",
   "repo": "MemoriLabs/Memori",
   "type": "Agent",
-  "sub": "编排架构",
+  "sub": "记忆",
   "summary": "模型与数据存储无关的 Agent 记忆层，把执行过程与对话沉淀为结构化持久状态，供生产系统读取。",
   "tags": [
    "Agent记忆",
@@ -1342,7 +1342,7 @@
   "zh": "单文件记忆层",
   "repo": "memvid/memvid",
   "type": "Agent",
-  "sub": "编排架构",
+  "sub": "记忆",
   "summary": "无数据库的 Agent 记忆层，把数据、嵌入、检索结构与元数据打成单个可移植文件，即取即检索。",
   "tags": [
    "记忆层",

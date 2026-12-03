@@ -30,7 +30,8 @@ def fail(msg: str) -> None:
 def main() -> int:
     quiet = "--quiet" in sys.argv
     entries: list[dict] = []
-    seen: dict[str, str] = {}
+    seen_id: dict[str, str] = {}
+    seen_repo: dict[str, str] = {}
     for path in sorted(DATA.glob("*.json")):
         if path.name in {"meta.json", "history.json"}:
             continue
@@ -38,9 +39,15 @@ def main() -> int:
             eid = item.get("id") or ""
             if not eid:
                 fail(f"{path.name}: entry without id")
-            if eid in seen:
-                fail(f"duplicate id `{eid}` in {path.name} and {seen[eid]}")
-            seen[eid] = path.name
+            if eid in seen_id:
+                fail(f"duplicate id `{eid}` in {path.name} and {seen_id[eid]}")
+            seen_id[eid] = path.name
+            repo = item.get("repo") or ""
+            if not repo:
+                fail(f"{eid}: entry without repo")
+            if repo in seen_repo:
+                fail(f"duplicate repo `{repo}` in {path.name} and {seen_repo[repo]}")
+            seen_repo[repo] = path.name
             entries.append({**item, "_file": path.name})
 
     total = len(entries)
@@ -52,6 +59,10 @@ def main() -> int:
     for e in entries:
         eid = e["id"]
         etype, sub = normalize(e)
+        if etype not in TYPES:
+            fail(f"{eid}: unknown primary type `{etype}`")
+        if sub not in SUBS[etype]:
+            fail(f"{eid}: unknown primary sub `{etype}/{sub}`")
         scene = e.get("scene") or "工作与生活"
         if scene not in SCENES:
             fail(f"{eid}: unknown scene `{scene}`")
@@ -112,11 +123,16 @@ def main() -> int:
     repos = meta["repos"]
     if int(meta.get("count") or -1) != len(repos):
         fail(f"meta count {meta.get('count')} != repos {len(repos)}")
+    if int(meta.get("count") or -1) != total:
+        fail(f"meta count {meta.get('count')} != entries {total}")
     known = {e["repo"] for e in entries}
     if known != set(repos):
         miss = sorted(known - set(repos))[:5]
         stale = sorted(set(repos) - known)[:5]
         fail(f"meta mismatch: entries={len(known)} meta={len(repos)} missing={miss} stale={stale}")
+    for e in entries:
+        if e["repo"] not in repos:
+            fail(f"{e['id']}: repo `{e['repo']}` missing from meta.repos")
     for e in entries:
         if not e.get("host") or e["host"] not in HOST_LABEL:
             fail(f"{e['id']}: host `{e.get('host')}` not in {list(HOST_LABEL)}")

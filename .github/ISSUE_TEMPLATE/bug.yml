@@ -1,0 +1,47 @@
+---
+name: 报告错误 / 死链
+description: 报告失效链接、停更归档、摘要与现状不符、元数据错误等问题（对应条目字段 id / repo / notes）
+title: "[问题] 条目 id 或 owner/repo"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        信息过期、链接失效、摘要写错都走这里。请尽量给出可核验的现状（截图、链接、最后提交时间）。
+
+  - type: input
+    id: entry
+    attributes:
+      label: 条目 id 或 repo（详情页 URL 里 `/entry/<id>/` 的那段；不知道 id 就填 owner/repo）
+      placeholder: deepseek-r1 或 deepseek-ai/DeepSeek-R1
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      multiple: true
+      options:
+        - 链接 / 仓库 404 或失效
+        - 仓库已归档 / 长期停更（应标注历史参考）
+        - 摘要与现状不符
+        - 「已知的坑」写错或过时
+        - star / 许可 / 最后提交等元数据错误
+        - 重复收录
+        - 其他
+  - type: textarea
+    id: observed
+    attributes:
+      label: 你看到的现状
+      placeholder: 什么时候、在什么入口看到的；实际现象是什么；和条目里写的有什么出入。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据（链接 / 截图 / commit 时间 / 模型卡）
+      placeholder: 可复核的页面或截图链接，帮助维护者核对。
+  - type: input
+    id: expected
+    attributes:
+      label: 你期望的处理（可选，例如：标注历史参考、更正摘要、补充替代项目）

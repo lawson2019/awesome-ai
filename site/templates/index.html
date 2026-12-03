@@ -7,7 +7,7 @@
 {% block content %}
 <div class="wrap">
   {# ---------- 左栏：分类 ---------- #}
-  <aside>
+  <aside aria-label="分类导航">
     <div class="side-tabs">
       <button class="side-tab on" data-tab="type" type="button" data-i18n="idx.tab.type">按类型</button>
       <button class="side-tab" data-tab="scene" type="button" data-i18n="idx.tab.scene">按场景</button>
@@ -15,23 +15,23 @@
 
     <div class="side-group" id="side-type">
       <p class="side-title"><span data-i18n="idx.side.type">全部类型</span> · <span class="mono">{{ type_counts.values()|sum }}</span></p>
-      <div class="side-item on" data-type="all">
+      <button class="side-item on" data-type="all" type="button" aria-pressed="true">
         <span data-i18n="idx.all">全部</span><i>{{ total }}</i>
-      </div>
+      </button>
       {% for t in types %}
-      <div class="side-item{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}">
+      <button class="side-item{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}" type="button" aria-pressed="false">
         {{ icon(t) }}<span data-cat="type" data-val="{{ t }}">{{ t }}</span><i>{{ type_counts[t] }}</i>
-      </div>
+      </button>
       {% endfor %}
     </div>
 
     <div class="side-group" id="side-scene" hidden>
       <p class="side-title"><span data-i18n="idx.side.scene">使用场景</span></p>
-      <div class="side-item on" data-scene="all"><span data-i18n="idx.all">全部</span><i>{{ total }}</i></div>
+      <button class="side-item on" data-scene="all" type="button" aria-pressed="true"><span data-i18n="idx.all">全部</span><i>{{ total }}</i></button>
       {% for sc in scenes %}
-      <div class="side-item{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}">
+      <button class="side-item{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}" type="button" aria-pressed="false">
         {{ scene_icon(sc) }}<span data-cat="scene" data-val="{{ sc }}">{{ sc }}</span><i>{{ scene_counts[sc] }}</i>
-      </div>
+      </button>
       {% endfor %}
     </div>
 
@@ -42,7 +42,7 @@
   </aside>
 
   {# ---------- 右栏：主内容 ---------- #}
-  <main>
+  <main id="main">
     <section class="hero">
       <p class="kicker" data-i18n="idx.kicker">AWESOME-AI · 选型索引</p>
       <h1><span class="zh-only">从「有哪些」<br>到<b class="hl">「该用哪个」</b></span><span class="en-only">From "what exists"<br>to <b class="hl">"what to use"</b></span></h1>
@@ -56,7 +56,7 @@
       </div>
     </section>
 
-    <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false">
+    <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filters">
       <span data-i18n="idx.filter">筛选</span> <b id="filterCount">0</b> <span class="caret">▾</span>
     </button>
 
@@ -64,9 +64,9 @@
       <div class="frow" id="typerow">
         <span class="flabel" data-i18n="idx.label.type">类型</span>
         <div class="chips" id="typechips">
-          <button class="chip on" data-type="all" type="button"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
+          <button class="chip on" data-type="all" type="button" aria-pressed="true"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
           {% for t in types %}
-          <button class="chip{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}" type="button"><span data-cat="type" data-val="{{ t }}">{{ t }}</span><em>{{ type_counts[t] }}</em></button>
+          <button class="chip{% if type_counts[t] == 0 %} zero{% endif %}" data-type="{{ t }}" type="button" aria-pressed="false"><span data-cat="type" data-val="{{ t }}">{{ t }}</span><em>{{ type_counts[t] }}</em></button>
           {% endfor %}
         </div>
       </div>
@@ -77,27 +77,29 @@
       <div class="frow" id="scenerow">
         <span class="flabel" data-i18n="idx.label.scene">场景</span>
         <div class="chips" id="scenechips">
-          <button class="chip on" data-scene="all" type="button"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
+          <button class="chip on" data-scene="all" type="button" aria-pressed="true"><span data-i18n="idx.all">全部</span><em>{{ total }}</em></button>
           {% for sc in scenes %}
-          <button class="chip{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}" type="button"><span data-cat="scene" data-val="{{ sc }}">{{ sc }}</span><em>{{ scene_counts[sc] }}</em></button>
+          <button class="chip{% if scene_counts[sc] == 0 %} zero{% endif %}" data-scene="{{ sc }}" type="button" aria-pressed="false"><span data-cat="scene" data-val="{{ sc }}">{{ sc }}</span><em>{{ scene_counts[sc] }}</em></button>
           {% endfor %}
         </div>
       </div>
       <div class="frow wide" id="qualityrow">
         <span class="flabel" data-i18n="idx.label.quality">硬指标</span>
         <div class="chips">
-          <button class="chip" data-quality="fresh" type="button"><span data-i18n="idx.q.fresh">近 30 天更新</span><em>{{ fresh_count }}</em></button>
-          <button class="chip" data-quality="hot" type="button"><span data-i18n="idx.q.hot">1 万星以上</span><em>{{ high_star }}</em></button>
-          <button class="chip" data-quality="trend" type="button"><span data-i18n="idx.q.trend">上过榜 TOP30</span><em>{{ trend_count }}</em></button>
+          <button class="chip" data-quality="fresh" type="button" aria-pressed="false"><span data-i18n="idx.q.fresh">近 30 天更新</span><em>{{ fresh_count }}</em></button>
+          <button class="chip" data-quality="hot" type="button" aria-pressed="false"><span data-i18n="idx.q.hot">1 万星以上</span><em>{{ high_star }}</em></button>
+          <button class="chip" data-quality="trend" type="button" aria-pressed="false"><span data-i18n="idx.q.trend">上过榜 TOP30</span><em>{{ trend_count }}</em></button>
+          <button class="chip" data-exclude-hist="1" type="button" aria-pressed="false" data-i18n="idx.q.excludehist">排除历史参考</button>
         </div>
       </div>
     </section>
 
     <div class="toolbar">
-      <span class="count"><b id="matchCount">{{ total }}</b> <span data-i18n="idx.match">项匹配</span> · <span data-i18n="idx.total">总计</span> <em>{{ total }}</em></span>
+      <span class="count"><b id="matchCount" aria-live="polite">{{ total }}</b> <span data-i18n="idx.match">项匹配</span> · <span data-i18n="idx.total">总计</span> <em>{{ total }}</em></span>
       <button class="ghost" id="clearFilters" type="button" data-i18n="idx.reset">清除筛选</button>
+      <button class="ghost" id="cmpOpen" type="button" aria-haspopup="dialog" data-i18n="cmp.open">对比 <b id="cmpFabN">0</b></button>
       <span class="sortwrap">
-        <span data-i18n="idx.sort">排序</span>
+        <label for="sort" data-i18n="idx.sort">排序</label>
         <select id="sort" aria-label="排序">
           <option value="stars" data-i18n="idx.sort.stars">星数</option>
           <option value="growth" data-i18n="idx.sort.growth">7 日增速</option>
@@ -107,15 +109,39 @@
       </span>
     </div>
 
-    <section class="grid" id="grid">
-      {% for e in entries %}{{ card(e, base) }}{% endfor %}
+    <section class="grid" id="grid" aria-label="条目列表">
+      {# 首屏 SSR 只出前 100 张卡；其余由 app.js 拉取 data/entries.json 后增量渲染。 #}
+      {% for e in entries[:100] %}{{ card(e, base) }}{% endfor %}
     </section>
+
+    <div class="loadmore" id="loadmore" hidden>
+      <button class="ghost" id="loadMoreBtn" type="button" data-i18n="idx.more">加载更多</button>
+      <span class="loadmore-hint" id="loadmoreHint"></span>
+    </div>
+
+    <noscript>
+      <p class="noscript-note" data-i18n="idx.noscript">当前仅展示服务端渲染的前 100 条；完整筛选、搜索与加载更多需要启用 JavaScript。</p>
+    </noscript>
 
     <div class="empty" id="empty" hidden>
       <b data-i18n="idx.empty.title">没有匹配的条目</b>
       <span data-i18n="idx.empty.text">换成更宽的条件，或清除筛选重新看。</span>
+      <div class="empty-actions">
+        <button class="ghost" id="emptyClear" type="button" data-i18n="idx.reset">清除全部筛选</button>
+      </div>
+      <div class="hotwords" id="hotwords" role="group" aria-label="热门搜索词"></div>
     </div>
   </main>
+</div>
+
+{# 对比抽屉：勾选 2–3 条后并排查看，选择存 localStorage。 #}
+<div class="cmp-drawer" id="cmpDrawer" hidden>
+  <div class="cmp-head">
+    <b data-i18n="cmp.title">对比</b>
+    <span class="cmp-count" id="cmpCount"></span>
+    <button class="cmp-close" id="cmpClose" type="button" aria-label="关闭对比">×</button>
+  </div>
+  <div class="cmp-body" id="cmpBody"></div>
 </div>
 {% endblock %}
 

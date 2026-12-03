@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 贡献指南
+    url: https://github.com/lawson2019/awesome-ai/blob/main/CONTRIBUTING.md
+    about: 收录门槛、字段规范与多归属规则，提交 Issue 前先读。
+  - name: 关于与收录标准（站点）
+    url: https://lawson2019.github.io/awesome-ai/about/
+    about: 定位、分类口径、数据来源与已知局限。

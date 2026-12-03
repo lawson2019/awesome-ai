@@ -1,18 +1,35 @@
-name: 提名项目
-about: 推荐一个 star ≥1000 的 AI 开源项目，或 ≥300 likes 的 HF 开放权重模型
-labels: [nomination]
+---
+name: 提名新项目
+description: 提名一个开源 AI 项目或开放权重模型收录进索引（对应 data/*.json 的条目字段）
+title: "[提名] owner/repo"
+labels: ["nominate"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前先看 [CONTRIBUTING.md](../../CONTRIBUTING.md)：收录有五条硬门槛，本模板字段会映射到 `data/*.json` 的条目。
+        维护者核对通过后由维护者合入数据，提名者不需要直接改 JSON。
+
   - type: input
     id: repo
     attributes:
-      label: 仓库 / 模型地址
-      placeholder: owner/repo 或 org/model（Hugging Face）
+      label: repo（必填，owner/repo；HF 条目填模型仓库路径）
+      placeholder: owner/repo
     validations:
       required: true
+  - type: input
+    id: name
+    attributes:
+      label: name（项目原名，不要翻译）
+  - type: input
+    id: zh
+    attributes:
+      label: zh（一行中文说明，不超过 16 字，可留空）
+
   - type: dropdown
     id: type
     attributes:
-      label: 放在哪个类型
+      label: type（8 个类型之一）
       options:
         - 模型
         - Agent
@@ -24,23 +41,92 @@ body:
         - 清单
     validations:
       required: true
-  - type: textarea
-    id: problem
+  - type: input
+    id: sub
     attributes:
-      label: 它解决什么具体问题
-      description: 一句话说清，别写「功能强大」
-    validations:
-      required: true
-  - type: textarea
-    id: caveat
+      label: sub（该类型下的二级分类之一；完整清单见 README 类型表 / scripts/taxonomy.py）
+      placeholder: 例如 编排架构 / RAG 框架 / MCP 服务
+  - type: dropdown
+    id: scene
     attributes:
-      label: 至少一条坑
-      description: 许可、依赖、显存、数据、维护状态——真实踩过的
-    validations:
-      required: true
-  - type: checkboxes
-    id: used
-    attributes:
-      label: 你实际用过它吗
+      label: scene（7 个场景之一）
       options:
-        - label: 我在真实项目里跑过它
+        - 编程开发
+        - 工作与生活
+        - 研究与分析
+        - 内容创作
+        - 学习与教学
+        - 数据与自动化
+        - 模型与部署
+    validations:
+      required: true
+  - type: input
+    id: also
+    attributes:
+      label: 次归属（可选，also；上限：类型 ≤2 次、二级 ≤2 次、场景 ≤1 次）
+      placeholder: 次类型 / 次二级 / 次场景，没有就留空
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: summary（40–60 字，说清楚它是什么、解决什么具体问题；不要写「强大」「领先」这类形容词）
+      placeholder: 它能做什么、凭什么被收录，有什么适用边界。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: notes（已知的坑，必须具体、可核验：版本 / 功能名 / 平台限制 / 许可边界；不要写空话）
+      placeholder: 哪个版本有 bug、哪个功能要额外付费、哪个平台不支持、许可有什么商用限制。
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: tags（3–5 个，能力词优先于名词，逗号分隔）
+  - type: dropdown
+    id: host
+    attributes:
+      label: host
+      options:
+        - yes（可自托管）
+        - partial（部分自托管）
+        - no（仅云端）
+    validations:
+      required: true
+  - type: dropdown
+    id: doclang
+    attributes:
+      label: doclang（项目文档语言）
+      options:
+        - 中文
+        - 英文
+        - 双语
+    validations:
+      required: true
+  - type: input
+    id: alt
+    attributes:
+      label: alt（同类替代的 owner/repo，逗号分隔，可留空）
+
+  - type: textarea
+    id: usage
+    attributes:
+      label: 你实际用过吗？用在什么场景？（没用过也请注明，避免把道听途说当经验）
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 请确认
+      options:
+        - label: 仓库 / 模型入口当前可访问（HTTP 200）
+          required: true
+        - label: 有明确开源许可，或权重可下载
+          required: true
+        - label: 我搜索过存量条目，没有重复收录
+          required: true
+        - label: 近 12 个月有实质更新（模型类看权重版本）
+          required: true
+  - type: input
+    id: links
+    attributes:
+      label: 补充链接（文档 / 模型卡 / 演示，可留空）
