@@ -23,19 +23,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      # 临时步骤：应用本次改动的内容包，落地即删
-      - name: Apply code pack
-        run: |
-          set -eu
-          curl -sL "https://aka.doubaocdn.com/s/IfZruy2aoy" -o /tmp/pack.tgz
-          tar xzf /tmp/pack.tgz -C .
-          rm -f pack.url
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -m "feat: 下线增速榜与出站点击埋点 [skip ci]" || echo "nothing to commit"
-          git push || echo "push skipped"
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
