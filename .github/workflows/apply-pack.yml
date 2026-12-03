@@ -26,3 +26,5 @@ jobs:
           git add -A
           git commit -m "fix: about 页去掉最后一处增速榜字样" || echo "nothing to commit"
           git push
+
+# trigger 2
