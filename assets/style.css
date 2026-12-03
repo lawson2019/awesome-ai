@@ -729,3 +729,4 @@ button.side-item{width:100%;text-align:left;background:none}
   .cmp-row{grid-template-columns:1fr}
   .cmp-dim{margin-top:4px}
 }
+.foot .ver{color:var(--dim);opacity:.75;font-family:var(--font-px);font-size:10px;letter-spacing:.04em}

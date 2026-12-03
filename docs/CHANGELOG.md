@@ -1,3 +1,8 @@
+# 2026-12-03 · v0.17.0 · 版本号统一 + 部署收尾
+
+- **版本号统一**：`scripts/build.py` 的 `APP_VERSION` 从 `16` 改为 `"0.17.0"`，`data/entries.json`、`data/entries-lite.json` 的 `version` 字段与页面版本标识统一为 `0.17.0`；页脚右下角常显 `v0.17.0`（弱化色、像素字，不做中英翻译）。
+- **部署收尾**：移除 `deploy.yml` 里已失效的一次性内容包步骤，发布改为构建后从 `dist/` 直接覆盖 `gh-pages`，Publish 使用 `always()`，且不用 force push（`gh-pages` 会拦非快进，改为拉历史换内容后普通 push）；页头 `STAR` 改为构建期抓取本仓库 star，取到数字才内联，star=0 时保持「STAR」文案，同时不再让访客侧请求 GitHub API（此前每页一条 403 console error）。
+
 # 2026-12-03 · v17 · 前端瘦身 + 搜索增强 + 数据口径修复
 
 - **OG/Twitter 卡片**：base/entry 输出 `og:image`（assets/og.png，1200×630）、`og:image:width/height`、`twitter:image`、`twitter:card=summary_large_image`、`og:site_name`、`og:locale`、`og:url`；条目页 `og:type=article`。此前全站 og:image 为 0，分享只有纯文字卡片。
@@ -15,7 +20,6 @@
 - **对比视图**：首页可勾选 2–3 条并排对比类型/二级、热度、许可、部署形态、文档语言、已知的坑、仓库链接（localStorage 记忆，缺字段显示「—」，不编造）。
 - **增速榜与埋点下线（同日决定）**：日/周/月增速榜整块移除（统计页榜单与「积累中」空态、SORT 的「7 日增速」、卡片与详情页 7d/30d 增量、硬指标「上过榜 TOP30」），只保留星数 / 最后提交 / 名称三种排序与两个硬指标；出站点击埋点整套移除（`meta[name=analytics-endpoint]`、`sendBeacon`、`data-entry-id/data-target` 上报、文档接入说明），不留「默认关闭」的半套代码。`data/history.json` 快照仍每日写入，仅作数据留档，不再驱动任何榜单 UI。
 - **工程清理**：删除根目录 `tun.log`；`migrate_v*.py` 移入 `scripts/legacy/` 并标注只作历史参考。
-- **部署收尾**：移除 `deploy.yml` 里已失效的一次性内容包步骤，发布改为构建后从 `dist/` 直接覆盖 `gh-pages`，Publish 使用 `always()`；页头 `STAR` 改为构建期抓取本仓库 star，有数才内联，star=0 时不显示数字，也不让访客侧请求 GitHub API。
 
 # 2026-12-03 · v17 · 文档口径统一 + 社区流程 + 场景选型与提交材料
 
