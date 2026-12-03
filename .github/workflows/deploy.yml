@@ -39,7 +39,6 @@ jobs:
           key: logos-v1
 
       - name: Fetch repo metadata
-        # 抓取失败不阻塞部署，构建会用上一次的 data/meta.json
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -73,6 +72,46 @@ jobs:
       - name: Build site
         run: python scripts/build.py
 
+      # 页头 STAR：构建期用 GITHUB_TOKEN 取一次本仓库真实 star 数写进产物；
+      # 同时剥掉模板里“访问时再向公共 API 取数”的兜底脚本，避免访客侧 403 控制台报错。
+      # 取不到就保持「STAR」文案，不伪造、不写死。
+      - name: Inline own-repo stars
+        continue-on-error: true
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import glob, json, os, re, urllib.request
+          repo = os.environ["GITHUB_REPOSITORY"]
+          stars = None
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}",
+                  headers={"Authorization": "Bearer " + os.environ["TOKEN"],
+                           "Accept": "application/vnd.github+json",
+                           "User-Agent": "awesome-ai-build"})
+              stars = json.load(urllib.request.urlopen(req, timeout=20))["stargazers_count"]
+              print("own stars:", stars)
+          except Exception as exc:
+              print("star fetch failed:", exc)
+
+          strip = re.compile(r"<script>\s*/\* 页头 Star 数.*?</script>", re.S)
+          label = ""
+          if isinstance(stars, int) and stars > 0:
+              label = f"{stars/1000:.1f}k".replace(".0k", "k") if stars >= 1000 else str(stars)
+
+          for path in glob.glob("dist/**/*.html", recursive=True):
+              src = open(path, encoding="utf-8").read()
+              out = strip.sub("", src)
+              if label:
+                  out = out.replace(
+                      '<b id="starCount" hidden></b>',
+                      f'<b id="starCount" title="GitHub stars: {stars}（构建时取值）">&nbsp;{label}</b>')
+              if out != src:
+                  open(path, "w", encoding="utf-8").write(out)
+          print("inline pass done, label =", label or "(none)")
+          PY
+
       - name: Commit meta & history back
         continue-on-error: true
         run: |
@@ -86,8 +125,7 @@ jobs:
             git push
           fi
 
-      # 发布：不用 force push（gh-pages 默认分支保护会拦非 FF），
-      # 而是拉下 gh-pages 历史、换内容、普通 push，失败时回退到全新分支。
+      # 发布：不用 force push（gh-pages 会拦非快进），拉下 gh-pages 历史、换内容、普通 push。
       - name: Publish to gh-pages branch
         if: ${{ always() && hashFiles('dist/index.html') != '' }}
         env:
@@ -108,7 +146,7 @@ jobs:
             git -C /tmp/ghp remote add origin "$URL"
           fi
           cd /tmp/ghp
-          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -R "$GITHUB_WORKSPACE"/dist/. .
           git add -A
           if git diff --cached --quiet; then
@@ -117,8 +155,8 @@ jobs:
             git commit -q -m "deploy: ${SHA}"
             git push origin gh-pages
           fi
-          rm -f "$GITHUB_WORKSPACE/.deploy-probe.txt" || true
 
       - name: Report Pages URL
         if: always()
-        run: echo "site: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+        run: |
+          echo "site https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
