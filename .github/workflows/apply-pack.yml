@@ -1,0 +1,28 @@
+name: apply-pack
+
+# 一次性工具：把一个 tgz 内容包应用到仓库并提交。用完即删。
+on:
+  push:
+    paths:
+      - ".github/workflows/apply-pack.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply pack
+        run: |
+          set -eu
+          curl -sL "https://aka.doubaocdn.com/s/jWZ5OX4o46" -o /tmp/pack.tgz
+          tar xzf /tmp/pack.tgz -C .
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "fix: about 页去掉最后一处增速榜字样" || echo "nothing to commit"
+          git push
