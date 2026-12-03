@@ -15,3 +15,4 @@
 - 不要往 `gh-pages` 手动提交：下次构建会整体覆盖。
 - 本地预览：`BASE_PATH= SITE_URL=http://localhost:8897 python3 scripts/build.py`，再 `python3 -m http.server 8897 --directory dist`。
 - 上线后自查：`curl -s https://lawson2019.github.io/awesome-ai/ -o /tmp/live.html -w '%{size_download}\n'`，首页应约 26 万字节，并含 `og:image`。
+- 构建产物与 `gh-pages` 一致校验：`curl -s "https://raw.githubusercontent.com/lawson2019/awesome-ai/gh-pages/stats/index.html" | wc -c`。
