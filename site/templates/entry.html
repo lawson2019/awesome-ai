@@ -161,8 +161,6 @@
             {% if co.pct_sub is not none %}
             <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd>{% if co.pct_sub >= 99.5 %}<span data-i18n="entry.spec.top">同类最高</span>{% else %}<span data-i18n="entry.spec.above">高于同类</span> {{ co.pct_sub }}%{% endif %}</dd></div>
             {% endif %}
-            {% if e.d7 is not none %}<div class="row"><dt>STAR 7D</dt><dd class="mono">{{ e.d7|delta }}</dd></div>{% endif %}
-            {% if e.d30 is not none %}<div class="row"><dt>STAR 30D</dt><dd class="mono">{{ e.d30|delta }}</dd></div>{% endif %}
 
             <div class="grp" data-i18n="entry.spec.maint">维护</div>
             <div class="row"><dt>{{ "LAST UPDATE" if e.source == "hf" else "LAST COMMIT" }}</dt><dd class="mono">{{ e.updated or '—' }}</dd></div>

@@ -75,7 +75,6 @@
    data-types='{{ e.types|tojson }}' data-subs='{{ e.subs|tojson }}' data-scenes='{{ e.scenes|tojson }}'
    data-fresh="{{ '1' if e.fresh else '0' }}"
    data-stars="{{ e.stars or 0 }}" data-updated="{{ e.updated or '' }}"
-   data-d7="{{ e.d7 if e.d7 is not none else '' }}" data-trend="{{ '1' if e.trend else '0' }}"
    data-name="{{ e.name|lower }}" data-s="{{ e.search }}"
    data-hist="{{ '1' if hist else '0' }}">
   <div class="card-top">
@@ -96,7 +95,6 @@
       <span class="metric-num">{{ e.metric_value|stars_short }}</span>
       <span class="metric-kind">{{ kind }}</span>
     </span>
-    {%- if e.d7 is not none %}<span class="growth {% if e.d7 > 0 %}up{% endif %}">{{ e.d7|delta }}/7d</span>{% endif %}
     <span class="date">{{ e.updated[:10] if e.updated else '—' }}</span>
     <span class="lic">{{ lic }}</span>
     {%- if hist %}<span class="hist-badge" data-i18n="card.hist">历史参考</span>{% endif %}

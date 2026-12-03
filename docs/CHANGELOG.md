@@ -13,9 +13,9 @@
 - **RSS**：构建产出 `dist/feed.xml`（最近 30 条，pubDate 只用真实 updated），head 加 `rel=alternate`，页脚加入口，sitemap 收录。
 - **数据产物**：`entries.json` 去 indent 改紧凑（2,556,938 → 2,090,704 B）；新增 `data/entries-lite.json`（1,178,813 B）供前端渐进加载；`validate_data.py` 增加 id 唯一、repo 唯一、分类取值、meta.count 一致、meta 覆盖五项断言。
 - **对比视图**：首页可勾选 2–3 条并排对比类型/二级、热度、许可、部署形态、文档语言、已知的坑、仓库链接（localStorage 记忆，缺字段显示「—」，不编造）。
-- **出站点击埋点**：默认关闭，配置 `meta[name=analytics-endpoint]` 或 `window.__AA_ANALYTICS__` 后对仓库/HF/站点外链发 `sendBeacon` 的 `outbound_click`（只含 entry_id/target/host/page）；未配置零请求零报错。
-- **增速榜诚实化**：history 仍只有 1 份快照，`growth.state=accumulating`、d7/d30 保持 null 不显示 0；统计页改为真实口径「已积累 N 天、还需 M 天」，可回填条数 0。
+- **增速榜与埋点下线（同日决定）**：日/周/月增速榜整块移除（统计页榜单与「积累中」空态、SORT 的「7 日增速」、卡片与详情页 7d/30d 增量、硬指标「上过榜 TOP30」），只保留星数 / 最后提交 / 名称三种排序与两个硬指标；出站点击埋点整套移除（`meta[name=analytics-endpoint]`、`sendBeacon`、`data-entry-id/data-target` 上报、文档接入说明），不留「默认关闭」的半套代码。`data/history.json` 快照仍每日写入，仅作数据留档，不再驱动任何榜单 UI。
 - **工程清理**：删除根目录 `tun.log`；`migrate_v*.py` 移入 `scripts/legacy/` 并标注只作历史参考。
+- **部署收尾**：移除 `deploy.yml` 里已失效的一次性内容包步骤，发布改为构建后从 `dist/` 直接覆盖 `gh-pages`，Publish 使用 `always()`；页头 `STAR` 改为构建期抓取本仓库 star，有数才内联，star=0 时不显示数字，也不让访客侧请求 GitHub API。
 
 # 2026-12-03 · v17 · 文档口径统一 + 社区流程 + 场景选型与提交材料
 

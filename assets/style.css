@@ -304,8 +304,6 @@ select:focus{border-color:var(--lime)}
   border:1px solid var(--line-2);padding:2px 5px;background:var(--bg-2);
 }
 .tag.sub{color:var(--lime);border-color:var(--accent-line);background:rgba(184,244,95,.07)}
-.card-foot .growth{color:var(--dim)}
-.card-foot .growth.up{color:var(--lime)}
 .card-foot{
   margin-top:auto;border-top:2px solid var(--line-2);
   display:flex;align-items:center;gap:12px;padding:9px 0;

@@ -88,7 +88,6 @@
         <div class="chips">
           <button class="chip" data-quality="fresh" type="button" aria-pressed="false"><span data-i18n="idx.q.fresh">近 30 天更新</span><em>{{ fresh_count }}</em></button>
           <button class="chip" data-quality="hot" type="button" aria-pressed="false"><span data-i18n="idx.q.hot">1 万星以上</span><em>{{ high_star }}</em></button>
-          <button class="chip" data-quality="trend" type="button" aria-pressed="false"><span data-i18n="idx.q.trend">上过榜 TOP30</span><em>{{ trend_count }}</em></button>
           <button class="chip" data-exclude-hist="1" type="button" aria-pressed="false" data-i18n="idx.q.excludehist">排除历史参考</button>
         </div>
       </div>
@@ -102,7 +101,6 @@
         <label for="sort" data-i18n="idx.sort">排序</label>
         <select id="sort" aria-label="排序">
           <option value="stars" data-i18n="idx.sort.stars">星数</option>
-          <option value="growth" data-i18n="idx.sort.growth">7 日增速</option>
           <option value="updated" data-i18n="idx.sort.updated">最后提交</option>
           <option value="name" data-i18n="idx.sort.name">名称</option>
         </select>

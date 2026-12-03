@@ -83,15 +83,6 @@ def lic_category(v: str | None) -> str:
     return "unknown"
 
 
-def delta_label(n) -> str:
-    if n is None:
-        return ""
-    sign = "+" if n > 0 else ""
-    if abs(n) >= 1000:
-        return f"{sign}{n/1000:.1f}k"
-    return f"{sign}{n}"
-
-
 def load_history() -> list[dict]:
     path = DATA / "history.json"
     if not path.exists():
@@ -177,9 +168,6 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
 
     today = datetime.fromisoformat(generated).date()
     snaps = load_history()
-    base1 = baseline(snaps, generated, 1) or {}
-    base7 = baseline(snaps, generated, 7) or {}
-    base30 = baseline(snaps, generated, 30) or {}
 
     rows: list[dict] = []
     for path in sorted(DATA.glob("*.json")):
@@ -241,9 +229,6 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
                 row["date_short"] = updated[:7]
             else:
                 row["date_short"] = updated[5:]
-            row["d1"] = (row["stars"] - base1[row["repo"]]) if (row["stars"] is not None and row["repo"] in base1) else None
-            row["d7"] = (row["stars"] - base7[row["repo"]]) if (row["stars"] is not None and row["repo"] in base7) else None
-            row["d30"] = (row["stars"] - base30[row["repo"]]) if (row["stars"] is not None and row["repo"] in base30) else None
             row["search"] = " ".join(
                 [row["name"], row.get("zh", ""), row.get("summary", ""), row.get("notes", ""),
                  row.get("type", ""), row.get("sub", ""), row.get("scene", ""), row.get("repo", ""),
@@ -258,7 +243,6 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
         detail = f"missing={sorted(missing)[:5]}, stale={sorted(stale)[:5]}"
         raise SystemExit(f"meta entries mismatch: entries={len(rows)}, meta={len(meta)}; {detail}")
 
-    # 单仓库粒度：用 meta 里上一份快照算单条增量（d7/d30 由 history 提供时更准）
     rows.sort(key=lambda r: -(r.get("metric_value") or 0))
     return rows, meta, generated, snaps
 
@@ -354,37 +338,6 @@ def main() -> int:
     high_star = sum(1 for r in rows if (r.get("stars") or 0) >= HIGH_STAR)
     hist_ref_count = sum(1 for r in rows if r["hist_ref"])
 
-    # 快照积累状态：历史不足时 growth_state=accumulating，不伪造增速数字。
-    if snaps:
-        first_d = datetime.fromisoformat(snaps[0]["date"]).date()
-        last_d = datetime.fromisoformat(snaps[-1]["date"]).date()
-        accumulated = (last_d - first_d).days
-        growth = {
-            "snapshots": len(snaps),
-            "first": snaps[0]["date"],
-            "latest": snaps[-1]["date"],
-            "accumulated_days": accumulated,
-            "state": "ready" if len(snaps) >= 2 and accumulated >= 7 else "accumulating",
-            "need_d1": max(0, 1 - accumulated),
-            "need_d7": max(0, 7 - accumulated),
-            "need_d30": max(0, 30 - accumulated),
-        }
-    else:
-        growth = {"snapshots": 0, "first": "", "latest": "", "accumulated_days": 0,
-                  "state": "accumulating", "need_d1": 1, "need_d7": 7, "need_d30": 30}
-
-    # 榜单：按近 1 / 7 / 30 天 star 增量
-    ranks = {"d1": [], "d7": [], "d30": []}
-    for span in (1, 7, 30):
-        key = f"d{span}"
-        pool = [r for r in rows if (r.get(key) or 0) > 0]
-        pool.sort(key=lambda x: -(x.get(key) or 0))
-        ranks[key] = pool[:TOP_N]
-
-    trend_ids = {r["id"] for group in ranks.values() for r in group}
-    for r in rows:
-        r["trend"] = r["id"] in trend_ids
-
     for r in rows:
         alts = []
         for repo in r.get("alt", []):
@@ -402,10 +355,19 @@ def main() -> int:
     )
     env.filters["stars_short"] = stars_short
     env.filters["lic_label"] = lic_label
-    env.filters["delta"] = delta_label
 
     repo = os.environ.get("GITHUB_REPOSITORY", "lawson2019/awesome-ai")
+    # 本仓库自身 star：构建期由 CI 用 GITHUB_TOKEN 写 data/repo.json，取不到就不显示数字
+    repo_stars = ""
+    try:
+        _rj = json.loads((DATA / "repo.json").read_text("utf-8"))
+        _n = int(_rj.get("stars") or 0)
+        if _n > 0:
+            repo_stars = f"{_n/1000:.1f}k".replace(".0k", "k") if _n >= 1000 else str(_n)
+    except Exception:
+        repo_stars = ""
     common = dict(
+        repo_stars=repo_stars,
         base=BASE,
         site_url=SITE_URL,
         repo_url=f"https://github.com/{repo}",
@@ -430,12 +392,9 @@ def main() -> int:
         fresh_count=fresh_count,
         high_star=high_star,
         high_star_line=HIGH_STAR // 1000,
-        trend_count=len(trend_ids),
-        ranks=ranks,
         has_history=bool(snaps),
         history_days=len(snaps),
         history_from=snaps[0]["date"] if snaps else "",
-        growth=growth,
         hist_ref_count=hist_ref_count,
     )
 
@@ -509,13 +468,13 @@ def main() -> int:
 
     (DIST / "data" / "entries.json").write_text(
         compact({"version": APP_VERSION, "generated_at": generated, "count": total,
-                  "growth": growth, "entries": api}),
+                  "entries": api}),
         encoding="utf-8",
     )
 
     LITE_FIELDS = ["id", "name", "zh", "repo", "type", "sub", "types", "subs",
                    "scene", "scenes", "tags", "summary", "notes", "alt", "updated",
-                   "stars", "fresh", "trend", "hist_ref", "lic_norm", "doclang", "host"]
+                   "stars", "fresh", "hist_ref", "lic_norm", "doclang", "host"]
     lite = [{k: r.get(k) for k in LITE_FIELDS} for r in rows]
     (DIST / "data" / "entries-lite.json").write_text(
         compact({"version": APP_VERSION, "generated_at": generated, "count": total,
