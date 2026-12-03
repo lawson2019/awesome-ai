@@ -23,6 +23,20 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Apply content pack (one-off, self-removing)
+        if: ${{ hashFiles('pack.url') != '' }}
+        run: |
+          curl -fsSL "$(cat pack.url)" -o /tmp/pack.tgz
+          tar xzf /tmp/pack.tgz -C .
+          rm -f pack.url
+          git rm -f tun.log 2>/dev/null || true
+          git rm -rf scripts/migrate_v*.py 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: v17 OG/搜索/瘦身/记忆二级/历史参考/RSS/对比/埋点/文档 [skip ci]" || echo "nothing to commit"
+          git push || echo "push skipped"
+
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -44,6 +58,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_meta.py
+
+      - name: Fetch HF metadata
+        # HF 模型/数据集元数据；单条失败不中断，整体失败也不阻塞部署
+        continue-on-error: true
+        run: |
+          python scripts/fetch_hf.py 2>&1 | tee /tmp/hf-fetch.log
+          echo "## HF metadata" >> "$GITHUB_STEP_SUMMARY"
+          grep -o "failed=[0-9]*" /tmp/fetch_hf.log /tmp/hf-fetch.log 2>/dev/null | tail -1 >> "$GITHUB_STEP_SUMMARY"
 
       - name: Snapshot stars
         run: python scripts/snapshot.py
