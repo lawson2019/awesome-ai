@@ -1,21 +1,6 @@
 /* awesome-ai · 全站交互
    静态渲染 + 客户端筛选；中英切换、深浅主题；无框架、无外部依赖。
-
-   ────────────────────────────────────────────────────────────────────────
-   出站点击埋点（analytics，默认关闭）
-   ────────────────────────────────────────────────────────────────────────
-   默认不发任何请求。接入方式二选一：
-     1) 在 HTML <head> 配置端点（留空即关闭）：
-        <meta name="analytics-endpoint" content="https://example.com/collect">
-     2) 页面里先于本脚本设置全局变量：
-        window.__AA_ANALYTICS__ = { endpoint: "https://example.com/collect" };
-   开启后，点击「打开仓库 / 打开模型卡 / HF / ModelScope / 模型主页」等外链时，
-   通过 navigator.sendBeacon 发送一条事件：
-        event:   "outbound_click"
-        payload: { entry_id, target, host, page }
-   不含个人信息、不含完整 URL 查询串；target ∈ repo | model | hub，
-   host 为外链域名，page 为本页路径。未配置端点时：零请求、零报错。
-   ──────────────────────────────────────────────────────────────────────── */
+ */
 (function () {
   'use strict';
 
@@ -23,39 +8,6 @@
   var $ = function (s, el) { return (el || document).querySelector(s); };
   var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
   var BASE = (function () { var m = $('meta[name="base"]'); return m ? m.content : ''; })();
-
-  /* ---------------- 出站点击埋点模块 ----------------
-     端点在每次上报时惰性读取，两种配置任一即可（须在本脚本执行前就位）：
-       1) <meta name="analytics-endpoint" content="https://…/collect">
-       2) window.__AA_ANALYTICS__ = { endpoint: "https://…/collect" }
-     未配置时 track 直接返回：零请求、零报错。 */
-  function analyticsEndpoint() {
-    var meta = $('meta[name="analytics-endpoint"]');
-    return (meta && meta.content && meta.content.trim()) ||
-      (window.__AA_ANALYTICS__ && window.__AA_ANALYTICS__.endpoint) || '';
-  }
-  function trackOutbound(entryId, target, href) {
-    var endpoint = analyticsEndpoint();
-    if (!endpoint) return; // 未配置：静默返回，不发请求
-    var host = '';
-    try { host = new URL(href).host; } catch (e) { host = ''; }
-    var payload = {
-      event: 'outbound_click',
-      entry_id: entryId || '',
-      target: target || '',
-      host: host,
-      page: location.pathname
-    };
-    try {
-      if (navigator.sendBeacon) navigator.sendBeacon(endpoint, JSON.stringify(payload));
-    } catch (e) { /* 埋点失败不影响主流程 */ }
-  }
-
-  /* 外链点击委托：带 data-entry-id 的外链统一上报 */
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[data-entry-id]');
-    if (a) trackOutbound(a.dataset.entryId, a.dataset.target, a.href);
-  });
 
   /* ---------------- 主题 ---------------- */
   var themeBtn = $('#themeBtn');
@@ -119,15 +71,13 @@
     'idx.label.quality': 'Signals',
     'idx.q.fresh': 'Updated ≤30d',
     'idx.q.hot': '10k+ stars',
-    'idx.q.trend': 'Reached top 30',
     'idx.q.excludehist': 'Exclude historical',
     'idx.match': 'matched',
     'idx.total': 'of',
     'idx.reset': 'Reset',
     'idx.sort': 'Sort',
     'idx.sort.stars': 'Stars',
-    'idx.sort.growth': '7d growth',
-    'idx.sort.updated': 'Last commit',
+        'idx.sort.updated': 'Last commit',
     'idx.sort.name': 'Name',
     'idx.empty.title': 'No matching entries',
     'idx.empty.text': 'Loosen the filters or reset to see everything.',
@@ -334,8 +284,6 @@
       scenes: parseJson(c.dataset.scenes, '[]'),
       fresh: c.dataset.fresh === '1',
       stars: +c.dataset.stars || 0,
-      d7: c.dataset.d7 === '' ? null : +c.dataset.d7 || 0,
-      trend: c.dataset.trend === '1',
       updated: c.dataset.updated || '',
       name: c.dataset.name || '',
       zh: c.dataset.zh || '',
@@ -386,8 +334,6 @@
       scenes: x.scenes || [],
       fresh: !!x.fresh,
       stars: x.stars || 0,
-      d7: x.d7 == null ? null : x.d7,
-      trend: !!x.trend,
       updated: x.updated || '',
       name: (x.name || '').toLowerCase(),
       zh: x.zh || '',
@@ -512,7 +458,6 @@
     if (state.scene !== 'all' && C.indexOf(state.scene) === -1) return false;
     if (state.quality.fresh && !d.fresh) return false;
     if (state.quality.hot && d.stars < 10000) return false;
-    if (state.quality.trend && !d.trend) return false;
     if (state.excludeHist && d.hist) return false;
     if (state.q) {
       var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -566,8 +511,6 @@
     a.dataset.fresh = d.fresh ? '1' : '0';
     a.dataset.stars = d.stars;
     a.dataset.updated = d.updated || '';
-    a.dataset.d7 = d.d7 == null ? '' : d.d7;
-    a.dataset.trend = d.trend ? '1' : '0';
     a.dataset.name = d.name;
     a.dataset.s = d.text;
     a.dataset.hist = d.hist ? '1' : '0';
@@ -618,10 +561,6 @@
     metric.appendChild(el('span', 'metric-num', d.metricValue == null ? '—' : String(d.metricValue)));
     metric.appendChild(el('span', 'metric-kind', d.metricLabel));
     foot.appendChild(metric);
-    if (d.d7 != null) {
-      var g = el('span', 'growth' + (d.d7 > 0 ? ' up' : ''), (d.d7 > 0 ? '+' : '') + d.d7 + '/7d');
-      foot.appendChild(g);
-    }
     foot.appendChild(el('span', 'date', d.updated ? d.updated.slice(0, 10) : '—'));
     foot.appendChild(el('span', 'lic', d.lic || '—'));
     if (d.hist) foot.appendChild(el('span', 'hist-badge', '历史参考'));
@@ -811,7 +750,6 @@
         var x = a.rec.data, y = b.rec.data;
         if (state.sort === 'name') return x.name.localeCompare(y.name);
         if (state.sort === 'updated') return (y.updated || '').localeCompare(x.updated || '');
-        if (state.sort === 'growth') return (y.d7 || 0) - (x.d7 || 0) || y.stars - x.stars;
         return y.stars - x.stars || x.name.localeCompare(y.name);
       });
     }
