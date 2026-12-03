@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<script>
+/* 主题/语言在首屏前定好，避免闪一下再变。URL 参数优先，其次 localStorage。 */
+(function () {
+  try {
+    var u = new URLSearchParams(location.search);
+    var t = u.get('theme') || localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') {
+      document.documentElement.setAttribute('data-theme', t);
+      localStorage.setItem('theme', t);
+    }
+    var l = u.get('lang') || localStorage.getItem('lang');
+    if (l === 'en' || l === 'zh') {
+      document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+      localStorage.setItem('lang', l);
+    }
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于与收录标准 · awesome-ai</title>
+<meta name="description" content="awesome-ai 的定位、8 个类型、43 个二级分类、7 个使用场景与多归属规则、收录硬门槛、字段含义、数据口径与已知局限。">
+<meta name="theme-color" content="#0a0b12">
+<meta name="base" content="/awesome-ai">
+<meta name="analytics-endpoint" content="">
+<link rel="canonical" href="https://lawson2019.github.io/awesome-ai/about/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="关于与收录标准 · awesome-ai">
+<meta property="og:description" content="awesome-ai 的定位、8 个类型、43 个二级分类、7 个使用场景与多归属规则、收录硬门槛、字段含义、数据口径与已知局限。">
+<meta property="og:url" content="https://lawson2019.github.io/awesome-ai/about/">
+<meta property="og:site_name" content="awesome-ai">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta name="twitter:title" content="关于与收录标准 · awesome-ai">
+<meta name="twitter:description" content="awesome-ai 的定位、8 个类型、43 个二级分类、7 个使用场景与多归属规则、收录硬门槛、字段含义、数据口径与已知局限。">
+<link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
+<link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/awesome-ai/assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">跳到主内容</a>
+<header class="hud">
+  <div class="hud-in">
+    <a class="logo" href="/awesome-ai/">
+      <span class="logo-mark"></span>
+      <b>AWESOME<em>.AI</em><span class="caret"></span></b>
+    </a>
+    <nav class="hud-nav" aria-label="主导航">
+      <a href="/awesome-ai/" class="" data-i18n="nav.index">目录</a>
+      <a href="/awesome-ai/stats/" class="" data-i18n="nav.stats">数据</a>
+      <a href="/awesome-ai/about/" class="on" data-i18n="nav.about">关于</a>
+    </nav>
+    <div class="search">
+      <svg class="sicon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+      <input id="q" type="search" placeholder="搜项目 / 能力 / 标签" autocomplete="off" aria-label="搜索" data-i18n-ph="search.ph">
+      <kbd>/</kbd>
+    </div>
+    <div class="hud-tools">
+      <button class="tool-btn" id="langBtn" type="button" aria-label="切换界面语言 / Switch language">EN</button>
+      <button class="tool-btn" id="themeBtn" type="button" aria-label="切换深浅色 / Toggle theme" aria-pressed="false">
+        <svg class="ico-sun" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="3" y="0" width="2" height="1"/><rect x="3" y="7" width="2" height="1"/><rect x="0" y="3" width="1" height="2"/><rect x="7" y="3" width="1" height="2"/><rect x="2" y="2" width="4" height="4"/></svg>
+        <svg class="ico-moon" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="4" y="1" width="3" height="1"/><rect x="3" y="2" width="1" height="4"/><rect x="4" y="6" width="3" height="1"/><rect x="6" y="2" width="1" height="4"/></svg>
+        <span id="themeLabel">LIGHT</span>
+      </button>
+      <a class="hud-gh" href="https://github.com/lawson2019/awesome-ai" target="_blank" rel="noopener" aria-label="去 GitHub 点 Star / Star on GitHub">
+        <svg class="" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+  <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 3.99 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48l-.01 2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+</svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
+      </a>
+    </div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1618</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-03</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside>
+    <div class="side-group">
+      <h4 class="side-title">关于</h4>
+      <div class="side-item on">定位</div>
+      <a class="side-item" href="/awesome-ai/">← 回到目录</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div class="hero">
+      <p class="kicker">ABOUT / RULES</p>
+      <h1 class="px-xl">这不是一份<span>链接清单</span></h1>
+      <p class="zh-only">清单回答“有哪些”，这里回答“该用哪个、有什么坑”。差别不在长度，在每一条后面那行小字。</p>
+      <p class="en-only">A list tells you what exists. This index tells you what to use, and what will bite you. The difference is the small print under every entry.</p>
+      <div class="note en-only"><p>Long-form notes below stay in Chinese for now (the 1,618 summaries and pitfalls are editorial, not machine-translated). Header, filters and entry labels switch to English.</p></div>
+    </div>
+
+    <div class="block">
+      <h2>定位</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        中文优先的 AI 开源选型索引，当前收录 <b>1618 条</b>开源项目与开放权重模型。8 个类型：模型、Agent、工具与协议、检索与知识、推理与训练、评测与观测、生成媒体、清单；
+        每个类型再分二级分类（共 <b>43 个二级</b>，比如「模型」下面是 LLM / 多模态模型 / 语音识别 / 嵌入与重排 / 端侧小模型；
+        「生成媒体」下面把写代码渲染的 Remotion / Manim 单独拆成「代码生成视频」，不和 AI 文生视频混在一起），因为“模型”这个词对一个要做选型的人来说太大了。
+        另有 <b>7 个使用场景</b>（编程开发 / 工作与生活 / 研究与分析 / 内容创作 / 学习与教学 / 数据与自动化 / 模型与部署），回答“拿它干什么”。
+      </p>
+      <p class="en-only" style="font-size:13px;line-height:1.85;margin:0;color:var(--dim)">
+        A Chinese-first selection index of 1,618 open-source projects and open-weight models: 8 types, 43 subcategories, 7 usage scenes. The side bar switches between “by type” and “by scene”; scenes are cross-cutting filters you can stack with type and hard-metric conditions.
+      </p>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        首页侧栏可以在「按类型」和「按场景」之间切换；场景是横切视图，选完场景还能继续叠加类型和硬指标条件。筛选条件写进 URL（<code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">?type=&amp;sub=&amp;scene=&amp;quality=&amp;sort=&amp;q=</code>），可以直接分享；界面可切英文（<code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">?lang=en</code>）与浅色主题（<code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">?theme=light</code>）。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>Agent 下三个容易混的二级</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        Harness、ADE 和编排架构不是一回事，站内按主用途分开归：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>编排架构</dt><dd style="text-align:left">定义 Agent / 多 Agent 怎么流转：图、角色、handoff、状态机、工作流。LangGraph、Google ADK 属于这类；CrewAI、AutoGen 归「多智能体」。</dd></div>
+          <div class="row"><dt>Agent Harness</dt><dd style="text-align:left">包在模型外面的单 Agent 运行外壳：循环、上下文、工具、权限、沙箱、会话。DeepSeek Harness、Claude Agent SDK、Strands SDK、Flue、DeerFlow 属于这类。</dd></div>
+          <div class="row"><dt>ADE / 工作台</dt><dd style="text-align:left">创建、运行、检查 Agent 的开发环境：Agentic IDE、桌面工作台、控制台。Stagewise、ThinkRail、OpenSumi、Void、Nezha、SideX 属于这类。</dd></div>
+          <div class="row"><dt>记忆</dt><dd style="text-align:left">记忆基础设施：长期记忆存储、记忆检索 / 召回层、跨会话记忆管理。它<b>不算编排框架</b>——编排解决“Agent 怎么流转”，记忆解决“记住什么、怎么取回”。只在编排框架里内置了记忆模块、主体仍是流转框架的，留在编排架构，不拆到记忆。</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        「多智能体」按角色协作组织，保持独立；「编码与开发 Agent」只放具体编码 Agent 与 IDE 编码插件，不再混入 ADE。一个项目先按主用途归一个主分类，不按名字里有没有 SDK / IDE 硬分。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>一个项目可以属于多个分类</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        选型时经常遇到“它到底算 A 还是 B”。与其二选一，不如让主分类保留身份、次归属表达跨界，但严格限量：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>主类型</dt><dd style="text-align:left">1 个，决定卡片图标、面包屑与默认排序；次类型最多 2 个（共 ≤ 3）</dd></div>
+          <div class="row"><dt>主二级</dt><dd style="text-align:left">1 个；次二级最多 2 个（共 ≤ 3），且次二级必须落在对应次类型里（例如 MCP Server 同时属于「MCP 服务 / MCP 开发与生态」）</dd></div>
+          <div class="row"><dt>主场景</dt><dd style="text-align:left">1 个；次场景最多 1 个（共 ≤ 2）（例如 Manim 主「内容创作」、次「学习与教学」）</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        只有确实服务两个选型决策才加，纯工具不硬塞。卡片只显示主分类，标签区用「+N」提示次归属；
+        档案页 SPEC 会把全部归属列出来。筛选、侧栏与统计按<b>归属数</b>计数，所以分类计数之和可以大于项目总数；页面只渲染一张卡片，不会重复出现。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>历史参考与增速榜</h2>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>历史参考</dt><dd style="text-align:left">最后提交距今超过 365 天，或仓库已归档 / 停止维护的条目，会被标注为「历史参考」。它留在库里是为了追溯同类项目的演进和替代关系，<b>不代表推荐现在直接采用</b>；详情页同时给出最后提交时间与同类替代。</dd></div>
+          <div class="row"><dt>增速榜</dt><dd style="text-align:left">star 每日写快照，档案页显示近 1 / 7 / 30 天增量。快照积累不足时，榜单位置显示「积累中」；<b>周榜需要满 7 天快照才出</b>，月榜同理。快照第一天为空是正常现象，不是数据丢失。</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>筛选只有三个硬指标</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        类型和二级分类负责“找什么”，剩下三个硬指标负责“值不值得看”：
+      </p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>近 30 天更新</dt><dd style="text-align:left">最后提交在 30 天内，项目还在动</dd></div>
+          <div class="row"><dt>1 万星以上</dt><dd style="text-align:left">有真实用户规模，不是个人试验品</dd></div>
+          <div class="row"><dt>上过榜 TOP 30</dt><dd style="text-align:left">进过日/周/月 star 增速榜前 30，说明最近真的在被用</dd></div>
+        </dl>
+      </div>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        不再按等级字母、部署形态、文档语言做筛选项——那三个维度更像给作者看的标签，不是给选型的人用的开关。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>收录硬门槛</h2>
+      <p style="margin:0 0 10px">缺一条就不收，没有例外：</p>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>01</dt><dd style="text-align:left">有明确的开源许可，或权重可下载</dd></div>
+          <div class="row"><dt>02</dt><dd style="text-align:left">近 12 个月有实质更新（模型类看权重版本，停更两年的不收）</dd></div>
+          <div class="row"><dt>03</dt><dd style="text-align:left">README 足以跑通最小示例</dd></div>
+          <div class="row"><dt>04</dt><dd style="text-align:left">不是纯套壳、纯导流、纯刷星项目</dd></div>
+          <div class="row"><dt>05</dt><dd style="text-align:left">能找到它解决的具体问题，并写进摘要</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>我们不收什么</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        不收只有落地页没有代码的项目；不收许可不明或明确禁止商用的“开源”；不收已经两年没动静却还在榜单上的僵尸项目；
+        不收为了 SEO 批量生成的聚合站。star 低于 1000 的一般不收，除非它正好补上某个没人覆盖的方向。
+      </p>
+      <p style="font-size:13px;line-height:1.9;margin:12px 0 0;color:var(--dim)">
+        本索引<b>不做付费收录</b>：位置、排序、摘要都不接受用钱交换，也不接推广软文；不堆条目凑数。站点不提供账号体系、评分、收藏、站内评论，也不统计真实访问量。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>数据怎么来</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        星数、最后提交、许可由脚本抓取：仓库公开页面取 star，commits atom feed 取最后提交，shields 取许可。
+        <b>每天</b>跑一次，同时把当天星数写进 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">data/history.json</code> 快照，
+        用来算「近 1 / 7 / 30 天新增 star」和日/周/月榜——所以变化数据要积累，第一天是空的。
+      </p>
+      <p style="font-size:14px;line-height:1.95;margin:0 0 10px">
+        项目 Logo 用仓库所属账号的 GitHub 头像；Hugging Face 上的模型用组织头像，抓不到就退回占位图标。
+        开源模型条目会挂 Hugging Face / ModelScope 的权重入口，点开就能下载，不用再自己搜。
+      </p>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        摘要、「已知的坑」是人工写的，也是这个项目真正的成本所在。所以更新频率取决于人，不取决于脚本。
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>数据口径与已知局限</h2>
+      <div class="spec">
+        <dl>
+          <div class="row"><dt>star 是快照</dt><dd style="text-align:left">页面上的 star 是抓取时点的快照，不是实时值；star 不等于可用，请结合最后提交、许可和「已知的坑」判断。</dd></div>
+          <div class="row"><dt>HF 点赞以抓取时点为准</dt><dd style="text-align:left">Hugging Face 条目的 likes / 下载量记录的是抓取时点数值；点赞可以被取消，当前 HF API 返回的实时值可能高于或低于库里记录，两者差值属于快照现象，不是命名空间抓错。</dd></div>
+          <div class="row"><dt>计数口径</dt><dd style="text-align:left">项目数为去重后的条目数（当前 1618）；类型 / 二级 / 场景的侧栏计数按归属数累加，多归属条目会被多次计入，计数之和大于项目总数属正常。</dd></div>
+          <div class="row"><dt>历史参考的含义</dt><dd style="text-align:left">标注「历史参考」只表示项目长期停更或已归档，保留用于追溯演进与替代关系；不代表项目曾经失败，也不推荐现在直接采用。</dd></div>
+          <div class="row"><dt>开放数据</dt><dd style="text-align:left">全量条目导出为 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">/data/entries.json</code>，精简字段版为 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">/data/entries-lite.json</code>，按 CC0-1.0 释出；这些文件是选型数据快照，<b>不要当成 star 实时数据源</b>。字段含义与引用方式见仓库 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">docs/data-license.md</code>。</dd></div>
+        </dl>
+      </div>
+      <p class="en-only" style="font-size:13px;line-height:1.85;margin:12px 0 0;color:var(--dim)">
+        Star counts are snapshots, not live values. HF likes and downloads reflect the capture time and may differ from the current API. See the repository's docs/known-issues.md for verified edge cases.
+      </p>
+    </div>
+
+    <div class="block">
+      <h2>免责</h2>
+      <div class="note"><p><b>star 不等于可用。</b>一个 30 万星的项目可能已经半年没合并 PR；一个 800 星的项目可能正好解决你的问题。请结合最后提交、许可和「已知的坑」判断。</p></div>
+    </div>
+
+    <div class="block">
+      <h2>参与</h2>
+      <p style="font-size:14px;line-height:1.95;margin:0">
+        不接受直接改数据的 PR。请在 Issue 里提名，附上仓库、它能解决的问题、以及你踩过的坑。
+        信息过期也走 Issue，选择「报告错误 / 死链」模板；归类有争议选择「建议分类调整」模板。流程与署名规则见仓库 <code style="font-family:var(--font-px);font-size:11px;color:var(--lime)">docs/community.md</code>。
+      </p>
+      <p style="margin:16px 0 0"><a class="btn" style="display:inline-block;width:auto;padding:12px 24px" href="https://github.com/lawson2019/awesome-ai/issues/new" target="_blank" rel="noopener">去 GitHub 提名 ↗</a></p>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-03　·　1618 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+    </div>
+    <div class="foot-right">
+      <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
+      <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script id="i18n-tax" type="application/json">{"doclang": {"\u4e2d\u6587": "Chinese", "\u53cc\u8bed": "Bilingual", "\u82f1\u6587": "English"}, "host": {"no": "Cloud only", "partial": "Partial self-host", "yes": "Self-host"}, "scene": {"\u5185\u5bb9\u521b\u4f5c": "Content", "\u5b66\u4e60\u4e0e\u6559\u5b66": "Learning", "\u5de5\u4f5c\u4e0e\u751f\u6d3b": "Work \u0026 Life", "\u6570\u636e\u4e0e\u81ea\u52a8\u5316": "Data \u0026 Automation", "\u6a21\u578b\u4e0e\u90e8\u7f72": "Model \u0026 Deploy", "\u7814\u7a76\u4e0e\u5206\u6790": "Research", "\u7f16\u7a0b\u5f00\u53d1": "Coding"}, "sub": {"Agent": {"ADE / \u5de5\u4f5c\u53f0": "ADE / Workbench", "Agent Harness": "Agent Harness", "\u4e2a\u4eba\u52a9\u7406": "Personal Assistant", "\u5782\u76f4\u4e0e\u529e\u516c Agent": "Vertical \u0026 Office", "\u591a\u667a\u80fd\u4f53": "Multi-agent", "\u79fb\u52a8\u7aef Agent": "Mobile Agent", "\u7f16\u6392\u67b6\u6784": "Orchestration", "\u7f16\u7801\u4e0e\u5f00\u53d1 Agent": "Coding Agent", "\u8bb0\u5fc6": "Memory"}, "\u5de5\u5177\u4e0e\u534f\u8bae": {"MCP \u5f00\u53d1\u4e0e\u751f\u6001": "MCP Dev \u0026 Ecosystem", "MCP \u670d\u52a1": "MCP Servers", "Skill": "Skills", "\u4ea4\u4e92\u534f\u8bae": "Interaction Protocols", "\u6d4f\u89c8\u5668\u64cd\u4f5c": "Browser Automation", "\u722c\u866b\u4e0e\u91c7\u96c6": "Crawling", "\u7535\u8111\u64cd\u4f5c": "Computer Use"}, "\u63a8\u7406\u4e0e\u8bad\u7ec3": {"API \u7f51\u5173\u4e0e\u8def\u7531": "API Gateway", "\u5206\u5e03\u5f0f\u4e0e\u6570\u636e": "Distributed \u0026 Data", "\u5fae\u8c03\u4e0e\u5bf9\u9f50": "Fine-tuning", "\u63a8\u7406\u5f15\u64ce": "Inference Engines", "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72": "Serving \u0026 Deploy", "\u7aef\u4fa7\u63a8\u7406": "On-device Inference"}, "\u68c0\u7d22\u4e0e\u77e5\u8bc6": {"GraphRAG": "GraphRAG", "RAG \u6846\u67b6": "RAG Frameworks", "\u5411\u91cf\u5e93": "Vector DBs", "\u6587\u6863\u89e3\u6790": "Doc Parsing"}, "\u6a21\u578b": {"LLM": "LLM", "\u591a\u6a21\u6001\u6a21\u578b": "Multimodal", "\u5d4c\u5165\u4e0e\u91cd\u6392": "Embedding \u0026 Rerank", "\u7aef\u4fa7\u5c0f\u6a21\u578b": "On-device Models", "\u8bed\u97f3\u8bc6\u522b": "Speech Recognition"}, "\u6e05\u5355": {"\u4e2d\u6587\u4e0e\u8def\u7ebf": "Chinese \u0026 Roadmaps", "\u5782\u76f4\u6e05\u5355": "Niche Lists", "\u7efc\u5408\u6e05\u5355": "General Lists"}, "\u751f\u6210\u5a92\u4f53": {"3D \u4e0e\u6570\u5b57\u4eba": "3D \u0026 Avatars", "\u4ee3\u7801\u751f\u6210\u89c6\u9891": "Code-to-Video", "\u56fe\u50cf\u751f\u6210": "Image", "\u89c6\u9891\u751f\u6210": "Video", "\u8bed\u97f3\u97f3\u9891": "Speech \u0026 Audio"}, "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": {"\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a": "Observability", "\u5b89\u5168\u4e0e\u7ea2\u961f": "Security \u0026 Red Team", "\u8bc4\u6d4b\u57fa\u51c6": "Benchmarks", "\u8bc4\u6d4b\u6846\u67b6": "Eval Frameworks"}}, "type": {"Agent": "Agents", "\u5de5\u5177\u4e0e\u534f\u8bae": "Tools \u0026 Protocols", "\u63a8\u7406\u4e0e\u8bad\u7ec3": "Inference \u0026 Training", "\u68c0\u7d22\u4e0e\u77e5\u8bc6": "RAG \u0026 Knowledge", "\u6a21\u578b": "Models", "\u6e05\u5355": "Lists", "\u751f\u6210\u5a92\u4f53": "Generative Media", "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": "Eval \u0026 Observability"}}</script>
+<script>
+/* 页头 Star 数：构建期拿不到本仓库自身 star，改为访问时向 GitHub 公共 API 取一次，
+   失败就保持「STAR」文案，不写死、不缓存、不伪造。 */
+(function () {
+  var el = document.getElementById('starCount');
+  if (!el || !window.fetch) return;
+  fetch('https://api.github.com/repos/lawson2019/awesome-ai', { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.stargazers_count !== 'number') return;
+      var n = d.stargazers_count;
+      el.textContent = n >= 1000 ? (n / 1000 >= 10 ? Math.round(n / 1000) + 'k' : (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k') : String(n);
+      el.title = 'GitHub stars: ' + n + '（访问时取值）';
+      el.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+<script src="/awesome-ai/assets/app.js" defer></script>
+</body>
+</html>

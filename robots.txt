@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lawson2019.github.io/awesome-ai/sitemap.xml

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<script>
+/* 主题/语言在首屏前定好，避免闪一下再变。URL 参数优先，其次 localStorage。 */
+(function () {
+  try {
+    var u = new URLSearchParams(location.search);
+    var t = u.get('theme') || localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') {
+      document.documentElement.setAttribute('data-theme', t);
+      localStorage.setItem('theme', t);
+    }
+    var l = u.get('lang') || localStorage.getItem('lang');
+    if (l === 'en' || l === 'zh') {
+      document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+      localStorage.setItem('lang', l);
+    }
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyvern（视觉 RPA 平台） · awesome-ai</title>
+<meta name="description" content="用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。">
+<meta name="theme-color" content="#0a0b12">
+<meta name="base" content="/awesome-ai">
+<meta name="analytics-endpoint" content="">
+<link rel="canonical" href="https://lawson2019.github.io/awesome-ai/entry/skyvern/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Skyvern（视觉 RPA 平台） · awesome-ai">
+<meta property="og:description" content="用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。">
+<meta property="og:url" content="https://lawson2019.github.io/awesome-ai/entry/skyvern/">
+<meta property="og:site_name" content="awesome-ai">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta name="twitter:title" content="Skyvern（视觉 RPA 平台） · awesome-ai">
+<meta name="twitter:description" content="用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。">
+<link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
+<link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/awesome-ai/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication",
+ "name":"Skyvern","description":"\u7528\u89c6\u89c9\u6a21\u578b\u7406\u89e3\u9875\u9762\u5e76\u6267\u884c\u6d41\u7a0b\uff0c\u4e13\u6cbb\u90a3\u4e9b\u6ca1\u6709 API \u7684\u8001\u540e\u53f0\u91cd\u590d\u64cd\u4f5c\u3002","url":"https://github.com/Skyvern-AI/skyvern",
+ "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "license":"AGPL-3.0"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">跳到主内容</a>
+<header class="hud">
+  <div class="hud-in">
+    <a class="logo" href="/awesome-ai/">
+      <span class="logo-mark"></span>
+      <b>AWESOME<em>.AI</em><span class="caret"></span></b>
+    </a>
+    <nav class="hud-nav" aria-label="主导航">
+      <a href="/awesome-ai/" class="on" data-i18n="nav.index">目录</a>
+      <a href="/awesome-ai/stats/" class="" data-i18n="nav.stats">数据</a>
+      <a href="/awesome-ai/about/" class="" data-i18n="nav.about">关于</a>
+    </nav>
+    <div class="search">
+      <svg class="sicon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+      <input id="q" type="search" placeholder="搜项目 / 能力 / 标签" autocomplete="off" aria-label="搜索" data-i18n-ph="search.ph">
+      <kbd>/</kbd>
+    </div>
+    <div class="hud-tools">
+      <button class="tool-btn" id="langBtn" type="button" aria-label="切换界面语言 / Switch language">EN</button>
+      <button class="tool-btn" id="themeBtn" type="button" aria-label="切换深浅色 / Toggle theme" aria-pressed="false">
+        <svg class="ico-sun" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="3" y="0" width="2" height="1"/><rect x="3" y="7" width="2" height="1"/><rect x="0" y="3" width="1" height="2"/><rect x="7" y="3" width="1" height="2"/><rect x="2" y="2" width="4" height="4"/></svg>
+        <svg class="ico-moon" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="4" y="1" width="3" height="1"/><rect x="3" y="2" width="1" height="4"/><rect x="4" y="6" width="3" height="1"/><rect x="6" y="2" width="1" height="4"/></svg>
+        <span id="themeLabel">LIGHT</span>
+      </button>
+      <a class="hud-gh" href="https://github.com/lawson2019/awesome-ai" target="_blank" rel="noopener" aria-label="去 GitHub 点 Star / Star on GitHub">
+        <svg class="" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+  <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 3.99 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48l-.01 2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+</svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
+      </a>
+    </div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1618</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-03</div>
+  </div>
+</header>
+
+<div class="wrap solo">
+  <main id="main">
+    <div class="crumb">
+      <a id="backIndex" href="/awesome-ai/" data-i18n="entry.crumb">目录</a> /
+      <a href="/awesome-ai/?type=%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%8D%8F%E8%AE%AE"><span data-cat="type" data-val="工具与协议">工具与协议</span></a> /
+      Skyvern
+    </div>
+
+    <div class="detail">
+      <div class="entry-col">
+        <div class="entry-head">
+          <div class="dtitle">
+            <img class="logo-img" src="/awesome-ai/assets/logos/skyvern-ai.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+            <h1>Skyvern</h1>
+<span class="zh">视觉 RPA 平台</span>          </div>
+        </div>
+        <p class="dsum">用视觉模型理解页面并执行流程，专治那些没有 API 的老后台重复操作。</p>
+
+        <div class="meta-strip">
+          <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
+
+          <span class="badge warn" data-i18n="entry.lic.copyleft">传染性许可</span>
+
+          <span class="badge"><span data-cat="host" data-val="yes">可自托管</span></span>
+          <span class="badge"><span data-cat="doclang" data-val="英文">英文</span><span data-i18n="entry.docs">文档</span></span>
+          <span class="badge info"><span data-i18n="entry.fits">适合</span><span data-cat="scene" data-val="数据与自动化">数据与自动化</span></span>
+        </div>
+
+        <div class="entry-cta">
+          <a class="btn" href="https://github.com/Skyvern-AI/skyvern" target="_blank" rel="noopener"
+             data-entry-id="skyvern" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
+        </div>
+
+        <div class="note note-inline"><p><b data-i18n="entry.pitfalls">已知的坑：</b>每一步都调视觉模型，批量任务成本比写脚本高一个量级，先算账再上。</p></div>
+
+        <div class="block">
+          <h2 data-i18n="entry.tags">标签与归属</h2>
+          <div class="tags">
+            <span class="tag sub"><span data-cat="type" data-val="工具与协议">工具与协议</span> / <span data-cat="sub" data-val="浏览器操作">浏览器操作</span></span>
+<span class="tag">RPA</span><span class="tag">视觉</span><span class="tag">自动化</span>          </div>
+        </div>
+
+        <div class="block">
+          <h2><span data-i18n="entry.cohort">同类坐标</span><span class="panel-sub">STARS</span></h2>
+          <div class="cohort">
+            <div class="cohort-head">
+              <span class="cohort-title" data-cat="sub" data-val="浏览器操作">浏览器操作</span>
+              <span class="cohort-sub" data-i18n="entry.cohort.top5">同子分类前 5 · 条长按最大值归一</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/browser-use/">Browser Use</a></span>
+              <span class="cohort-bar"><i style="width:100.0%"></i></span>
+              <span class="cohort-val">123k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/playwright/">Playwright</a></span>
+              <span class="cohort-bar"><i style="width:82.9%"></i></span>
+              <span class="cohort-val">102k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/agent-browser/">Agent Browser</a></span>
+              <span class="cohort-bar"><i style="width:45.0%"></i></span>
+              <span class="cohort-val">55.2k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/lightpanda/">Lightpanda</a></span>
+              <span class="cohort-bar"><i style="width:34.9%"></i></span>
+              <span class="cohort-val">42.9k</span>
+            </div>
+            <div class="cohort-row self">
+              <span class="cohort-name">Skyvern</span>
+              <span class="cohort-bar"><i style="width:19.2%"></i></span>
+              <span class="cohort-val">23.6k</span>
+            </div>
+            <p class="cohort-note zh-only">
+              同子分类 27 条，中位 <b>14.5k</b>；本品star高于 <b>59.3%</b> 的同类，同类型 325 条中高于 77.8%。样本仅本站收录，不代表整个生态。
+            </p>
+            <p class="cohort-note en-only">
+              Median <b>14.5k</b> across 27 projects in <b><span data-cat="sub" data-val="浏览器操作">浏览器操作</span></b>; this one is above <b>59.3%</b> of them, and above 77.8% of 325 in <span data-cat="type" data-val="工具与协议">工具与协议</span>. Sample = this index only.
+            </p>
+          </div>
+        </div>
+
+        <div class="block">
+          <h2 data-i18n="entry.cmp">可比项目</h2>
+          <div class="cmp-group">
+            <h3 class="cmp-title"><span data-i18n="entry.cmp.auto">同类其他 · 同子分类热门</span></h3>
+            <div class="rel-grid">
+<div class="card-wrap" data-id="browser-use">
+<a class="card" href="/awesome-ai/entry/browser-use/"
+   data-id="browser-use"
+   data-types='["\u5de5\u5177\u4e0e\u534f\u8bae"]' data-subs='[{"sub": "\u6d4f\u89c8\u5668\u64cd\u4f5c", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}]' data-scenes='["\u6570\u636e\u4e0e\u81ea\u52a8\u5316"]'
+   data-fresh="1"
+   data-stars="122618" data-updated="2026-12-02"
+   data-d7="" data-trend="1"
+   data-name="browser use" data-s="browser use 浏览器 agent 框架 用 llm 直接操作真实浏览器，dom 加视觉混合定位，python 上手最快的一条路。 页面结构一变就容易点错，生产要加断言和重试，别把关键流程裸交给它。 工具与协议 浏览器操作 数据与自动化 browser-use/browser-use 浏览器 自动化 agent"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/browser-use.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="工具与协议">工具与协议</span></span>
+    <span class="cscene" data-cat="scene" data-val="数据与自动化">数据与自动化</span>
+  </div>
+  <h3>Browser Use<small>浏览器 Agent 框架</small></h3>
+  <p class="summary">用 LLM 直接操作真实浏览器，DOM 加视觉混合定位，Python 上手最快的一条路。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="浏览器操作">浏览器操作</span><span class="tag">浏览器</span><span class="tag">自动化</span><span class="tag">Agent</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">123k</span>
+      <span class="metric-kind">stars</span>
+    </span>    <span class="date">2026-12-02</span>
+    <span class="lic">MIT</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="browser-use" aria-pressed="false"
+        aria-label="加入对比：Browser Use" title="对比">＋</button>
+</div><div class="card-wrap" data-id="playwright">
+<a class="card" href="/awesome-ai/entry/playwright/"
+   data-id="playwright"
+   data-types='["\u5de5\u5177\u4e0e\u534f\u8bae"]' data-subs='[{"sub": "\u6d4f\u89c8\u5668\u64cd\u4f5c", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}]' data-scenes='["\u6570\u636e\u4e0e\u81ea\u52a8\u5316"]'
+   data-fresh="1"
+   data-stars="101638" data-updated="2026-12-03"
+   data-d7="" data-trend="0"
+   data-name="playwright" data-s="playwright 浏览器自动化库 一套 api 驱动 chromium、firefox、webkit，脚本与测试共用。 本身是测试自动化框架，不做页面理解；ai 决策需另接 agent 层或其 mcp 服务。 工具与协议 浏览器操作 数据与自动化 microsoft/playwright 跨内核 自动化 浏览器驱动"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/microsoft.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="工具与协议">工具与协议</span></span>
+    <span class="cscene" data-cat="scene" data-val="数据与自动化">数据与自动化</span>
+  </div>
+  <h3>Playwright<small>浏览器自动化库</small></h3>
+  <p class="summary">一套 API 驱动 Chromium、Firefox、WebKit，脚本与测试共用。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="浏览器操作">浏览器操作</span><span class="tag">跨内核</span><span class="tag">自动化</span><span class="tag">浏览器驱动</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">102k</span>
+      <span class="metric-kind">stars</span>
+    </span>    <span class="date">2026-12-03</span>
+    <span class="lic">Apache-2.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="playwright" aria-pressed="false"
+        aria-label="加入对比：Playwright" title="对比">＋</button>
+</div><div class="card-wrap" data-id="agent-browser">
+<a class="card" href="/awesome-ai/entry/agent-browser/"
+   data-id="agent-browser"
+   data-types='["\u5de5\u5177\u4e0e\u534f\u8bae"]' data-subs='[{"sub": "\u6d4f\u89c8\u5668\u64cd\u4f5c", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}]' data-scenes='["\u6570\u636e\u4e0e\u81ea\u52a8\u5316"]'
+   data-fresh="1"
+   data-stars="55198" data-updated="2026-12-03"
+   data-d7="" data-trend="0"
+   data-name="agent browser" data-s="agent browser 浏览器操作 cli 给 ai agent 的浏览器命令行：开页面、读无障碍树、按元素执行点击与输入。 只暴露无障碍树里读得到的控件，纯 canvas 或自绘页面定位不到；下一步动作仍要 agent 自己规划。 工具与协议 浏览器操作 数据与自动化 vercel-labs/agent-browser cli 无障碍树 浏览器"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/vercel-labs.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="工具与协议">工具与协议</span></span>
+    <span class="cscene" data-cat="scene" data-val="数据与自动化">数据与自动化</span>
+  </div>
+  <h3>Agent Browser<small>浏览器操作 CLI</small></h3>
+  <p class="summary">给 AI Agent 的浏览器命令行：开页面、读无障碍树、按元素执行点击与输入。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="浏览器操作">浏览器操作</span><span class="tag">CLI</span><span class="tag">无障碍树</span><span class="tag">浏览器</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">55.2k</span>
+      <span class="metric-kind">stars</span>
+    </span>    <span class="date">2026-12-03</span>
+    <span class="lic">Apache-2.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="agent-browser" aria-pressed="false"
+        aria-label="加入对比：Agent Browser" title="对比">＋</button>
+</div>            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="entry-side">
+        <div class="spec">
+          <div class="spec-head">SPEC</div>
+          <dl>
+            <div class="grp" data-i18n="entry.spec.heat">热度</div>
+            <div class="row"><dt>STARS</dt><dd class="mono">23.6k</dd></div>
+            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 59.3%</dd></div>
+
+            <div class="grp" data-i18n="entry.spec.maint">维护</div>
+            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">2026-12-02</dd></div>
+            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.fresh">近 30 天有提交</span></dd></div>
+
+            <div class="grp" data-i18n="entry.spec.lic">许可与部署</div>
+            <div class="row"><dt>LICENSE</dt><dd><span class="mono">AGPL-3.0</span> · <span data-i18n="entry.lic.short.copyleft">传染性</span></dd></div>
+            <div class="row"><dt>DEPLOY</dt><dd><span data-cat="host" data-val="yes">可自托管</span></dd></div>
+            <div class="row"><dt>DOCS</dt><dd><span data-cat="doclang" data-val="英文">英文</span></dd></div>
+
+            <div class="grp" data-i18n="entry.spec.tax">归属</div>
+            <div class="row"><dt>TYPE / SUB</dt><dd class="member">
+              <span><span data-cat="type" data-val="工具与协议">工具与协议</span> / <span data-cat="sub" data-val="浏览器操作">浏览器操作</span></span>
+            </dd></div>
+            <div class="row"><dt>SCENE</dt><dd class="member">
+              <span><span data-cat="scene" data-val="数据与自动化">数据与自动化</span></span>
+            </dd></div>
+            <div class="row"><dt>REPO</dt><dd class="mono"><a class="repo-link" href="https://github.com/Skyvern-AI/skyvern" target="_blank" rel="noopener" data-entry-id="skyvern" data-target="repo">Skyvern-AI/skyvern</a></dd></div>
+          </dl>
+          <div class="spec-actions">
+            <a class="btn" href="https://github.com/Skyvern-AI/skyvern" target="_blank" rel="noopener" data-entry-id="skyvern" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
+          </div>
+        </div>
+        <p class="spec-note">
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
+          <span>2026-12-03</span>
+        </p>
+      </aside>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-03　·　1618 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+    </div>
+    <div class="foot-right">
+      <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
+      <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script id="i18n-tax" type="application/json">{"doclang": {"\u4e2d\u6587": "Chinese", "\u53cc\u8bed": "Bilingual", "\u82f1\u6587": "English"}, "host": {"no": "Cloud only", "partial": "Partial self-host", "yes": "Self-host"}, "scene": {"\u5185\u5bb9\u521b\u4f5c": "Content", "\u5b66\u4e60\u4e0e\u6559\u5b66": "Learning", "\u5de5\u4f5c\u4e0e\u751f\u6d3b": "Work \u0026 Life", "\u6570\u636e\u4e0e\u81ea\u52a8\u5316": "Data \u0026 Automation", "\u6a21\u578b\u4e0e\u90e8\u7f72": "Model \u0026 Deploy", "\u7814\u7a76\u4e0e\u5206\u6790": "Research", "\u7f16\u7a0b\u5f00\u53d1": "Coding"}, "sub": {"Agent": {"ADE / \u5de5\u4f5c\u53f0": "ADE / Workbench", "Agent Harness": "Agent Harness", "\u4e2a\u4eba\u52a9\u7406": "Personal Assistant", "\u5782\u76f4\u4e0e\u529e\u516c Agent": "Vertical \u0026 Office", "\u591a\u667a\u80fd\u4f53": "Multi-agent", "\u79fb\u52a8\u7aef Agent": "Mobile Agent", "\u7f16\u6392\u67b6\u6784": "Orchestration", "\u7f16\u7801\u4e0e\u5f00\u53d1 Agent": "Coding Agent", "\u8bb0\u5fc6": "Memory"}, "\u5de5\u5177\u4e0e\u534f\u8bae": {"MCP \u5f00\u53d1\u4e0e\u751f\u6001": "MCP Dev \u0026 Ecosystem", "MCP \u670d\u52a1": "MCP Servers", "Skill": "Skills", "\u4ea4\u4e92\u534f\u8bae": "Interaction Protocols", "\u6d4f\u89c8\u5668\u64cd\u4f5c": "Browser Automation", "\u722c\u866b\u4e0e\u91c7\u96c6": "Crawling", "\u7535\u8111\u64cd\u4f5c": "Computer Use"}, "\u63a8\u7406\u4e0e\u8bad\u7ec3": {"API \u7f51\u5173\u4e0e\u8def\u7531": "API Gateway", "\u5206\u5e03\u5f0f\u4e0e\u6570\u636e": "Distributed \u0026 Data", "\u5fae\u8c03\u4e0e\u5bf9\u9f50": "Fine-tuning", "\u63a8\u7406\u5f15\u64ce": "Inference Engines", "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72": "Serving \u0026 Deploy", "\u7aef\u4fa7\u63a8\u7406": "On-device Inference"}, "\u68c0\u7d22\u4e0e\u77e5\u8bc6": {"GraphRAG": "GraphRAG", "RAG \u6846\u67b6": "RAG Frameworks", "\u5411\u91cf\u5e93": "Vector DBs", "\u6587\u6863\u89e3\u6790": "Doc Parsing"}, "\u6a21\u578b": {"LLM": "LLM", "\u591a\u6a21\u6001\u6a21\u578b": "Multimodal", "\u5d4c\u5165\u4e0e\u91cd\u6392": "Embedding \u0026 Rerank", "\u7aef\u4fa7\u5c0f\u6a21\u578b": "On-device Models", "\u8bed\u97f3\u8bc6\u522b": "Speech Recognition"}, "\u6e05\u5355": {"\u4e2d\u6587\u4e0e\u8def\u7ebf": "Chinese \u0026 Roadmaps", "\u5782\u76f4\u6e05\u5355": "Niche Lists", "\u7efc\u5408\u6e05\u5355": "General Lists"}, "\u751f\u6210\u5a92\u4f53": {"3D \u4e0e\u6570\u5b57\u4eba": "3D \u0026 Avatars", "\u4ee3\u7801\u751f\u6210\u89c6\u9891": "Code-to-Video", "\u56fe\u50cf\u751f\u6210": "Image", "\u89c6\u9891\u751f\u6210": "Video", "\u8bed\u97f3\u97f3\u9891": "Speech \u0026 Audio"}, "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": {"\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a": "Observability", "\u5b89\u5168\u4e0e\u7ea2\u961f": "Security \u0026 Red Team", "\u8bc4\u6d4b\u57fa\u51c6": "Benchmarks", "\u8bc4\u6d4b\u6846\u67b6": "Eval Frameworks"}}, "type": {"Agent": "Agents", "\u5de5\u5177\u4e0e\u534f\u8bae": "Tools \u0026 Protocols", "\u63a8\u7406\u4e0e\u8bad\u7ec3": "Inference \u0026 Training", "\u68c0\u7d22\u4e0e\u77e5\u8bc6": "RAG \u0026 Knowledge", "\u6a21\u578b": "Models", "\u6e05\u5355": "Lists", "\u751f\u6210\u5a92\u4f53": "Generative Media", "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": "Eval \u0026 Observability"}}</script>
+<script>
+/* 页头 Star 数：构建期拿不到本仓库自身 star，改为访问时向 GitHub 公共 API 取一次，
+   失败就保持「STAR」文案，不写死、不缓存、不伪造。 */
+(function () {
+  var el = document.getElementById('starCount');
+  if (!el || !window.fetch) return;
+  fetch('https://api.github.com/repos/lawson2019/awesome-ai', { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.stargazers_count !== 'number') return;
+      var n = d.stargazers_count;
+      el.textContent = n >= 1000 ? (n / 1000 >= 10 ? Math.round(n / 1000) + 'k' : (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k') : String(n);
+      el.title = 'GitHub stars: ' + n + '（访问时取值）';
+      el.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+<script src="/awesome-ai/assets/app.js" defer></script>
+</body>
+</html>
