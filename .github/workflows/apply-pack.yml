@@ -1,6 +1,7 @@
 name: apply-pack
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/apply-pack.yml'
 permissions:
