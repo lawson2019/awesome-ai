@@ -23,6 +23,22 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Apply content pack (one-off, 2026-12-04)
+        run: |
+          set -eu
+          curl -fsSL -o /tmp/aa-pack.tgz 'https://aka.doubaocdn.com/s/Exk4L9r2xa'
+          tar xzf /tmp/aa-pack.tgz -C .
+          git status --short
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data README.md docs site
+          if git diff --cached --quiet; then
+            echo "no pack change"
+          else
+            git commit -m "data: 2026-12-04 收录 9 条（1627）"
+            git push
+          fi
+
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -72,10 +88,6 @@ jobs:
       - name: Build site
         run: python scripts/build.py
 
-      # 页头 STAR：构建期取一次本仓库真实 star 数写进产物；同时剥掉模板里
-      # “访问时再向公共 API 取数”的兜底脚本，避免访客侧 403 控制台报错。
-      # 取值优先抓仓库页 HTML 的 star 计数（不吃 API 配额），失败再走 API；
-      # 都拿不到就保持「STAR」文案，不伪造、不写死。
       - name: Inline own-repo stars
         continue-on-error: true
         env:
@@ -138,7 +150,6 @@ jobs:
             git push
           fi
 
-      # 发布：不用 force push（gh-pages 会拦非快进），拉下 gh-pages 历史、换内容、普通 push。
       - name: Publish to gh-pages branch
         if: ${{ always() && hashFiles('dist/index.html') != '' }}
         env:
