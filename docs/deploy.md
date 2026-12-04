@@ -18,7 +18,9 @@
 
 - 不要用 `GITHUB_TOKEN` 推送 `.github/workflows/*`：它只有 `contents: write`，没有 workflow 权限，`git push` 会被拒。
 - 用 `GITHUB_TOKEN` 做出的提交**不会触发**新的 workflow 运行（防递归），源码落地后需要一次人类推送或手动 dispatch 才会重建。
+- 仅改 `.github/workflows/*` 的提交（例如新增一次性 apply-pack workflow）目前实测不会触发任何运行，内容落地请直接把一次性步骤挂进 `deploy.yml`，再用一条非 workflow 文件（如本文件）的普通提交触发构建。
 - 不要往 `gh-pages` 手动提交：下次构建会整体覆盖。
 - 本地预览：`BASE_PATH= SITE_URL=http://localhost:8897 python3 scripts/build.py`，再 `python3 -m http.server 8897 --directory dist`。
 - 上线后自查：`curl -s https://lawson2019.github.io/awesome-ai/ -o /tmp/live.html -w '%{size_download}\n'`，首页应约 26 万字节，并含 `og:image`。
 - 产物校验：`curl -s "https://raw.githubusercontent.com/lawson2019/awesome-ai/gh-pages/stats/index.html" | wc -c`。
+- 数据版本自查：`curl -s "https://lawson2019.github.io/awesome-ai/data/entries.json" | head -c 120`，应看到 `"version": "0.17.0"` 与当前 `count`。
