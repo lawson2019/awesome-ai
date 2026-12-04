@@ -23,22 +23,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Apply content pack (one-off, 2026-12-04)
-        run: |
-          set -eu
-          curl -fsSL -o /tmp/aa-pack.tgz 'https://aka.doubaocdn.com/s/Exk4L9r2xa'
-          tar xzf /tmp/aa-pack.tgz -C .
-          git status --short
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A data README.md docs site
-          if git diff --cached --quiet; then
-            echo "no pack change"
-          else
-            git commit -m "data: 2026-12-04 收录 9 条（1627）"
-            git push
-          fi
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
