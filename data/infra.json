@@ -2542,5 +2542,28 @@
   "notes": "各后端差异大，按目标硬件选。",
   "alt": [],
   "scene": "模型与部署"
+ },
+ {
+  "id": "litert-lm",
+  "name": "LiteRT-LM",
+  "zh": "谷歌端侧 LLM 推理框架",
+  "repo": "google-ai-edge/LiteRT-LM",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "Google AI Edge 官方开源的端侧 LLM 运行层，跑在 LiteRT 上，覆盖 Android/iOS/桌面/Web，支持 NPU 加速与 .litertlm 模型包。",
+  "tags": [
+   "端侧推理",
+   "LiteRT",
+   "NPU",
+   "Google 官方"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型要转成 .litertlm 才能吃满 NPU，转换链比 llama.cpp 重；仓库更新极勤（当天还在提交），API 仍在动。",
+  "alt": [
+   "google-ai-edge/mediapipe",
+   "ggml-org/llama.cpp"
+  ],
+  "scene": "模型与部署"
  }
 ]

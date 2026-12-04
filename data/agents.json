@@ -4047,5 +4047,97 @@
   "notes": "偏团队流程，个人使用会重。",
   "alt": [],
   "scene": "工作与生活"
+ },
+ {
+  "id": "supermemory",
+  "name": "Supermemory",
+  "zh": "AI 记忆与上下文引擎",
+  "repo": "supermemoryai/supermemory",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "把用户资料、对话与文档压成可检索的记忆层，官方称在 LongMemEval/LoCoMo/ConvoMem 上做到 95% Recall@15、上下文压到 0.6%。",
+  "tags": [
+   "记忆层",
+   "上下文压缩",
+   "可自托管",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "有 hosted API 与自托管两条路，接法就是一个 add/search 接口；benchmark 数字来自官方自述，没有第三方复现。",
+  "alt": [
+   "mem0ai/mem0",
+   "topoteretes/cognee"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "memu",
+  "name": "memU",
+  "zh": "跨会话个人记忆 Wiki",
+  "repo": "NevaMind-AI/memU",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "轻量记忆系统，把每次会话蒸馏成一份可读的 LLM Wiki，跨会话、跨 agent、跨设备共用；自带 Claude Code、Codex、Cursor 等宿主的适配器。",
+  "tags": [
+   "个人记忆",
+   "Wiki 形态",
+   "宿主适配",
+   "Python"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "README 标 Apache-2.0 但 GitHub 未识别到 license 文件，商用前自己确认；记忆以 Wiki 形式落盘，好处是可人工改，坏处是量大了要自己治理。",
+  "alt": [
+   "mem0ai/mem0",
+   "MemPalace/mempalace"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "ruflo",
+  "name": "ruflo",
+  "zh": "Claude Code / Codex 元 harness",
+  "repo": "ruvnet/ruflo",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "挂在 Claude Code、Codex 外面的元 harness：npx 初始化后接管任务拆解与多 agent 协作，官方定位是 swarm 式并发跑长任务。",
+  "tags": [
+   "元 harness",
+   "swarm",
+   "Claude Code",
+   "Codex"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "靠 npm 装，Node 环境；星数涨得极快（8 万+）但生态还很新，README 里一半篇幅在导流自家 ruOS 桌面端，评估时先看代码不看宣传。",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "NousResearch/hermes-agent"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "mirofish",
+  "name": "MiroFish",
+  "zh": "群体智能推演引擎",
+  "repo": "666ghj/MiroFish",
+  "type": "Agent",
+  "sub": "多智能体",
+  "summary": "多智能体推演台：喂进新闻、报告或小说当种子信息，自动生成沙盘与 agent 群体，跑出对事件走向的推演结果。",
+  "tags": [
+   "群体智能",
+   "推演",
+   "沙盘",
+   "AGPL-3.0"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "输出是推演叙事而非可执行产物，当研究/演示玩具看更合适；AGPL-3.0，闭源集成要谨慎；有 Docker 部署但配置项不少。",
+  "alt": [
+   "666ghj/BettaFish",
+   "langchain-ai/langgraph"
+  ],
+  "scene": "研究与分析"
  }
 ]

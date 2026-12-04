@@ -5364,5 +5364,77 @@
   "alt": [],
   "scene": "研究与分析",
   "source": "hf"
+ },
+ {
+  "id": "mistral-multimodal-embed-1b",
+  "name": "Mistral Multimodal Embed 1B",
+  "zh": "多模态向量模型",
+  "repo": "mistralai/Mistral-Multimodal-Embed-1B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "Mistral 的 1B 多模态嵌入模型，文本与图像进同一个向量空间，Apache-2.0，可直接替换纯文本 embedding 做检索。",
+  "tags": [
+   "多模态嵌入",
+   "1B",
+   "Apache-2.0",
+   "检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "刚发布不久（12-01 更新），下载量还小，长文档切块策略要自己调；1B 体量在 CPU 上也能跑。",
+  "alt": [
+   "Tencent/WeMM-Embedding",
+   "jina-ai/jina-embeddings-v4"
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "granite-docling-v2-2b",
+  "name": "Granite-Docling v2 2B",
+  "zh": "IBM 文档解析 VLM",
+  "repo": "ibm-granite/granite-docling-v2-2b",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "IBM 的 2B 文档理解小模型，输出结构化 DocTags（标题、表格、公式、阅读顺序），是 Docling 流水线的模型侧升级。",
+  "tags": [
+   "文档解析",
+   "DocTags",
+   "2B",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "单页扫描件效果好，超长 PDF 要自己分页拼接；输出是 DocTags 不是 Markdown，接下游要过一次转换。",
+  "alt": [
+   "docling-project/docling",
+   "microsoft/markitdown"
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "minicpm5-15b-a2-5b",
+  "name": "MiniCPM5-15B-A2.5B",
+  "zh": "面壁 MiniCPM5 稀疏模型",
+  "repo": "openbmb/MiniCPM5-15B-A2.5B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "MiniCPM5 系列的稀疏版本，总参 15B、激活 2.5B，按端侧算力设计，Apache-2.0。",
+  "tags": [
+   "MoE",
+   "激活 2.5B",
+   "端侧",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "刚放出，下载量还很低，量化版和推理框架适配要等社区跟进；激活 2.5B 意味着显存门槛低但权重仍要全量载入。",
+  "alt": [
+   "openbmb/MiniCPM4-8B",
+   "Qwen/Qwen3.8-1.7B"
+  ],
+  "scene": "模型与部署"
  }
 ]

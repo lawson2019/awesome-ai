@@ -1,3 +1,11 @@
+# 2026-12-04 · v0.17.0 · 每日收录（1618 → 1627）
+
+- **新增 9 条**（6 个 GitHub 仓库 + 3 个 HF 开放权重），全部先核 star/♥、最后提交与许可再落库，未收录的都记在评估笔记里：Agent / 记忆 +2（supermemory、memU）、Agent / Agent Harness +1（ruflo）、Agent / 多智能体 +1（MiroFish）、推理与训练 / 端侧推理 +1（LiteRT-LM）、工具与协议 / Skill +1（Claude-BugHunter）、模型 / 嵌入与重排 +1（Mistral-Multimodal-Embed-1B）、模型 / 多模态模型 +1（Granite-Docling v2 2B）、模型 / 端侧小模型 +1（MiniCPM5-15B-A2.5B）。
+- **补齐薄弱二级**：记忆 9 → 11、Agent Harness 10 → 12、端侧推理 31 → 32、嵌入与重排 20 → 21、端侧小模型 12 → 13；8 类型 / 43 二级 / 7 场景口径不变，没有新增或改名分类。
+- **分类口径**：Claude-BugHunter 是 skill 包本体，落「工具与协议 / Skill」并标红队用途，不重复计「安全与红队」；LiteRT-LM 是运行层不是模型，落「推理与训练 / 端侧推理」；MiroFish 输出推演叙事，落「多智能体」不出现在评测。
+- **数据产物**：`data/meta.json` 补 9 条元数据，count 1618 → 1627，与 entries 覆盖率一致；`README.md` 与 `site/templates/about.html` 的项目数口径同步 1627。
+- **未恢复项**：增速榜、站内出站点击埋点仍为下线状态；`growth/submissions/` 原样保留。
+
 # 2026-12-03 · v0.17.0 · 版本号统一 + 部署收尾
 
 - **版本号统一**：`scripts/build.py` 的 `APP_VERSION` 从 `16` 改为 `"0.17.0"`，`data/entries.json`、`data/entries-lite.json` 的 `version` 字段与页面版本标识统一为 `0.17.0`；页脚右下角常显 `v0.17.0`（弱化色、像素字，不做中英翻译）。

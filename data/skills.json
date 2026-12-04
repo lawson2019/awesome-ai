@@ -2221,5 +2221,28 @@
   "notes": "跟随上游更新，注意版本差异。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "claude-bughunter",
+  "name": "Claude BugHunter",
+  "zh": "漏洞挖掘技能包",
+  "repo": "elementalsouls/Claude-BugHunter",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向漏洞挖掘与外网红队的 Claude Skill 包：85 个技能、16 条 slash 命令，hunt-* 部分按 681 份已公开 HackerOne 报告归类成检测模式与 payload。",
+  "tags": [
+   "Skill 包",
+   "红队",
+   "漏洞挖掘",
+   "HackerOne"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "装着就能用，但只在授权范围内用；技能数量多是靠报告模式堆出来的，实战命中率还得自己复测。",
+  "alt": [
+   "anthropics/skills",
+   "obra/superpowers"
+  ],
+  "scene": "编程开发"
  }
 ]
