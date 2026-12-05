@@ -4349,5 +4349,55 @@
    "mifi/editly"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "haru-4b",
+  "name": "Haru-4B",
+  "zh": "全双工语音对话模型",
+  "repo": "higurashi-ai/Haru-4B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "4B 低延迟全双工语音对话基础模型：每 133ms 同时处理用户音频并生成自己的语音与文本，支持中英日韩等九种语言，Apache-2.0。",
+  "tags": [
+   "全双工",
+   "语音对话",
+   "低延迟",
+   "多语言",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "定位是研究用预训练底座，不是开箱即用的产品；需要按 7.5Hz 帧率做流式推理，实时性和显存要求高；音色与角色由参考音频和文本卡控制，商用前看可接受使用政策。",
+  "alt": [
+   "FunAudioLLM/CosyVoice",
+   "fishaudio/fish-speech"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "flux3-image-klein",
+  "name": "FLUX.3 Image Klein",
+  "zh": "FLUX.3 图像编辑模型",
+  "repo": "black-forest-labs/flux-3-image-klein",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Black Forest Labs 的 5.6B 开放权重图像模型：同一套权重做文生图、指令编辑和最多 10 张参考图组合，支持用 0–1000 网格的边界框控制布局。",
+  "tags": [
+   "图像编辑",
+   "文生图",
+   "多参考图",
+   "边界框",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated，需同意 FLUX Kommunity License；非商用为主，年营收低于 500 万美元的合格用户可商用生成输出，但商用微调与分发要另谈；5.6B 指图像 Transformer，文本编码器 Qwen3-VL-4B 另算；提示词要用完整场景描述并开 prompt upsampler。",
+  "alt": [
+   "black-forest-labs/FLUX.2-dev",
+   "black-forest-labs/FLUX.1-Kontext-dev"
+  ],
+  "scene": "内容创作"
  }
 ]

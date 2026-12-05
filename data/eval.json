@@ -2095,5 +2095,28 @@
   "notes": "检测器可被绕过，不能单独当防线。",
   "alt": [],
   "scene": "模型与部署"
+ },
+ {
+  "id": "decepticon",
+  "name": "Decepticon",
+  "zh": "自主红队 Agent",
+  "repo": "BitterSecurity/Decepticon",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "面向授权红队的自主黑客 Agent：LangGraph 编排侦察、漏洞验证与利用链，带 Kali 工具环境、攻击图与可复现的证据记录，不是只跑 nmap 出报告的那种。",
+  "tags": [
+   "红队",
+   "渗透测试",
+   "LangGraph",
+   "自主 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只可在明确授权范围内使用；需要 Docker/Kali 工具链和模型 key，真实攻击流量会被目标侧记录；项目年轻，攻击步骤的成功率与误报要人工复核。",
+  "alt": [
+   "usestrix/strix",
+   "KeygraphHQ/shannon"
+  ],
+  "scene": "模型与部署"
  }
 ]

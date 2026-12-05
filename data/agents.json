@@ -4139,5 +4139,74 @@
    "langchain-ai/langgraph"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "qm",
+  "name": "QM",
+  "zh": "团队多人在线 Agent Harness",
+  "repo": "yc-software/qm",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "给团队用的多人在线 Agent Harness：每个人有独立工作区与记忆，也能在 Slack 频道、群聊里和 Agent 协作；自带沙箱、定时任务与 Web 应用，跑在自己的云和模型上。",
+  "tags": [
+   "团队协作",
+   "多人在线",
+   "Slack",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Node 24+，部署链路偏长（Postgres、Redis、对象存储等），按官方一键部署模板起步更稳；Slack 接入需要管理员权限，Agent 的常驻任务会产生持续模型费用。",
+  "alt": [
+   "andrewyng/openworker",
+   "deepseek-ai/deepseek-harness"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "openworker",
+  "name": "OpenWorker",
+  "zh": "桌面 AI 同事与 Harness SDK",
+  "repo": "andrewyng/openworker",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "Andrew Ng 团队的桌面 AI 同事：在本机读写文件、跑命令、连 GitHub、Slack、邮件，带审批、审计和沙箱；同仓提供 Rust/TypeScript Harness SDK，可把同一套 Agent 循环嵌进自己的应用。",
+  "tags": [
+   "桌面 Agent",
+   "Harness SDK",
+   "本地优先",
+   "审批沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "桌面端和 SDK 是两套引擎（桌面 Python、SDK Rust），别把两者的行为当成一致；Windows 构建尚未代码签名，安装会被 SmartScreen 拦；SDK 仍在快速演进，接口可能变。",
+  "alt": [
+   "yc-software/qm",
+   "All-Hands-AI/OpenHands"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "honcho",
+  "name": "Honcho",
+  "zh": "Agent 记忆基础设施",
+  "repo": "plastic-labs/honcho",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "把消息、事件和用户、群组、项目建模成可查询的长期记忆：后台推理出 peer representation，再按会话取上下文、搜索或自然语言洞察，Python/TS SDK 可接任意模型。",
+  "tags": [
+   "长期记忆",
+   "用户建模",
+   "FastAPI",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0，商用集成要评估传染性；自托管栈要 Postgres、Redis 和一个 LLM provider key，deriver 的后台推理会产生额外 token 成本；托管版是 api.honcho.dev。",
+  "alt": [
+   "mem0ai/mem0",
+   "topoteretes/cognee"
+  ],
+  "scene": "工作与生活"
  }
 ]

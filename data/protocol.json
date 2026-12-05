@@ -59,5 +59,28 @@
   "notes": "很新，标准和实现都还在变，别在长期维护的产品上押注。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "openui",
+  "name": "OpenUI",
+  "zh": "生成式 UI 标准",
+  "repo": "thesysdev/openui",
+  "type": "工具与协议",
+  "sub": "交互协议",
+  "summary": "面向模型生成界面的全栈框架与流式语言 OpenUI Lang：用比 JSON 少约 67% 的 token 描述组件树，React、Vue、Svelte、Angular 运行时直接渲染，附聊天界面与组件库。",
+  "tags": [
+   "生成式 UI",
+   "OpenUI Lang",
+   "流式渲染",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "标准与实现都在同一个仓库，采用前先确认运行时版本；宣传的 token 节省依赖自家语法与模型配合，跨模型效果要实测；不是 Agent 编排框架。",
+  "alt": [
+   "google/a2ui",
+   "ag-ui-protocol/ag-ui"
+  ],
+  "scene": "编程开发"
  }
 ]

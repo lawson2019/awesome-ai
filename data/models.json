@@ -5430,11 +5430,135 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "刚放出，下载量还很低，量化版和推理框架适配要等社区跟进；激活 2.5B 意味着显存门槛低但权重仍要全量载入。",
+  "notes": "HF ♥ 已升至 665（2026-12-05 抓取），超过 300 条门槛，不再按例外条目处理；总参 15B / 激活 2.5B、Apache-2.0、面壁官方发布，激活 2.5B 显存门槛低但权重仍要全量载入，量化版与推理框架适配需按发布页核对。",
   "alt": [
    "openbmb/MiniCPM4-8B",
    "Qwen/Qwen3.8-1.7B"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "zh": "通义 Qwen4 稀疏多模态模型",
+  "repo": "Qwen/Qwen4-35B-A3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Qwen4 开放系列首个 35B 总参 / 3B 激活的稀疏多模态模型，原生 100 万 token 上下文，面向长程 agent 与知识工作，Apache-2.0。",
+  "tags": [
+   "MoE",
+   "3B 激活",
+   "1M 上下文",
+   "多模态",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "35B 总参之外还有 20B n-gram embedding 与 2B MTP，显存/存储不能只按 3B 激活算；刚发布，量化与推理框架适配还在跟进；官方建议给 agent 任务留足输出长度。",
+  "alt": [
+   "Qwen/Qwen3.8-27B",
+   "thinkingmachines/Inkling-2-Mini"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "inkling-2-mini",
+  "name": "Inkling 2 Mini",
+  "zh": "Thinking Machines 多模态小模型",
+  "repo": "thinkingmachines/Inkling-2-Mini",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Thinking Machines 的 26.4B 总参 / 3.4B 激活多模态 MoE，支持 100 万 token 上下文与图文输入，面向 agent、工具调用、编码助手和 RAG。",
+  "tags": [
+   "MoE",
+   "多模态",
+   "1M 上下文",
+   "Agent",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "循环层跑三遍，实际每 token 有效激活约 5.4B，算力不能按 3.4B 估；官方明确说最小 reasoning 也不能完全关思考；安全缓解有限，开放部署要自己加过滤与监控。",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B",
+   "Qwen/Qwen3.8-27B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "amazon-ergo",
+  "name": "Amazon Ergo",
+  "zh": "亚马逊 1.1T 开源编码模型",
+  "repo": "Amazon-FMR/Ergo",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "亚马逊的 1.1T 总参 / 55B 激活 MoE，主打软件工程与长程 agent 工作流，1M token 上下文，开放权重但采用自有许可。",
+  "tags": [
+   "MoE",
+   "55B 激活",
+   "1M 上下文",
+   "编码 Agent",
+   "开放权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重是 MXFP4 量化版，完整 BF16 在 Ergo-bf16；Amazon Ergo Open-Weights License 不是标准 Apache/MIT，商用前逐条读可接受使用条款；纯文本模型，不能读图。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "Qwen/Qwen3.8-27B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "ternary-bonsai-2-5-27b",
+  "name": "Ternary Bonsai 2.5 27B",
+  "zh": "三元 2-bit 端侧 Agent 模型",
+  "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "基于 Qwen3.8-27B 的三元权重版本，1.76 bit/权重、GGUF 约 5.93 GB，主打在 10 GB 以内跑出接近 FP16 的工具调用与编码能力。",
+  "tags": [
+   "三元量化",
+   "2-bit",
+   "GGUF",
+   "llama.cpp",
+   "端侧"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "三元权重需要支持对应 GGUF 的 llama.cpp 分支或版本，普通 GGUF 加载器不一定认；5.93 GB 是权重体积，KV cache 和上下文另算；能力接近 FP16 是官方基准，长任务仍要复测。",
+  "alt": [
+   "Qwen/Qwen3.8-27B",
+   "openbmb/MiniCPM5-15B-A2.5B"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "sam3",
+  "name": "SAM 3",
+  "zh": "可提示概念分割模型",
+  "repo": "facebook/sam3",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Meta 的 0.9B 可提示概念分割模型：用文本或图像示例指定概念，一次返回图中所有匹配实例的掩码，支持图像与视频、流式视频跟踪。",
+  "tags": [
+   "图像分割",
+   "视频分割",
+   "文本提示",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated，需在 HF 同意许可并填表；权重许可是 Meta 自有协议，不是 Apache；0.9B 是分割模型，文本编码器另算，视频流式推理对显存和帧率有要求。",
+  "alt": [
+   "facebookresearch/sam2",
+   "chongzhou96/EdgeSAM"
+  ],
+  "scene": "内容创作"
  }
 ]

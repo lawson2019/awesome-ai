@@ -2565,5 +2565,51 @@
    "ggml-org/llama.cpp"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "localai",
+  "name": "LocalAI",
+  "zh": "本地 OpenAI 兼容推理服务",
+  "repo": "mudler/LocalAI",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "在自有硬件上跑 chat、图像、语音和视频模型的一体化服务，兼容 OpenAI 与 Anthropic API；自带团队聊天与文档界面，支持 CPU、GPU 与容器部署。",
+  "tags": [
+   "OpenAI 兼容",
+   "本地推理",
+   "多模态",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型后端多，不同模型的参数与显存要求差异大；生产部署要自己配鉴权、队列和监控，别直接暴露到公网；部分新模型要等后端适配。",
+  "alt": [
+   "ollama/ollama",
+   "vllm-project/vllm"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "freetoken",
+  "name": "FreeToken",
+  "zh": "消费级硬件 MoE 推理引擎",
+  "repo": "FlashML-org/FreeToken",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "面向个人工作站与服务器的边缘 MoE 推理引擎：把 GPU、CPU、主机内存和互连当成统一弹性资源，目标是在消费级硬件上跑 290B+ 稀疏模型。",
+  "tags": [
+   "MoE",
+   "边缘推理",
+   "消费级硬件",
+   "异构资源"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "主打大 MoE 的异构卸载，不是所有模型都能直接吃到收益；需要按官方硬件矩阵核对显存与内存带宽，桌面版和服务器版部署方式不同。",
+  "alt": [
+   "vllm-project/vllm",
+   "mudler/LocalAI"
+  ],
+  "scene": "模型与部署"
  }
 ]

@@ -2236,5 +2236,28 @@
   "notes": "项目更新放缓，生产需评估维护度。",
   "alt": [],
   "scene": "数据与自动化"
+ },
+ {
+  "id": "agent-reach",
+  "name": "Agent Reach",
+  "zh": "Agent 互联网接入技能",
+  "repo": "Panniantong/Agent-Reach",
+  "type": "工具与协议",
+  "sub": "爬虫与采集",
+  "summary": "给 CLI Agent 补上它够不着的互联网：通过统一命令访问 B 站、小红书、V2EX、X、Reddit、YouTube、GitHub 等渠道，能搜、能读正文/评论/字幕，也能按链接自动选渠道。",
+  "tags": [
+   "Agent Skill",
+   "网页访问",
+   "中文平台",
+   "浏览器会话"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "需要登录的渠道会复制本机 Chrome 的会话到专用浏览器，建议用小号并看清权限；平台反爬会随时失效，实验渠道不稳定；部分转写要 Groq 或 OpenAI key。",
+  "alt": [
+   "mvanhorn/last30days-skill",
+   "firecrawl/firecrawl"
+  ],
+  "scene": "数据与自动化"
  }
 ]

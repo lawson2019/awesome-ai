@@ -1,3 +1,13 @@
+# 2026-12-05 · v0.17.0 · 每日收录（1627 → 1642）
+
+- **新增 15 条**：GitHub 8 条、HF 开放权重 7 条。GitHub：OpenUI（工具与协议 / 交互协议）、QM（Agent / Agent Harness）、OpenWorker（Agent / Agent Harness）、Honcho（Agent / 记忆）、Decepticon（评测与观测 / 安全与红队）、LocalAI（推理与训练 / 推理服务与部署）、FreeToken（推理与训练 / 端侧推理）、Agent Reach（工具与协议 / 爬虫与采集）。HF：Qwen4-35B-A3B、Inkling 2 Mini、SAM 3（模型 / 多模态模型）、Amazon Ergo（模型 / LLM）、Ternary Bonsai 2.5 27B（模型 / 端侧小模型）、Haru-4B（生成媒体 / 语音音频）、FLUX.3 Image Klein（生成媒体 / 图像生成）。
+- **补薄弱二级（归属口径）**：Agent Harness 12 → 14、Agent 记忆 11 → 12、交互协议 10 → 11、端侧小模型 13 → 14、端侧推理 32 → 33、推理服务与部署 30 → 31、安全与红队 31 → 32、爬虫与采集 26 → 27、多模态模型 72 → 75、LLM 95 → 96、语音音频 70 → 71、图像生成 67 → 68。8 类型 / 43 二级 / 7 场景口径不变，没有新增、改名或迁移二级。
+- **分类口径**：OpenUI 是模型生成 UI 的协议/运行时，落「交互协议」而不是 Agent 框架；QM、OpenWorker 都是单 Agent 运行外壳，落「Agent Harness」，不重复计编排；Honcho 只做记忆存储与检索，落「记忆」；Decepticon 与已有 Strix、Shannon 同为授权红队工具，落「安全与红队」；FreeToken 是边缘 MoE 运行层，落「端侧推理」；Agent Reach 是 Agent 的网页接入技能，落「爬虫与采集」。
+- **门槛与例外**：`MiniCPM5-15B-A2.5B` 的 HF likes 已从 297 升至 665（下载 3,773），超过 300 条门槛，**撤销例外标记**，条目 notes 改为正常描述，`docs/known-issues.md` 保留历史并记录状态更新。
+- **数据产物**：`data/meta.json` count 1627 → 1642、generated_at 2026-12-05；`README.md` 与 `site/templates/about.html` 的项目数口径同步为 1642；构建 `built 1642 entries -> dist/ (1659 files)`，`entries.json` / `entries-lite.json` 的 version 0.17.0、count 1642。
+- **未收录**：`memodb-io/Acontext` 官方标注不再维护；`ContextualAI/gritlm` 2025-06 后停更；`ComposioHQ/awesome-claude-skills` 是纯资源清单；`AIDC-AI/Pixelle-Video` 最后提交停在 2026-06，暂缓；`DeepSeek-V4.1-Flash-1017` 是库内 V4.1-Flash 的日期快照，不重复收录；`anthropics/formal-math` 是 Lean 形式化研究工件，现有分类里没有合适落点，暂不硬塞。
+- **未恢复项**：增速榜与站内出站点击埋点仍为下线状态；`growth/submissions/` 原样保留。
+
 # 2026-12-04 · v0.17.0 · 每日收录（1618 → 1627）
 
 - **新增 9 条**（6 个 GitHub 仓库 + 3 个 HF 开放权重），全部先核 star/♥、最后提交与许可再落库，未收录的都记在评估笔记里：Agent / 记忆 +2（supermemory、memU）、Agent / Agent Harness +1（ruflo）、Agent / 多智能体 +1（MiroFish）、推理与训练 / 端侧推理 +1（LiteRT-LM）、工具与协议 / Skill +1（Claude-BugHunter）、模型 / 嵌入与重排 +1（Mistral-Multimodal-Embed-1B）、模型 / 多模态模型 +1（Granite-Docling v2 2B）、模型 / 端侧小模型 +1（MiniCPM5-15B-A2.5B）。
