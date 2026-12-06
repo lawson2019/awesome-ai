@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: apply-pack
@@ -16,29 +15,24 @@ concurrency:
 jobs:
   apply:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Apply content pack on latest main and remove this workflow
+      - name: Apply content pack on latest main
         env:
-          PACK_URL: https://aka.doubaocdn.com/s/Hbz5hy1T10
+          PACK_URL: https://aka.doubaocdn.com/s/xRd4IIWCod
         run: |
           set -eu
           git fetch origin main
           git checkout -B work origin/main
-          curl -fsSL $PACK_URL -o /tmp/pack.tgz
+          curl -fsSL --connect-timeout 15 --max-time 120 $PACK_URL -o /tmp/pack.tgz
           tar xzf /tmp/pack.tgz -C .
           git config user.name github-actions[bot]
           git config user.email github-actions[bot]@users.noreply.github.com
-          git rm .github/workflows/apply-pack.yml
           git add README.md data docs site/templates/about.html
           git commit -m 'data: 2026-12-06 收录 9 条（1651）'
           git push origin HEAD:main
-
-      - name: Trigger normal deploy on latest main
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run build-and-deploy.yml --ref main
