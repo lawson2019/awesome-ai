@@ -1,3 +1,14 @@
+# 2026-12-06 · v0.17.0 · 每日收录（1642 → 1651）
+
+- **新增 9 条**：GitHub 2 条、HF 开放权重 7 条。GitHub：Strata（推理与训练 / 推理服务与部署）、OpenMontage（生成媒体 / 视频生成）。HF：MiniMax H3（生成媒体 / 视频生成）、Nemotron-Labs-Image-30B-A3B（生成媒体 / 图像生成）、Qwen3.8-Flash-Next、Unlimited-OCR（模型 / 多模态模型）、EmbeddingGemma 2（模型 / 嵌入与重排）、CellGemma（模型 / LLM）、Spark-X2.6-4B（模型 / 端侧小模型）。
+- **补薄弱二级（归属口径）**：多模态模型 75 → 77、LLM 96 → 97、嵌入与重排 21 → 22、端侧小模型 14 → 15、视频生成 53 → 55、图像生成 68 → 69、推理服务与部署 31 → 32。8 类型 / 43 二级 / 7 场景口径不变，没有新增、改名或迁移二级。
+- **分类口径**：Strata 是本地运行层不是模型，落「推理服务与部署」；OpenMontage 输出成片，落「生成媒体 / 视频生成」而不是 Agent；MiniMax H3 是原生音视频生成系统，落「视频生成」；Nemotron 的 30B-A3B 是图像生成组件，落「图像生成」；Unlimited-OCR 是 OCR 权重，落「多模态模型」；CellGemma 是非对话生物模型，仍按基座架构落「LLM」，并在 notes 标明不能当聊天模型用。
+- **许可提示**：MiniMax H3 是社区许可，Nemotron-Labs-Image-30B-A3B 是 NVIDIA OneWay 非商用许可，OpenMontage 是 AGPL-3.0；三者都写进 notes，商用前需单独核对。
+- **数据产物**：`data/meta.json` count 1642 → 1651、generated_at 2026-12-06；`README.md` 与 `site/templates/about.html` 的项目数口径同步为 1651；构建 `built 1651 entries -> dist/ (1668 files)`，`entries.json` / `entries-lite.json` 的 version 0.17.0、count 1651、generated_at 2026-12-06；12 个页面本地双端验收（1440 / 390）console error 0、横向溢出 0、外部请求 0。
+- **未收录**：`infisical/infisical`、`bitcoin/bitcoin` 与 AI 索引相关性不足；`figma/mcp-server-guide` 是使用指南不是服务实现；`Alishahryar1/free-claude-code` 的免费额度模式与收录口径不符；`p-e-w/heretic` 已归档；`anthropics/formal-math` 是形式化研究工件，现有分类没有合适落点；`supertone-oss-archive/supertonic` 已归档；`volcengine/MineContext` 与 `GeeeekExplorer/nano-vllm` 近半年无提交，暂缓。
+- **未恢复项**：增速榜与站内出站点击埋点仍为下线状态；`growth/submissions/` 原样保留。
+
+
 # 2026-12-05 · v0.17.0 · 每日收录（1627 → 1642）
 
 - **新增 15 条**：GitHub 8 条、HF 开放权重 7 条。GitHub：OpenUI（工具与协议 / 交互协议）、QM（Agent / Agent Harness）、OpenWorker（Agent / Agent Harness）、Honcho（Agent / 记忆）、Decepticon（评测与观测 / 安全与红队）、LocalAI（推理与训练 / 推理服务与部署）、FreeToken（推理与训练 / 端侧推理）、Agent Reach（工具与协议 / 爬虫与采集）。HF：Qwen4-35B-A3B、Inkling 2 Mini、SAM 3（模型 / 多模态模型）、Amazon Ergo（模型 / LLM）、Ternary Bonsai 2.5 27B（模型 / 端侧小模型）、Haru-4B（生成媒体 / 语音音频）、FLUX.3 Image Klein（生成媒体 / 图像生成）。

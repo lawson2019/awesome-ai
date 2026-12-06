@@ -2611,5 +2611,29 @@
    "mudler/LocalAI"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "strata",
+  "name": "Strata",
+  "zh": "消费级硬件本地推理桌面",
+  "repo": "Niko1221/Strata",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "本地 AI 桌面与终端运行时：一个安装包在 Windows、Linux、macOS 上按显存选择 Qwen、Inkling、Ornith 等模型的量化包，内置模型目录、硬件监控和 OpenAI/Anthropic 兼容接口，也能把 Claude Code、Codex 等编码工具接到本地模型。",
+  "tags": [
+   "本地推理",
+   "消费级硬件",
+   "OpenAI 兼容",
+   "桌面应用",
+   "GGUF"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT，但模型权重各有自己的许可；安装包首次启动会下载对应显卡的 engine，离线部署要预留模型体积；桌面端和终端端功能不完全一致，接编码工具前先跑 strata connect 核对端点。",
+  "alt": [
+   "ollama/ollama",
+   "mudler/LocalAI"
+  ],
+  "scene": "模型与部署"
  }
 ]

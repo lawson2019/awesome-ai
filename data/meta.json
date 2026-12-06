@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-06",
- "count": 1642,
+ "count": 1651,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10070,6 +10070,88 @@
    "stars": 2836,
    "updated": "2026-12-05",
    "license": "Apache-2.0"
+  },
+  "Qwen/Qwen3.8-Flash-Next": {
+   "repo": "Qwen/Qwen3.8-Flash-Next",
+   "source": "hf",
+   "kind": "model",
+   "likes": 7104,
+   "downloads": 663451,
+   "updated": "2026-11-07",
+   "license": "other",
+   "error": null
+  },
+  "baidu/Unlimited-OCR": {
+   "repo": "baidu/Unlimited-OCR",
+   "source": "hf",
+   "kind": "model",
+   "likes": 4946,
+   "downloads": 4828933,
+   "updated": "2026-12-01",
+   "license": "mit",
+   "error": null
+  },
+  "google/embeddinggemma-2": {
+   "repo": "google/embeddinggemma-2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 3293,
+   "downloads": 415016,
+   "updated": "2026-10-28",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "google/cellgemma-e4b": {
+   "repo": "google/cellgemma-e4b",
+   "source": "hf",
+   "kind": "model",
+   "likes": 593,
+   "downloads": 12619,
+   "updated": "2026-12-01",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "XHToken/Spark-X2.6-4B": {
+   "repo": "XHToken/Spark-X2.6-4B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 999,
+   "downloads": 28997,
+   "updated": "2026-12-03",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "MiniMaxAI/MiniMax-H3": {
+   "repo": "MiniMaxAI/MiniMax-H3",
+   "source": "hf",
+   "kind": "model",
+   "likes": 6891,
+   "downloads": 5518315,
+   "updated": "2026-11-24",
+   "license": "other",
+   "error": null
+  },
+  "OpenMontageInc/OpenMontage": {
+   "repo": "OpenMontageInc/OpenMontage",
+   "stars": 85740,
+   "updated": "2026-12-01",
+   "license": "AGPL-3.0"
+  },
+  "nvidia/Nemotron-Labs-Image-30B-A3B": {
+   "repo": "nvidia/Nemotron-Labs-Image-30B-A3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 573,
+   "downloads": 4258,
+   "updated": "2026-12-01",
+   "license": "other",
+   "error": null
+  },
+  "Niko1221/Strata": {
+   "repo": "Niko1221/Strata",
+   "stars": 52019,
+   "updated": "2026-12-05",
+   "license": "MIT"
   }
  }
 }

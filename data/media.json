@@ -4399,5 +4399,79 @@
    "black-forest-labs/FLUX.1-Kontext-dev"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "minimax-h3",
+  "name": "MiniMax H3",
+  "zh": "原生音视频生成系统",
+  "repo": "MiniMaxAI/MiniMax-H3",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "MiniMax 的 omni-modal 生成系统：文本、图像、视频、音频混合输入，直接生成带 32 kHz 立体声的 4–15 秒视频，支持首尾帧、最多 9 张图/3 段视频/3 段音频参考，2K 由 H3-Regenerate-2K 二次生成。",
+  "tags": [
+   "视频生成",
+   "原生音频",
+   "多模态参考",
+   "2K",
+   "15秒"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "社区许可，不是 Apache/MIT，商用前读 LICENSE；官方建议把 H3-Context-IR 预处理接进管线，否则复杂多模态指令的还原度会下降；2K 是二次生成，显存和时长成本要按两遍算。",
+  "alt": [
+   "Wan-Video/Wan2.2",
+   "Tencent-Hunyuan/HunyuanVideo-1.5"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "openmontage",
+  "name": "OpenMontage",
+  "zh": "Agent 驱动视频生产系统",
+  "repo": "OpenMontageInc/OpenMontage",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "把编码 Agent 变成视频工作室：从参考视频拆解脚本、分镜和素材，调用图像/视频模型生成镜头，再用 Remotion 合成、配乐和字幕，内置 12 条生产管线与 100+ 工具。",
+  "tags": [
+   "Agentic 视频",
+   "Remotion",
+   "多管线",
+   "自动剪辑",
+   "AGPL"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0，商用或托管要给用户提供源码；需要 Node/Remotion 和多家模型/素材 API key，成片成本按供应商计费；仓库很大，首次安装和渲染链路比普通剪辑工具重。",
+  "alt": [
+   "harry0703/MoneyPrinterTurbo",
+   "Wan-Video/Wan2.2"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "nemotron-labs-image-30b-a3b",
+  "name": "Nemotron-Labs-Image-30B-A3B",
+  "zh": "30B 稀疏图像生成模型",
+  "repo": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "NVIDIA Nemotron Labs 的 30B 总参 / 3B 激活自回归图像生成器，属于 Pixel-as-Code 视觉创作框架：把图像当作离散视觉 token 生成，再由配套 tokenizer 解码，面向信息图、网页、演示和结构化视觉。",
+  "tags": [
+   "30B-A3B",
+   "自回归图像",
+   "视觉 tokenizer",
+   "NVIDIA",
+   "非商用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "NVIDIA OneWay 非商用许可，商用要单独谈；仓库要整包下载，tokenizer 不能只拿主模型；首版只放图像生成器，VisionCode 结构化创作组件还没齐。",
+  "alt": [
+   "black-forest-labs/FLUX.2-dev",
+   "QwenLM/Qwen-Image"
+  ],
+  "scene": "内容创作"
  }
 ]

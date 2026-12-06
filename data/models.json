@@ -5560,5 +5560,130 @@
    "chongzhou96/EdgeSAM"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "qwen3-8-flash-next",
+  "name": "Qwen3.8-Flash-Next",
+  "zh": "Qwen4 架构预览模型",
+  "repo": "Qwen/Qwen3.8-Flash-Next",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Qwen4 架构的开放权重预览：125B 总参 / 6B 激活，外加 51B n-gram embedding 与 4B MTP，原生 262K 上下文可扩到 1M；Gated DeltaNet + Qwen Sparse Attention，带视觉编码器。",
+  "tags": [
+   "MoE",
+   "1M 上下文",
+   "视觉语言",
+   "Qwen4 架构",
+   "开放权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "许可为 qwen-community-1.0，商用前核对条款；官方说明这是实验性预览，Qwen3.8-Flash 托管版才默认 1M 上下文和内置工具；n-gram embedding 占用额外内存，量化/部署方案要按官方配置来。",
+  "alt": [
+   "Qwen/Qwen3.8-27B",
+   "Qwen/Qwen3.8-2.4T-A95B"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "unlimited-ocr",
+  "name": "Unlimited-OCR",
+  "zh": "长文档 OCR 多模态模型",
+  "repo": "baidu/Unlimited-OCR",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "百度在 DeepSeek-OCR 路线上做的长文档 OCR：单图/PDF 输入，32K 上下文，支持 base 与 gundam 两种切图配置，面向整页文档、表格和长程解析。",
+  "tags": [
+   "OCR",
+   "长文档",
+   "PDF",
+   "32K 上下文",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT 权重，但仓库依赖 trust_remote_code，升级时要锁版本；gundam 配置显存更高，普通文档先用 base；官方 demo 和 vLLM recipe 是两条不同部署路径，别混用参数。",
+  "alt": [
+   "deepseek-ai/DeepSeek-OCR",
+   "PaddlePaddle/PaddleOCR"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "embeddinggemma-2",
+  "name": "EmbeddingGemma 2",
+  "zh": "全模态嵌入模型",
+  "repo": "google/embeddinggemma-2",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "Google DeepMind 的 740M 全模态嵌入：文本、图像、视频、音频映射到同一个 768 维空间，文本骨干 270M，视觉/音频编码器可按需加载，支持 128–768 维 MRL 截断和 8K 上下文。",
+  "tags": [
+   "多模态嵌入",
+   "768 维",
+   "MRL",
+   "端侧",
+   "100+ 语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；文本要加任务指令前缀，图像/视频/音频不加；不同模态共享 8K token 预算，长视频要分段；视觉和音频编码器独立加载，显存估算别只按 740M 算。",
+  "alt": [
+   "Qwen/Qwen3-Embedding-8B",
+   "BAAI/bge-m3"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "cellgemma",
+  "name": "CellGemma",
+  "zh": "单细胞扰动预测模型",
+  "repo": "google/cellgemma-e4b",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Google 的生物学专用 Gemma 4 E4B：词表加入 2 万个 HGNC 基因符号，输入基线表达与扰动描述，输出上调/下调基因排序；总参 8B、有效 4.5B、16K 上下文。",
+  "tags": [
+   "生物",
+   "单细胞",
+   "扰动预测",
+   "基因表达",
+   "非对话"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是聊天模型，不能当通用 LLM 用；提示要按 Gemma 4 turn 格式并关闭 thinking，基因符号用大写 HGNC；输出是 +GENE/-GENE token，需要配对应的 ExpressionDecoder 才能还原表达谱。",
+  "alt": [
+   "google/gemma-4-E2B-it",
+   "google/gemma-4-31B-it"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "spark-x2-6-4b",
+  "name": "Spark-X2.6-4B",
+  "zh": "端侧 Agent 小模型",
+  "repo": "XHToken/Spark-X2.6-4B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "4B 端侧通用 Agent 模型，重点补工具调用、多步规划、编码和长上下文；官方提供 GGUF/MLX/SGLang 路径，支持 thinking 预算切换，目标是在本地跑 Cline 一类编码 Agent。",
+  "tags": [
+   "4B",
+   "端侧",
+   "工具调用",
+   "GGUF",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "短抽取任务要显式关闭 thinking，否则容易把 token 花在推理上导致最终 JSON 为空；1M 上下文是服务端配置上限，不是默认能力；社区量化包质量参差，先用官方 GGUF 复测工具调用。",
+  "alt": [
+   "openbmb/MiniCPM5-15B-A2.5B",
+   "google/gemma-4-E2B-it"
+  ],
+  "scene": "模型与部署"
  }
 ]
