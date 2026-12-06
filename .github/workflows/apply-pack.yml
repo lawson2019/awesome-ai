@@ -22,15 +22,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Apply content pack on latest main
-        env:
-          PACK_URL: https://aka.doubaocdn.com/s/xRd4IIWCod
+      - name: Apply data patch on latest main
         run: |
           set -eu
           git fetch origin main
           git checkout -B work origin/main
-          curl -fsSL --connect-timeout 15 --max-time 120 $PACK_URL -o /tmp/pack.tgz
-          tar xzf /tmp/pack.tgz -C .
+          base64 -d .pack/apply_1206.py.gz.b64 | gzip -d > /tmp/apply_1206.py
+          python3 /tmp/apply_1206.py
+          git rm -r .pack
           git config user.name github-actions[bot]
           git config user.email github-actions[bot]@users.noreply.github.com
           git add README.md data docs site/templates/about.html
