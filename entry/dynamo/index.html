@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1642</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1651</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
   </div>
 </header>
 
@@ -140,6 +140,11 @@
               <span class="cohort-val">189k</span>
             </div>
             <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/strata/">Strata</a></span>
+              <span class="cohort-bar"><i style="width:27.5%"></i></span>
+              <span class="cohort-val">52.1k</span>
+            </div>
+            <div class="cohort-row">
               <span class="cohort-name"><a href="/awesome-ai/entry/localai/">LocalAI</a></span>
               <span class="cohort-bar"><i style="width:26.8%"></i></span>
               <span class="cohort-val">50.7k</span>
@@ -149,21 +154,16 @@
               <span class="cohort-bar"><i style="width:25.7%"></i></span>
               <span class="cohort-val">48.7k</span>
             </div>
-            <div class="cohort-row">
-              <span class="cohort-name"><a href="/awesome-ai/entry/gradio/">Gradio</a></span>
-              <span class="cohort-bar"><i style="width:23.4%"></i></span>
-              <span class="cohort-val">44.3k</span>
-            </div>
             <div class="cohort-row self">
               <span class="cohort-name">Dynamo</span>
               <span class="cohort-bar"><i style="width:4.6%"></i></span>
               <span class="cohort-val">8.6k</span>
             </div>
             <p class="cohort-note zh-only">
-              同子分类 25 条，中位 <b>7.2k</b>；本品star高于 <b>56.0%</b> 的同类，同类型 194 条中高于 59.8%。样本仅本站收录，不代表整个生态。
+              同子分类 28 条，中位 <b>6.8k</b>；本品star高于 <b>57.1%</b> 的同类，同类型 201 条中高于 60.2%。样本仅本站收录，不代表整个生态。
             </p>
             <p class="cohort-note en-only">
-              Median <b>7.2k</b> across 25 projects in <b><span data-cat="sub" data-val="推理服务与部署">推理服务与部署</span></b>; this one is above <b>56.0%</b> of them, and above 59.8% of 194 in <span data-cat="type" data-val="推理与训练">推理与训练</span>. Sample = this index only.
+              Median <b>6.8k</b> across 28 projects in <b><span data-cat="sub" data-val="推理服务与部署">推理服务与部署</span></b>; this one is above <b>57.1%</b> of them, and above 60.2% of 201 in <span data-cat="type" data-val="推理与训练">推理与训练</span>. Sample = this index only.
             </p>
           </div>
         </div>
@@ -178,7 +178,7 @@
    data-id="vllm"
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u5f15\u64ce", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}, {"sub": "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
-   data-stars="98275" data-updated="2026-12-06"
+   data-stars="98276" data-updated="2026-12-06"
    data-name="vllm" data-s="vllm 高吞吐推理引擎 生产环境默认选择，pagedattention 把吞吐拉满，openai 兼容接口开箱可用。 新模型支持常滞后发布几天，急着上线要跟主干。 推理与训练 推理引擎 模型与部署 vllm-project/vllm 推理 gpu 高吞吐"
    data-hist="0">
   <div class="card-top">
@@ -232,6 +232,33 @@
 </a>
 <button class="cmp-toggle" type="button" data-cmp="ollama" aria-pressed="false"
         aria-label="加入对比：Ollama" title="对比">＋</button>
+</div><div class="card-wrap" data-id="strata">
+<a class="card" href="/awesome-ai/entry/strata/"
+   data-id="strata"
+   data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
+   data-fresh="1"
+   data-stars="52058" data-updated="2026-12-05"
+   data-name="strata" data-s="strata 消费级硬件本地推理桌面 本地 ai 桌面与终端运行时：一个安装包在 windows、linux、macos 上按显存选择 qwen、inkling、ornith 等模型的量化包，内置模型目录、硬件监控和 openai/anthropic 兼容接口，也能把 claude code、codex 等编码工具接到本地模型。 mit，但模型权重各有自己的许可；安装包首次启动会下载对应显卡的 engine，离线部署要预留模型体积；桌面端和终端端功能不完全一致，接编码工具前先跑 strata connect 核对端点。 推理与训练 推理服务与部署 模型与部署 niko1221/strata 本地推理 消费级硬件 openai 兼容 桌面应用 gguf"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/niko1221.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="推理与训练">推理与训练</span></span>
+    <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
+  </div>
+  <h3>Strata<small>消费级硬件本地推理桌面</small></h3>
+  <p class="summary">本地 AI 桌面与终端运行时：一个安装包在 Windows、Linux、macOS 上按显存选择 Qwen、Inkling、Ornith 等模型的量化包，内置模型目录、硬件监控和 OpenAI/Anthropic 兼容接口，也能把 Claude Code、Codex 等编码工具接到本地模型。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理服务与部署">推理服务与部署</span><span class="tag">本地推理</span><span class="tag">消费级硬件</span><span class="tag">OpenAI 兼容</span><span class="tag">桌面应用</span><span class="tag">GGUF</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">52.1k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-05</span>
+    <span class="lic">MIT</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="strata" aria-pressed="false"
+        aria-label="加入对比：Strata" title="对比">＋</button>
 </div><div class="card-wrap" data-id="localai">
 <a class="card" href="/awesome-ai/entry/localai/"
    data-id="localai"
@@ -259,33 +286,6 @@
 </a>
 <button class="cmp-toggle" type="button" data-cmp="localai" aria-pressed="false"
         aria-label="加入对比：LocalAI" title="对比">＋</button>
-</div><div class="card-wrap" data-id="exo">
-<a class="card" href="/awesome-ai/entry/exo/"
-   data-id="exo"
-   data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
-   data-fresh="1"
-   data-stars="48708" data-updated="2026-11-06"
-   data-name="exo" data-s="exo 家庭集群推理 把多台日常设备拼成一个推理集群，跑大模型不用买卡。 实验性质强，稳定性不适合生产。 推理与训练 推理服务与部署 模型与部署 exo-explore/exo 分布式 本地 实验性"
-   data-hist="0">
-  <div class="card-top">
-    <img class="logo-img" src="/awesome-ai/assets/logos/exo-explore.png" alt="" width="32" height="32" loading="lazy" decoding="async">
-    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="推理与训练">推理与训练</span></span>
-    <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
-  </div>
-  <h3>exo<small>家庭集群推理</small></h3>
-  <p class="summary">把多台日常设备拼成一个推理集群，跑大模型不用买卡。</p>
-  <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理服务与部署">推理服务与部署</span><span class="tag">分布式</span><span class="tag">本地</span><span class="tag">实验性</span></div>
-  <div class="card-foot">
-    <span class="metric" title="GitHub Star">
-      <span class="metric-ico" aria-hidden="true">★</span>
-      <span class="metric-num">48.7k</span>
-      <span class="metric-kind">stars</span>
-    </span>
-    <span class="date">2026-11-06</span>
-    <span class="lic">Apache-2.0</span>  </div>
-</a>
-<button class="cmp-toggle" type="button" data-cmp="exo" aria-pressed="false"
-        aria-label="加入对比：exo" title="对比">＋</button>
 </div>            </div>
           </div>
         </div>
@@ -297,7 +297,7 @@
           <dl>
             <div class="grp" data-i18n="entry.spec.heat">热度</div>
             <div class="row"><dt>STARS</dt><dd class="mono">8.6k</dd></div>
-            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 56.0%</dd></div>
+            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 57.1%</dd></div>
 
             <div class="grp" data-i18n="entry.spec.maint">维护</div>
             <div class="row"><dt>LAST COMMIT</dt><dd class="mono">2026-12-05</dd></div>
@@ -334,7 +334,7 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1642 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1651 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　

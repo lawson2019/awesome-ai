@@ -47,7 +47,7 @@
  "name":"twinny","description":"VS Code \u63d2\u4ef6\uff0c\u8865\u5168\u3001\u5185\u8054\u7f16\u8f91\u3001\u804a\u5929\u4e0e\u8bc4\u5ba1\u90fd\u63a5\u5230\u81ea\u9009\u6a21\u578b\u670d\u52a1\u5668\uff0c\u65e0\u9065\u6d4b\u65e0\u767b\u5f55\u3002","url":"https://github.com/twinnydotdev/twinny",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
- "license":"未标注"}
+ "license":"MIT"}
 </script>
 </head>
 <body>
@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1642</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1651</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
   </div>
 </header>
 
@@ -104,9 +104,9 @@
         <p class="dsum">VS Code 插件，补全、内联编辑、聊天与评审都接到自选模型服务器，无遥测无登录。</p>
 
         <div class="meta-strip">
-          <span class="badge bad" data-i18n="card.hist">历史参考</span>
+          <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
 
-          <span class="badge dim" data-i18n="entry.lic.unknown">许可待查</span>
+          <span class="badge ok" data-i18n="entry.lic.free">宽松许可</span>
 
           <span class="badge"><span data-cat="host" data-val="yes">可自托管</span></span>
           <span class="badge"><span data-cat="doclang" data-val="双语">双语</span><span data-i18n="entry.docs">文档</span></span>
@@ -128,11 +128,44 @@
         </div>
 
         <div class="block">
-          <h2 data-i18n="entry.cohort">同类坐标</h2>
-          <p class="block-lead">
-            <span class="zh-only">同子分类样本不足 3 条，暂不做对比条形；star 为抓取值，同类中位暂无统计意义。</span>
-            <span class="en-only">Fewer than 3 projects in this sub-category, so no comparison bars. Star counts are fetched, not live.</span>
-          </p>
+          <h2><span data-i18n="entry.cohort">同类坐标</span><span class="panel-sub">STARS</span></h2>
+          <div class="cohort">
+            <div class="cohort-head">
+              <span class="cohort-title" data-cat="sub" data-val="编码与开发 Agent">编码与开发 Agent</span>
+              <span class="cohort-sub" data-i18n="entry.cohort.top5">同子分类前 5 · 条长按最大值归一</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/rea/">REA</a></span>
+              <span class="cohort-bar"><i style="width:100.0%"></i></span>
+              <span class="cohort-val">491k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/opencode/">OpenCode</a></span>
+              <span class="cohort-bar"><i style="width:47.1%"></i></span>
+              <span class="cohort-val">231k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/orca-bots/">Orca</a></span>
+              <span class="cohort-bar"><i style="width:32.3%"></i></span>
+              <span class="cohort-val">158k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/gstack/">gstack</a></span>
+              <span class="cohort-bar"><i style="width:29.1%"></i></span>
+              <span class="cohort-val">143k</span>
+            </div>
+            <div class="cohort-row self">
+              <span class="cohort-name">twinny</span>
+              <span class="cohort-bar"><i style="width:0.8%"></i></span>
+              <span class="cohort-val">3.7k</span>
+            </div>
+            <p class="cohort-note zh-only">
+              同子分类 73 条，中位 <b>13.4k</b>；本品star高于 <b>19.2%</b> 的同类，同类型 320 条中高于 19.4%。样本仅本站收录，不代表整个生态。
+            </p>
+            <p class="cohort-note en-only">
+              Median <b>13.4k</b> across 73 projects in <b><span data-cat="sub" data-val="编码与开发 Agent">编码与开发 Agent</span></b>; this one is above <b>19.2%</b> of them, and above 19.4% of 320 in <span data-cat="type" data-val="Agent">Agent</span>. Sample = this index only.
+            </p>
+          </div>
         </div>
 
         <div class="block">
@@ -177,7 +210,7 @@
    data-id="rea"
    data-types='["Agent"]' data-subs='[{"sub": "\u7f16\u7801\u4e0e\u5f00\u53d1 Agent", "type": "Agent"}]' data-scenes='["\u7f16\u7a0b\u5f00\u53d1"]'
    data-fresh="1"
-   data-stars="490561" data-updated="2026-12-06"
+   data-stars="490564" data-updated="2026-12-06"
    data-name="rea" data-s="rea agent 逆向工程 用 agent 从 app 行为一路逆向到原生二进制，覆盖抓包、反编译与动态调试。 仅用于授权目标，注意法律边界。 agent 编码与开发 agent 编程开发 morluto/rea 逆向 反编译 二进制 agent"
    data-hist="0">
   <div class="card-top">
@@ -231,7 +264,7 @@
    data-id="orca-bots"
    data-types='["Agent"]' data-subs='[{"sub": "\u7f16\u7801\u4e0e\u5f00\u53d1 Agent", "type": "Agent"}]' data-scenes='["\u7f16\u7a0b\u5f00\u53d1"]'
    data-fresh="1"
-   data-stars="158358" data-updated="2026-12-06"
+   data-stars="158371" data-updated="2026-12-06"
    data-name="orca" data-s="orca 编码代理舰队台 在你自己的 claude code 或 codex 上跑并行 worker 机器人。 不带模型与订阅，agent 本体仍用你已登录的客户端；远程 vm 与移动端需要额外配置。 agent 编码与开发 agent 编程开发 stablyai/orca 并行机器人 git 工作树 远程控制"
    data-hist="0">
   <div class="card-top">
@@ -263,14 +296,15 @@
           <div class="spec-head">SPEC</div>
           <dl>
             <div class="grp" data-i18n="entry.spec.heat">热度</div>
-            <div class="row"><dt>STARS</dt><dd class="mono">—</dd></div>
+            <div class="row"><dt>STARS</dt><dd class="mono">3.7k</dd></div>
+            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 19.2%</dd></div>
 
             <div class="grp" data-i18n="entry.spec.maint">维护</div>
-            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">—</dd></div>
-            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.dead">超过一年未提交</span></dd></div>
+            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">2026-12-02</dd></div>
+            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.fresh">近 30 天有提交</span></dd></div>
 
             <div class="grp" data-i18n="entry.spec.lic">许可与部署</div>
-            <div class="row"><dt>LICENSE</dt><dd><span class="mono">未标注</span> · <span data-i18n="entry.lic.short.unknown">待查</span></dd></div>
+            <div class="row"><dt>LICENSE</dt><dd><span class="mono">MIT</span> · <span data-i18n="entry.lic.free">宽松</span></dd></div>
             <div class="row"><dt>DEPLOY</dt><dd><span data-cat="host" data-val="yes">可自托管</span></dd></div>
             <div class="row"><dt>DOCS</dt><dd><span data-cat="doclang" data-val="双语">双语</span></dd></div>
 
@@ -300,7 +334,7 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1642 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1651 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　

@@ -47,7 +47,7 @@
  "name":"LiveTalking","description":"\u4f4e\u5ef6\u8fdf\u7684\u5b9e\u65f6\u53e3\u578b\u9a71\u52a8\u6570\u5b57\u4eba\u65b9\u6848\uff0c\u97f3\u9891\u6216\u6587\u672c\u8f93\u5165\u5373\u53ef\u8ba9\u8096\u50cf\u753b\u9762\u540c\u6b65\u5634\u578b\u4e0e\u8868\u60c5\u3002","url":"https://github.com/lipku/LiveTalking",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
- "license":"未标注"}
+ "license":"Apache-2.0"}
 </script>
 </head>
 <body>
@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1642</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1651</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-06</div>
   </div>
 </header>
 
@@ -104,9 +104,9 @@
         <p class="dsum">低延迟的实时口型驱动数字人方案，音频或文本输入即可让肖像画面同步嘴型与表情。</p>
 
         <div class="meta-strip">
-          <span class="badge bad" data-i18n="card.hist">历史参考</span>
+          <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
 
-          <span class="badge dim" data-i18n="entry.lic.unknown">许可待查</span>
+          <span class="badge ok" data-i18n="entry.lic.free">宽松许可</span>
 
           <span class="badge"><span data-cat="host" data-val="yes">可自托管</span></span>
           <span class="badge"><span data-cat="doclang" data-val="双语">双语</span><span data-i18n="entry.docs">文档</span></span>
@@ -128,11 +128,44 @@
         </div>
 
         <div class="block">
-          <h2 data-i18n="entry.cohort">同类坐标</h2>
-          <p class="block-lead">
-            <span class="zh-only">同子分类样本不足 3 条，暂不做对比条形；star 为抓取值，同类中位暂无统计意义。</span>
-            <span class="en-only">Fewer than 3 projects in this sub-category, so no comparison bars. Star counts are fetched, not live.</span>
-          </p>
+          <h2><span data-i18n="entry.cohort">同类坐标</span><span class="panel-sub">STARS</span></h2>
+          <div class="cohort">
+            <div class="cohort-head">
+              <span class="cohort-title" data-cat="sub" data-val="3D 与数字人">3D 与数字人</span>
+              <span class="cohort-sub" data-i18n="entry.cohort.top5">同子分类前 5 · 条长按最大值归一</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/gaussian-splatting/">Gaussian Splatting</a></span>
+              <span class="cohort-bar"><i style="width:100.0%"></i></span>
+              <span class="cohort-val">24.7k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/img2threejs/">img2threejs</a></span>
+              <span class="cohort-bar"><i style="width:92.3%"></i></span>
+              <span class="cohort-val">22.8k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/instant-ngp/">Instant NGP</a></span>
+              <span class="cohort-bar"><i style="width:71.4%"></i></span>
+              <span class="cohort-val">17.6k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/duix-avatar/">Duix Avatar</a></span>
+              <span class="cohort-bar"><i style="width:67.2%"></i></span>
+              <span class="cohort-val">16.6k</span>
+            </div>
+            <div class="cohort-row self">
+              <span class="cohort-name">LiveTalking</span>
+              <span class="cohort-bar"><i style="width:47.8%"></i></span>
+              <span class="cohort-val">11.8k</span>
+            </div>
+            <p class="cohort-note zh-only">
+              同子分类 27 条，中位 <b>6.4k</b>；本品star高于 <b>59.3%</b> 的同类，同类型 170 条中高于 62.9%。样本仅本站收录，不代表整个生态。
+            </p>
+            <p class="cohort-note en-only">
+              Median <b>6.4k</b> across 27 projects in <b><span data-cat="sub" data-val="3D 与数字人">3D 与数字人</span></b>; this one is above <b>59.3%</b> of them, and above 62.9% of 170 in <span data-cat="type" data-val="生成媒体">生成媒体</span>. Sample = this index only.
+            </p>
+          </div>
         </div>
 
         <div class="block">
@@ -290,14 +323,15 @@
           <div class="spec-head">SPEC</div>
           <dl>
             <div class="grp" data-i18n="entry.spec.heat">热度</div>
-            <div class="row"><dt>STARS</dt><dd class="mono">—</dd></div>
+            <div class="row"><dt>STARS</dt><dd class="mono">11.8k</dd></div>
+            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 59.3%</dd></div>
 
             <div class="grp" data-i18n="entry.spec.maint">维护</div>
-            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">—</dd></div>
-            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.dead">超过一年未提交</span></dd></div>
+            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">2026-12-03</dd></div>
+            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.fresh">近 30 天有提交</span></dd></div>
 
             <div class="grp" data-i18n="entry.spec.lic">许可与部署</div>
-            <div class="row"><dt>LICENSE</dt><dd><span class="mono">未标注</span> · <span data-i18n="entry.lic.short.unknown">待查</span></dd></div>
+            <div class="row"><dt>LICENSE</dt><dd><span class="mono">Apache-2.0</span> · <span data-i18n="entry.lic.free">宽松</span></dd></div>
             <div class="row"><dt>DEPLOY</dt><dd><span data-cat="host" data-val="yes">可自托管</span></dd></div>
             <div class="row"><dt>DOCS</dt><dd><span data-cat="doclang" data-val="双语">双语</span></dd></div>
 
@@ -327,7 +361,7 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1642 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-06　·　1651 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
