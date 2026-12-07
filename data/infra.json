@@ -2635,5 +2635,29 @@
    "mudler/LocalAI"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "basalt",
+  "name": "Basalt",
+  "zh": "Blackwell 本地推理引擎",
+  "repo": "jesdga95/basalt",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "面向 NVIDIA Blackwell 的本地 LLM 推理引擎：支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash 等模型，把 MoE 放不进显存的专家留在系统内存，并提供 OpenAI/Anthropic 兼容接口。",
+  "tags": [
+   "Blackwell",
+   "本地推理",
+   "MoE",
+   "OpenAI 兼容",
+   "CUDA 13"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只支持 Blackwell sm_120（RTX 50 系、DGX Spark 等），CUDA 13；Linux 预编译包要 glibc 2.38，Ubuntu 22.04 要自己编或上容器；MoE 专家放内存，RAM 要按模型预留；模型需转成 Basalt 格式，不是通用 GGUF 加载器。",
+  "alt": [
+   "ollama/ollama",
+   "mudler/LocalAI"
+  ],
+  "scene": "模型与部署"
  }
 ]

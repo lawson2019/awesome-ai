@@ -2244,5 +2244,29 @@
    "obra/superpowers"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "icm-architect",
+  "name": "ICM Architect",
+  "zh": "ICM 工作区设计 Skill",
+  "repo": "RinDig/icm-architect",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把流程、想法或问题设计成 ICM 工作区的 Agent Skill：用编号文件夹表达顺序、层级表达上下文边界、Markdown 文件保存状态，把多 Agent 编排换成单 Agent 按目录读取；也支持把现有仓库/笔记库重构为 ICM。",
+  "tags": [
+   "Agent Skills",
+   "ICM",
+   "上下文工程",
+   "Markdown",
+   "工作流"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是方法论+SKILL.md，不是运行时；文件夹必须叫 icm-architect，skill 名与目录一致；重构现有目录前会先给迁移图，但生产仓库仍要先备份；不读 SKILL.md 的客户端只能手动喂文件；它用 AGENTS.md 作入口，其他约定要加一行指针。",
+  "alt": [
+   "anthropics/skills",
+   "obra/superpowers"
+  ],
+  "scene": "编程开发"
  }
 ]

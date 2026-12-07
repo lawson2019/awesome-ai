@@ -1,3 +1,13 @@
+# 2026-12-07 · v0.17.0 · 每日收录（1651 → 1661）
+
+- **新增 10 条**：GitHub 5 条、HF 开放权重 5 条。GitHub：Basalt（推理与训练 / 推理引擎）、ICM Architect（工具与协议 / Skill）、agent-memory（Agent / 记忆）、Reef（Agent / Agent Harness）、Qwen Audio Agent（生成媒体 / 语音音频）。HF：Qwen3.5-9B、Kimi K3.1 Pro（模型 / 多模态模型）、pyannote Speaker Diarization Community-1（模型 / 语音识别）、SAM 3D Body（生成媒体 / 3D 与数字人）、Unlimited-SVG（生成媒体 / 图像生成）。
+- **补薄弱二级（归属口径）**：多模态模型 77 → 79、语音识别 36 → 37、3D 与数字人 30 → 31、图像生成 69 → 70、语音音频 71 → 72、推理引擎 27 → 28、Skill 91 → 92、记忆 12 → 13、Agent Harness 14 → 15。8 类型 / 43 二级 / 7 场景口径不变，没有新增、改名或迁移二级。
+- **分类口径**：Qwen3.5-9B 与 Kimi K3.1 Pro 都是开放权重多模态基座，落「多模态模型」；pyannote 是说话人分离管线不是通用 ASR，落「语音识别」；SAM 3D Body 输出人体网格，落「3D 与数字人」；Unlimited-SVG 输出可编辑 SVG，落「图像生成」；Basalt 是运行层不是模型，落「推理引擎」；ICM Architect 是 SKILL.md 方法包，落「Skill」；agent-memory 只做记忆存储与检索，落「记忆」；Reef 是单 Agent 的自改进运行外壳，落「Agent Harness」；Qwen Audio Agent 是语音交互运行时，落「语音音频」。
+- **许可与门槛提示**：Kimi K3.1 Pro 是自定义许可，pyannote Community-1 与 SAM 3D Body 是 gated（分别 CC-BY-4.0 / SAM License），Qwen3.5-9B 是 Apache-2.0，Unlimited-SVG 是 MIT；以上均写进 notes，商用或离线部署前需重新核对。
+- **数据产物**：`data/meta.json` count 1651 → 1661、generated_at 2026-12-07；`README.md` 与 `site/templates/about.html` 的项目数口径同步为 1661；构建 `built 1661 entries -> dist/ (1678 files)`，`entries.json` / `entries-lite.json` 的 version 0.17.0、count 1661、generated_at 2026-12-07；10 个新增详情页均生成。
+- **未收录**：`Ebony-Vinyl/dsh-our-free-model` 是免费额度插件模式，与收录口径不符；`asgeirtj/system_prompts_leaks`、`f/prompts.chat` 是提示词/资源合集，不是代码或模型；`the-daviddias/Front-End-Checklist`、`kunkundi/crossdesk` 与 AI 索引无关；`VoltAgent/awesome-design-md` 是纯清单；`anthropics/formal-math` 是 Lean 形式化研究工件，现有分类没有合适落点；`p-e-w/heretic` 已归档。
+- **未恢复项**：增速榜与站内出站点击埋点仍为下线状态；`growth/submissions/` 原样保留。
+
 # 2026-12-06 · v0.17.0 · 每日收录（1642 → 1651）
 
 - **新增 9 条**：GitHub 2 条、HF 开放权重 7 条。GitHub：Strata（推理与训练 / 推理服务与部署）、OpenMontage（生成媒体 / 视频生成）。HF：MiniMax H3（生成媒体 / 视频生成）、Nemotron-Labs-Image-30B-A3B（生成媒体 / 图像生成）、Qwen3.8-Flash-Next、Unlimited-OCR（模型 / 多模态模型）、EmbeddingGemma 2（模型 / 嵌入与重排）、CellGemma（模型 / LLM）、Spark-X2.6-4B（模型 / 端侧小模型）。

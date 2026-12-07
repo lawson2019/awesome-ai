@@ -4208,5 +4208,53 @@
    "topoteretes/cognee"
   ],
   "scene": "工作与生活"
+ },
+ {
+  "id": "agent-memory",
+  "name": "agent-memory",
+  "zh": "Markdown 长期记忆运行时",
+  "repo": "tigerless-labs/agent-memory",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "给 Agent 用的长期记忆运行时：Markdown 文件是唯一真相，SQLite FTS5 索引可随时重建；按 L0 摘要→大纲→全文分层召回，写入在会话边界自动触发，睡眠期做整合与遗忘，不需要额外 API key。",
+  "tags": [
+   "长期记忆",
+   "Markdown",
+   "SQLite",
+   "Claude Code",
+   "Codex"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "0.1.0，尚无 PyPI release，要从 checkout 安装，Python 3.12+；Codex 的 hook 有 trust prompt，Store 在 workspace 外要加 writable_roots；睡眠期删除只提案不自动执行；它依赖宿主 Agent 的 CLI 做判断，不是独立聊天模型。",
+  "alt": [
+   "mem0ai/mem0",
+   "MemTensor/MemOS"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "reef",
+  "name": "Reef",
+  "zh": "自改进 Agent 训练基础设施",
+  "repo": "Human-Agent-Society/reef",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "夹在 Agent 与模型之间的自改进基础设施：记录每次模型调用和反馈（测试结果、评分、用户评价），据此训练新权重或进化 Agent Harness（提示、规则、技能），并在 Agent 继续运行时切换服务版本。",
+  "tags": [
+   "自改进 Agent",
+   "Harness 优化",
+   "反馈训练",
+   "SGLang",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "训练权重需要 GPU 镜像（Slime/SGLang 或 Tinker），只有改 Harness 才能无 GPU 跑；PyPI 版本落后于 docs，recipes/examples 要用 checkout；它是研究/生产基础设施，不是开箱即用聊天壳；接现有 Agent 要改 OpenAI 兼容端点。",
+  "alt": [
+   "yc-software/qm",
+   "andrewyng/openworker"
+  ],
+  "scene": "编程开发"
  }
 ]

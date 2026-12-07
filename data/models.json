@@ -5685,5 +5685,80 @@
    "google/gemma-4-E2B-it"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "qwen3-5-9b",
+  "name": "Qwen3.5-9B",
+  "zh": "9B 多模态小尺寸模型",
+  "repo": "Qwen/Qwen3.5-9B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Qwen3.5 系列的 9B 多模态模型：统一视觉-语言早期融合，原生 262K 上下文可扩到 1M，覆盖 201 种语言，官方称在推理、编码、Agent 与视觉理解基准上超过 Qwen3-VL。",
+  "tags": [
+   "9B",
+   "多模态",
+   "262K 上下文",
+   "201 语言",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "默认上下文是 262K，不是 1M；显存不够先降 context，但官方建议至少保留 128K 以维持 thinking 能力；SGLang 要装 main 分支，vLLM/Transformers 也要匹配 Qwen3.5 架构；生产高吞吐优先 SGLang/vLLM，不要用裸 Transformers 硬扛。 权重最后更新 2026-03，属于稳定发布而非停更，别只按最后修改时间判断模型新旧。",
+  "alt": [
+   "Qwen/Qwen3.8-27B",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "kimi-k3-1-pro",
+  "name": "Kimi K3.1 Pro",
+  "zh": "2.8T 级多模态 Agent 模型",
+  "repo": "moonshotai/Kimi-K3.1-Pro",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Moonshot 的开放权重旗舰：2.8T 总参 / 104B 激活的 MoE，原生文本与图像输入，1M 上下文，MXFP4 权重 / MXFP8 激活的量化感知训练，面向编码、3D 创作、金融研究与 Agent 任务。",
+  "tags": [
+   "2.8T",
+   "MoE",
+   "1M 上下文",
+   "多模态",
+   "MXFP4"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "2.8T 总参不是单机可跑，官方只给 vLLM/SGLang 多机 recipe，下载和部署要按集群规划；自定义 Kimi K3.1 Pro 许可，商用前逐条读；多轮工具调用要把 reasoning_content 和 tool_calls 原样回传，不能只回 content。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4.1-Flash",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "pyannote-speaker-diarization-community-1",
+  "name": "pyannote Speaker Diarization Community-1",
+  "zh": "社区版说话人分离管线",
+  "repo": "pyannote/speaker-diarization-community-1",
+  "source": "hf",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "pyannote.audio 的社区版说话人分离管线，输入 16kHz 单声道音频，输出带起止时间的说话人分段；官方称在 AMI、DIHARD 3、CALLHOME 等基准上明显优于 3.1，并改进说话人计数与转写时间戳对齐。",
+  "tags": [
+   "说话人分离",
+   "会议转写",
+   "16kHz",
+   "CC-BY-4.0",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated，需在 HF 接受用户条件并配 token；默认跑 CPU，转 GPU 要 pipeline.to(torch.device(\"cuda\"))；立体声会自动混成单声道；社区版不是 pyannoteAI 的 precision-2，别把线上最高分当本地默认；离线部署要先把 pipeline 权重完整缓存。 社区版权重 2025-09 发布，但仍是 pyannote.audio 4.x 的推荐社区管线，不能按“最后更新”直接判死。",
+  "alt": [
+   "pyannote/speaker-diarization-3.1",
+   "OpenMOSS/MOSS-Transcribe-Diarize"
+  ],
+  "scene": "工作与生活"
  }
 ]

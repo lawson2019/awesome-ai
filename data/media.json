@@ -4473,5 +4473,79 @@
    "QwenLM/Qwen-Image"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "sam-3d-body-dinov3",
+  "name": "SAM 3D Body",
+  "zh": "单图全身 3D 人体重建",
+  "repo": "facebook/sam-3d-body-dinov3",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "Meta 的可提示单图全身 3D 人体网格重建模型：基于新的 MHR 参数化人体表示，同时估计身体、脚和手，支持 2D 关键点/掩码作为辅助提示，面向遮挡、极端姿态与复杂视角。",
+  "tags": [
+   "3D 人体",
+   "单图重建",
+   "MHR",
+   "可提示",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "gated，要接受 SAM License 并登录 HF；推理要同时拿 model.ckpt 和 assets/mhr_model.pt，只下主权重跑不起来；输出在相机坐标系，接 Blender/Unity 前要做坐标转换；多人图会逐个检测，极端遮挡仍需复测。 权重 2025-12 发布，模型卡仍可访问；它是一次性发布的模型权重，不要用仓库提交频率衡量可用性。",
+  "alt": [
+   "facebook/sam3",
+   "microsoft/TRELLIS.2-4B"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "unlimited-svg",
+  "name": "Unlimited-SVG",
+  "zh": "图像转可编辑 SVG",
+  "repo": "baidu/Unlimited-SVG",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "百度推出的图像转 SVG 多模态模型：基于 DeepSeek-OCR 的 DeepEncoder 把 2048×2048 图像压到 1024 个视觉 token，MoE 每 token 仅激活约 0.5B 参数，可生成超过 1 万 token 的结构化 SVG。",
+  "tags": [
+   "图像转 SVG",
+   "0.5B 激活",
+   "长序列",
+   "DeepSeek-OCR",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "固定 2048×2048 灰底画布，非方图会 pad；生成上限 30k token，复杂图可能截断，保存前要检查 </svg> 是否闭合；BF16 GPU + trust_remote_code，透明图先合白底，否则可能变黑；对 CAD/图表要把 temperature 压到 0–0.3。",
+  "alt": [
+   "QwenLM/Qwen-Image",
+   "deepseek-ai/DeepSeek-OCR"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "qwen-audio-agent",
+  "name": "Qwen Audio Agent",
+  "zh": "实时语音 Agent 运行时",
+  "repo": "QwenAudio/qwen-audio-agent",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Qwen 的实时语音 Agent 运行时：全双工对话、可打断，前端接 Qwen Audio、OpenAI、Gemini 等实时语音，后端通过 ACP/A2A 把耗时任务交给 Qwen Code、OpenCode、Claude Code 等 Agent，任务完成后结果自动回到对话。",
+  "tags": [
+   "实时语音",
+   "全双工",
+   "ACP",
+   "语音助手",
+   "数字人"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "Node.js 22.22.2+ 或 24.15+；默认前端多是云语音（Bailian/OpenAI/Google/火山等 key），要全本地得另接 speech-to-speech 或 MiniCPM-o；后端 Codex/Claude Code 要装 ACP adapter；桌面端 macOS/Windows/Linux 能力不完全一致。",
+  "alt": [
+   "QwenLM/Qwen3-TTS",
+   "openai/whisper"
+  ],
+  "scene": "工作与生活"
  }
 ]

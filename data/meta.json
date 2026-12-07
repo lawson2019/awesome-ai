@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06",
- "count": 1651,
+ "generated_at": "2026-12-07",
+ "count": 1661,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10148,6 +10148,86 @@
    "stars": 2838,
    "updated": "2026-12-05",
    "license": "Apache-2.0"
+  },
+  "Qwen/Qwen3.5-9B": {
+   "repo": "Qwen/Qwen3.5-9B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 2418,
+   "downloads": 5105547,
+   "updated": "2026-03-02",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "baidu/Unlimited-SVG": {
+   "repo": "baidu/Unlimited-SVG",
+   "source": "hf",
+   "kind": "model",
+   "likes": 2491,
+   "downloads": 25432,
+   "updated": "2026-12-01",
+   "license": "mit",
+   "error": null
+  },
+  "facebook/sam-3d-body-dinov3": {
+   "repo": "facebook/sam-3d-body-dinov3",
+   "source": "hf",
+   "kind": "model",
+   "likes": 2515,
+   "downloads": 26819,
+   "updated": "2025-12-10",
+   "license": "other",
+   "error": null
+  },
+  "moonshotai/Kimi-K3.1-Pro": {
+   "repo": "moonshotai/Kimi-K3.1-Pro",
+   "source": "hf",
+   "kind": "model",
+   "likes": 1913,
+   "downloads": 137820,
+   "updated": "2026-11-25",
+   "license": "other",
+   "error": null
+  },
+  "pyannote/speaker-diarization-community-1": {
+   "repo": "pyannote/speaker-diarization-community-1",
+   "source": "hf",
+   "kind": "model",
+   "likes": 5255,
+   "downloads": 4754666,
+   "updated": "2025-09-29",
+   "license": "cc-by-4.0",
+   "error": null
+  },
+  "Human-Agent-Society/reef": {
+   "repo": "Human-Agent-Society/reef",
+   "stars": 7553,
+   "updated": "2026-12-06",
+   "license": "Apache-2.0"
+  },
+  "QwenAudio/qwen-audio-agent": {
+   "repo": "QwenAudio/qwen-audio-agent",
+   "stars": 3341,
+   "updated": "2026-12-06",
+   "license": "Apache-2.0"
+  },
+  "RinDig/icm-architect": {
+   "repo": "RinDig/icm-architect",
+   "stars": 7337,
+   "updated": "2026-10-24",
+   "license": "MIT"
+  },
+  "jesdga95/basalt": {
+   "repo": "jesdga95/basalt",
+   "stars": 3426,
+   "updated": "2026-12-07",
+   "license": "MIT"
+  },
+  "tigerless-labs/agent-memory": {
+   "repo": "tigerless-labs/agent-memory",
+   "stars": 4051,
+   "updated": "2026-11-12",
+   "license": "MIT"
   }
  }
 }
