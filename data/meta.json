@@ -10257,37 +10257,37 @@
    "repo": "LumineResearch/Lumine2",
    "stars": 1370,
    "updated": "2026-12-07",
-   "license": "NOASSERTION"
+   "license": "Apache-2.0"
   },
   "MemMachine/MemMachine": {
    "repo": "MemMachine/MemMachine",
    "stars": 3101,
    "updated": "2026-12-08",
-   "license": "NOASSERTION"
+   "license": "Apache-2.0"
   },
   "NVIDIA/NemoClaw": {
    "repo": "NVIDIA/NemoClaw",
    "stars": 23165,
    "updated": "2026-12-08",
-   "license": "NOASSERTION"
+   "license": "Apache-2.0"
   },
   "ParadevAI/Paradev": {
    "repo": "ParadevAI/Paradev",
    "stars": 17262,
    "updated": "2026-12-08",
-   "license": "NOASSERTION"
+   "license": "MIT"
   },
   "ccch1mneyyy/dsh-Go": {
    "repo": "ccch1mneyyy/dsh-Go",
    "stars": 40264,
    "updated": "2026-12-08",
-   "license": "NOASSERTION"
+   "license": "AGPL-3.0"
   },
   "magnitudedev/magnitude": {
    "repo": "magnitudedev/magnitude",
    "stars": 11820,
    "updated": "2026-12-08",
-   "license": "NOASSERTION"
+   "license": "Apache-2.0"
   },
   "superdesigndev/treg": {
    "repo": "superdesigndev/treg",
