@@ -5,6 +5,7 @@ on:
     paths:
       - '.pack/apply_1208.py'
       - '.pack/docs_1208.py'
+      - '.pack/trigger_1208.txt'
       - '.github/workflows/apply-pack-1208.yml'
 
 permissions:
