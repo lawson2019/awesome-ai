@@ -63,6 +63,7 @@ jobs:
 
       - name: Fetch repo metadata
         continue-on-error: true
+        timeout-minutes: 6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_meta.py
@@ -80,6 +81,7 @@ jobs:
 
       - name: Fetch project logos
         continue-on-error: true
+        timeout-minutes: 4
         run: python scripts/fetch_logos.py
 
       - name: Resolve Pages base path
