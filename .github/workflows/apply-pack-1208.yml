@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.pack/apply_1208.py'
+      - '.pack/docs_1208.py'
       - '.github/workflows/apply-pack-1208.yml'
 
 permissions:
@@ -31,6 +32,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 .pack/apply_1208.py
+          python3 .pack/docs_1208.py
           python3 scripts/fetch_hf.py
           python3 scripts/fetch_meta_inc.py
           python3 scripts/validate_data.py
