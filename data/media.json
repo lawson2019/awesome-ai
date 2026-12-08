@@ -1326,28 +1326,6 @@
   "scene": "内容创作"
  },
  {
-  "id": "voicestudio",
-  "name": "VoiceStudio",
-  "zh": "本地语音工作室",
-  "repo": "debpalash/VoiceStudio",
-  "type": "生成媒体",
-  "sub": "语音音频",
-  "summary": "桌面端本地语音工作台，模型管理器选引擎，覆盖克隆、音色设计、配音、听写与有声书录制。",
-  "tags": [
-   "本地",
-   "音色克隆",
-   "多引擎"
-  ],
-  "host": "partial",
-  "doclang": "双语",
-  "notes": "开源版 AGPL-3.0，Pro 功能闭源需账号；默认 OmniVoice 权重为非商用协议，接商业项目先核对各引擎授权。",
-  "alt": [
-   "FunAudioLLM/CosyVoice",
-   "bilibili/GPT-SoVITS"
-  ],
-  "scene": "内容创作"
- },
- {
   "id": "coqui-tts",
   "name": "Coqui TTS",
   "zh": "多模型 TTS 工具箱",
@@ -4547,5 +4525,30 @@
    "openai/whisper"
   ],
   "scene": "工作与生活"
+ },
+ {
+  "id": "kandinsky-imagesr-2-0",
+  "name": "Kandinsky ImageSR 2.0",
+  "zh": "原生分辨率图像超分",
+  "repo": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Kandinsky 的图像超分模型：支持 ×1 原生细节增强和 ×2/×4 放大，BF16 transformer 带零文本条件和 26 步视觉调制，创意强度 0–8 可调；MIT 许可，Diffusers 管线可直接跑。",
+  "tags": [
+   "图像超分",
+   "×4 放大",
+   "Diffusers",
+   "MIT",
+   "细节增强"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "×4 编译运行峰值约 9.35 GiB 显存，transformer 权重 7.39 GiB；creative 越高越会补细节，但也更容易改变原图内容，做修复 / 取证时用低档；自带 VAE 来自 FLUX.1-schnell（Apache-2.0），商用分发要同时保留两份许可。",
+  "alt": [
+   "IceClear/StableSR",
+   "Fanghua-Yu/SUPIR"
+  ],
+  "scene": "内容创作"
  }
 ]

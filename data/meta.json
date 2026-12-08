@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07",
- "count": 1661,
+ "generated_at": "2026-12-08",
+ "count": 1670,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -5273,13 +5273,6 @@
    "updated": "2026-12-07",
    "license": "not identifiable by github"
   },
-  "debpalash/VoiceStudio": {
-   "repo": "debpalash/VoiceStudio",
-   "stars": null,
-   "updated": null,
-   "license": "",
-   "error": "404"
-  },
   "deepbeepmeep/WanGP": {
    "repo": "deepbeepmeep/WanGP",
    "stars": 12690,
@@ -9152,10 +9145,9 @@
   },
   "stochasticai/xTuring": {
    "repo": "stochasticai/xTuring",
-   "stars": null,
-   "updated": null,
-   "license": "",
-   "error": "failed"
+   "stars": 2681,
+   "updated": "2026-09-12",
+   "license": "NOASSERTION"
   },
   "strands-agents/harness-sdk": {
    "repo": "strands-agents/harness-sdk",
@@ -10230,6 +10222,78 @@
    "stars": 2852,
    "updated": "2026-12-07",
    "license": "Apache-2.0"
+  },
+  "PaddlePaddle/PaddleOCR-VL-1.8": {
+   "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
+   "source": "hf",
+   "kind": "model",
+   "likes": 571,
+   "downloads": 29840,
+   "updated": "2026-12-03",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "black-forest-labs/flung-8b": {
+   "repo": "black-forest-labs/flung-8b",
+   "source": "hf",
+   "kind": "model",
+   "likes": 350,
+   "downloads": 2217,
+   "updated": "2026-12-04",
+   "license": "cc-by-nc-4.0",
+   "error": null
+  },
+  "kandinskylab/Kandinsky-ImageSR-2.0": {
+   "repo": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "source": "hf",
+   "kind": "model",
+   "likes": 1236,
+   "downloads": 10616,
+   "updated": "2026-12-02",
+   "license": "mit",
+   "error": null
+  },
+  "LumineResearch/Lumine2": {
+   "repo": "LumineResearch/Lumine2",
+   "stars": 1370,
+   "updated": "2026-12-07",
+   "license": "NOASSERTION"
+  },
+  "MemMachine/MemMachine": {
+   "repo": "MemMachine/MemMachine",
+   "stars": 3101,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
+  },
+  "NVIDIA/NemoClaw": {
+   "repo": "NVIDIA/NemoClaw",
+   "stars": 23165,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
+  },
+  "ParadevAI/Paradev": {
+   "repo": "ParadevAI/Paradev",
+   "stars": 17262,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 40264,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
+  },
+  "magnitudedev/magnitude": {
+   "repo": "magnitudedev/magnitude",
+   "stars": 11820,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
+  },
+  "superdesigndev/treg": {
+   "repo": "superdesigndev/treg",
+   "stars": 10511,
+   "updated": "2026-12-08",
+   "license": "NOASSERTION"
   }
  }
 }

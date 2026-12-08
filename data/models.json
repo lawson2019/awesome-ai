@@ -5760,5 +5760,65 @@
    "OpenMOSS/MOSS-Transcribe-Diarize"
   ],
   "scene": "工作与生活"
+ },
+ {
+  "id": "paddleocr-vl-1-8",
+  "name": "PaddleOCR-VL-1.8",
+  "zh": "0.9B 文档解析 VLM",
+  "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "PaddleOCR-VL 系列的 1.8 版：0.9B 识别模型配新的 PP-DocLayoutV4 版面模型，支持四边形框、页面几何矫正和阅读顺序，官方称 OmniDocBench v1.6 97.44 分，单张 A100 约 4.34 页/秒，覆盖 17 种语言和少数民族文字。",
+  "tags": [
+   "文档解析",
+   "OCR",
+   "0.9B",
+   "PP-DocLayoutV4",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "官方 Docker 示例按 Linux x86-64 + NVIDIA GPU + A100 80GB 测试，消费级显卡要自己压 batch / 分辨率；图表和印章默认关闭，只保留为图片，要额外任务提示；超长 PDF 仍需分页，版面模型和识别模型要一起部署。",
+  "alt": [
+   "deepseek-ai/DeepSeek-OCR",
+   "docling-project/docling"
+  ],
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "文档解析"
+    ]
+   ]
+  },
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "flung-8b",
+  "name": "FLUNG 8B",
+  "zh": "并行解码的语言流模型",
+  "repo": "black-forest-labs/flung-8b",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Black Forest Labs 的语言流模型：把 FLUX 的 flow matching 用到文本，一次草拟 128 个 token 并行去噪，默认每轮前向约 4.8 个 token、32 步可到 6.5 个；7.9B 参数（含嵌入 9.0B），单 GPU 可跑。",
+  "tags": [
+   "语言流模型",
+   "并行解码",
+   "7.9B",
+   "FLUX",
+   "CC-BY-NC"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "CC BY-NC 4.0，只允许非商业研究，不能直接进生产；默认 64 步 / 128-token 块，32 步 early-stop 是速度 / 质量折中；要 trust_remote_code=True，Transformers 4.57.6 测试，其他版本可能不兼容；和自回归模型比的是不同解码范式，别直接按 tokens/s 对比。",
+  "alt": [
+   "black-forest-labs/FLUX.1-dev"
+  ],
+  "scene": "模型与部署"
  }
 ]

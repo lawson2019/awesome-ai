@@ -4256,5 +4256,147 @@
    "andrewyng/openworker"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "paradev",
+  "name": "Paradev",
+  "zh": "并行编码 Agent 工作台",
+  "repo": "ParadevAI/Paradev",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "开源的编码 Agent 工作台：每个任务独立 worktree / 分支 / 终端，可并行跑 Claude Code、Codex 等 CLI Agent，支持本地、云端和手机端查看进度、审 diff、合并 PR；自带 CLI、SDK 与 MCP server。",
+  "tags": [
+   "编码 Agent",
+   "并行 worktree",
+   "ADE",
+   "MCP",
+   "移动端"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "notes": "macOS 稳定，Linux 只有实验性 AppImage，Windows 尚未支持；本地工作区免费，但云端工作区、移动端和自动化属于付费计划；Agent 状态上报因 CLI 而异，部分只能报完成不能报等待输入。",
+  "alt": [
+   "stablyai/orca"
+  ],
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ]
+   ]
+  },
+  "scene": "编程开发"
+ },
+ {
+  "id": "dsh-go",
+  "name": "DSH Go",
+  "zh": "DeepSeek Harness 手机客户端",
+  "repo": "ccch1mneyyy/dsh-Go",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "把 DeepSeek Harness 装进 Android 手机的第三方客户端：内置 Ubuntu / Node / DSH 环境，免 Root、免 Termux，可本机跑 Agent，也可远程连电脑；支持聊天、图片、语音输入、工具审批和手机屏幕操控。",
+  "tags": [
+   "DeepSeek Harness",
+   "Android",
+   "本地运行",
+   "手机操控",
+   "第三方"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "非官方项目；Android 8+，只提供 APK 侧载，iOS 没有公开安装包，鸿蒙仍在推进；本机环境约占 1GB，手机操控要无障碍 / Shizuku 权限，模型请求仍按你的 API 账户计费，敏感操作不要开免确认。",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "helloHub1212/dsh-windows-mcp"
+  ],
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ]
+   ]
+  },
+  "scene": "编程开发"
+ },
+ {
+  "id": "memmachine",
+  "name": "MemMachine",
+  "zh": "Agent 长期记忆层",
+  "repo": "MemMachine/MemMachine",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "面向 Agent 的开源长期记忆层：把工作记忆、情节记忆和用户画像分开存储，情节记忆走图数据库、画像走 SQL，提供 Python / TypeScript SDK、REST API 和 MCP server，可接 LangChain、LangGraph、CrewAI、Dify 等。",
+  "tags": [
+   "长期记忆",
+   "情节记忆",
+   "Neo4j",
+   "MCP",
+   "多框架"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是 pip 装完就能用的库，要先起 MemMachine Server 并准备 Neo4j / SQL，执行 schema prepare；记忆抽取和召回质量依赖配置与模型，跨会话不等于自动理解；自托管要自己管图数据库和备份。",
+  "alt": [
+   "mem0ai/mem0",
+   "tigerless-labs/agent-memory"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "nemoclaw",
+  "name": "NVIDIA NemoClaw",
+  "zh": "沙箱化 Agent 部署栈",
+  "repo": "NVIDIA/NemoClaw",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "NVIDIA 的 Agent 沙箱部署栈：用一份 YAML 描述 Agent、模型、工具和网络策略，通过 plan/apply 在 NVIDIA OpenShell 沙箱里运行 OpenClaw、Hermes、LangChain Deep Agents，支持托管推理、MCP、挂载存储和 Kubernetes/OpenShift。",
+  "tags": [
+   "Agent 沙箱",
+   "OpenShell",
+   "YAML 部署",
+   "Kubernetes",
+   "NVIDIA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "main 分支现在是 v0 的 legacy 安装器，v1 的 Agent Configs 在 v1 分支 / 文档，别照着 main README 装错；需要 OpenShell 与容器 / 集群环境，Windows ARM64 只能走 WSL2 源码安装；支持的 Agent 与平台组合有限，先看 limits 再选型。",
+  "scene": "模型与部署"
+ },
+ {
+  "id": "lumine2",
+  "name": "Lumine 2",
+  "zh": "通关 3A 游戏的通用 Agent",
+  "repo": "LumineResearch/Lumine2",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "开源通用游戏 Agent：看 720p 屏幕、以 5Hz 观察、30Hz 输出键鼠动作，基于 Qwen3.5-9B 和 SASH 双时间尺度记忆，能在单张 RTX 5090 上与游戏同跑，官方称可零样本通关未见过的主流 3A 游戏。",
+  "tags": [
+   "游戏 Agent",
+   "Qwen3.5-9B",
+   "实时推理",
+   "键鼠控制",
+   "SASH"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "目前只在 RTX 5090 和 H100 上测过，峰值约 14.1GB 显存；服务端 Linux/WSL2，客户端 Windows，会发送真实 OS 级键鼠输入，可能影响游戏窗口外；务必在专用机器 / 虚拟机运行并人工监督，Ctrl+F12 可急停。",
+  "alt": [
+   "Qwen/Qwen3.5-9B",
+   "OpenInterpreter/open-interpreter"
+  ],
+  "also": {
+   "types": [
+    "模型"
+   ],
+   "subs": [
+    [
+     "模型",
+     "多模态模型"
+    ]
+   ]
+  },
+  "scene": "工作与生活"
  }
 ]

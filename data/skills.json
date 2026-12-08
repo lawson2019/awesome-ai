@@ -2268,5 +2268,37 @@
    "obra/superpowers"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "treg",
+  "name": "Treg",
+  "zh": "Agent 工具路由与注册表",
+  "repo": "superdesigndev/treg",
+  "type": "工具与协议",
+  "sub": "交互协议",
+  "summary": "把「工具」做成 OpenRouter 式统一入口：一个 base URL、一个 token 就能让 Agent 搜索并调用数千个第三方接口（SEO、社交、抓取、图像/视频生成等），也支持团队把自己的 key、CLI 和 SKILL.md 注册成工具，凭据留在服务端。",
+  "tags": [
+   "工具路由",
+   "MCP",
+   "OpenRouter for tools",
+   "自托管",
+   "按次计费"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Hosted 服务按调用计费，自托管要自己接支付 / 配额；许可是 Apache-2.0 加「不得转售托管服务」附加条款，商用前要读；目录里的接口质量与价格由各 provider 决定，敏感操作仍要自己做权限与审计。",
+  "alt": [
+   "modelcontextprotocol/servers",
+   "mcp-use/mcp-use"
+  ],
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 开发与生态"
+    ]
+   ]
+  },
+  "scene": "数据与自动化"
  }
 ]

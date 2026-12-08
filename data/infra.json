@@ -2659,5 +2659,37 @@
    "mudler/LocalAI"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "magnitude",
+  "name": "Magnitude",
+  "zh": "跨 GPU / 内存 / SSD 的本地推理引擎",
+  "repo": "magnitudedev/magnitude",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "开源本地推理引擎：把 MoE 专家分层放在 GPU 显存、系统内存和 NVMe SSD，按需预取，让 Mac / Windows / Linux 的普通机器跑起超出显存的大模型；提供桌面端、CLI 与 Docker，并可一键接 Pi、OpenCode、Codex 等 Agent。",
+  "tags": [
+   "本地推理",
+   "MoE",
+   "SSD 分层",
+   "GGUF",
+   "跨平台"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只支持受支持的 GGUF 模型家族，不是任意 HF 权重直接跑；激活专家至少要放得进显存，SSD 读取速度决定溢出层速度；桌面端 / CLI / Docker 三种形态，服务器无 GUI 用 CLI；对不支持家族要等适配。",
+  "alt": [
+   "ollama/ollama",
+   "ggml-org/llama.cpp"
+  ],
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ]
+  },
+  "scene": "模型与部署"
  }
 ]
