@@ -23,29 +23,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Apply 1208 data pack
-        run: |
-          set -euo pipefail
-          COUNT=$(python3 -c 'import json; print(json.load(open("data/meta.json"))["count"])')
-          if [ "$COUNT" = "1670" ]; then
-            echo "already 1670, skip"
-            exit 0
-          fi
-          python3 .pack/apply_1208.py
-          python3 .pack/docs_1208.py
-          python3 scripts/fetch_hf.py
-          python3 scripts/fetch_meta_inc.py
-          python3 scripts/validate_data.py
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md data/*.json docs/CHANGELOG.md scripts/build.py site/templates/about.html
-          if git diff --cached --quiet; then
-            echo "no data change"
-            exit 0
-          fi
-          git commit -m "data: 2026-12-08 每日收录（1661 → 1670） [skip ci]"
-          git push
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
