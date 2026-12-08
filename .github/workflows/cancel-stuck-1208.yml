@@ -1,0 +1,19 @@
+name: cancel-stuck-1208
+
+on:
+  push:
+    paths:
+      - '.pack/cancel_1208.txt'
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cancel stuck run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh run cancel 47961228494 --repo lawson2019/awesome-ai
