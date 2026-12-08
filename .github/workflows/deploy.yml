@@ -39,6 +39,7 @@ jobs:
           key: logos-v1
 
       - name: Fetch repo metadata
+        if: github.event_name == 'schedule'
         continue-on-error: true
         timeout-minutes: 6
         env:
