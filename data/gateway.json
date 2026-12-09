@@ -118,5 +118,27 @@
    "berriai/litellm"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "magpie",
+  "name": "Magpie",
+  "zh": "订阅池与模型路由",
+  "repo": "yetone/magpie",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅和 API key 汇成一个本地网关，按配额自动切换，供任意 Agent 调用。",
+  "tags": [
+   "模型路由",
+   "订阅池",
+   "本地网关"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "会改写各客户端的模型配置来接管路由；订阅池共享可能触碰服务条款，密钥/登录态要留在本机，生产用前先看支持的客户端清单。",
+  "alt": [
+   "songquanpeng/one-api",
+   "Calcium-Ion/new-api"
+  ],
+  "scene": "模型与部署"
  }
 ]

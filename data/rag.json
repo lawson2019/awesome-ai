@@ -3047,5 +3047,26 @@
   "notes": "流程长、依赖多，先小样本验证。",
   "alt": [],
   "scene": "研究与分析"
+ },
+ {
+  "id": "pixelrag",
+  "name": "PixelRAG",
+  "zh": "像素级视觉 RAG",
+  "repo": "StarTrail-org/PixelRAG",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "Berkeley 的像素级检索研究：把网页/文档渲染成截图建视觉索引，绕开 HTML 解析，按版面外观搜内容。",
+  "tags": [
+   "视觉检索",
+   "截图索引",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究代码；索引以截图为主，存储和渲染成本高于文本 RAG，动态页面要设计重渲染策略，生产接入前先测延迟。",
+  "alt": [
+   "StarTrail-org/LEANN"
+  ],
+  "scene": "研究与分析"
  }
 ]

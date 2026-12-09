@@ -2118,5 +2118,26 @@
    "KeygraphHQ/shannon"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "agent-scan",
+  "name": "Snyk Agent Scan",
+  "zh": "Agent 安全扫描",
+  "repo": "snyk/agent-scan",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "Snyk 的 Agent 安全扫描器，发现本机 Agent、MCP server 和 Skill 中的提示注入与配置风险。",
+  "tags": [
+   "安全",
+   "MCP",
+   "提示注入"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "CLI 输出在 0.5/0.6 仍标 experimental，字段可能变；它做发现与风险扫描，不自动修复；企业平台与 CLI 输出口径可能不同。",
+  "alt": [
+   "usestrix/strix"
+  ],
+  "scene": "模型与部署"
  }
 ]

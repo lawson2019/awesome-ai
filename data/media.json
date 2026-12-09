@@ -4550,5 +4550,70 @@
    "Fanghua-Yu/SUPIR"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "ming-image-0-2-design",
+  "name": "Ming-Image-0.2-Design",
+  "zh": "明设计图像模型",
+  "repo": "inclusionAI/Ming-Image-0.2-Design",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "蚂蚁 inclusionAI 的 6B 设计图像模型，面向电商主图、UI 稿和空间渲染，支持文字渲染与 RGBA 分层输出。",
+  "tags": [
+   "图像生成",
+   "设计",
+   "RGBA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方标 `inference: false`，要按自定义代码/管线跑；设计文字仍建议人工复核，6B DiT 需要 GPU。",
+  "alt": [
+   "black-forest-labs/flux-3-image-klein"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "libra-tts",
+  "name": "Libra-TTS",
+  "zh": "轻量多语 TTS",
+  "repo": "Ekam/Libra-TTS",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "0.3B 多语种 TTS，16 语种 8 音色，提供 MLX、ONNX、CUDA 路径，速度超过实时。",
+  "tags": [
+   "TTS",
+   "多语种",
+   "MLX"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "0.3B 小模型，音色与韵律不如大 TTS；16 语种覆盖不均，商用前逐语种试听；MLX/ONNX/CUDA 三套后端要分别验证。",
+  "alt": [
+   "QwenLM/Qwen3-TTS"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "voicestudio",
+  "name": "VoiceStudio",
+  "zh": "本地 AI 语音工作室",
+  "repo": "debpalash/VoiceStudio",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "本地优先的 AI 语音工作室：克隆、设计音色、视频配音、听写与转写，宣称覆盖 646 种语言。",
+  "tags": [
+   "语音克隆",
+   "配音",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "AGPL-3.0，Pro/Cloud 是商业服务；646 语种是产品口径，具体质量要按目标语言试听；仓库此前一度 404，本轮恢复后重新收录。",
+  "alt": [
+   "Ekam/Libra-TTS"
+  ],
+  "scene": "内容创作"
  }
 ]

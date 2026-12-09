@@ -137,25 +137,6 @@
   "scene": "数据与自动化"
  },
  {
-  "id": "open-interpreter",
-  "name": "Open Interpreter",
-  "zh": "自然语言操作电脑",
-  "repo": "OpenInterpreter/open-interpreter",
-  "type": "工具与协议",
-  "sub": "电脑操作",
-  "summary": "一句话让它在本地写代码、跑命令、改文件，相当于长出手的聊天框。",
-  "tags": [
-   "电脑操作",
-   "本地",
-   "代码执行"
-  ],
-  "host": "yes",
-  "doclang": "英文",
-  "notes": "默认权限很大，必须放容器里跑；Windows 上体验明显弱于 macOS。",
-  "alt": [],
-  "scene": "数据与自动化"
- },
- {
   "id": "mobile-agent",
   "name": "Mobile-Agent",
   "zh": "手机 GUI Agent",

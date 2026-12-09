@@ -45,7 +45,7 @@
   "id": "a2ui",
   "name": "A2UI",
   "zh": "Agent 生成 UI 协议",
-  "repo": "google/a2ui",
+  "repo": "a2ui-project/a2ui",
   "type": "工具与协议",
   "sub": "交互协议",
   "summary": "让 Agent 用声明式 JSON 描述界面，客户端渲染成原生组件，不用拼 HTML。",
@@ -56,7 +56,7 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "很新，标准和实现都还在变，别在长期维护的产品上押注。",
+  "notes": "项目迁移到独立组织；协议和渲染器仍在快速迭代，长期产品先锁版本。",
   "alt": [],
   "scene": "编程开发"
  },

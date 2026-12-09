@@ -66,7 +66,7 @@
   "id": "fastmcp",
   "name": "FastMCP",
   "zh": "MCP 开发框架",
-  "repo": "jlowin/fastmcp",
+  "repo": "PrefectHQ/fastmcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
   "summary": "把 MCP server 写成几个装饰器，是目前最省事的开发方式。",
@@ -77,7 +77,7 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "封装越高，越要回头读一遍协议原文。",
+  "notes": "项目已迁移到 PrefectHQ；高层封装省事，但协议细节仍要回读 MCP 规范。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],

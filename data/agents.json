@@ -194,19 +194,19 @@
  {
   "id": "openhands",
   "name": "OpenHands",
-  "zh": "自主软件工程师",
-  "repo": "All-Hands-AI/OpenHands",
+  "zh": "编码 Agent 控制台",
+  "repo": "OpenHands/OpenHands",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "开源版自主软件工程师，在沙箱里跑完整个开发闭环。",
+  "summary": "自托管编码 Agent 控制台，统一运行 OpenHands、Claude Code、Codex 等后端，支持本地/远程/云端与自动化。",
   "tags": [
    "编码 Agent",
-   "沙箱",
-   "自主"
+   "自托管",
+   "Agent Canvas"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "资源消耗大，任务成功率仍高度依赖底层模型。",
+  "notes": "Agent Canvas 需要配置容器/VM 后端，资源消耗高；任务成功率仍依赖底层模型。",
   "alt": [
    "cline/cline"
   ],
@@ -4398,5 +4398,108 @@
    ]
   },
   "scene": "工作与生活"
+ },
+ {
+  "id": "freehand",
+  "name": "FreeHand",
+  "zh": "极简 Agent Harness",
+  "repo": "microsoft/FreeHand",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "微软的极简 Agent Harness：约 200 字运行时说明、一个 bash 工具，让模型自己管理上下文，用更少脚手架换更低成本。",
+  "tags": [
+   "Harness",
+   "极简",
+   "上下文管理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Alpha；没有沙箱，命令按当前用户权限执行且不二次确认，必须放容器/VM；弱模型上不如传统 Harness，官方只建议前沿模型。",
+  "alt": [
+   "andrewyng/openworker"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "longmemory",
+  "name": "LongMemory",
+  "zh": "本地持久记忆引擎",
+  "repo": "CaviraOSS/LongMemory",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "本地优先的 Agent 持久记忆引擎，SQLite 存证、时间与来源，支持 MCP、CLI、HTTP 和 VS Code，跨会话召回。",
+  "tags": [
+   "长期记忆",
+   "SQLite",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "以 SQLite 本地存储为核心，跨设备/团队同步要自己解决；主引擎是 TypeScript，Python 只是 SDK，别把它当完整 Python 服务。",
+  "alt": [
+   "mem0ai/mem0"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "reme",
+  "name": "ReMe",
+  "zh": "可自演进的记忆库",
+  "repo": "agentscope-ai/ReMe",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "把对话与资料整理成可读可改的 Markdown 记忆库，BM25/嵌入/双链召回，多个 Agent 共用同一工作区并持续演进。",
+  "tags": [
+   "记忆",
+   "Markdown",
+   "知识库"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "记忆以 Markdown 文件为准，索引可重建；跨 Agent 共享要统一工作区权限；Proactive Runtime 依赖外部 Agent 运行时，不是开箱即用的托管服务。",
+  "alt": [
+   "MemMachine/MemMachine"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "openwork",
+  "name": "OpenWork",
+  "zh": "开源 Cowork 工作台",
+  "repo": "different-ai/openwork",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "Claude Cowork 的开源替代：桌面端让 Agent 在本地文件上干活，复用 Skills/MCP，支持多模型与团队共享。",
+  "tags": [
+   "Cowork",
+   "桌面",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "桌面端核心 MIT，但 `/ee` 目录是 Enterprise Edition 许可，商用要分开确认；依赖 OpenCode，复杂任务仍受底层模型与工具链限制。",
+  "alt": [
+   "andrewyng/openworker"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "open-interpreter",
+  "name": "Open Interpreter",
+  "zh": "开源模型编码 Agent",
+  "repo": "openinterpreter/openinterpreter",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "面向低成本开源模型的终端编码 Agent，Rust 实现，兼容 Codex 式界面，可接 Kimi、DeepSeek、Qwen 等模型。",
+  "tags": [
+   "编码 Agent",
+   "终端",
+   "开源模型"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "产品已转向面向开源模型的终端编码 Agent，旧版自然语言操作电脑的用法不再是主线；迁移前确认 CLI 与配置差异。",
+  "alt": [],
+  "scene": "编程开发"
  }
 ]

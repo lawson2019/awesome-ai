@@ -5820,5 +5820,49 @@
    "black-forest-labs/FLUX.1-dev"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "glm-5-3-flash",
+  "name": "GLM-5.3-Flash",
+  "zh": "智谱原生多模态 Flash",
+  "repo": "zai-org/GLM-5.3-Flash",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "GLM-5 系列首个原生多模态模型，320B 总参 / 18B 激活，稀疏+线性注意力混合，MIT 开放权重。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "320B 总参 / 18B 激活，本地部署仍要大显存或多卡量化；默认 reasoning_effort=max，成本和延迟要按任务调低。",
+  "alt": [
+   "zai-org/GLM-5.2"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "cohere-transcribe-2",
+  "name": "Cohere Transcribe 2",
+  "zh": "Cohere 多语种转写",
+  "repo": "CohereLabs/cohere-transcribe-2.0",
+  "source": "hf",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "Cohere 2B 开源语音识别模型，14 语种，支持词级时间戳、语种检测、逐字/清洗转写和强制对齐。",
+  "tags": [
+   "语音识别",
+   "多语种",
+   "时间戳"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "2B 权重，14 语种；主打转写/词级时间戳，不做说话人分离；长音频分段与显存要实测。",
+  "alt": [
+   "OpenMOSS/MOSS-Transcribe-Diarize"
+  ],
+  "scene": "工作与生活"
  }
 ]
