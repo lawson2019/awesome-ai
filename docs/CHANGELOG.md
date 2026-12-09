@@ -1,3 +1,10 @@
+# 2026-12-09 · v0.17.3 · 采纳 Issue #1（Orkas 归类修正）
+
+- **采纳提名**：Issue #1 提名 `Orkas-AI/Orkas`。条目已存在，本次不新增重复记录；主分类由 `Agent / 编码与开发 Agent` 改为 `Agent / ADE / 工作台`，主场景由 `编程开发` 改为 `工作与生活`。理由：Orkas 是桌面 Agent 团队工作台，覆盖研究简报、PPT、文档、图像与电商分析，不只做编码。
+- **同类归并**：把同一形态的 `eigent-ai/eigent` 从 `编码与开发 Agent` 调到 `ADE / 工作台`，主场景改为 `工作与生活`；`iOfficeAI/AionUi` 保持 `ADE / 工作台`，主场景改为 `工作与生活`。`different-ai/openwork`、`NanmiCoder/cc-haha`、`zeronsh/zeron` 等仍按编码工作台保留，避免把纯编码外壳混进办公场景。
+- **数据口径**：Orkas stars 7701 → 7712、updated 2026-12-06 → 2026-12-09；总数保持 1682。类型 / 二级 / 场景归属总数不变；二级口径 `编码与开发 Agent` 74 → 72、`ADE / 工作台` 22 → 24；场景口径 `编程开发` 416 → 413、`工作与生活` 173 → 176。
+- **Issue 范围**：仓库当前只有 #1 这一条提名 issue，未发现其他同类提名 issue；本次按该 issue 的归类建议完成修正，并在条目 notes 中补上安装包 / 源码版与审批边界。
+
 # 2026-12-09 · v0.17.2 · 每日收录（1670 → 1682）
 
 - **新增 12 条**：GitHub 8 条、HF 开放权重 4 条。GitHub：Magpie（推理与训练 / API 网关与路由）、FreeHand（Agent / Agent Harness）、PixelRAG（检索与知识 / RAG 框架）、LongMemory（Agent / 记忆）、ReMe（Agent / 记忆）、Snyk Agent Scan（评测与观测 / 安全与红队）、OpenWork（Agent / ADE / 工作台）、VoiceStudio（生成媒体 / 语音音频）。HF：GLM-5.3-Flash（模型 / 多模态模型）、Cohere Transcribe 2（模型 / 语音识别）、Ming-Image-0.2-Design（生成媒体 / 图像生成）、Libra-TTS（生成媒体 / 语音音频）。

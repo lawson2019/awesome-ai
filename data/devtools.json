@@ -1381,9 +1381,10 @@
   "zh": "开源协作桌面",
   "repo": "eigent-ai/eigent",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
+  "sub": "ADE / 工作台",
   "summary": "基于 CAMEL 的开源多代理桌面应用，本地部署，并行跑专职代理处理复杂工作流，集成 MCP 与技能。",
   "tags": [
+   "Cowork",
    "多代理",
    "本地部署",
    "桌面应用"
@@ -1395,29 +1396,32 @@
    "zeronsh/zeron",
    "Orkas-AI/Orkas"
   ],
-  "scene": "编程开发"
+  "scene": "工作与生活"
  },
  {
   "id": "orkas",
   "name": "Orkas",
-  "zh": "桌面代理团队",
+  "zh": "桌面 Agent 团队工作台",
   "repo": "Orkas-AI/Orkas",
   "type": "Agent",
-  "sub": "编码与开发 Agent",
-  "summary": "本地优先的多代理桌面应用，指挥官拆解任务并召集专职代理，可调度已装的 Claude Code、Codex 等。",
+  "sub": "ADE / 工作台",
+  "summary": "本地优先的桌面 Agent 团队工作台：Commander 把目标拆成待办，调度 16 个内置专职 Agent 和 Claude Code、Codex 等外部编码 Agent，产出研究简报、PPT、文档、图像与电商分析。",
   "tags": [
    "多代理",
+   "桌面工作台",
    "本地优先",
+   "项目记忆",
    "定时自动化"
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "项目记忆与待办保留在本机，内置模型送 500 额度，也可接自有 Key 或本地兼容端点；自动化任务需设审批边界。",
+  "notes": "安装包覆盖 macOS / Windows，Linux 要按仓库说明从源码运行；源码版需自配模型服务或本地端点；内置模型送 500 credits，自动化和外部 Agent 执行要设审批边界。",
   "alt": [
    "zeronsh/zeron",
-   "eigent-ai/eigent"
+   "eigent-ai/eigent",
+   "different-ai/openwork"
   ],
-  "scene": "编程开发"
+  "scene": "工作与生活"
  },
  {
   "id": "aionui",
@@ -1429,6 +1433,7 @@
   "summary": "跨平台开源 Cowork 桌面应用，内置代理、零配置接任意 Key，支持多代理、远程访问与定时自动化。",
   "tags": [
    "桌面应用",
+   "Cowork",
    "多代理",
    "自动化"
   ],
@@ -1439,7 +1444,7 @@
    "zeronsh/zeron",
    "eigent-ai/eigent"
   ],
-  "scene": "编程开发"
+  "scene": "工作与生活"
  },
  {
   "id": "insforge",
