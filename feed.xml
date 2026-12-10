@@ -3,7 +3,7 @@
 <title>awesome-ai 最新收录</title>
 <link>https://lawson2019.github.io/awesome-ai/</link>
 <description>AI 工具、框架、模型与清单索引的最新更新。</description>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item><title>本地 AI 语音工作室</title><link>https://lawson2019.github.io/awesome-ai/entry/voicestudio/</link><guid>https://lawson2019.github.io/awesome-ai/entry/voicestudio/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description>本地优先的 AI 语音工作室：克隆、设计音色、视频配音、听写与转写，宣称覆盖 646 种语言。</description></item>
 <item><title>编码 Agent 控制台</title><link>https://lawson2019.github.io/awesome-ai/entry/openhands/</link><guid>https://lawson2019.github.io/awesome-ai/entry/openhands/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description>自托管编码 Agent 控制台，统一运行 OpenHands、Claude Code、Codex 等后端，支持本地/远程/云端与自动化。</description></item>
 <item><title>开源模型编码 Agent</title><link>https://lawson2019.github.io/awesome-ai/entry/open-interpreter/</link><guid>https://lawson2019.github.io/awesome-ai/entry/open-interpreter/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description>面向低成本开源模型的终端编码 Agent，Rust 实现，兼容 Codex 式界面，可接 Kimi、DeepSeek、Qwen 等模型。</description></item>
