@@ -5864,5 +5864,51 @@
    "OpenMOSS/MOSS-Transcribe-Diarize"
   ],
   "scene": "工作与生活"
+ },
+ {
+  "id": "mirage",
+  "name": "Mirage",
+  "zh": "结构化视觉抽取模型",
+  "repo": "Cactus-Compute/mirage",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "面向图像理解与结构化抽取的视觉模型：支持场景描述、检测、OCR、分割、空间关系与决策，覆盖 7 种语言，提供 Cactus 运行时。",
+  "tags": [
+   "视觉理解",
+   "结构化抽取",
+   "OCR",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "强在结构化抽取、检测和 OCR，不是通用聊天模型；依赖 cactus-compute 运行时；复杂版面和低质图要复测；下载量 12.8 万，但社区案例还少。",
+  "alt": [
+   "Qwen/Qwen3-VL-8B-Instruct"
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "gemma-4-31b-it",
+  "name": "Gemma 4 31B Instruct",
+  "zh": "Gemma 4 31B 多模态",
+  "repo": "google/gemma-4-31B-it",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Gemma 4 系列的 31B 稠密多模态指令模型，支持文本、图像、视频输入、256K 上下文与 140+ 语言，Apache-2.0 开放权重。",
+  "tags": [
+   "多模态",
+   "Gemma 4",
+   "256K",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "31B 稠密模型本地部署需要大显存或量化；Gemma 4 许可虽标 Apache-2.0，仍要逐条确认；官方 agentic / coding 指标要用自有任务复测。",
+  "alt": [
+   "google/gemma-4-E2B-it"
+  ],
+  "scene": "内容创作"
  }
 ]

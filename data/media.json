@@ -4615,5 +4615,28 @@
    "Ekam/Libra-TTS"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "chatterbox",
+  "name": "Chatterbox",
+  "zh": "多语种 TTS 与声音克隆",
+  "repo": "ResembleAI/chatterbox",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Resemble AI 的开源 TTS / 声音克隆模型，支持 23 种语言与零样本音色克隆，HF 下载 373 万。",
+  "tags": [
+   "TTS",
+   "声音克隆",
+   "多语种",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "零样本克隆有滥用风险，商用或公开发布要加授权与水印；23 个语种质量不均，逐语种试听；长文本和低延迟场景要测 RTF；MIT 许可之外还要看模型卡与依赖条款。",
+  "alt": [
+   "QwenLM/Qwen3-TTS"
+  ],
+  "scene": "内容创作"
  }
 ]

@@ -1,3 +1,13 @@
+# 2026-12-10 · v0.17.4 · 每日收录（1682 → 1691）
+
+- **新增 9 条**：GitHub 6 条、HF 开放权重 3 条。GitHub：Hindsight（Agent / 记忆）、OpenHuman（Agent / Agent Harness）、CC Switch（推理与训练 / API 网关与路由）、Google Agents CLI（工具与协议 / Skill）、Sellbird（Agent / 垂直与办公 Agent）、OpenEvolve（Agent / 编码与开发 Agent）。HF：Mirage（模型 / 多模态模型）、Gemma 4 31B Instruct（模型 / 多模态模型）、Chatterbox（生成媒体 / 语音音频）。
+- **仓库迁移 3 条（不新增重复条目）**：`block/goose` → `aaif-goose/goose`；`lobehub/lobe-chat` → `lobehub/lobehub`；`QuivrHQ/quivr` → `The-Vibe-Company/quivr`。旧地址均 301，`data/meta.json` 的键同步迁移；同时更新摘要：Goose 改为开放 Agent 工具包，LobeHub 改为团队 AI 工作台，Quivr 改为文档 / 图像搜索与告警引擎。
+- **分类口径**：Hindsight 只做记忆存取，落「记忆」；OpenHuman 是单 Agent 运行外壳，落「Agent Harness」；CC Switch 是本地 provider / 路由管理器，落「API 网关与路由」；Google Agents CLI 是编码助手技能包，落「Skill」；Sellbird 是销售垂直 Agent；OpenEvolve 是面向算法搜索的编码 Agent，场景为研究与分析；Mirage 是结构化视觉抽取模型，场景为数据与自动化；Gemma 4 31B 与 Chatterbox 分别落「多模态模型」「语音音频」。
+- **数据口径**：1682 → 1691；类型归属 1733 → 1742，二级 1782 → 1791，场景 1702 → 1711，多归属 112（6.6%）。类型：Agent 335→339、工具与协议 332→333、模型 255→257、推理与训练 204→205、生成媒体 226→227，其余不变。二级：记忆 16→17、Agent Harness 18→19、API 网关与路由 33→34、Skill 92→93、垂直与办公 Agent 44→45、编码与开发 Agent 72→73、多模态模型 82→84、语音音频 73→74。场景：编程开发 413→416、工作与生活 177→178、研究与分析 408→409、内容创作 305→307、数据与自动化 94→95、模型与部署 188→189，学习与教学 117 不变。
+- **许可与门槛提示**：Hindsight MIT、OpenHuman GPL-3.0、CC Switch MIT、Google Agents CLI Apache-2.0、Sellbird AGPL-3.0、OpenEvolve Apache-2.0；Mirage Apache-2.0、Gemma 4 Apache-2.0、Chatterbox MIT。全部达到 1000 star 或 HF likes 300 / 下载 30 万门槛；Sellbird 的自动外呼默认需人工审批，OpenHuman 仍是 early beta，Hindsight 的记忆抽取依赖额外模型，以上均写入 notes。
+- **未收录**：`esengine/DeepSeek-Reasonix` 已宣布 2026-11-12 停止维护；`anthropics/formal-math` 是形式化证明集合而非工具 / 模型；`SulphurAI/Sulphur-3` 是 MiniMax-H3 的社区 finetune，许可与用途需单独评估；`PurpleDoubleD/locally-uncensored`、`Pinvou/pinvou-agent`、`happier-dev/happier`、`BytePioneer-AI/codex-host` 与现有 ADE / Harness 条目重叠，暂不重复展开；`unsloth/*-GGUF`、`*-FP8`、`Comfy-Org/*`、日期快照与量化包不重复收录。
+- **数据产物**：`data/meta.json` count 1682 → 1691、generated_at 2026-12-10；`README.md` 与 `site/templates/about.html` 项目数口径同步为 1691；构建 `built 1691 entries -> dist/`，`entries.json` / `entries-lite.json` version 0.17.4、count 1691、generated_at 2026-12-10。main push 将触发 Pages 部署。
+
 # 2026-12-09 · v0.17.3 · 采纳 Issue #1（Orkas 归类修正）
 
 - **采纳提名**：Issue #1 提名 `Orkas-AI/Orkas`。条目已存在，本次不新增重复记录；主分类由 `Agent / 编码与开发 Agent` 改为 `Agent / ADE / 工作台`，主场景由 `编程开发` 改为 `工作与生活`。理由：Orkas 是桌面 Agent 团队工作台，覆盖研究简报、PPT、文档、图像与电商分析，不只做编码。

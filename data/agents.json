@@ -319,11 +319,11 @@
  {
   "id": "goose",
   "name": "Goose",
-  "zh": "本地可扩展 Agent",
-  "repo": "block/goose",
+  "zh": "开放 Agent 工具包",
+  "repo": "aaif-goose/goose",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "Block 开源的本地 Agent，扩展机制清晰，桌面端可用。",
+  "summary": "aaif-goose 维护的开放 Agent 工具包与 CLI，可在本地或任意环境构建、运行可扩展 Agent。",
   "tags": [
    "编码 Agent",
    "本地",
@@ -331,7 +331,7 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "中文资料少，生态仍在早期。",
+  "notes": "仓库已从 block/goose 迁到 aaif-goose/goose（旧地址 301）；安装脚本与扩展路径以新仓库为准；中文资料仍少。",
   "alt": [
    "cline/cline"
   ],
@@ -3890,21 +3890,21 @@
  },
  {
   "id": "lobe-chat",
-  "name": "LobeChat",
-  "zh": "开源聊天助手",
-  "repo": "lobehub/lobe-chat",
+  "name": "LobeHub",
+  "zh": "开源 AI 团队工作台",
+  "repo": "lobehub/lobehub",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "现代开源聊天助手，多模型、插件、知识库与角色市场一体。",
+  "summary": "开源 AI 团队工作台，把多模型聊天、Super-Agents、插件与知识库整合到同一协作空间。",
   "tags": [
-   "聊天助手",
+   "AI 团队",
    "多模型",
    "插件",
    "知识库"
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "功能多，部署资源与配置成本不低。",
+  "notes": "仓库从 lobehub/lobe-chat 迁到 lobehub/lobehub（旧地址 301）；产品已从聊天助手扩展到团队 Super-Agents 工作台，部署资源与配置成本不低。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4501,5 +4501,89 @@
   "notes": "产品已转向面向开源模型的终端编码 Agent，旧版自然语言操作电脑的用法不再是主线；迁移前确认 CLI 与配置差异。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "hindsight",
+  "name": "Hindsight",
+  "zh": "会学习的 Agent 记忆",
+  "repo": "hindsightai/hindsight",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "面向 Agent 的长期记忆系统：retain / recall / reflect 三接口，把对话与事实抽取成可检索记忆，强调让 Agent 学习而不只是回放历史。",
+  "tags": [
+   "Agent Memory",
+   "长期记忆",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "OSS 与 Hindsight Cloud 分开；记忆抽取依赖 LLM / embedding / reranker，离线与成本要预估；图谱和记忆需要清理策略，否则噪声会累积；官方 benchmark 为自报，迁移前用自有数据复测。",
+  "alt": [
+   "mem0ai/mem0",
+   "topoteretes/cognee"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "openhuman",
+  "name": "OpenHuman",
+  "zh": "轻量 Agent Harness",
+  "repo": "tinyhumansai/openhuman",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "Rust 写的轻量 Agent Harness：桌面应用 + 可嵌入库，宣称单台 10 美元 VPS 可跑 500+ Agent，强调低开销与本地优先。",
+  "tags": [
+   "Agent Harness",
+   "Rust",
+   "本地优先",
+   "Early Beta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Early beta，接口和行为会变；GPL-3.0，商用分发要确认；500 agents / 10 美元 VPS 是官方 benchmark，真实任务受模型与工具调用成本影响；local-only 模式会关闭远程附件抓取。",
+  "alt": [
+   "microsoft/FreeHand"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "sellbird",
+  "name": "Sellbird",
+  "zh": "订阅内销售外呼 Agent",
+  "repo": "ethanplusai/sellbird",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "跑在 Claude / ChatGPT 订阅里的开源销售外呼 Agent：找公司、找决策人、校验邮箱、写个性化冷邮件、发送并处理回复，默认人工审批后才发出。",
+  "tags": [
+   "销售",
+   "冷邮件",
+   "审批",
+   "AGPL-3.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0；默认不发送，必须人工审批；需要 Gmail / M365 / SMTP 与联系人数据，注意隐私与反垃圾合规；冷邮件效果依赖名单质量，别把它当群发器。",
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "openevolve",
+  "name": "OpenEvolve",
+  "zh": "开源 AlphaEvolve",
+  "repo": "algorithmicsuperintelligence/openevolve",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "AlphaEvolve 的开源实现：用 LLM 变异程序，结合 MAP-Elites 与岛屿种群做进化搜索，面向可自动评分的算法和代码优化任务。",
+  "tags": [
+   "AlphaEvolve",
+   "进化搜索",
+   "MAP-Elites",
+   "代码优化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "进化搜索会大量调用 LLM，成本和运行时间要先估算；需要可自动评分的任务，主观任务不适合；官方 benchmark 结果迁移到自有代码库时要重设 evaluator。",
+  "alt": [],
+  "scene": "研究与分析"
  }
 ]

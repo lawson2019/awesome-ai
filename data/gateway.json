@@ -140,5 +140,25 @@
    "Calcium-Ion/new-api"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "cc-switch",
+  "name": "CC Switch",
+  "zh": "编码 Agent 配置中枢",
+  "repo": "farion1231/cc-switch",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "面向编码 Agent 的桌面配置中枢：一键切换 Claude Code、Codex、Gemini CLI 等供应商与 API Key，集中管理 MCP、Skills、Prompts，并支持本地路由与故障转移。",
+  "tags": [
+   "供应商切换",
+   "MCP",
+   "Skills",
+   "本地路由"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本地配置管理器，不是模型网关；会改写各 CLI 的配置文件，团队共享前先备份；中转站和供应商条款与密钥安全要自行确认；切换后重启对应 CLI。",
+  "alt": [],
+  "scene": "模型与部署"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-10",
- "count": 1682,
+ "count": 1691,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -3119,12 +3119,6 @@
    "updated": "2026-12-05",
    "license": "Apache-2.0"
   },
-  "QuivrHQ/quivr": {
-   "repo": "QuivrHQ/quivr",
-   "stars": 39673,
-   "updated": "2026-12-06",
-   "license": "MIT"
-  },
   "QwenAudio/qwen-audio-agent": {
    "repo": "QwenAudio/qwen-audio-agent",
    "stars": 3345,
@@ -4690,12 +4684,6 @@
    "stars": 11279,
    "updated": "2026-11-26",
    "license": "GPL-3.0"
-  },
-  "block/goose": {
-   "repo": "block/goose",
-   "stars": 57386,
-   "updated": "2026-12-04",
-   "license": "Apache-2.0"
   },
   "bojieli/ai-agent-book": {
    "repo": "bojieli/ai-agent-book",
@@ -7090,12 +7078,6 @@
    "stars": 3560,
    "updated": "2026-11-27",
    "license": "Apache-2.0"
-  },
-  "lobehub/lobe-chat": {
-   "repo": "lobehub/lobe-chat",
-   "stars": 86489,
-   "updated": "2026-12-07",
-   "license": "not identifiable by github"
   },
   "loft-sh/devpod": {
    "repo": "loft-sh/devpod",
@@ -10374,6 +10356,84 @@
    "downloads": 6447,
    "updated": "2026-11-28",
    "license": "apache-2.0"
+  },
+  "aaif-goose/goose": {
+   "repo": "aaif-goose/goose",
+   "stars": 57489,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "lobehub/lobehub": {
+   "repo": "lobehub/lobehub",
+   "stars": 86566,
+   "updated": "2026-12-10",
+   "license": "not identifiable by github"
+  },
+  "The-Vibe-Company/quivr": {
+   "repo": "The-Vibe-Company/quivr",
+   "stars": 39681,
+   "updated": "2026-12-10",
+   "license": "MIT"
+  },
+  "hindsightai/hindsight": {
+   "repo": "hindsightai/hindsight",
+   "stars": 68370,
+   "updated": "2026-12-09",
+   "license": "MIT"
+  },
+  "tinyhumansai/openhuman": {
+   "repo": "tinyhumansai/openhuman",
+   "stars": 43103,
+   "updated": "2026-12-10",
+   "license": "GPL-3.0"
+  },
+  "farion1231/cc-switch": {
+   "repo": "farion1231/cc-switch",
+   "stars": 160179,
+   "updated": "2026-12-09",
+   "license": "MIT"
+  },
+  "google/agents-cli": {
+   "repo": "google/agents-cli",
+   "stars": 6544,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "ethanplusai/sellbird": {
+   "repo": "ethanplusai/sellbird",
+   "stars": 9817,
+   "updated": "2026-12-04",
+   "license": "AGPL-3.0"
+  },
+  "algorithmicsuperintelligence/openevolve": {
+   "repo": "algorithmicsuperintelligence/openevolve",
+   "stars": 7991,
+   "updated": "2026-12-08",
+   "license": "Apache-2.0"
+  },
+  "Cactus-Compute/mirage": {
+   "repo": "Cactus-Compute/mirage",
+   "source": "hf",
+   "likes": 761,
+   "downloads": 128759,
+   "updated": "2026-11-06",
+   "license": "apache-2.0"
+  },
+  "google/gemma-4-31B-it": {
+   "repo": "google/gemma-4-31B-it",
+   "source": "hf",
+   "likes": 4452,
+   "downloads": 5215186,
+   "updated": "2026-07-20",
+   "license": "apache-2.0"
+  },
+  "ResembleAI/chatterbox": {
+   "repo": "ResembleAI/chatterbox",
+   "source": "hf",
+   "likes": 1949,
+   "downloads": 3733132,
+   "updated": "2026-06-10",
+   "license": "mit"
   }
  }
 }

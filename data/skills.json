@@ -2300,5 +2300,27 @@
    ]
   },
   "scene": "数据与自动化"
+ },
+ {
+  "id": "agents-cli",
+  "name": "Google Agents CLI",
+  "zh": "Gemini Agent 开发 CLI",
+  "repo": "google/agents-cli",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Google 官方 CLI + Agent Skills：让 Claude Code、Codex、Antigravity 等编码助手按 Google Cloud / Gemini 规范创建、评测和部署 Agent。",
+  "tags": [
+   "Google Cloud",
+   "Gemini",
+   "Agent Skills",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "绑定 Google Cloud / Gemini 项目与凭据；生成的 skills / CLI 会写入仓库，先审 diff；默认发匿名 usage 信号，企业环境要关；不是独立 Agent 运行时。",
+  "alt": [
+   "google/adk-python"
+  ],
+  "scene": "编程开发"
  }
 ]

@@ -3011,20 +3011,20 @@
  {
   "id": "quivr",
   "name": "Quivr",
-  "zh": "开源第二大脑",
-  "repo": "QuivrHQ/quivr",
+  "zh": "文档搜索与告警引擎",
+  "repo": "The-Vibe-Company/quivr",
   "type": "检索与知识",
   "sub": "RAG 框架",
-  "summary": "开源个人第二大脑，接入文档与网页构建可对话知识库。",
+  "summary": "开源文档 / 图像搜索与告警引擎：通过 API 或连接器接收内容，插件解析、嵌入并建立共享索引，支持搜索与告警规则。",
   "tags": [
-   "第二大脑",
-   "知识库",
+   "文档搜索",
+   "告警",
    "RAG",
-   "个人"
+   "多模态"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏个人使用，企业权限与多租户较弱。",
+  "notes": "仓库从 QuivrHQ/quivr 迁到 The-Vibe-Company/quivr；产品已从个人第二大脑转向文档 / 图像搜索与告警，旧教程可能不适用；MIT。",
   "alt": [],
   "scene": "研究与分析"
  },
