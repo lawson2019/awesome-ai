@@ -1,0 +1,82 @@
+name: apply-1211
+
+on:
+  push:
+    paths:
+      - .github/workflows/apply-1211.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apply-1211
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Download and apply package
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/OkiTKyDTsy" -o /tmp/awesome-ai-1211.tgz
+          tar -xzf /tmp/awesome-ai-1211.tgz
+
+      - name: Validate and build
+        env:
+          BASE_PATH: /awesome-ai
+          SITE_URL: https://lawson2019.github.io
+        run: |
+          python3 scripts/validate_data.py
+          python3 scripts/build.py
+
+      - name: Commit and push main
+        run: |
+          rm -f .github/workflows/apply-1211.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat
+          git commit -m "data: 2026-12-11 每日收录（1691 → 1702） [skip ci]"
+          git push origin HEAD:main
+
+      - name: Publish gh-pages
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf /tmp/ghp && mkdir -p /tmp/ghp
+          if git clone --depth 1 --branch gh-pages "$URL" /tmp/ghp 2>/dev/null; then
+            echo "cloned existing gh-pages"
+          else
+            echo "gh-pages missing, bootstrapping"
+            git init -q /tmp/ghp
+            git -C /tmp/ghp checkout -q -b gh-pages
+            git -C /tmp/ghp remote add origin "$URL"
+          fi
+          cd /tmp/ghp
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R "$GITHUB_WORKSPACE"/dist/. .
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no change to publish"
+          else
+            git commit -q -m "deploy: ${SHA}"
+            git push origin gh-pages
+          fi
