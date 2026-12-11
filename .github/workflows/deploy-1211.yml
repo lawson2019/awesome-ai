@@ -1,0 +1,85 @@
+name: deploy-1211
+
+on:
+  push:
+    paths:
+      - .github/workflows/deploy-1211.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Build and verify
+        env:
+          BASE_PATH: /awesome-ai
+          SITE_URL: https://lawson2019.github.io
+        run: |
+          python3 scripts/validate_data.py
+          python3 scripts/build.py
+          python3 - <<'PY'
+          import json
+          d = json.load(open('dist/data/entries.json'))
+          print('dist', d['version'], d['count'], d['generated_at'])
+          assert d['version'] == '0.17.5', d['version']
+          assert d['count'] == 1702, d['count']
+          assert d['generated_at'] == '2026-12-11', d['generated_at']
+          PY
+
+      - name: Publish gh-pages
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf /tmp/ghp && mkdir -p /tmp/ghp
+          if git clone --depth 1 --branch gh-pages "$URL" /tmp/ghp 2>/dev/null; then
+            echo "cloned existing gh-pages"
+          else
+            echo "gh-pages missing, bootstrapping"
+            git init -q /tmp/ghp
+            git -C /tmp/ghp checkout -q -b gh-pages
+            git -C /tmp/ghp remote add origin "$URL"
+          fi
+          cd /tmp/ghp
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R "$GITHUB_WORKSPACE"/dist/. .
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no change to publish"
+          else
+            git commit -q -m "deploy: ${SHA}"
+            git push origin gh-pages
+          fi
+
+      - name: Remove temporary workflow
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          rm -f .github/workflows/deploy-1211.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: 清理 1211 部署工作流 [skip ci]"
+          git push origin HEAD:main
