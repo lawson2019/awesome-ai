@@ -2691,5 +2691,28 @@
    ]
   },
   "scene": "模型与部署"
+ },
+ {
+  "id": "llm-asm",
+  "name": "llm.asm",
+  "zh": "纯汇编裸机 LLM OS",
+  "repo": "alesha-pro/llm.asm",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "用 x86-64 NASM 和手写 NVIDIA Ampere SASS 实现的裸机 LLM 运行环境：从 UEFI 直接启动，在 RTX 3090 上跑 Qwen4-35B-A3B，不需要 Linux、CUDA 或 NVIDIA 驱动。",
+  "tags": [
+   "汇编",
+   "裸机",
+   "RTX 3090",
+   "Qwen4",
+   "实验性"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "目前主要验证 RTX 30 系 / Ampere 和 Qwen4-35B-A3B，硬件与模型范围都很窄；需要准备 UEFI 启动盘、足够内存和特定网卡。属于极限工程样机，不适合作为通用生产推理栈。",
+  "alt": [
+   "llama-cpp"
+  ],
+  "scene": "模型与部署"
  }
 ]

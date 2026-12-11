@@ -5910,5 +5910,34 @@
    "google/gemma-4-E2B-it"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "nanbeige-4-3",
+  "name": "Nanbeige4.3-3B",
+  "zh": "3B 中英 Agent 模型",
+  "repo": "Nanbeige/Nanbeige4.3-3B",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "南北阁 3B 级中英双语模型，面向 Agent 与对话场景，在 3B 体量下强调工具调用和指令跟随，适合本地或端侧原型。",
+  "tags": [
+   "3B",
+   "中英双语",
+   "Agent",
+   "开源权重"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "3B 体量适合原型和端侧，不适合替代大模型做复杂长链推理；使用自定义 code，需要按模型卡安装对应 transformers 版本。HF 点赞和下载为抓取时点数据。",
+  "alt": [
+   "minimind"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+   }
+  ],
+  "scene": "研究与分析",
+  "source": "hf"
  }
 ]

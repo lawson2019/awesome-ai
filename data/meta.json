@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10",
- "count": 1691,
+ "generated_at": "2026-12-11",
+ "count": 1702,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10434,6 +10434,76 @@
    "downloads": 3733132,
    "updated": "2026-06-10",
    "license": "mit"
+  },
+  "google/elephant-goldfish-model": {
+   "repo": "google/elephant-goldfish-model",
+   "stars": 26600,
+   "updated": "2026-12-10",
+   "license": "Apache-2.0"
+  },
+  "microsoft/TokenEconomizer": {
+   "repo": "microsoft/TokenEconomizer",
+   "stars": 8701,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "lemomo-ai/lemo-opuscar": {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "stars": 27946,
+   "updated": "2026-11-26",
+   "license": "other"
+  },
+  "FlashML-org/FreeVideo": {
+   "repo": "FlashML-org/FreeVideo",
+   "stars": 6183,
+   "updated": "2026-12-10",
+   "license": "Apache-2.0"
+  },
+  "alesha-pro/llm.asm": {
+   "repo": "alesha-pro/llm.asm",
+   "stars": 6994,
+   "updated": "2026-12-10",
+   "license": "MIT"
+  },
+  "ruc-datalab/EvoOntology": {
+   "repo": "ruc-datalab/EvoOntology",
+   "stars": 1407,
+   "updated": "2026-11-29",
+   "license": "MIT"
+  },
+  "Cygnux-Labs/Tracekit": {
+   "repo": "Cygnux-Labs/Tracekit",
+   "stars": 1015,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "Sandflow-ai/sand3d": {
+   "repo": "Sandflow-ai/sand3d",
+   "stars": 2579,
+   "updated": "2026-12-02",
+   "license": "Apache-2.0"
+  },
+  "onehumanbeing/esp32-iphone-agent": {
+   "repo": "onehumanbeing/esp32-iphone-agent",
+   "stars": 6085,
+   "updated": "2026-12-10",
+   "license": "MIT"
+  },
+  "AienTech/dossier": {
+   "repo": "AienTech/dossier",
+   "stars": 5834,
+   "updated": "2026-12-06",
+   "license": "AGPL-3.0"
+  },
+  "Nanbeige/Nanbeige4.3-3B": {
+   "repo": "Nanbeige/Nanbeige4.3-3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 635,
+   "downloads": 2847,
+   "updated": "2026-12-10",
+   "license": "apache-2.0",
+   "error": null
   }
  }
 }

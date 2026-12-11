@@ -4638,5 +4638,73 @@
    "QwenLM/Qwen3-TTS"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "lemo-opuscar",
+  "name": "Lemo-Opuscar",
+  "zh": "代码做片风格库",
+  "repo": "lemomo-ai/lemo-opuscar",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "给编码 Agent 的 99 种电影风格库：选一种风格、给出故事，Agent 用 Remotion、Three.js、FFmpeg 等纯代码生成短片，不依赖视频模型。",
+  "tags": [
+   "程序化视频",
+   "Agent Skill",
+   "Remotion",
+   "电影风格"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "主要为 Claude Fable / Opus / Sonnet 调校，换模型效果可能明显下降；需要 Node 20+、ffmpeg 7+、Python 3.11+。代码是 MIT，但风格文档是 CC BY-NC 4.0，商业复用风格库要单独授权。",
+  "alt": [
+   "remotion",
+   "hyperframes"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "freevideo",
+  "name": "FreeVideo",
+  "zh": "本地视频生成工作台",
+  "repo": "FlashML-org/FreeVideo",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "把 MiniMax H3 视频生成搬到本地：最低 8GB 显存加 16GB 内存即可跑，支持先出半分辨率预览再决定是否渲染完整视频。",
+  "tags": [
+   "本地视频",
+   "MiniMax H3",
+   "低显存",
+   "桌面应用"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "NVIDIA 需要 compute capability 8.0+（RTX 30 系及更新）；macOS 仍是 Apple Silicon 预览版且未公证，首次打开会被系统拦截。低显存模式会牺牲分辨率或速度，长视频仍吃内存。",
+  "alt": [
+   "minimax-h3"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "sand3d",
+  "name": "sand3d",
+  "zh": "LLM 友好的 3D 建模库",
+  "repo": "Sandflow-ai/sand3d",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "用短 Python 程序描述 3D 物体：把建模拆成截面、实体、编辑、框架、关节和装配，让 LLM 用少量 token 写出可读、可改的 Blender 几何。",
+  "tags": [
+   "3D 建模",
+   "Python",
+   "Blender",
+   "程序化生成",
+   "CAD"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "依赖 Blender bpy，复杂曲面和角色雕刻仍不适合；导出 URDF / USD / IFC 时只覆盖各自支持的结构，跨格式部件命名不保证一致。",
+  "alt": [
+   "freecad-mcp"
+  ],
+  "scene": "内容创作"
  }
 ]

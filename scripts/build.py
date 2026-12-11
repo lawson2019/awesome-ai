@@ -37,7 +37,7 @@ SITE_URL = os.environ.get("SITE_URL", "https://example.github.io").rstrip("/")
 
 HIGH_STAR = 10000
 TOP_N = 30
-APP_VERSION = "0.17.4"
+APP_VERSION = "0.17.5"
 FEED_N = 30
 
 

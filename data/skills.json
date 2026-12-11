@@ -2322,5 +2322,49 @@
    "google/adk-python"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "elephant-goldfish",
+  "name": "Elephant-Goldfish Model",
+  "zh": "双角色设计评审插件",
+  "repo": "google/elephant-goldfish-model",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Google 开源的设计评审插件：Elephant 保留项目上下文写规格，Goldfish 用全新子上下文挑出缺失假设和实现风险，适合在 Claude Code、Codex 等编码助手里做设计评审。",
+  "tags": [
+   "设计评审",
+   "规格驱动",
+   "子智能体",
+   "Google"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Goldfish 评审依赖宿主创建全新的子智能体上下文；宿主不支持时插件会停止评审。它只审文档和规格，不替代测试、代码审查与人工判断。",
+  "alt": [
+   "agents-cli"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "token-economizer",
+  "name": "TokenEconomizer",
+  "zh": "编码 Agent 成本控制",
+  "repo": "microsoft/TokenEconomizer",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "微软研究院的编码 Agent 插件：从历史会话学习仓库事实、裁掉长期不用的工具，并在失败循环里轻量纠偏，在不改模型和 Agent 代码的前提下降低 token 成本。",
+  "tags": [
+   "成本优化",
+   "Token",
+   "编码 Agent",
+   "插件"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要 Python 3.10+ 和受支持的编码 Agent；收益依赖缓存计价与跨会话复用，短任务未必回本。工具裁剪和事实注入都可回滚，但宿主升级后要重新刷新工具目录。",
+  "alt": [
+   "freehand"
+  ],
+  "scene": "编程开发"
  }
 ]

@@ -4585,5 +4585,49 @@
   "notes": "进化搜索会大量调用 LLM，成本和运行时间要先估算；需要可自动评分的任务，主观任务不适合；官方 benchmark 结果迁移到自有代码库时要重设 evaluator。",
   "alt": [],
   "scene": "研究与分析"
+ },
+ {
+  "id": "esp32-iphone-agent",
+  "name": "ESP32 iPhone Agent",
+  "zh": "七美元板子控 iPhone",
+  "repo": "onehumanbeing/esp32-iphone-agent",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "用一块约 7 美元的 ESP32-S3 给 AI 加上“眼睛和手”：AirPlay 镜像 iPhone 屏幕，USB HID 模拟触摸和输入，不需要越狱、Mac 或开发者账号。",
+  "tags": [
+   "iPhone",
+   "ESP32",
+   "Computer Use",
+   "USB HID",
+   "移动端"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "需要 iPhone 和 ESP32-S3 板子；AirPlay 镜像、USB HID 和权限配置都有硬件门槛，长期运行还会受手机锁屏和省电策略影响。Android 端另有 App，但体验与 iOS 不同。",
+  "alt": [
+   "andee"
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "dossier",
+  "name": "Dossier",
+  "zh": "自托管求职工作台",
+  "repo": "AienTech/dossier",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "自托管的求职工作台：一份职业档案生成多版简历和求职信，按职位描述匹配差距，自动跟踪申请进度，并只使用档案里已有的事实。",
+  "tags": [
+   "求职",
+   "简历",
+   "求职信",
+   "自托管",
+   "垂直 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0，商用或二次分发要注意开源义务；自动职位搜索依赖外部站点，站点改版会失效。AI 只基于档案改写，不会补你不存在的经历。",
+  "alt": [],
+  "scene": "工作与生活"
  }
 ]

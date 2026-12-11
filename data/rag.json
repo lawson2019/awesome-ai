@@ -3068,5 +3068,28 @@
    "StarTrail-org/LEANN"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "evoontology",
+  "name": "EvoOntology",
+  "zh": "自演化本体层",
+  "repo": "ruc-datalab/EvoOntology",
+  "type": "检索与知识",
+  "sub": "GraphRAG",
+  "summary": "给数据 Agent 的自演化本体层：把表、字段和业务语义做成可按需查询的 MCP 工具，并依据真实执行反馈迭代本体，减少全量 schema 注入带来的上下文膨胀。",
+  "tags": [
+   "本体",
+   "GraphRAG",
+   "数据 Agent",
+   "MCP",
+   "Text-to-SQL"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "本体更新要先建候选、再通过成对评测才发布，接入成本高于静态 schema；对缺少稳定评测集的数据源，演化收益会打折。需要通过 Claude Code / Codex 插件或 MCP 接入。",
+  "alt": [
+   "lightrag"
+  ],
+  "scene": "数据与自动化"
  }
 ]

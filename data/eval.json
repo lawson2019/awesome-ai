@@ -2139,5 +2139,27 @@
    "usestrix/strix"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "tracekit",
+  "name": "Tracekit",
+  "zh": "Agent 防篡改审计",
+  "repo": "Cygnux-Labs/Tracekit",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
+  "summary": "给 Agent 工具调用做“飞行记录仪”：执行前按策略拦截高风险动作，执行后把每次调用写进可离线验证的防篡改日志，适合要把 Agent 放进真实系统的团队。",
+  "tags": [
+   "Agent 审计",
+   "可观测",
+   "策略门禁",
+   "防篡改日志"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本地签名模式下 Agent 仍可能接触签名密钥，不能当成对恶意 Agent 的绝对证明；要真正隔离需把签名器放到 Agent 够不到的地方。PR 关联目前主要依赖 Claude Code hook。",
+  "alt": [
+   "phoenix"
+  ],
+  "scene": "编程开发"
  }
 ]
