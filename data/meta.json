@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11",
- "count": 1702,
+ "generated_at": "2026-12-12",
+ "count": 1714,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10503,6 +10503,86 @@
    "downloads": 2847,
    "updated": "2026-12-10",
    "license": "apache-2.0",
+   "error": null
+  },
+  "can1357/oh-my-pi": {
+   "repo": "can1357/oh-my-pi",
+   "stars": 41005,
+   "updated": "2026-12-12",
+   "license": "MIT"
+  },
+  "OthmanAdi/planning-with-files": {
+   "repo": "OthmanAdi/planning-with-files",
+   "stars": 28510,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "slopus/happy": {
+   "repo": "slopus/happy",
+   "stars": 25049,
+   "updated": "2026-12-12",
+   "license": "MIT"
+  },
+  "arc53/DocsGPT": {
+   "repo": "arc53/DocsGPT",
+   "stars": 18410,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "NVlabs/Sana": {
+   "repo": "NVlabs/Sana",
+   "stars": 10023,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "genkit-ai/genkit": {
+   "repo": "genkit-ai/genkit",
+   "stars": 6720,
+   "updated": "2026-12-11",
+   "license": "Apache-2.0"
+  },
+  "Neywa-Labs/mlx-audio": {
+   "repo": "Neywa-Labs/mlx-audio",
+   "stars": 8427,
+   "updated": "2026-12-10",
+   "license": "MIT"
+  },
+  "HolmesGPT/holmesgpt": {
+   "repo": "HolmesGPT/holmesgpt",
+   "stars": 4108,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "autonomous-ai/openharness": {
+   "repo": "autonomous-ai/openharness",
+   "stars": 1588,
+   "updated": "2026-12-12",
+   "license": "MIT"
+  },
+  "kenryu42/cc-safety-net": {
+   "repo": "kenryu42/cc-safety-net",
+   "stars": 2223,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "llamaindex/OCRia-nano": {
+   "repo": "llamaindex/OCRia-nano",
+   "source": "hf",
+   "kind": "model",
+   "likes": 638,
+   "downloads": 40063,
+   "updated": "2026-12-10",
+   "license": "other",
+   "error": null
+  },
+  "ideogram-ai/Ideogram-4.6-dev": {
+   "repo": "ideogram-ai/Ideogram-4.6-dev",
+   "source": "hf",
+   "kind": "model",
+   "likes": 831,
+   "downloads": 3749,
+   "updated": "2026-12-09",
+   "license": "other",
    "error": null
   }
  }

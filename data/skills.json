@@ -2366,5 +2366,27 @@
    "freehand"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "planning-with-files",
+  "name": "Planning with Files",
+  "zh": "文件化长任务规划技能",
+  "repo": "OthmanAdi/planning-with-files",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把计划、发现和进度写进三个 Markdown 文件，靠 hooks 每轮回灌，/clear 或崩溃后可接着跑。",
+  "tags": [
+   "长任务",
+   "上下文管理",
+   "会话恢复",
+   "Agent Skill"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "自动恢复只读项目文件，跨会话历史要显式 catchup；每轮回灌和完成门禁依赖宿主 hooks，非原生宿主通常只加载技能，效果会打折。",
+  "alt": [
+   "obra/superpowers"
+  ],
+  "scene": "编程开发"
  }
 ]

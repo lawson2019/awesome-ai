@@ -2380,5 +2380,50 @@
   "notes": "要接入现有 Agent 流程才发挥价值。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "oh-my-pi",
+  "name": "oh-my-pi",
+  "zh": "IDE 原生编码 Agent",
+  "repo": "can1357/oh-my-pi",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "把 IDE 原生接进终端的编码 Agent：60+ 模型、31 个内置工具、LSP/DAP 与 MCP，一条命令装完。",
+  "tags": [
+   "编码 Agent",
+   "TUI",
+   "多模型",
+   "LSP",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "预编译包覆盖 macOS/Linux/Windows；Alpine/musl 需先补 libstdc++、libgcc；Bun 安装要求 ≥1.4.4，状态写在 ~/.omp；60+ provider 需自备 key，部分 OAuth 登录受厂商限制。",
+  "alt": [
+   "aaif-goose/goose"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "happy",
+  "name": "Happy",
+  "zh": "多模型编码 Agent 客户端",
+  "repo": "slopus/happy",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "手机、桌面与 CLI 共用一套编码 Agent 会话，同时编排 Claude Code、Codex、Grok，并复用已有订阅。",
+  "tags": [
+   "编码 Agent",
+   "多端同步",
+   "端到端加密",
+   "多模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "桌面端在 happy-desktop 独立仓库；复用 Claude/Codex/Grok 订阅受各厂商条款和额度约束；relay 负责加密同步，自托管需部署 server；语音与匿名路由可能经过第三方。",
+  "alt": [
+   "stablyai/orca"
+  ],
+  "scene": "编程开发"
  }
 ]

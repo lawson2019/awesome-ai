@@ -3091,5 +3091,71 @@
    "lightrag"
   ],
   "scene": "数据与自动化"
+ },
+ {
+  "id": "docsgpt",
+  "name": "DocsGPT",
+  "zh": "私有化文档 Agent 平台",
+  "repo": "arc53/DocsGPT",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "把文档、站点和业务应用接成带引用来源的 Agent，带可视化工作流、GraphRAG 与 MCP，整套可自托管。",
+  "tags": [
+   "RAG",
+   "企业搜索",
+   "Agent Builder",
+   "GraphRAG",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "一键安装依赖 Docker；完整栈含 Postgres、Redis 和向量库，生产要单独备份扩容；接内部源要处理权限同步与增量索引。",
+  "alt": [
+   "infiniflow/ragflow",
+   "langgenius/dify"
+  ],
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "垂直与办公 Agent"
+    ]
+   ]
+  },
+  "scene": "研究与分析"
+ },
+ {
+  "id": "ocria-nano",
+  "name": "OCRia-nano 1.5",
+  "zh": "CPU 文档解析小模型",
+  "repo": "llamaindex/OCRia-nano",
+  "source": "hf",
+  "type": "检索与知识",
+  "sub": "文档解析",
+  "summary": "LlamaIndex 的 32M 文档解析管线，CPU 上把 PDF/扫描件转 Markdown，带表格、版面和阅读顺序。",
+  "tags": [
+   "OCR",
+   "文档解析",
+   "表格识别",
+   "CPU",
+   "LlamaIndex"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型文件需通过 LiteParse 调用，不是独立推理脚本；复杂版面与多语种路由仍要抽查；OCRia 许可是自定义条款，商用前读 LICENSE；模型约 60MB。",
+  "alt": [
+   "docling-project/docling",
+   "datalab-to/marker"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/llamaindex/OCRia-nano"
+   }
+  ],
+  "scene": "研究与分析"
  }
 ]

@@ -4629,5 +4629,87 @@
   "notes": "AGPL-3.0，商用或二次分发要注意开源义务；自动职位搜索依赖外部站点，站点改版会失效。AI 只基于档案改写，不会补你不存在的经历。",
   "alt": [],
   "scene": "工作与生活"
+ },
+ {
+  "id": "genkit",
+  "name": "Genkit",
+  "zh": "多语言 Agent 应用框架",
+  "repo": "genkit-ai/genkit",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "Google 开源的 Agent 应用框架，JS/Go/Python/Dart 共用模型、工具调用、RAG 与可观测接口。",
+  "tags": [
+   "Agent 框架",
+   "多语言",
+   "RAG",
+   "可观测",
+   "Google"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Python SDK 仍是 Beta、Dart 是 Preview，生产优先 JS/TS 与 Go；部署到 Firebase/Cloud Run 最顺，其他平台需自行接插件。",
+  "alt": [
+   "langchain-ai/langchain",
+   "microsoft/semantic-kernel"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "holmesgpt",
+  "name": "HolmesGPT",
+  "zh": "SRE 故障诊断 Agent",
+  "repo": "HolmesGPT/holmesgpt",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "CNCF Sandbox 的 SRE Agent，接 Prometheus、K8s、Datadog 等可观测数据，自动查生产故障根因。",
+  "tags": [
+   "SRE",
+   "故障排查",
+   "Kubernetes",
+   "可观测",
+   "CNCF"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要自备 LLM API key 和至少一个可观测数据源；Operator 模式要跑在 K8s 并配好 RBAC；查询大日志依赖工具输出限额，不要直接放开全量数据。",
+  "alt": [
+   "k8sgpt-ai/k8sgpt"
+  ],
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  },
+  "scene": "模型与部署"
+ },
+ {
+  "id": "openharness",
+  "name": "OpenHarness",
+  "zh": "多机编码 Agent 工作台",
+  "repo": "autonomous-ai/openharness",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "把 Claude Code、Codex、Cursor 等 Agent 放进同一终端工作台，跨本机、服务器和 GPU 机分屏协作。",
+  "tags": [
+   "Agent Harness",
+   "多机",
+   "终端",
+   "端到端加密",
+   "tmux"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "桌面端目前提供 macOS/Linux，Windows 未在下载页列出；跨机中继默认走官方 relay，语音不端到端加密；自托管需部署 daemon/relay。",
+  "alt": [
+   "stablyai/orca",
+   "slopus/happy"
+  ],
+  "scene": "编程开发"
  }
 ]

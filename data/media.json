@@ -4706,5 +4706,90 @@
    "freecad-mcp"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "sana",
+  "name": "SANA",
+  "zh": "高效图像视频生成模型",
+  "repo": "NVlabs/Sana",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "NVIDIA 的高效生成模型与训练/推理栈，覆盖文生图、视频、世界模型和机器人，4K 图可压到 8GB 显存。",
+  "tags": [
+   "文生图",
+   "视频生成",
+   "高效推理",
+   "NVIDIA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码 Apache-2.0，但各模型权重可能另有许可；SANA-Video 2.5 与 4K/4bit 组合按官方配置选 GPU；仓库同时含多个子项目，按任务选分支和配置。",
+  "alt": [
+   "Wan-Video/Wan2.1",
+   "black-forest-labs/FLUX.1-dev"
+  ],
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  },
+  "scene": "内容创作"
+ },
+ {
+  "id": "mlx-audio",
+  "name": "MLX-Audio",
+  "zh": "Apple Silicon 音频工具包",
+  "repo": "Neywa-Labs/mlx-audio",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "在 Apple Silicon 上跑 TTS、STT、语音转换与音乐生成，带 OpenAI 兼容 API 和 Swift 包。",
+  "tags": [
+   "Apple Silicon",
+   "TTS",
+   "STT",
+   "语音克隆",
+   "MLX"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只支持 macOS + Apple Silicon，Python 3.11+；模型权重逐个下载，部分模型有独立许可；实时性能取决于芯片和量化档位。",
+  "alt": [
+   "hexgrad/kokoro"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "ideogram-4-6-dev",
+  "name": "Ideogram 4.6 Dev",
+  "zh": "开放权重精确图像编辑模型",
+  "repo": "ideogram-ai/Ideogram-4.6-dev",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Ideogram 4.6 的开放权重版，9.3B 流匹配模型，按一句指令改图并尽量保持其余画面，最高 4K。",
+  "tags": [
+   "图像编辑",
+   "文生图",
+   "9.3B",
+   "非商用",
+   "gated"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重是 Ideogram 4.6 Non-Commercial：非商用免费，年收入低于 100 万美元可商用，托管 API 需另签；HF 页面 gated，要同意条款；bf16 约 38GB，fp8/nf4 可塞 24GB 单卡，量化掉画质。",
+  "alt": [
+   "black-forest-labs/FLUX.1-dev",
+   "QwenLM/Qwen-Image"
+  ],
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+   }
+  ],
+  "scene": "内容创作"
  }
 ]

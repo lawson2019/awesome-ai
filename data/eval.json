@@ -2161,5 +2161,25 @@
    "phoenix"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "cc-safety-net",
+  "name": "CC Safety Net",
+  "zh": "编码 Agent 命令护栏",
+  "repo": "kenryu42/cc-safety-net",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "在工具调用执行前解析命令，拦住破坏性 Git/文件操作和密钥读取，覆盖 Claude Code、Codex 等十余种 CLI。",
+  "tags": [
+   "Agent 安全",
+   "命令拦截",
+   "密钥保护",
+   "Claude Code"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "它不是沙箱：不隔离进程、不设文件权限、不监控网络；配置损坏会回退到保守默认；经 shell 解释器间接执行的命令仍需其他防护。",
+  "alt": [],
+  "scene": "编程开发"
  }
 ]
