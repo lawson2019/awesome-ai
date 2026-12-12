@@ -1,0 +1,67 @@
+name: deploy-1212
+
+on:
+  push:
+    branches: [deploy-1212]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Build site
+        env:
+          BASE_PATH: /awesome-ai
+          SITE_URL: https://lawson2019.github.io
+        run: |
+          python scripts/validate_data.py
+          python scripts/build.py
+
+      - name: Publish gh-pages
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          URL="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf /tmp/ghp && mkdir -p /tmp/ghp
+          git clone --depth 1 --branch gh-pages "$URL" /tmp/ghp
+          cd /tmp/ghp
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R "$GITHUB_WORKSPACE"/dist/. .
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'no site change'
+          else
+            git commit -q -m "deploy: $(git -C "$GITHUB_WORKSPACE" rev-parse --short HEAD)"
+            git push origin gh-pages
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          echo '### awesome-ai deploy 1212' >> "$GITHUB_STEP_SUMMARY"
+          echo 'main: '"$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
