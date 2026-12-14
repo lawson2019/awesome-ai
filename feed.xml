@@ -3,7 +3,8 @@
 <title>awesome-ai 最新收录</title>
 <link>https://lawson2019.github.io/awesome-ai/</link>
 <description>AI 工具、框架、模型与清单索引的最新更新。</description>
-<lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item><title>教学型 Agent Harness</title><link>https://lawson2019.github.io/awesome-ai/entry/learnharness/</link><guid>https://lawson2019.github.io/awesome-ai/entry/learnharness/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate><description>把「学会一件难事」拆成测量、规划、教学、练习四个阶段的 Agent harness：先探测你现有理解，再生成依赖图逐层教学，用持久知识图谱跨会话保留学习状态，桌面版可带 PDF、图片等原始文件。</description></item>
 <item><title>Agent 逆向工程</title><link>https://lawson2019.github.io/awesome-ai/entry/rea/</link><guid>https://lawson2019.github.io/awesome-ai/entry/rea/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>用 Agent 从 App 行为一路逆向到原生二进制，覆盖抓包、反编译与动态调试。</description></item>
 <item><title>实战工程技能</title><link>https://lawson2019.github.io/awesome-ai/entry/mattpocock-skills/</link><guid>https://lawson2019.github.io/awesome-ai/entry/mattpocock-skills/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>TypeScript 作者自用的一组小而可组合的工程技能，不绑定特定流程框架，可自行改造。</description></item>
 <item><title>可成长 Agent 框架</title><link>https://lawson2019.github.io/awesome-ai/entry/hermes-agent/</link><guid>https://lawson2019.github.io/awesome-ai/entry/hermes-agent/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>Nous Research 的 Agent 框架，强调记忆、技能与随使用持续成长。</description></item>
@@ -33,5 +34,4 @@
 <item><title>MCP 总目录</title><link>https://lawson2019.github.io/awesome-ai/entry/awesome-mcp/</link><guid>https://lawson2019.github.io/awesome-ai/entry/awesome-mcp/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>全网最大的 MCP server 汇总，几十个分类，带语言与部署方式标记。</description></item>
 <item><title>编码代理控制面</title><link>https://lawson2019.github.io/awesome-ai/entry/t3code/</link><guid>https://lawson2019.github.io/awesome-ai/entry/t3code/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>本机统一界面控制 Claude Code、Codex、Cursor 等多家代理，桌面网页手机同一线程接力。</description></item>
 <item><title>高吞吐推理引擎</title><link>https://lawson2019.github.io/awesome-ai/entry/vllm/</link><guid>https://lawson2019.github.io/awesome-ai/entry/vllm/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>生产环境默认选择，PagedAttention 把吞吐拉满，OpenAI 兼容接口开箱可用。</description></item>
-<item><title>文档理解 RAG</title><link>https://lawson2019.github.io/awesome-ai/entry/ragflow/</link><guid>https://lawson2019.github.io/awesome-ai/entry/ragflow/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description>带深度文档解析的 RAG 引擎，表格和扫描件处理是它的强项。</description></item>
 </channel></rss>
