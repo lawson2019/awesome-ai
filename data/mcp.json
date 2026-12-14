@@ -3024,5 +3024,28 @@
   "notes": "涉及真实资金，先在测试模式验证。",
   "alt": [],
   "scene": "数据与自动化"
+ },
+ {
+  "id": "mcpfs",
+  "name": "mcpfs",
+  "zh": "MCP 挂载为文件系统",
+  "repo": "openai/mcpfs",
+  "type": "工具与协议",
+  "sub": "MCP 开发与生态",
+  "summary": "OpenAI 开源的 MCP 开发 demo：把一个或多个 MCP server 暴露成只读文件系统，Linux 下用 FUSE 本地挂载，或经 vhost-user virtio-fs 挂进虚拟机；资源和 skill 文件可直接用 Unix 工具读，工具当 shell 命令跑。",
+  "tags": [
+   "MCP",
+   "FUSE",
+   "virtio-fs",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方明确是 developer demo，不是生产级；只支持 Linux，需要 /dev/fuse 与 fusermount3；挂载时会把 server 目录全量处理，慢或坏 server 会拖住整个 mount；只读，写操作仍要回到 MCP 工具；只应对你信任的 MCP server 使用。",
+  "alt": [
+   "modelcontextprotocol/servers",
+   "PrefectHQ/fastmcp"
+  ],
+  "scene": "编程开发"
  }
 ]

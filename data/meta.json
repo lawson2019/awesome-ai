@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13",
- "count": 1723,
+ "generated_at": "2026-12-14",
+ "count": 1735,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10649,6 +10649,86 @@
    "stars": 2925,
    "updated": "2026-12-13",
    "license": "Apache-2.0"
+  },
+  "xai-org/grok-build": {
+   "repo": "xai-org/grok-build",
+   "stars": 28266,
+   "updated": "2026-09-29",
+   "license": "Apache-2.0"
+  },
+  "amosblomqvist/learnharness": {
+   "repo": "amosblomqvist/learnharness",
+   "stars": 17830,
+   "updated": "2026-12-14",
+   "license": "AGPL-3.0"
+  },
+  "dataelement/dsh-desktop": {
+   "repo": "dataelement/dsh-desktop",
+   "stars": 20622,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "zai-org/ZCode": {
+   "repo": "zai-org/ZCode",
+   "stars": 9181,
+   "updated": "2026-12-07",
+   "license": "Apache-2.0"
+  },
+  "wrong-nebula/sculta": {
+   "repo": "wrong-nebula/sculta",
+   "stars": 23594,
+   "updated": "2026-12-13",
+   "license": "GPL-3.0"
+  },
+  "AlexsJones/llmfit": {
+   "repo": "AlexsJones/llmfit",
+   "stars": 40215,
+   "updated": "2026-12-13",
+   "license": "MIT"
+  },
+  "Covex-Code/covex-neuron": {
+   "repo": "Covex-Code/covex-neuron",
+   "stars": 3471,
+   "updated": "2026-12-12",
+   "license": "Apache-2.0"
+  },
+  "openai/mcpfs": {
+   "repo": "openai/mcpfs",
+   "stars": 3906,
+   "updated": "2026-12-01",
+   "license": "Apache-2.0"
+  },
+  "VUILabsAI/Luna-Translator": {
+   "repo": "VUILabsAI/Luna-Translator",
+   "stars": 7919,
+   "updated": "2026-12-13",
+   "license": "Apache-2.0"
+  },
+  "HKUDS/Game-Anything": {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 7050,
+   "updated": "2026-12-13",
+   "license": "MIT"
+  },
+  "google/magenta-realtime-3": {
+   "repo": "google/magenta-realtime-3",
+   "source": "hf",
+   "kind": "model",
+   "likes": 453,
+   "downloads": 14969,
+   "updated": "2026-12-07",
+   "license": "cc-by-4.0",
+   "error": null
+  },
+  "facebook/universal-brain-base": {
+   "repo": "facebook/universal-brain-base",
+   "source": "hf",
+   "kind": "model",
+   "likes": 373,
+   "downloads": 35262,
+   "updated": "2026-12-09",
+   "license": "cc-by-nc-4.0",
+   "error": null
   }
  }
 }
