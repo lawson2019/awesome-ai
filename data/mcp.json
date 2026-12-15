@@ -3047,5 +3047,27 @@
    "PrefectHQ/fastmcp"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "zword",
+  "name": "Zword",
+  "zh": "给 Agent 的反编译引擎",
+  "repo": "sai2fast/zword",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "给 Agent 用的逆向引擎：Rust 实现，读可执行文件、固件、IPA / APK、内核缓存，把机器码反编译成带类型的 C，并原生提供 MCP server，一次调用返回函数、调用者、伪代码和字节级证据。",
+  "tags": [
+   "逆向工程",
+   "反编译",
+   "MCP",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；反编译「可读」不等于「可还原编译」，作者用重编译执行做门槛测试，但覆盖面有限；只做静态分析，加壳 / 混淆样本效果明显下降；桌面预览版与 CLI 共用同一个 server，大二进制全量扫会吃内存。",
+  "alt": [
+   "bethington/ghidra-mcp"
+  ],
+  "scene": "编程开发"
  }
 ]

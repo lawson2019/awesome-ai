@@ -6014,5 +6014,74 @@
   "notes": "CC-BY-NC-4.0，不可商用；HF 这份 Base checkpoint 只用了预训练研究子集，官方说更新版与 large 版还在路上；只放 encoder，解码头要自己接；输入维度、采样率和通道布局要按模型卡对齐，跨设备迁移仍要微调。",
   "alt": [],
   "scene": "研究与分析"
+ },
+ {
+  "id": "deepseek-v4-1-flash-1214",
+  "name": "DeepSeek-V4.1-Flash-1214",
+  "zh": "1214 迭代的多模态 MoE",
+  "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "DeepSeek V4.1 Flash 的 1214 迭代：552B MoE、1M 上下文的多模态模型，这版重点改并行工具调用与端到端时延，Terminal-Bench 4.1 从 39.2 提到 61.1、SWE-sweep 从 4.9 提到 13.1。",
+  "tags": [
+   "MoE",
+   "1M 上下文",
+   "多模态",
+   "MIT",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；官方编码类分数用 Claude Code harness 评测，OSWorld 带 * 的是 82 题离线子集，不能和联网分数直接横比；并行工具调用要推理框架与 prompt 编码同步升级，旧模板会退化成串行；权重仍按专家切分，单机要多张 80G 卡，1M 上下文按卡片建议 temperature=1.0、max_tokens ≥256K。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4.1-Flash",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "wepocketmodel",
+  "name": "WePocketModel",
+  "zh": "端侧口袋多模态",
+  "repo": "Tencent/WePocketModel",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "腾讯微信视觉的端侧统一多模态模型族：2B / 4B 共用一套视觉-语言主干，同时承担检索嵌入、OCR / 描述 / 视觉问答 / 摘要，以及带类型的选项判定，省掉多模型常驻显存。",
+  "tags": [
+   "端侧",
+   "多模态",
+   "2B/4B",
+   "MLX"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "Apache-2.0；BF16 下 4B 主干约占 8GB 权重显存，量化后能进手机 / 轻薄本，高分辨率图与长文档仍吃内存；「决策」输出是固定选项 + 序数 / 二分类，不是自由生成；GGUF / MLX 与 Transformers 结果有差异，LoRA 微调目前只支持单任务；累计下载约 1.5 万，社区案例还少。",
+  "alt": [
+   "openbmb/MiniCPM-V-4.6",
+   "HuggingFaceTB/SmolVLM2-256M-Video-Instruct"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "clef-2",
+  "name": "Clef-2",
+  "zh": "结构化决策模型",
+  "repo": "Cloudflare/clef-2",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Cloudflare 的多模态决策模型：给一段状态（文本、JSON、图片或视频）加一份带类型的问题 schema，一次前向直接输出各选项概率，不做自由文本；主干是 Qwen4-35B-A3B 加一个联合 schema head。",
+  "tags": [
+   "结构化输出",
+   "分类",
+   "多模态",
+   "Qwen4"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；主干是 BF16 的 35B-A3B，显存门槛不低，官方示例还要 offload_ngram_to_cpu；只能回答 schema 里的选项，开放式抽取要自己拆题；加载要走仓库里的 joint_schema_model.py，不是标准 AutoModel；HF 约 330 likes、1500 下载，生产案例还少。",
+  "alt": [],
+  "scene": "数据与自动化"
  }
 ]

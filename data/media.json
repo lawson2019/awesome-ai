@@ -4917,5 +4917,27 @@
    "ACE-Music/ACE-Music-V1-Flash"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "mimvox",
+  "name": "Mimvox",
+  "zh": "本地声音克隆与配音",
+  "repo": "tarpetos/mimvox",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "桌面版本地语音工作室：录一段样本就能用自己的声音念任意文本、覆盖 70 种语言，还能把视频配成另一种语言的同声配音，全程不联网。",
+  "tags": [
+   "声音克隆",
+   "配音",
+   "本地",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "自定义 Required Notice 许可：源码可见、可自用，商用要单独向作者授权，不属于标准开源；作者标注 early version，长文本稳定性与情感控制在打磨；模型首次启动时下载，占数 GB；70 种语言里小语种质量参差，克隆样本的噪声会直接进结果。",
+  "alt": [
+   "fishaudio/fish-speech"
+  ],
+  "scene": "内容创作"
  }
 ]

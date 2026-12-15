@@ -4891,5 +4891,109 @@
   "notes": "MIT；跑起来要 Node 20.10+ 与 Python 3.10+；生成的是模板化 2D/3D 小游戏，复杂玩法仍要改代码；外部图像 / 视频 provider（Nano Banana 3、HappyWan、Seedance、MiniMax M4）要另配 key，离线素材目前只有 84 个起步资源。",
   "alt": [],
   "scene": "学习与教学"
+ },
+ {
+  "id": "pinky",
+  "name": "Pinky",
+  "zh": "让 Agent 用你的手机",
+  "repo": "DIYgod/pinky",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "把真机交给 Agent 的跨平台方案：桌面客户端经 MCP 连接 Claude Code、Codex、Cursor 等，直接操作 iPhone / Android，付款、发消息等敏感动作由网关强制人工批准，可随时接管。",
+  "tags": [
+   "移动端",
+   "MCP",
+   "人工审批",
+   "跨平台"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "Apache-2.0；Android 10–17、iOS 16+，iOS 17.4–26 要在 Mac 上用 Xcode 装一次手机端；审批规则要自己配，默认只拦付款等少数动作，批量脚本仍可能做出意外操作；桌面端 16–22MB、无 Electron，手机端要保持前台与无障碍 / 投屏权限。",
+  "alt": [
+   "droidrun/mobilerun"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "taku-os",
+  "name": "Taku OS",
+  "zh": "为 Agent 做的 Android",
+  "repo": "Taku-OS/taku-os",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "基于 Android 17 的开源手机系统：Agent 是系统的一部分，能跨 App、相机、传感器和系统设置执行任务，还能按需生成小应用；仓库开放 Agent UI、SDK、插件宿主和 ROM 集成工具。",
+  "tags": [
+   "Android",
+   "系统级 Agent",
+   "BYOK",
+   "ROM"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "Apache-2.0；目前只验证 Pixel 9（tokay），其他机型未验证；要解锁 bootloader 刷机，官方明确警告不要刷主力机或银行手机；模型走 BYOK 或 ChatGPT 订阅；能力矩阵以 docs/current-status.md 为准，部分系统接口仍是实验状态。",
+  "alt": [
+   "droidrun/mobilerun"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "linger",
+  "name": "Linger",
+  "zh": "本地常驻个人 Agent",
+  "repo": "simplexai-labs/linger",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "跑在本机的常驻个人 Agent：用 Strata / PolyStrata 把 125B 级模型压进 8–24GB 显存档位，邮件、聊天、会议沉淀成共享记忆，一句话拉起 Agent 团队并调用浏览器。",
+  "tags": [
+   "本地优先",
+   "个人助理",
+   "125B",
+   "量化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "修改版 Apache-2.0：对外提供托管服务、或去掉前端 LOGO / 版权信息要单独商用授权；125B 是 2–4bit 量化后的效果，质量与全精度有差距，8GB 档位解码约 50–94 tok/s；本地权重与记忆索引占几十 GB，首次配置要下模型；macOS / Windows / Linux 都有安装包。",
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "agentes-chat",
+  "name": "agentes.chat",
+  "zh": "人和 Agent 共用的 Slack",
+  "repo": "agentes-chat/agentes-chat",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "可自托管的团队聊天，Agent 是正式成员：在频道和私信里带角色、归属、MCP 工具和独立工作机，后端可接 Claude、ChatGPT / Codex、Gemini、Grok。",
+  "tags": [
+   "团队协作",
+   "自托管",
+   "多智能体",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0，自托管免费，改代码对外提供或换品牌转售要商业授权；两个容器：Postgres 18 + pgvector 与 Bun 应用，可选 Tailscale 上内网 HTTPS；Agent 各跑在容器工作机里，内存随 Agent 数量线性涨；PUBLIC_URL 必须写对外真实地址，否则登录回调会失败。",
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "opengame",
+  "name": "OpenGame",
+  "zh": "游戏开发超级 Agent",
+  "repo": "nexu-io/opengame",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "面向游戏开发的 Agent 工作台：25 个可玩模板 + 22 种本地编码 Agent，能改编玩法、换美术、跑测试，并把 3D / 小游戏与试玩广告发布到 TapTap、微信、抖音、Telegram、itch.io 等渠道。",
+  "tags": [
+   "游戏开发",
+   "Agent 工作台",
+   "小游戏",
+   "买量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；要 Node.js 22.18+，Agent 本身仍要自备 CLI 与模型额度；模板是起步脚手架，复杂玩法要落到 Unity / Unreal 工程里改；各发布渠道要单独申请开发者资质，试玩广告平台的审核标准差异很大。",
+  "alt": [],
+  "scene": "内容创作"
  }
 ]

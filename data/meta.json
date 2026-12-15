@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14",
- "count": 1735,
+ "generated_at": "2026-12-15",
+ "count": 1749,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10728,6 +10728,98 @@
    "downloads": 35262,
    "updated": "2026-12-09",
    "license": "cc-by-nc-4.0",
+   "error": null
+  },
+  "Alishahryar1/free-claude-code": {
+   "repo": "Alishahryar1/free-claude-code",
+   "stars": 80025,
+   "updated": "2026-12-14",
+   "license": "AGPL-3.0"
+  },
+  "DIYgod/pinky": {
+   "repo": "DIYgod/pinky",
+   "stars": 3446,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "Taku-OS/taku-os": {
+   "repo": "Taku-OS/taku-os",
+   "stars": 1227,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "simplexai-labs/linger": {
+   "repo": "simplexai-labs/linger",
+   "stars": 6914,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0 (modified)"
+  },
+  "agentes-chat/agentes-chat": {
+   "repo": "agentes-chat/agentes-chat",
+   "stars": 2328,
+   "updated": "2026-12-15",
+   "license": "AGPL-3.0"
+  },
+  "nexu-io/opengame": {
+   "repo": "nexu-io/opengame",
+   "stars": 6910,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "sous-labs/songe": {
+   "repo": "sous-labs/songe",
+   "stars": 1336,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "gufo-org/gufo": {
+   "repo": "gufo-org/gufo",
+   "stars": 1569,
+   "updated": "2026-12-14",
+   "license": "MIT"
+  },
+  "sai2fast/zword": {
+   "repo": "sai2fast/zword",
+   "stars": 2980,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "tarpetos/mimvox": {
+   "repo": "tarpetos/mimvox",
+   "stars": 2435,
+   "updated": "2026-12-15",
+   "license": "Required Notice (source-available)"
+  },
+  "Tencent/WePocketModel": {
+   "repo": "Tencent/WePocketModel",
+   "stars": 1294,
+   "updated": "2026-12-11",
+   "license": "Apache-2.0"
+  },
+  "wuyoscar/AISafetyHot": {
+   "repo": "wuyoscar/AISafetyHot",
+   "stars": 2044,
+   "updated": "2026-12-15",
+   "license": "CC-BY-NC-4.0"
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+   "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "hf",
+   "kind": "model",
+   "likes": 1996,
+   "downloads": 0,
+   "updated": "2026-12-14",
+   "license": "mit",
+   "error": null
+  },
+  "Cloudflare/clef-2": {
+   "repo": "Cloudflare/clef-2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 327,
+   "downloads": 1537,
+   "updated": "2026-12-11",
+   "license": "apache-2.0",
    "error": null
   }
  }

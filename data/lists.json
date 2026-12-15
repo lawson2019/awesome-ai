@@ -2235,5 +2235,25 @@
   "notes": "以英文为主，版本迭代快。",
   "alt": [],
   "scene": "学习与教学"
+ },
+ {
+  "id": "aisafetyhot",
+  "name": "AI Safety HOT",
+  "zh": "AI 安全每日情报站",
+  "repo": "wuyoscar/AISafetyHot",
+  "type": "清单",
+  "sub": "垂直清单",
+  "summary": "每天聚合 AI 安全新闻、论文与真实事件（越狱、提示注入、对齐、评测、治理），提供网站、日报、RSS，以及 MCP server 和 4 个 Agent skill，可直接接进检索与监控流程。",
+  "tags": [
+   "AI 安全",
+   "日报",
+   "MCP",
+   "RSS"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "仓库文本 CC BY-NC 4.0，商用要另谈；内容以聚合 + 导读为主，结论要回到论文或事件原文核对；MCP 与站点走公网，内网要自己镜像；中文条目为主，英文来源覆盖相对少。",
+  "alt": [],
+  "scene": "研究与分析"
  }
 ]

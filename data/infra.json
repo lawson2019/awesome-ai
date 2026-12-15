@@ -2784,5 +2784,71 @@
    "sgl-project/sglang"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "songe",
+  "name": "Songe",
+  "zh": "闲置显卡上训自己的模型",
+  "repo": "sous-labs/songe",
+  "type": "推理与训练",
+  "sub": "微调与对齐",
+  "summary": "夹在 Agent 与本地模型之间的 OpenAI 兼容代理：记录真实对话，在显卡空闲时给本地模型训 LoRA，把当晚的用法沉淀成适配器，第二天直接生效。",
+  "tags": [
+   "LoRA",
+   "本地训练",
+   "OpenAI 兼容",
+   "闲置算力"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；需要 NVIDIA GPU 和已跑起来的本地模型服务，训的是 LoRA 适配器不是全参；Frontier 蒸馏默认关闭，开启后会把对话发给外部模型并计费，有夜间预算与密钥脱敏；冷启动对话量少时几乎学不到东西，效果取决于你实际怎么用。",
+  "alt": [
+   "h2oai/h2o-llmstudio"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "gufo",
+  "name": "Gufo",
+  "zh": "Strix Halo 专用推理引擎",
+  "repo": "gufo-org/gufo",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "只服务 AMD Strix Halo（Ryzen AI MAX+ 395 / Radeon 8060S）的单机推理引擎：一个二进制起文本、嵌入、语音、图像、视频模型，走 OpenAI 兼容 API，并为编码 Agent 的长对话做缓存。",
+  "tags": [
+   "AMD",
+   "Strix Halo",
+   "统一内存",
+   "OpenAI 兼容"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；只支持 gfx1151 这一颗芯片，NVIDIA / Apple Silicon 用不了；每个用途只挂一个模型，多模型要自己换；Linux 是主要验证平台，Windows 为原生支持但验证较少；模型权重许可见 docs/models，Qwen 等各有自己的条款。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "free-claude-code",
+  "name": "Free Claude Code",
+  "zh": "多 harness 多模型路由",
+  "repo": "Alishahryar1/free-claude-code",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "把 12 种编码 harness（Claude Code、Codex、Cline、Aider、Grok Build 等）接到 61 家 provider 的路由层：保留原生流式、工具调用和交错思考，同时对外暴露 Anthropic / OpenAI / Gemini 三套 API。",
+  "tags": [
+   "路由",
+   "编码 Agent",
+   "多模型",
+   "AGPL"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "AGPL-3.0；「免费额度」来自各家 provider 的试用或免费层，配额与条款随时会变，商用前要逐家核对；与 Anthropic 无隶属关系，Claude / Claude Code 是 Anthropic 商标；要 Python 3.14 + uv，部分 harness 仍要装原 CLI 并登录一次。",
+  "alt": [
+   "berriai/litellm"
+  ],
+  "scene": "编程开发"
  }
 ]
