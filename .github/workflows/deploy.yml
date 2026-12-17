@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 1 * * *"   # 每天 09:00（北京时间）重抓 star、写快照
+    - cron: "0 19 * * *"   # 每天 03:00（北京时间）重抓 star、写快照：避开 09:00 的「每日 AI 项目收录」任务，避免与人工/智能体提交在 main 上打架
   workflow_dispatch:
 
 permissions:
@@ -39,12 +39,13 @@ jobs:
           key: logos-v1
 
       - name: Fetch repo metadata
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
-        timeout-minutes: 6
+        timeout-minutes: 18
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/fetch_meta.py
+          META_WORKERS: "16"
+        run: python scripts/fetch_meta.py 2>&1 | tee /tmp/gh-fetch.log; tail -3 /tmp/gh-fetch.log >> "$GITHUB_STEP_SUMMARY" || true
 
       - name: Fetch HF metadata
         continue-on-error: true
@@ -134,6 +135,7 @@ jobs:
             echo "no data change"
           else
             git commit -m "chore: 每日 star 快照 [skip ci]"
+            git pull --rebase origin main
             git push
           fi
 
