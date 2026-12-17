@@ -1723,15 +1723,17 @@
   "repo": "0xShug0/audio.cpp",
   "type": "推理与训练",
   "sub": "推理引擎",
-  "summary": "基于 ggml 的 C++ 音频模型推理框架，共享原生运行时跑 100+ 音频模型，免去多 Conda 环境。",
+  "summary": "基于 ggml 的 C++ 音频推理框架，共享原生运行时跑 171 个模型家族（268+ 变体）：TTS、语音识别、音乐生成、声音克隆、变声与分离，一条 CLI + 本地服务跨 Windows / Linux / macOS，支持 CPU、CUDA、ROCm、Vulkan、Metal、WebGPU。",
   "tags": [
    "音频推理",
    "ggml",
-   "原生运行时"
+   "原生运行时",
+   "TTS",
+   "ASR"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只覆盖音频类模型，文本/视觉模型不在范围；新模型接入需补算子与架构适配。",
+  "notes": "只覆盖音频类模型，文本/视觉模型不在范围；新模型接入需补算子与架构适配；模型权重各自沿用原发布许可（docs/model_licenses.md 逐家族标注能否商用），与 audio.cpp 自身的 Apache-2.0 分开；Windows CUDA 包要把 cudart 解压到二进制同目录；HIP / ANE / 部分 WebGPU 路径仍是实验。",
   "alt": [
    "Michael-A-Kuykendall/shimmy",
    "ggml-org/whisper.cpp"
@@ -2850,5 +2852,48 @@
    "berriai/litellm"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "all-uncensored-ai",
+  "name": "All Uncensored AI",
+  "zh": "本地模型装机助手",
+  "repo": "51bodila/all-uncensored-ai",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "uai 一条命令装好本地模型：读 GPU / 内存 / 磁盘挑出能塞下的最强开源权重（去审查版或原版），装好 Ollama 并按剩余内存把上下文调到 8K–64K，再跑速度与拒答自测。",
+  "tags": [
+   "本地模型",
+   "硬件适配",
+   "Ollama",
+   "去审查"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；实测只覆盖 RTX 3060 12GB + Windows 11，Mac / Linux / 手机没实测；模型榜来自 UGI、NatInt 等社区评分，不是统一官方评测；去审查模型各有自己的许可与用途限制；部分大权重拆成多文件，要 llama.cpp 起，Ollama 下不了。",
+  "alt": [
+   "AlexsJones/llmfit",
+   "ollama/ollama"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "keystone",
+  "name": "Keystone",
+  "zh": "UniFi Protect 本地 AI 替代",
+  "repo": "seeARMS/keystone",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "把 UniFi Protect 的 AI Key / AI Port 换成自己电脑上的开源模型：让 Protect 像接官方硬件一样接入虚拟 AI Key，提供自然语言与以图搜索、事件文字描述、人脸与车牌识别、第三方 ONVIF 摄像头智能检测和语音转写。",
+  "tags": [
+   "本地推理",
+   "视频监控",
+   "Home Assistant",
+   "隐私"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；社区非官方项目，只测过 Protect 7.3.74 / 7.4.112 / 7.4.114，升级可能失效；事件描述要自备 Ollama 或视觉模型 API，人脸、车牌、转写默认关；CPU 只够做搜索，多路摄像头要 GPU；要在 Protect 里「接纳」虚拟设备，端口与网络按文档放行。",
+  "alt": [],
+  "scene": "工作与生活"
  }
 ]

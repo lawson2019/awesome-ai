@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16",
- "count": 1749,
+ "generated_at": "2026-12-17",
+ "count": 1773,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -10820,6 +10820,166 @@
    "downloads": 1537,
    "updated": "2026-12-11",
    "license": "apache-2.0",
+   "error": null
+  },
+  "walidboulanouar/freefall": {
+   "repo": "walidboulanouar/freefall",
+   "stars": 18485,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "lymvista/DeskDive": {
+   "repo": "lymvista/DeskDive",
+   "stars": 1169,
+   "updated": "2026-12-17",
+   "license": "Apache-2.0"
+  },
+  "51bodila/all-uncensored-ai": {
+   "repo": "51bodila/all-uncensored-ai",
+   "stars": 7167,
+   "updated": "2026-12-14",
+   "license": "MIT"
+  },
+  "seeARMS/keystone": {
+   "repo": "seeARMS/keystone",
+   "stars": 1575,
+   "updated": "2026-12-16",
+   "license": "Apache-2.0"
+  },
+  "erkamyaman/sleepytoken": {
+   "repo": "erkamyaman/sleepytoken",
+   "stars": 2036,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "ibelick/skills": {
+   "repo": "ibelick/skills",
+   "stars": 3429,
+   "updated": "2026-12-11",
+   "license": "MIT"
+  },
+  "xikhar/pixelcore": {
+   "repo": "xikhar/pixelcore",
+   "stars": 3095,
+   "updated": "2026-12-05",
+   "license": "MIT"
+  },
+  "doorlessai/explainer-video": {
+   "repo": "doorlessai/explainer-video",
+   "stars": 2703,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "mikutyan4/P-Accept": {
+   "repo": "mikutyan4/P-Accept",
+   "stars": 1241,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "EL4CTEO/rust-blender-mcp": {
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "stars": 1550,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "NVlabs/nanolize": {
+   "repo": "NVlabs/nanolize",
+   "stars": 1393,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "QwinkleTee/fastsh": {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 2517,
+   "updated": "2026-12-14",
+   "license": "MIT"
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+   "repo": "sarvarbekabdupattoyev/dictator-win",
+   "stars": 1295,
+   "updated": "2026-12-07",
+   "license": "Apache-2.0"
+  },
+  "sherwinvishesh/clara": {
+   "repo": "sherwinvishesh/clara",
+   "stars": 1053,
+   "updated": "2026-12-13",
+   "license": "Apache-2.0"
+  },
+  "MiniMax-AI/minimax-code": {
+   "repo": "MiniMax-AI/minimax-code",
+   "stars": 3690,
+   "updated": "2026-12-12",
+   "license": "MIT"
+  },
+  "future-agi/omega": {
+   "repo": "future-agi/omega",
+   "stars": 1466,
+   "updated": "2026-12-16",
+   "license": "Apache-2.0"
+  },
+  "Gradiated/grad": {
+   "repo": "Gradiated/grad",
+   "stars": 1332,
+   "updated": "2026-12-17",
+   "license": "MIT"
+  },
+  "NebuSec/ArtexPot": {
+   "repo": "NebuSec/ArtexPot",
+   "stars": 1544,
+   "updated": "2026-12-01",
+   "license": "PolyForm Noncommercial 1.0.0"
+  },
+  "shiyu-coder/Kronos": {
+   "repo": "shiyu-coder/Kronos",
+   "stars": 49758,
+   "updated": "2026-04-13",
+   "license": "MIT"
+  },
+  "gogoymh/ontology-anything": {
+   "repo": "gogoymh/ontology-anything",
+   "stars": 1088,
+   "updated": "2026-12-17",
+   "license": "Apache-2.0"
+  },
+  "SteelmanLabs/Dexter-1-0.8B": {
+   "repo": "SteelmanLabs/Dexter-1-0.8B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 569,
+   "downloads": 2962,
+   "updated": "2026-12-11",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "weightspacelabs/theta-3B": {
+   "repo": "weightspacelabs/theta-3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 568,
+   "downloads": 4538,
+   "updated": "2026-12-16",
+   "license": "mit",
+   "error": null
+  },
+  "ukisai/Swift-Qwen4-35B-A3B": {
+   "repo": "ukisai/Swift-Qwen4-35B-A3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 632,
+   "downloads": 4901,
+   "updated": "2026-12-11",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "facebook/grog3d": {
+   "repo": "facebook/grog3d",
+   "source": "hf",
+   "kind": "model",
+   "likes": 462,
+   "downloads": 862,
+   "updated": "2026-12-11",
+   "license": "fair-noncommercial-research-license",
    "error": null
   }
  }

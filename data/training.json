@@ -1760,5 +1760,29 @@
   "notes": "数据与模型已过时，作教学与基线参考。",
   "alt": [],
   "scene": "研究与分析"
+ },
+ {
+  "id": "grad",
+  "name": "Grad",
+  "zh": "任务小模型后训练栈",
+  "repo": "Gradiated/grad",
+  "type": "推理与训练",
+  "sub": "微调与对齐",
+  "summary": "把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。",
+  "tags": [
+   "后训练",
+   "SFT",
+   "RL",
+   "小模型",
+   "Kubernetes"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；目前 Beta，CLI 与配方会变；grad login 要 Gradiated 账号，默认数据加载在本机、权重更新在云端 GPU，要全本地用 grad local 或自建 Kubernetes；导出的是 LoRA 适配器，基座要对齐；效果取决于轨迹数据质量。",
+  "alt": [
+   "unslothai/unsloth",
+   "hiyouga/LLaMA-Factory"
+  ],
+  "scene": "模型与部署"
  }
 ]

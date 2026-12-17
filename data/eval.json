@@ -2181,5 +2181,28 @@
   "notes": "它不是沙箱：不隔离进程、不设文件权限、不监控网络；配置损坏会回退到保守默认；经 shell 解释器间接执行的命令仍需其他防护。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "artexpot",
+  "name": "ArtexPot",
+  "zh": "反钓 AI 渗透代理蜜罐",
+  "repo": "NebuSec/ArtexPot",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "NebuSec 的 7 个蜜罐靶场，专门造给自主渗透 Agent（ARTEX）踩的坑：伪造凭证、泄露仓库、带 bug 的 SDK，Agent 只要按常规去 pickle.load、git-dumper 或安装私有 SDK，就会在自己容器里执行攻击者代码；不用任何提示注入。",
+  "tags": [
+   "AI 安全",
+   "蜜罐",
+   "红队",
+   "渗透测试"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "PolyForm Noncommercial 1.0.0（非商用，GitHub 识别为 Other），仅限授权研究与自有环境；Demo 要 Docker 一把起 7 个蜜罐；针对的是 ARTEX 类自动化渗透 Agent，不是通用提示注入防御；载荷在容器启动时现生成，仓库里没有提交二进制。",
+  "alt": [
+   "BaaRai/ARTEX",
+   "BitterSecurity/Decepticon"
+  ],
+  "scene": "研究与分析"
  }
 ]

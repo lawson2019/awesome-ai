@@ -2240,5 +2240,53 @@
    "firecrawl/firecrawl"
   ],
   "scene": "数据与自动化"
+ },
+ {
+  "id": "freefall",
+  "name": "Freefall",
+  "zh": "语音屏幕桌面代理",
+  "repo": "walidboulanouar/freefall",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "面向 macOS 的语音 + 屏幕代理：你一边说它一边看屏幕并直接操作鼠标键盘，可接 OpenAI、Anthropic、Gemini、OpenRouter 或本地 Ollama 等任意模型，带风险确认安全门与本地 MCP server。",
+  "tags": [
+   "电脑操作",
+   "语音交互",
+   "macOS",
+   "MCP",
+   "开源替代"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；主程序要 macOS 14+，Windows / Linux 仍是 preview 且安装包未签名，首次打开要手动放行；截屏与语音会发给所选模型商，敏感屏幕请切本地模型或 Guide 模式；Esc 两次或碰键鼠会立刻暂停；MCP 只绑 127.0.0.1 且要 bearer token。",
+  "alt": [
+   "trycua/cua",
+   "google-gemini/computer-use-preview"
+  ],
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "deskdive",
+  "name": "DeskDive",
+  "zh": "Rust 跨平台桌面操作代理",
+  "repo": "lymvista/DeskDive",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "16.3 MB 的 Rust 原生桌面操作代理，对标 OpenAI Skydive：本地截屏与点击延迟在毫秒级，带模型绕不过的本地确认门与紧急停止；planner 可接 DeepSeek、Gemini 4 Live、Ollama 或任意 OpenAI 兼容端点，本地 GPU 还能挂 Dexter-1-0.8B 指针模型，并自带给 Claude Code / Codex / Cursor 用的 MCP stdio server。",
+  "tags": [
+   "电脑操作",
+   "Rust",
+   "跨平台",
+   "MCP",
+   "开源替代"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT OR Apache-2.0（双许可，GitHub 识别为 Apache-2.0）；Wayland 支持仍在开发，Linux 推荐 X11（KDE Plasma 要给 KWin 权限）；本地 Dexter 指针与 VLX 校验要自配 CUDA worker 与权重；延迟、12/12 准确率与 Skydive 对比都是作者 2026-12 的自测；安装脚本会写 PATH 与桌面项。",
+  "alt": [
+   "walidboulanouar/freefall",
+   "trycua/cua"
+  ],
+  "scene": "数据与自动化"
  }
 ]

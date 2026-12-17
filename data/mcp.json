@@ -3069,5 +3069,74 @@
    "bethington/ghidra-mcp"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "rust-blender-mcp",
+  "name": "Rust Blender MCP",
+  "zh": "Rust 版 Blender MCP",
+  "repo": "EL4CTEO/rust-blender-mcp",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "用 Rust 重写的 Blender MCP：21 个带类型的工具覆盖建模、材质、UV、烘焙、动画、渲染与导出，一次批量调用最多 200 个且全成全败，每次修改都是一个可回滚的 undo 事务，还能把多角度视图渲成一张图给模型看。",
+  "tags": [
+   "MCP",
+   "Blender",
+   "Rust",
+   "3D 建模"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；需 Blender 4.2+，安装时会把同版本桥接扩展装进 Blender；Python 执行默认 guarded，可用 --exec off 全关；Sketchfab 与 Poly Pizza 要自备 Key；「30x 快」是作者对 mcp-for-blender 2.4.1 在 Windows 11 + Blender 5.3 的自测，换环境要复测。",
+  "alt": [
+   "ahujasid/mcp-for-blender",
+   "CoplayDev/unity-mcp"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "nanolize",
+  "name": "nanolize",
+  "zh": "仓库瘦身代理",
+  "repo": "NVlabs/nanolize",
+  "type": "工具与协议",
+  "sub": "MCP 开发与生态",
+  "summary": "NVIDIA Labs 的仓库瘦身工具：装好后对编码 Agent 说一句 nanolize 加仓库名，Agent 就按它的流程把仓库重写成行为等价、Token 更省的 nano 版；提供 Claude Code / Codex 插件和 nanolize serve 的 MCP server。",
+  "tags": [
+   "MCP",
+   "编码 Agent",
+   "代码瘦身",
+   "NVIDIA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；要 Python 3.11+、Git 和一个已登录的编码 Agent，Claude Code / Gemini runner 还要 bubblewrap；重写靠 Agent 跑，原有测试必须能跑才能验等价；官方 23 个仓库 1318 项检查全过，但复杂仓库仍要人复核；整个过程会消耗 Agent 的 token 与时间。",
+  "alt": [
+   "mksglu/context-mode",
+   "vercel-labs/skills"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "fastsh",
+  "name": "fastsh",
+  "zh": "Windows Agent 加速壳",
+  "repo": "QwinkleTee/fastsh",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "给 Windows 上的编码 Agent 用的常驻命令壳：单 exe，59 个内置命令在进程内直接跑并带 64MB 缓存，一次批量收 10–15 条命令，外部命令结束立刻回收管道，消掉 PowerShell 冷启动与 25–60 秒 EOF 挂起；也内置 MCP server 与网页蒸馏。",
+  "tags": [
+   "Windows",
+   "Shell",
+   "MCP",
+   "编码 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；只支持 Windows 10/11 x64；加速倍数与 48% API 省钱是作者在 22 项检查与 django 仓库上的自测；会把 150KB 级网页 / 日志压成 9KB 内的结构图，细节可能丢；安装脚本可预览可撤销，但会改 PATH 和终端集成。",
+  "alt": [
+   "wonderwhy-er/DesktopCommanderMCP",
+   "mksglu/context-mode"
+  ],
+  "scene": "编程开发"
  }
 ]

@@ -2388,5 +2388,108 @@
    "obra/superpowers"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "ibelick-skills",
+  "name": "ibelick Skills",
+  "zh": "UI 设计与还原技能包",
+  "repo": "ibelick/skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "前端设计师 ibelick 的 Agent Skills 合集，15 个技能覆盖从站点 / 图片提取设计品味、UI 细修、可访问性与动效性能审计，到给软件拍产品片、套设备外框和做组件画布。",
+  "tags": [
+   "Agent Skill",
+   "UI 设计",
+   "前端",
+   "设计还原"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；用 npx skills add ibelick/skills 安装，部分技能互相依赖（refine-taste 要先 extract-taste）；偏视觉与前端工作流，不写业务逻辑；产出质量取决于所接 Agent 的代码与截图能力。",
+  "alt": [
+   "emilkowalski/skills",
+   "vercel-labs/agent-skills"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "pixelcore",
+  "name": "pixelcore",
+  "zh": "像素画游戏生成技能",
+  "repo": "xikhar/pixelcore",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "让编码 Agent 画出有光照、有分层、会动的像素画：技能自带 146 个零依赖 WebGL2 模块组成的渲染引擎，用深度平面、材质和光源算子逐帧合成，产出游戏、无缝循环、角色表、海报或 UI。",
+  "tags": [
+   "Agent Skill",
+   "像素画",
+   "游戏",
+   "WebGL2"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；靠 Agent 写脚本跑 Node 与无头浏览器，不是图集拼贴；每帧由引擎重算光照并吸附到调色板，换风格要改参数；动画和复杂场景要多轮迭代，会花不少 token；需自备浏览器与录制依赖。",
+  "alt": [
+   "obra/superpowers",
+   "anthropics/skills"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "explainer-video",
+  "name": "Explainer Video",
+  "zh": "解说视频代码模板库",
+  "repo": "doorlessai/explainer-video",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给编码 Agent 用的解说视频技能：132 个确定性的 Three.js / WebGL / Canvas 模板复刻 Vox、Kurzgesagt、3Blue1Brown 等 100 多个 YouTube 频道风格，本地无头 Chromium 渲染 1080p MP4，FFmpeg 混音加字幕，不花视频模型 API 钱。",
+  "tags": [
+   "Agent Skill",
+   "Three.js",
+   "解说视频",
+   "程序化渲染"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "MIT；要 npm install，并依赖 FFmpeg、无头 Chromium 和 edge-tts，首次装环境较重；模板是程序化生成的风格仿作，复杂镜头要自己改代码；复刻的是风格不是频道内容，商用注意素材与商标。",
+  "alt": [
+   "remotion-dev/remotion",
+   "heygen-com/hyperframes"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "代码生成视频"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "p-accept",
+  "name": "P-Accept",
+  "zh": "论文录用概率评估技能",
+  "repo": "mikutyan4/P-Accept",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给 AI 论文估录用概率的 Agent Skill：把稿件盲评成匿名槽位，与 36 个顶会、55,787 篇已录用论文里同领域的 10 篇对照，按 6 个维度做双向辩论打分，再判断是否进入 Best Paper / Oral 档，输出 PDF 评审报告。",
+  "tags": [
+   "Agent Skill",
+   "论文评审",
+   "录用预测",
+   "学术"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "MIT；要自备能调用的强模型（Codex / OpenAI / Gemini / Claude / Ollama），全程消耗不少 token；是统计对照不是官方评审，不能保证结果；预设会议目录只含公开元数据，冷门会议要自配标准；生成 PDF 要另装依赖。",
+  "alt": [
+   "google-research/paper-orchestra",
+   "Future-House/paper-qa"
+  ],
+  "scene": "研究与分析"
  }
 ]

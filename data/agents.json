@@ -4995,5 +4995,101 @@
   "notes": "Apache-2.0；要 Node.js 22.18+，Agent 本身仍要自备 CLI 与模型额度；模板是起步脚手架，复杂玩法要落到 Unity / Unreal 工程里改；各发布渠道要单独申请开发者资质，试玩广告平台的审核标准差异很大。",
   "alt": [],
   "scene": "内容创作"
+ },
+ {
+  "id": "dictator-win",
+  "name": "Dictator for Windows",
+  "zh": "Windows 桌面代理",
+  "repo": "sarvarbekabdupattoyev/dictator-win",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "把 Hermes Agent 包成 Windows 桌面助手的开源客户端：用 UI Automation 管桌面应用与 Chrome、读 Outlook 日历、按计划或通过 Telegram 机器人下达任务，配 Hindsight + PostgreSQL 的 Deep Memory 记住长期事实，可本机跑或 Docker 隔离。",
+  "tags": [
+   "Windows",
+   "桌面 Agent",
+   "Telegram",
+   "本地记忆",
+   "Hermes"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；Windows 10 1809+ 64 位，安装包约 4MB 但会联网装 Python 3.12、Hermes、Whisper、Ollama 等，要 5–20 分钟；是 Telegram 版 Dictator（macOS）的独立移植，非官方；用云模型时记忆抽取会把对话片段发出去；Docker 隔离模式要 Docker Desktop。",
+  "alt": [
+   "NousResearch/hermes-agent",
+   "hindsightai/hindsight"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "clara",
+  "name": "Clara",
+  "zh": "编码 Agent 项目看板",
+  "repo": "sherwinvishesh/clara",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "给用编码 Agent 的软件团队做的项目管理板：看板是仓库里 .clara/ 目录下的 Markdown，人和 Agent 都通过 CLI、网页或 19 个 MCP 工具领单，Agent 各占一个 git worktree 干活、交回评审；旁边还有一棵把笔记、工单与代码串起来的项目知识图谱。",
+  "tags": [
+   "项目管理",
+   "编码 Agent",
+   "MCP",
+   "Markdown",
+   "工作树"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；要 Node 22+；无服务器、无数据库、无遥测，网页看板只监听 127.0.0.1；Agent 不能自己改完成状态或指定评审人，要人批准；一次配置支持 7 种编码 Agent；工单与历史都在 git 里合并，记得配好分支保护。",
+  "alt": [
+   "paperclipai/paperclip",
+   "stablyai/orca"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "minimax-code",
+  "name": "MiniMax Code",
+  "zh": "终端编码 Agent 与本地运行时",
+  "repo": "MiniMax-AI/minimax-code",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "MiniMax 开源的终端编码 Agent 与本地运行时 mcode：交互式 TUI、无头 CLI、TypeScript / Python SDK 与 ACP 服务器共用一套会话存储，默认用 QuickJS 做程序化工具调用（run_code），并开源了长程协调者 Bunny（子 Agent、24 小时后台任务、多工作线与产物库）。",
+  "tags": [
+   "编码 Agent",
+   "Harness",
+   "CLI",
+   "ACP",
+   "开源"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT（第一方代码；third_party/pi-mono 与 sandbox-runtime 按原许可，见 LICENSE-STATUS.md）；一键安装脚本会自备 Node 运行时，Alpine / musl Linux 不支持；要 MiniMax 账号（国内 / 国际区）或有额度的 BYOK（OpenAI / Anthropic / Gemini 等协议）；Bunny 协调者与 /space 等仍是 Preview；官方技术报告里「同 Token 更省、基准第一」是自家 230 任务口径。",
+  "alt": [
+   "openai/codex",
+   "google-gemini/gemini-cli"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "omega",
+  "name": "Omega",
+  "zh": "长时运行多 Agent 框架",
+  "repo": "future-agi/omega",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "Future AGI 的 TypeScript Agent 运行时：在自家 Node 进程里跑单个 Agent 到多 Agent 团队（defineCrew、弹性编组、结构化辩论、共享预算与实时干预），支持持续数天到数周的长时任务（持久化工作流与租约），配 CLI / TUI、本地 Studio、Docker 栈与 Python 客户端 omega-client。",
+  "tags": [
+   "Agent 框架",
+   "多智能体",
+   "TypeScript",
+   "长时任务",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；核心运行时是 TypeScript（Node.js ≥22.18），Python 只能通过 omega-client 调 omega serve；CLI / TUI 默认发匿名使用事件和脱敏崩溃报告（可关），CI 里不发；Linux 上聊天 shell 沙箱要非特权 user namespaces（Ubuntu 23.10+ 默认限制，要调内核参数）；macOS 没 CI；基准与 harness 对比是自家口径。",
+  "alt": [
+   "langchain-ai/langgraph",
+   "crewAIInc/crewAI"
+  ],
+  "scene": "编程开发"
  }
 ]
