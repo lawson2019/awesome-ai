@@ -655,7 +655,7 @@
    "source": "hf",
    "kind": "model",
    "likes": 1216,
-   "downloads": 142825,
+   "downloads": 144125,
    "updated": "2026-11-09",
    "license": "apache-2.0",
    "error": null
@@ -974,7 +974,7 @@
    "repo": "Qwen/Qwen3.8-Flash-Next",
    "source": "hf",
    "kind": "model",
-   "likes": 7499,
+   "likes": 7500,
    "downloads": 353418,
    "updated": "2026-11-07",
    "license": "other",
