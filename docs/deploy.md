@@ -11,7 +11,7 @@
    - 日期统一按北京时间（`today_cn()`），UTC 跑批不会把 `generated_at` 写慢一天。
 2. `scripts/build.py` 生成 `dist/`（纯静态 HTML + 一份 JSON 索引，无前端框架、无打包器）。
 3. 构建期把本仓库真实 star 数写进产物页头（取不到就保持「STAR」文案，不伪造）。
-4. 回写 `data/meta.json` 与 `data/history.json`：`git pull --rebase origin main` 后再 push，失败不影响发布。
+4. 回写 `data/meta.json` 与 `data/history.json`：先把生成好的文件备份到 `/tmp`，`git fetch origin main && git reset --hard origin/main` 后把新数据覆盖回来再 commit + push（最多试 3 次）；这样并发期间 `main` 被推进也不会因 rebase 冲突丢失快照。失败不影响发布。
 5. 发布：拉下 `gh-pages` 历史、换成新 `dist/` 内容、普通 push（不用 force，`gh-pages` 会拦非快进）。
 
 ## 定时节奏
@@ -26,9 +26,9 @@
 
 ## 约定
 
-- 不要用 `GITHUB_TOKEN` 推送 `.github/workflows/*`：它只有 `contents: write`，没有 workflow 权限，`git push` 会被拒。
+- 不要用 `GITHUB_TOKEN` 推送 `.github/workflows/*`：它只有 `contents: write`，没有 workflow 权限，`git push` 会被拒（2026-12-17 实测：一次性 apply workflow 推送含 `deploy.yml` 的改动被拒，需把 workflow 文件改动改走 GitHub 连接器提交）。
 - 用 `GITHUB_TOKEN` 做出的提交**不会触发**新的 workflow 运行（防递归），源码落地后需要一次人类推送或手动 dispatch 才会重建。
-- 仅改 `.github/workflows/*` 的提交（例如新增一次性 apply-pack workflow）目前实测不会触发任何运行，内容落地请直接把一次性步骤挂进 `deploy.yml`，再用一条非 workflow 文件（如本文件）的普通提交触发构建。
+- 只改 `.github/workflows/*` 的提交（连接器提交）2026-12-17 实测 **会** 触发 `build-and-deploy`（#113 由 `ci: speed up...` 触发并成功发布）；但不要依赖这一点——临时 apply workflow 的提交在另一分支，仍要用 `.build-trigger` 或普通文件提交确保构建被触发。
 - 不要往 `gh-pages` 手动提交：下次构建会整体覆盖。
 - 本地预览：`BASE_PATH= SITE_URL=http://localhost:8897 python3 scripts/build.py`，再 `python3 -m http.server 8897 --directory dist`。
 - 上线后自查：`curl -s https://lawson2019.github.io/awesome-ai/ -o /tmp/live.html -w '%{size_download}\n'`，首页应约 26 万字节，并含 `og:image`。
