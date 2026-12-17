@@ -745,7 +745,7 @@
    "source": "hf",
    "kind": "model",
    "likes": 826,
-   "downloads": 171584,
+   "downloads": 167270,
    "updated": "2026-03-17",
    "license": "apache-2.0",
    "error": null
@@ -924,7 +924,7 @@
    "repo": "facebook/sam3",
    "source": "hf",
    "kind": "model",
-   "likes": 8902,
+   "likes": 8904,
    "downloads": 1139636,
    "updated": "2025-11-20",
    "license": "other",
