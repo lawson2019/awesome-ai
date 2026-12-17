@@ -1,0 +1,31 @@
+name: cleanup-stale-branches
+
+on:
+  push:
+    paths:
+      - '.github/workflows/cleanup-stale-branches.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete stale temporary branches (keep main and gh-pages)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for b in apply-1212 apply-1213 apply-1214 apply-1215 apply-1216 deploy-1212 sync-v12-run; do
+            if git ls-remote --exit-code --heads "$URL" "refs/heads/$b" >/dev/null 2>&1; then
+              echo "deleting $b"
+              git push "$URL" --delete "$b"
+            else
+              echo "already gone: $b"
+            fi
+          done
