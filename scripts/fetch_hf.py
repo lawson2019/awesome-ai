@@ -7,6 +7,9 @@
 错误拼成模型路径（huggingface.co/<repo> 会 401/404）。
 
 只用标准库，便于在 GitHub Actions 里直接跑；单条失败不中断整体，失败项记 `error`。
+
+默认刷新全部 HF 条目（约 130 条，8 并发十几秒跑完）；抓取失败时保留上一次的有效值，
+不会用 null / error 覆盖已有数据。`--incremental` 只补缺失或带 error 的条目。
 """
 from __future__ import annotations
 
@@ -16,6 +19,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +27,11 @@ DATA = ROOT / "data"
 UA = "Mozilla/5.0 (compatible; awesome-ai-index/1.0)"
 TIMEOUT = 25
 RETRIES = 3
+CN_TZ = timezone(timedelta(hours=8))
+
+
+def today_cn() -> str:
+    return datetime.now(CN_TZ).strftime("%Y-%m-%d")
 
 
 def api(url: str) -> str:
@@ -89,20 +98,35 @@ def main() -> int:
         print("no hf entries", file=sys.stderr)
         return 0
 
+    incremental = "--incremental" in sys.argv
     meta_path = DATA / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     have = meta.get("repos", {})
-    missing = [r for r in repos if r not in have or have[r].get("source") != "hf" or have[r].get("error")]
-    print(f"hf repos={len(repos)} missing={len(missing)}", file=sys.stderr)
+    if incremental:
+        targets = [r for r in repos if r not in have or have[r].get("source") != "hf" or have[r].get("error")]
+    else:
+        targets = repos
+    print(f"hf repos={len(repos)} refresh={len(targets)} mode={'incremental' if incremental else 'all'}",
+          file=sys.stderr)
+    failed: list[str] = []
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for row in pool.map(fetch_one, missing):
-            have[row["repo"]] = row
-            print(f"{row['repo']} [{row.get('kind')}] {row.get('likes')} {row.get('downloads')} {row.get('error', '')}",
+        for row in pool.map(fetch_one, targets):
+            repo = row["repo"]
+            prev = have.get(repo)
+            if row.get("error") and isinstance(prev, dict) and not prev.get("error") and prev.get("likes") is not None:
+                # 抓取失败：保留上次有效值，不让一个 502 把 likes / downloads 清零
+                failed.append(repo)
+                continue
+            have[repo] = row
+            if row.get("error"):
+                failed.append(repo)
+            print(f"{repo} [{row.get('kind')}] {row.get('likes')} {row.get('downloads')} {row.get('error', '')}",
                   file=sys.stderr)
-    failed = [r for r in missing if have.get(r, {}).get("error")]
+    if failed:
+        print("failed:", ", ".join(failed[:20]), file=sys.stderr)
     meta["repos"] = have
     meta["count"] = len(have)
-    meta["generated_at"] = time.strftime("%Y-%m-%d")
+    meta["generated_at"] = today_cn()
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"done count={len(have)} failed={len(failed)}", file=sys.stderr)
     # 退出码保持 0：抓取失败不阻塞部署，构建会用上一次的 meta.json

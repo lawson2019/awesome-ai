@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_meta import DATA, fetch_one  # noqa: E402
+from fetch_meta import DATA, fetch_one, today_cn  # noqa: E402
 
 
 def main() -> int:
@@ -51,7 +51,7 @@ def main() -> int:
     still = [r for r in missing if have.get(r, {}).get("error")]
     meta["repos"] = have
     meta["count"] = len(have)
-    meta["generated_at"] = time.strftime("%Y-%m-%d")
+    meta["generated_at"] = today_cn()
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"done count={len(have)} failed={len(still)}", file=sys.stderr)
     if still:

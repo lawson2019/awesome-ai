@@ -204,11 +204,14 @@ awesome-ai/
 ├── assets/                # style.css、app.js、字体子集、像素图标
 ├── scripts/
 │   ├── taxonomy.py        # 8 类型 + 二级分类的唯一事实源
-│   ├── fetch_meta.py      # 抓 star / 最后提交 / 许可
+│   ├── fetch_meta.py      # 抓 star / 最后提交 / 许可（16 并发，失败保留旧值）
+│   ├── fetch_hf.py        # 全量刷新 HF likes / downloads / 许可
 │   ├── snapshot.py        # 每日 star 快照
 │   ├── fetch_logos.py     # 抓项目 logo
+│   ├── validate_data.py   # 数据校验
+│   ├── sync_docs.py       # 同步 README / about 的派生计数
 │   └── build.py           # 生成 dist/
-├── docs/                  # 文档、截图与变更记录
+├── docs/                  # 文档、截图与变更记录（daily-runbook.md 为每日收录手册）
 ├── growth/                # 场景选型内容与外部提交材料
 └── .github/workflows/     # 构建 + 每日抓取
 ```

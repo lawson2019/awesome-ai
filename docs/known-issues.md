@@ -55,3 +55,21 @@
 - 门槛本身不因个案下调：例外要逐条写明理由，不做静默放行。
 
 **状态更新（2026-12-05）**：HF likes 已升至 **665**（下载 3,773），超过 300 条门槛，**例外标记撤销**；条目 notes 已改为正常描述，历史处理保留在此，不再作为例外条目统计。
+
+## 5. 「每日 star 快照」长期零刷新与 HF 数据不更新（2026-12-17 已修复）
+
+**现象**：对比 12-10 至 12-17 的 `chore: 每日 star 快照 [skip ci]` 提交，除 12-13 一次手动运行外，其余每次 `data/meta.json` 都只改了 `generated_at` 一行，全部 1700+ 仓库的 star / 最后提交 / 许可零变化；HF 条目的 likes / downloads 自收录后也从未变过。
+
+**根因**：
+
+- `deploy.yml` 的 `Fetch repo metadata` 步骤设了 `timeout-minutes: 6`，而 `fetch_meta.py` 只有 4 并发，本地实测 40 个仓库 31 秒（1640 个约需 21 分钟）。步骤被 6 分钟超时静默截断（`continue-on-error: true`），脚本只在最后才写文件，于是整轮刷新被丢弃、一个字节也没落盘，job 仍显示成功。
+- `fetch_hf.py` 只抓 `missing`（缺失或带 error）的条目，已在库的 133 条 HF 记录永远不会刷新，与 `known-issues` 第 1 条承诺的「每日流程刷新 HF 元数据」不符。
+
+**修复（2026-12-17）**：
+
+- `fetch_meta.py` 默认 16 并发（`META_WORKERS` 可调）：2026-12-17 本地实测 80 个仓库 15.3 秒，全量 1640 个仓库 **302 秒（5 分 02 秒）**，1638 个成功、2 个历史 404（`alibaba/rtp-llm`、`predibase/lorax`，旧记录本来就是空 star）保持原样；相对上一份冻结的 `data/meta.json`，1494 个仓库的 star 有变化。`deploy.yml` 超时放宽到 18 分钟，并把失败摘要写进 job summary。
+- 抓取失败保留上一次有效记录（star 不写 null、许可不写 NOASSERTION、HF likes 不写 null），不再用一次 502 换掉整库数据。
+- `fetch_hf.py` 改为每次全量刷新（`--incremental` 才只补缺失），133 条约 9 秒。
+- 任务日期统一按北京时间（`today_cn()`）；GitHub Actions 定时从 01:00 UTC（09:00 北京）挪到 19:00 UTC（03:00 北京），避开 09:00 的每日收录任务在 `main` 上写冲突；回写快照前先 `git pull --rebase origin main`。
+- 新增 `scripts/sync_docs.py`：自动把 README / about 里的条目数、类型 / 二级 / 场景计数与 README 场景表同步为 `data/` 的真实值（`--check` 只检查）。
+- 完整操作手册见 `docs/daily-runbook.md`。
