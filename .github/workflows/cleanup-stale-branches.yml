@@ -17,15 +17,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set -eu
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          set -u
+          api="${GITHUB_API_URL:-https://api.github.com}/repos/${GITHUB_REPOSITORY}/git/refs/heads"
+          failed=0
           for b in apply-1212 apply-1213 apply-1214 apply-1215 apply-1216 deploy-1212 sync-v12-run; do
-            if git ls-remote --exit-code --heads "$URL" "refs/heads/$b" >/dev/null 2>&1; then
-              echo "deleting $b"
-              git push "$URL" --delete "$b"
-            else
-              echo "already gone: $b"
-            fi
+            echo "== $b"
+            code=$(curl -sS -o /tmp/resp.json -w '%{http_code}' -X DELETE \
+              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              "$api/$b")
+            echo "HTTP $code $(cat /tmp/resp.json)"
+            if [ "$code" != "204" ] && [ "$code" != "422" ]; then failed=1; fi
           done
+          exit $failed
