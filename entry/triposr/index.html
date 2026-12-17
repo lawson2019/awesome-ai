@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1773</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-17</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1773</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-18</div>
   </div>
 </header>
 
@@ -137,22 +137,22 @@
             <div class="cohort-row">
               <span class="cohort-name"><a href="/awesome-ai/entry/sam-3d-body-dinov3/">SAM 3D Body</a></span>
               <span class="cohort-bar"><i style="width:100.0%"></i></span>
-              <span class="cohort-val">3.3k</span>
+              <span class="cohort-val">3.4k</span>
             </div>
             <div class="cohort-row">
               <span class="cohort-name"><a href="/awesome-ai/entry/trellis2-4b/">TRELLIS.2-4B</a></span>
-              <span class="cohort-bar"><i style="width:49.5%"></i></span>
+              <span class="cohort-bar"><i style="width:48.8%"></i></span>
               <span class="cohort-val">1.7k</span>
             </div>
             <div class="cohort-row self">
               <span class="cohort-name">TripoSR</span>
-              <span class="cohort-bar"><i style="width:21.2%"></i></span>
+              <span class="cohort-bar"><i style="width:20.9%"></i></span>
               <span class="cohort-val">708</span>
             </div>
             <div class="cohort-row">
               <span class="cohort-name"><a href="/awesome-ai/entry/grog3d/">Grog3D</a></span>
-              <span class="cohort-bar"><i style="width:14.2%"></i></span>
-              <span class="cohort-val">474</span>
+              <span class="cohort-bar"><i style="width:14.4%"></i></span>
+              <span class="cohort-val">489</span>
             </div>
             <p class="cohort-note zh-only">
               同子分类 4 条，中位 <b>1.2k</b>；本品点赞高于 <b>25.0%</b> 的同类，同类型 37 条中高于 18.9%。样本仅本站收录，不代表整个生态。
@@ -173,7 +173,7 @@
    data-id="triposg"
    data-types='["\u751f\u6210\u5a92\u4f53"]' data-subs='[{"sub": "3D \u4e0e\u6570\u5b57\u4eba", "type": "\u751f\u6210\u5a92\u4f53"}]' data-scenes='["\u5185\u5bb9\u521b\u4f5c"]'
    data-fresh="0"
-   data-stars="2006" data-updated="2025-04-18"
+   data-stars="2017" data-updated="2025-04-18"
    data-name="triposg" data-s="triposg 整流流三维形状合成 大规模整流流模型做高保真三维形状合成，从单图或文本生成规整几何网格，权重开放可本地推理。 侧重几何形状生成，纹理与材质需后续环节补齐；背面与被遮挡结构由先验推测，细节随原图受限。 生成媒体 3d 与数字人 内容创作 vast-ai-research/triposg 三维形状 整流流 开源权重"
    data-hist="1">
   <div class="card-top">
@@ -200,7 +200,7 @@
    data-id="trellis"
    data-types='["\u751f\u6210\u5a92\u4f53"]' data-subs='[{"sub": "3D \u4e0e\u6570\u5b57\u4eba", "type": "\u751f\u6210\u5a92\u4f53"}]' data-scenes='["\u5185\u5bb9\u521b\u4f5c"]'
    data-fresh="0"
-   data-stars="14550" data-updated="2026-10-27"
+   data-stars="14597" data-updated="2026-10-27"
    data-name="trellis" data-s="trellis 结构化 3d 生成 微软 3d 资产生成模型，文本或图片驱动，统一结构化潜空间可解码为辐射场、3d 高斯与网格。 最大 2b 权重，单物体效果好于复杂场景；网格纹理与背面细节有缺失，局部编辑能力有限。 生成媒体 3d 与数字人 内容创作 microsoft/trellis 文生3d 图生3d 多格式输出"
    data-hist="0">
   <div class="card-top">
@@ -227,12 +227,39 @@
           <div class="cmp-group">
             <h3 class="cmp-title"><span data-i18n="entry.cmp.auto">同类其他 · 同子分类热门</span></h3>
             <div class="rel-grid">
-<div class="card-wrap" data-id="gaussian-splatting">
+<div class="card-wrap" data-id="sculta">
+<a class="card" href="/awesome-ai/entry/sculta/"
+   data-id="sculta"
+   data-types='["\u751f\u6210\u5a92\u4f53"]' data-subs='[{"sub": "3D \u4e0e\u6570\u5b57\u4eba", "type": "\u751f\u6210\u5a92\u4f53"}]' data-scenes='["\u5185\u5bb9\u521b\u4f5c"]'
+   data-fresh="1"
+   data-stars="31228" data-updated="2026-12-14"
+   data-name="sculta" data-s="sculta agent 原生 3d 建模引擎 约 1.7mb 的纯 rust 无头 3d 多面体建模引擎，专给 ai agent 用：cli、wasm、mcp 三种入口，用声明式 sculta-pipe 和语义选择器替代 bpy 脚本，自带零 gpu 预览渲染，可直接导出 glb。 gpl-3.0，商用分发前要确认传染范围；定位是 headless blender 的轻量替代，不做雕刻、动画和完整材质节点；官方 benchmark 是自家 12 模型集，复杂装配仍要实测；npm 包名是 sculta-3d，mcp 4 个工具约 900 token。 生成媒体 3d 与数字人 内容创作 wrong-nebula/sculta 3d 建模 纯 rust mcp wasm"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/wrong-nebula.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="1"/><rect x="1" y="6" width="6" height="1"/><rect x="1" y="2" width="1" height="4"/><rect x="6" y="2" width="1" height="4"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="5" width="4" height="1"/><rect x="5" y="4" width="1" height="1"/></svg><span data-cat="type" data-val="生成媒体">生成媒体</span></span>
+    <span class="cscene" data-cat="scene" data-val="内容创作">内容创作</span>
+  </div>
+  <h3>Sculta<small>Agent 原生 3D 建模引擎</small></h3>
+  <p class="summary">约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎，专给 AI Agent 用：CLI、WASM、MCP 三种入口，用声明式 Sculta-Pipe 和语义选择器替代 bpy 脚本，自带零 GPU 预览渲染，可直接导出 GLB。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="3D 与数字人">3D 与数字人</span><span class="tag">3D 建模</span><span class="tag">纯 Rust</span><span class="tag">MCP</span><span class="tag">WASM</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">31.2k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-14</span>
+    <span class="lic">GPL-3.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="sculta" aria-pressed="false"
+        aria-label="加入对比：Sculta" title="对比">＋</button>
+</div><div class="card-wrap" data-id="gaussian-splatting">
 <a class="card" href="/awesome-ai/entry/gaussian-splatting/"
    data-id="gaussian-splatting"
    data-types='["\u751f\u6210\u5a92\u4f53"]' data-subs='[{"sub": "3D \u4e0e\u6570\u5b57\u4eba", "type": "\u751f\u6210\u5a92\u4f53"}]' data-scenes='["\u5185\u5bb9\u521b\u4f5c"]'
    data-fresh="0"
-   data-stars="24716" data-updated="2024-10-30"
+   data-stars="24738" data-updated="2024-10-30"
    data-name="gaussian splatting" data-s="gaussian splatting 3d 高斯泼溅重建 用多视角照片重建实时可渲染的 3d 高斯场景，3dgs 的开山实现。 需要 colmap 与 nvidia gpu。 生成媒体 3d 与数字人 内容创作 graphdeco-inria/gaussian-splatting 3dgs 重建 实时渲染 nerf"
    data-hist="1">
   <div class="card-top">
@@ -254,33 +281,6 @@
 </a>
 <button class="cmp-toggle" type="button" data-cmp="gaussian-splatting" aria-pressed="false"
         aria-label="加入对比：Gaussian Splatting" title="对比">＋</button>
-</div><div class="card-wrap" data-id="sculta">
-<a class="card" href="/awesome-ai/entry/sculta/"
-   data-id="sculta"
-   data-types='["\u751f\u6210\u5a92\u4f53"]' data-subs='[{"sub": "3D \u4e0e\u6570\u5b57\u4eba", "type": "\u751f\u6210\u5a92\u4f53"}]' data-scenes='["\u5185\u5bb9\u521b\u4f5c"]'
-   data-fresh="1"
-   data-stars="23594" data-updated="2026-12-13"
-   data-name="sculta" data-s="sculta agent 原生 3d 建模引擎 约 1.7mb 的纯 rust 无头 3d 多面体建模引擎，专给 ai agent 用：cli、wasm、mcp 三种入口，用声明式 sculta-pipe 和语义选择器替代 bpy 脚本，自带零 gpu 预览渲染，可直接导出 glb。 gpl-3.0，商用分发前要确认传染范围；定位是 headless blender 的轻量替代，不做雕刻、动画和完整材质节点；官方 benchmark 是自家 12 模型集，复杂装配仍要实测；npm 包名是 sculta-3d，mcp 4 个工具约 900 token。 生成媒体 3d 与数字人 内容创作 wrong-nebula/sculta 3d 建模 纯 rust mcp wasm"
-   data-hist="0">
-  <div class="card-top">
-    <img class="logo-img" src="/awesome-ai/assets/logos/wrong-nebula.png" alt="" width="32" height="32" loading="lazy" decoding="async">
-    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="1"/><rect x="1" y="6" width="6" height="1"/><rect x="1" y="2" width="1" height="4"/><rect x="6" y="2" width="1" height="4"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="5" width="4" height="1"/><rect x="5" y="4" width="1" height="1"/></svg><span data-cat="type" data-val="生成媒体">生成媒体</span></span>
-    <span class="cscene" data-cat="scene" data-val="内容创作">内容创作</span>
-  </div>
-  <h3>Sculta<small>Agent 原生 3D 建模引擎</small></h3>
-  <p class="summary">约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎，专给 AI Agent 用：CLI、WASM、MCP 三种入口，用声明式 Sculta-Pipe 和语义选择器替代 bpy 脚本，自带零 GPU 预览渲染，可直接导出 GLB。</p>
-  <div class="tags"><span class="tag sub" data-cat="sub" data-val="3D 与数字人">3D 与数字人</span><span class="tag">3D 建模</span><span class="tag">纯 Rust</span><span class="tag">MCP</span><span class="tag">WASM</span></div>
-  <div class="card-foot">
-    <span class="metric" title="GitHub Star">
-      <span class="metric-ico" aria-hidden="true">★</span>
-      <span class="metric-num">23.6k</span>
-      <span class="metric-kind">stars</span>
-    </span>
-    <span class="date">2026-12-13</span>
-    <span class="lic">GPL-3.0</span>  </div>
-</a>
-<button class="cmp-toggle" type="button" data-cmp="sculta" aria-pressed="false"
-        aria-label="加入对比：Sculta" title="对比">＋</button>
 </div><div class="card-wrap" data-id="img2threejs">
 <a class="card" href="/awesome-ai/entry/img2threejs/"
    data-id="img2threejs"
@@ -345,7 +345,7 @@
         </div>
         <p class="spec-note">
           <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
-          <span>2026-12-17</span>
+          <span>2026-12-18</span>
         </p>
       </aside>
     </div>
@@ -356,7 +356,7 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-17　·　1773 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-18　·　1773 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
