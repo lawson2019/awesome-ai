@@ -5,274 +5,342 @@
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
    "source": "hf",
-   "likes": 22157,
-   "downloads": 5121847,
+   "kind": "model",
+   "likes": 21602,
+   "downloads": 3226837,
    "updated": "2026-11-07",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "deepseek-ai/DeepSeek-V4.1-Flash": {
    "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
    "source": "hf",
-   "likes": 5145,
-   "downloads": 726082,
+   "kind": "model",
+   "likes": 5073,
+   "downloads": 438741,
    "updated": "2026-10-16",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "moonshotai/Kimi-K3": {
    "repo": "moonshotai/Kimi-K3",
    "source": "hf",
-   "likes": 12043,
-   "downloads": 518423,
-   "updated": "2026-11-24",
-   "license": "other"
+   "kind": "model",
+   "likes": 11947,
+   "downloads": 358355,
+   "updated": "2026-12-01",
+   "license": "other",
+   "error": null
   },
   "Alibaba-NLP/Tongyi-DeepResearch-30B-A3B": {
    "repo": "Alibaba-NLP/Tongyi-DeepResearch-30B-A3B",
    "source": "hf",
-   "likes": 828,
-   "downloads": 9093,
+   "kind": "model",
+   "likes": 827,
+   "downloads": 82867,
    "updated": "2025-10-10",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Alibaba-NLP/gte-Qwen2-7B-instruct": {
    "repo": "Alibaba-NLP/gte-Qwen2-7B-instruct",
    "source": "hf",
-   "likes": 482,
-   "downloads": 7838,
+   "kind": "model",
+   "likes": 480,
+   "downloads": 4871,
    "updated": "2025-03-24",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "BAAI/bge-m3": {
    "repo": "BAAI/bge-m3",
    "source": "hf",
-   "likes": 4053,
-   "downloads": 37580814,
+   "kind": "model",
+   "likes": 3699,
+   "downloads": 33720640,
    "updated": "2024-07-03",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "BAAI/bge-reranker-v2-m3": {
    "repo": "BAAI/bge-reranker-v2-m3",
    "source": "hf",
-   "likes": 1331,
-   "downloads": 14300099,
+   "kind": "model",
+   "likes": 1260,
+   "downloads": 12814815,
    "updated": "2024-06-24",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "HuggingFaceTB/SmolVLM-Instruct": {
    "repo": "HuggingFaceTB/SmolVLM-Instruct",
    "source": "hf",
-   "likes": 603,
-   "downloads": 17106,
+   "kind": "model",
+   "likes": 602,
+   "downloads": 16308,
    "updated": "2026-11-13",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "HuggingFaceTB/SmolVLM2-256M-Video-Instruct": {
    "repo": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
    "source": "hf",
-   "likes": 452,
-   "downloads": 46473,
+   "kind": "model",
+   "likes": 282,
+   "downloads": 44126,
    "updated": "2026-11-13",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Kwai-Kolors/Kolors": {
    "repo": "Kwai-Kolors/Kolors",
    "source": "hf",
-   "likes": 884,
-   "downloads": 841,
+   "kind": "model",
+   "likes": 865,
+   "downloads": 821,
    "updated": "2024-07-12",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Lightricks/LTX-2.3": {
    "repo": "Lightricks/LTX-2.3",
    "source": "hf",
-   "likes": 2056,
-   "downloads": 951577,
+   "kind": "model",
+   "likes": 2062,
+   "downloads": 1236227,
    "updated": "2026-10-22",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "Lightricks/LTX-2.5": {
    "repo": "Lightricks/LTX-2.5",
    "source": "hf",
-   "likes": 14282,
-   "downloads": 3075785,
+   "kind": "model",
+   "likes": 16029,
+   "downloads": 3327061,
    "updated": "2026-11-26",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "LiquidAI/LFM2.5-8B-A1B": {
    "repo": "LiquidAI/LFM2.5-8B-A1B",
    "source": "hf",
-   "likes": 815,
-   "downloads": 17893,
+   "kind": "model",
+   "likes": 813,
+   "downloads": 26519,
    "updated": "2026-11-03",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "LiquidAI/LFM3-Omni-2B": {
    "repo": "LiquidAI/LFM3-Omni-2B",
    "source": "hf",
-   "likes": 687,
-   "downloads": 26322,
-   "updated": "2026-11-21",
-   "license": "other"
+   "kind": "model",
+   "likes": 580,
+   "downloads": 27557,
+   "updated": "2026-12-02",
+   "license": "other",
+   "error": null
   },
   "MiniMaxAI/MiniMax-M2.7": {
    "repo": "MiniMaxAI/MiniMax-M2.7",
    "source": "hf",
-   "likes": 1264,
-   "downloads": 156722,
+   "kind": "model",
+   "likes": 1250,
+   "downloads": 114726,
    "updated": "2026-10-26",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "Qwen/QwQ-32B": {
    "repo": "Qwen/QwQ-32B",
    "source": "hf",
-   "likes": 2974,
-   "downloads": 29219,
+   "kind": "model",
+   "likes": 2926,
+   "downloads": 30632,
    "updated": "2025-03-11",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Qwen/Qwen-Image-Edit": {
    "repo": "Qwen/Qwen-Image-Edit",
    "source": "hf",
-   "likes": 2598,
-   "downloads": 156680,
+   "kind": "model",
+   "likes": 2581,
+   "downloads": 130969,
    "updated": "2025-08-25",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Qwen/Qwen2.5-Omni-7B": {
    "repo": "Qwen/Qwen2.5-Omni-7B",
    "source": "hf",
-   "likes": 1981,
-   "downloads": 197884,
+   "kind": "model",
+   "likes": 1984,
+   "downloads": 131246,
    "updated": "2025-04-30",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "Qwen/Qwen3-Coder-480B-A35B-Instruct": {
    "repo": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
    "source": "hf",
-   "likes": 1397,
-   "downloads": 41319,
+   "kind": "model",
+   "likes": 1392,
+   "downloads": 49217,
    "updated": "2025-08-21",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Qwen/Qwen3-VL-8B-Instruct": {
    "repo": "Qwen/Qwen3-VL-8B-Instruct",
    "source": "hf",
-   "likes": 1285,
-   "downloads": 3963926,
+   "kind": "model",
+   "likes": 1248,
+   "downloads": 3105375,
    "updated": "2025-10-15",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Qwen/Qwen3.8-2.4T-A95B": {
    "repo": "Qwen/Qwen3.8-2.4T-A95B",
    "source": "hf",
-   "likes": 1431,
-   "downloads": 29384,
+   "kind": "model",
+   "likes": 1413,
+   "downloads": 27365,
    "updated": "2026-11-07",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "Wan-AI/Wan2.1-T2V-14B": {
    "repo": "Wan-AI/Wan2.1-T2V-14B",
    "source": "hf",
-   "likes": 1630,
-   "downloads": 128616,
+   "kind": "model",
+   "likes": 1607,
+   "downloads": 201522,
    "updated": "2025-03-12",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Wan-AI/Wan2.2-TI2V-5B": {
    "repo": "Wan-AI/Wan2.2-TI2V-5B",
    "source": "hf",
-   "likes": 1111,
-   "downloads": 19711,
+   "kind": "model",
+   "likes": 1207,
+   "downloads": 21129,
    "updated": "2025-08-07",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "allenai/Molmo-7B-D-0924": {
    "repo": "allenai/Molmo-7B-D-0924",
    "source": "hf",
-   "likes": 569,
-   "downloads": 14776,
+   "kind": "model",
+   "likes": 570,
+   "downloads": 11919,
    "updated": "2025-12-15",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "baidu/ERNIE-4.5-21B-A3B-Thinking": {
    "repo": "baidu/ERNIE-4.5-21B-A3B-Thinking",
    "source": "hf",
-   "likes": 798,
-   "downloads": 124848,
+   "kind": "model",
+   "likes": 745,
+   "downloads": 108892,
    "updated": "2025-11-26",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "black-forest-labs/FLUX.1-Kontext-dev": {
    "repo": "black-forest-labs/FLUX.1-Kontext-dev",
    "source": "hf",
-   "likes": 3005,
-   "downloads": 144101,
+   "kind": "model",
+   "likes": 2994,
+   "downloads": 113850,
    "updated": "2026-11-19",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "black-forest-labs/FLUX.1-dev": {
    "repo": "black-forest-labs/FLUX.1-dev",
    "source": "hf",
-   "likes": 16474,
-   "downloads": 374181,
+   "kind": "model",
+   "likes": 16291,
+   "downloads": 292405,
    "updated": "2026-11-19",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "black-forest-labs/FLUX.2-dev": {
    "repo": "black-forest-labs/FLUX.2-dev",
    "source": "hf",
-   "likes": 2638,
-   "downloads": 291579,
+   "kind": "model",
+   "likes": 2685,
+   "downloads": 310110,
    "updated": "2026-11-19",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "coqui/XTTS-v2": {
    "repo": "coqui/XTTS-v2",
    "source": "hf",
-   "likes": 4000,
-   "downloads": 4514839,
+   "kind": "model",
+   "likes": 3923,
+   "downloads": 4411936,
    "updated": "2023-12-11",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "deepseek-ai/DeepSeek-OCR": {
    "repo": "deepseek-ai/DeepSeek-OCR",
    "source": "hf",
-   "likes": 3472,
-   "downloads": 1850594,
+   "kind": "model",
+   "likes": 3360,
+   "downloads": 2128965,
    "updated": "2025-11-04",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "deepseek-ai/DeepSeek-R1-0528": {
    "repo": "deepseek-ai/DeepSeek-R1-0528",
    "source": "hf",
-   "likes": 2505,
-   "downloads": 150907,
+   "kind": "model",
+   "likes": 2459,
+   "downloads": 129636,
    "updated": "2025-05-29",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "deepseek-ai/DeepSeek-V3.2": {
    "repo": "deepseek-ai/DeepSeek-V3.2",
    "source": "hf",
-   "likes": 1626,
-   "downloads": 13207405,
+   "kind": "model",
+   "likes": 1545,
+   "downloads": 14688613,
    "updated": "2025-12-01",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "deepseek-ai/DeepSeek-V4-Pro": {
    "repo": "deepseek-ai/DeepSeek-V4-Pro",
    "source": "hf",
-   "likes": 5750,
-   "downloads": 251524,
+   "kind": "model",
+   "likes": 5662,
+   "downloads": 178781,
    "updated": "2026-06-22",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "facebook/seamless-m4t-v2-large": {
    "repo": "facebook/seamless-m4t-v2-large",
    "source": "hf",
-   "likes": 1040,
-   "downloads": 438569,
+   "kind": "model",
+   "likes": 1033,
+   "downloads": 422848,
    "updated": "2024-01-04",
-   "license": "cc-by-nc-4.0"
+   "license": "cc-by-nc-4.0",
+   "error": null
   },
   "genmo/mochi-1-preview": {
    "repo": "genmo/mochi-1-preview",
@@ -285,444 +353,549 @@
   "google/gemma-2-9b-it": {
    "repo": "google/gemma-2-9b-it",
    "source": "hf",
-   "likes": 1185,
-   "downloads": 297702,
+   "kind": "model",
+   "likes": 953,
+   "downloads": 505363,
    "updated": "2024-08-27",
-   "license": "gemma"
+   "license": "gemma",
+   "error": null
   },
   "google/gemma-3-27b-it": {
    "repo": "google/gemma-3-27b-it",
    "source": "hf",
-   "likes": 2081,
-   "downloads": 215011,
+   "kind": "model",
+   "likes": 2091,
+   "downloads": 226866,
    "updated": "2025-03-21",
-   "license": "gemma"
+   "license": "gemma",
+   "error": null
   },
   "google/gemma-3-4b-it": {
    "repo": "google/gemma-3-4b-it",
    "source": "hf",
-   "likes": 1728,
-   "downloads": 1071001,
+   "kind": "model",
+   "likes": 1782,
+   "downloads": 904113,
    "updated": "2025-03-21",
-   "license": "gemma"
+   "license": "gemma",
+   "error": null
   },
   "google/gemma-4-E2B-it": {
    "repo": "google/gemma-4-E2B-it",
    "source": "hf",
-   "likes": 1189,
-   "downloads": 2424863,
+   "kind": "model",
+   "likes": 1211,
+   "downloads": 2550067,
    "updated": "2026-11-03",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "hexgrad/Kokoro-82M": {
    "repo": "hexgrad/Kokoro-82M",
    "source": "hf",
-   "likes": 7590,
-   "downloads": 13914556,
+   "kind": "model",
+   "likes": 7537,
+   "downloads": 13890847,
    "updated": "2025-04-10",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "jinaai/jina-embeddings-v3": {
    "repo": "jinaai/jina-embeddings-v3",
    "source": "hf",
-   "likes": 1177,
-   "downloads": 996683,
+   "kind": "model",
+   "likes": 1168,
+   "downloads": 901548,
    "updated": "2026-04-08",
-   "license": "cc-by-nc-4.0"
+   "license": "cc-by-nc-4.0",
+   "error": null
   },
   "jinaai/jina-reranker-v2-base-multilingual": {
    "repo": "jinaai/jina-reranker-v2-base-multilingual",
    "source": "hf",
-   "likes": 372,
-   "downloads": 421867,
+   "kind": "model",
+   "likes": 360,
+   "downloads": 724461,
    "updated": "2025-10-21",
-   "license": "cc-by-nc-4.0"
+   "license": "cc-by-nc-4.0",
+   "error": null
   },
   "meta-llama/Llama-3.1-8B-Instruct": {
    "repo": "meta-llama/Llama-3.1-8B-Instruct",
    "source": "hf",
-   "likes": 9253,
-   "downloads": 3761846,
+   "kind": "model",
+   "likes": 8429,
+   "downloads": 3554606,
    "updated": "2024-09-25",
-   "license": "llama3.1"
+   "license": "llama3.1",
+   "error": null
   },
   "meta-llama/Llama-3.2-11B-Vision-Instruct": {
    "repo": "meta-llama/Llama-3.2-11B-Vision-Instruct",
    "source": "hf",
+   "kind": "model",
    "likes": 1702,
-   "downloads": 50395,
+   "downloads": 44758,
    "updated": "2024-12-04",
-   "license": "llama3.2"
+   "license": "llama3.2",
+   "error": null
   },
   "meta-llama/Llama-3.3-70B-Instruct": {
    "repo": "meta-llama/Llama-3.3-70B-Instruct",
    "source": "hf",
-   "likes": 3247,
-   "downloads": 184223,
+   "kind": "model",
+   "likes": 3206,
+   "downloads": 364546,
    "updated": "2024-12-21",
-   "license": "llama3.3"
+   "license": "llama3.3",
+   "error": null
   },
   "microsoft/Florence-2-large": {
    "repo": "microsoft/Florence-2-large",
    "source": "hf",
-   "likes": 1899,
-   "downloads": 275497,
+   "kind": "model",
+   "likes": 1871,
+   "downloads": 247224,
    "updated": "2025-08-04",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "microsoft/Phi-3.5-vision-instruct": {
    "repo": "microsoft/Phi-3.5-vision-instruct",
    "source": "hf",
-   "likes": 750,
-   "downloads": 283773,
+   "kind": "model",
+   "likes": 739,
+   "downloads": 264838,
    "updated": "2025-12-10",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "microsoft/TRELLIS.2-4B": {
    "repo": "microsoft/TRELLIS.2-4B",
    "source": "hf",
-   "likes": 1604,
-   "downloads": 2432460,
+   "kind": "model",
+   "likes": 1653,
+   "downloads": 2659859,
    "updated": "2025-12-27",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "microsoft/phi-4": {
    "repo": "microsoft/phi-4",
    "source": "hf",
-   "likes": 2348,
-   "downloads": 179811,
+   "kind": "model",
+   "likes": 2337,
+   "downloads": 249195,
    "updated": "2026-07-14",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "mistralai/Codestral-22B-v0.1": {
    "repo": "mistralai/Codestral-22B-v0.1",
    "source": "hf",
-   "likes": 1364,
-   "downloads": 3773,
+   "kind": "model",
+   "likes": 1354,
+   "downloads": 4060,
    "updated": "2025-07-24",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "mistralai/Mixtral-8x7B-Instruct-v0.1": {
    "repo": "mistralai/Mixtral-8x7B-Instruct-v0.1",
    "source": "hf",
-   "likes": 4783,
-   "downloads": 296463,
+   "kind": "model",
+   "likes": 4706,
+   "downloads": 283483,
    "updated": "2026-11-24",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "mixedbread-ai/mxbai-embed-large-v1": {
    "repo": "mixedbread-ai/mxbai-embed-large-v1",
    "source": "hf",
-   "likes": 856,
-   "downloads": 1900567,
+   "kind": "model",
+   "likes": 835,
+   "downloads": 1829085,
    "updated": "2026-01-23",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "moonshotai/Kimi-K2-Instruct": {
    "repo": "moonshotai/Kimi-K2-Instruct",
    "source": "hf",
-   "likes": 3009,
-   "downloads": 199141,
+   "kind": "model",
+   "likes": 2374,
+   "downloads": 160415,
    "updated": "2026-04-23",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "moonshotai/Kimi-K2-Thinking": {
    "repo": "moonshotai/Kimi-K2-Thinking",
    "source": "hf",
-   "likes": 1736,
-   "downloads": 65257,
+   "kind": "model",
+   "likes": 1721,
+   "downloads": 52298,
    "updated": "2026-01-30",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "myshell-ai/MeloTTS-English": {
    "repo": "myshell-ai/MeloTTS-English",
    "source": "hf",
-   "likes": 316,
-   "downloads": 112527,
+   "kind": "model",
+   "likes": 314,
+   "downloads": 127720,
    "updated": "2024-12-24",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "nomic-ai/nomic-embed-text-v1.5": {
    "repo": "nomic-ai/nomic-embed-text-v1.5",
    "source": "hf",
-   "likes": 999,
-   "downloads": 10773892,
+   "kind": "model",
+   "likes": 922,
+   "downloads": 8548653,
    "updated": "2026-04-07",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF": {
    "repo": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
    "source": "hf",
-   "likes": 2073,
-   "downloads": 12705,
+   "kind": "model",
+   "likes": 2072,
+   "downloads": 10415,
    "updated": "2025-04-13",
-   "license": "llama3.1"
+   "license": "llama3.1",
+   "error": null
   },
   "nvidia/NVLM-D-72B": {
    "repo": "nvidia/NVLM-D-72B",
    "source": "hf",
-   "likes": 780,
-   "downloads": 8863,
+   "kind": "model",
+   "likes": 776,
+   "downloads": 9729,
    "updated": "2025-01-14",
-   "license": "cc-by-nc-4.0"
+   "license": "cc-by-nc-4.0",
+   "error": null
   },
   "nvidia/canary-1b-v2": {
    "repo": "nvidia/canary-1b-v2",
    "source": "hf",
-   "likes": 452,
-   "downloads": 231773,
+   "kind": "model",
+   "likes": 446,
+   "downloads": 245209,
    "updated": "2026-08-31",
-   "license": "cc-by-4.0"
+   "license": "cc-by-4.0",
+   "error": null
   },
   "nvidia/parakeet-tdt-0.6b-v3": {
    "repo": "nvidia/parakeet-tdt-0.6b-v3",
    "source": "hf",
-   "likes": 1317,
-   "downloads": 553244,
+   "kind": "model",
+   "likes": 1346,
+   "downloads": 526901,
    "updated": "2026-08-05",
-   "license": "cc-by-4.0"
+   "license": "cc-by-4.0",
+   "error": null
   },
   "openai/gpt-oss-120b": {
    "repo": "openai/gpt-oss-120b",
    "source": "hf",
-   "likes": 5589,
-   "downloads": 2205931,
+   "kind": "model",
+   "likes": 5518,
+   "downloads": 1752331,
    "updated": "2025-08-26",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "openai/gpt-oss-20b": {
    "repo": "openai/gpt-oss-20b",
    "source": "hf",
-   "likes": 5387,
-   "downloads": 5188235,
+   "kind": "model",
+   "likes": 5344,
+   "downloads": 5438568,
    "updated": "2025-08-26",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "openai/whisper-large-v3": {
    "repo": "openai/whisper-large-v3",
    "source": "hf",
-   "likes": 6878,
-   "downloads": 3020362,
+   "kind": "model",
+   "likes": 6569,
+   "downloads": 3175771,
    "updated": "2024-08-12",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "openai/whisper-large-v3-turbo": {
    "repo": "openai/whisper-large-v3-turbo",
    "source": "hf",
-   "likes": 3591,
-   "downloads": 4206437,
+   "kind": "model",
+   "likes": 3546,
+   "downloads": 4395258,
    "updated": "2024-10-04",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "openbmb/MiniCPM-V-4.6": {
    "repo": "openbmb/MiniCPM-V-4.6",
    "source": "hf",
-   "likes": 1257,
-   "downloads": 162112,
+   "kind": "model",
+   "likes": 903,
+   "downloads": 145048,
    "updated": "2026-11-11",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "openbmb/MiniCPM-o-4_5": {
    "repo": "openbmb/MiniCPM-o-4_5",
    "source": "hf",
-   "likes": 1598,
-   "downloads": 167393,
+   "kind": "model",
+   "likes": 1216,
+   "downloads": 142825,
    "updated": "2026-11-09",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "parler-tts/parler_tts_mini_v0.1": {
    "repo": "parler-tts/parler_tts_mini_v0.1",
    "source": "hf",
+   "kind": "model",
    "likes": 359,
-   "downloads": 2022,
+   "downloads": 2090,
    "updated": "2024-04-30",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "pyannote/speaker-diarization-3.1": {
    "repo": "pyannote/speaker-diarization-3.1",
    "source": "hf",
-   "likes": 5820,
-   "downloads": 5709533,
+   "kind": "model",
+   "likes": 6167,
+   "downloads": 5777953,
    "updated": "2024-05-10",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "sentence-transformers/all-MiniLM-L6-v2": {
    "repo": "sentence-transformers/all-MiniLM-L6-v2",
    "source": "hf",
-   "likes": 6237,
-   "downloads": 158752466,
+   "kind": "model",
+   "likes": 5936,
+   "downloads": 146274392,
    "updated": "2026-06-01",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "stabilityai/TripoSR": {
    "repo": "stabilityai/TripoSR",
    "source": "hf",
-   "likes": 701,
-   "downloads": 336063,
+   "kind": "model",
+   "likes": 708,
+   "downloads": 581772,
    "updated": "2024-08-09",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "stabilityai/stable-audio-open-1.0": {
    "repo": "stabilityai/stable-audio-open-1.0",
    "source": "hf",
-   "likes": 2097,
-   "downloads": 23417,
+   "kind": "model",
+   "likes": 2195,
+   "downloads": 21630,
    "updated": "2025-06-19",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "stabilityai/stable-diffusion-3.5-large": {
    "repo": "stabilityai/stable-diffusion-3.5-large",
    "source": "hf",
-   "likes": 4274,
-   "downloads": 35301,
-   "updated": "2024-10-22",
-   "license": "other"
+   "kind": "model",
+   "likes": 3950,
+   "downloads": 38924,
+   "updated": "2026-12-10",
+   "license": "other",
+   "error": null
   },
   "stabilityai/stable-diffusion-xl-base-1.0": {
    "repo": "stabilityai/stable-diffusion-xl-base-1.0",
    "source": "hf",
-   "likes": 8531,
-   "downloads": 4700984,
+   "kind": "model",
+   "likes": 8473,
+   "downloads": 4773257,
    "updated": "2023-10-30",
-   "license": "openrail++"
+   "license": "openrail++",
+   "error": null
   },
   "stabilityai/stable-video-diffusion-img2vid-xt": {
    "repo": "stabilityai/stable-video-diffusion-img2vid-xt",
    "source": "hf",
-   "likes": 3506,
-   "downloads": 305364,
+   "kind": "model",
+   "likes": 3424,
+   "downloads": 198971,
    "updated": "2024-07-10",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "stepfun-ai/Step-3.5-Flash": {
    "repo": "stepfun-ai/Step-3.5-Flash",
    "source": "hf",
-   "likes": 847,
-   "downloads": 164607,
+   "kind": "model",
+   "likes": 826,
+   "downloads": 171584,
    "updated": "2026-03-17",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "tencent/Hunyuan-A13B-Instruct": {
    "repo": "tencent/Hunyuan-A13B-Instruct",
    "source": "hf",
-   "likes": 794,
-   "downloads": 83512,
+   "kind": "model",
+   "likes": 585,
+   "downloads": 93009,
    "updated": "2025-08-21",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "tencent/Hy3": {
    "repo": "tencent/Hy3",
    "source": "hf",
-   "likes": 994,
-   "downloads": 101421,
+   "kind": "model",
+   "likes": 980,
+   "downloads": 15934,
    "updated": "2026-07-20",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "zai-org/GLM-4.7": {
    "repo": "zai-org/GLM-4.7",
    "source": "hf",
-   "likes": 2074,
-   "downloads": 47084,
+   "kind": "model",
+   "likes": 1958,
+   "downloads": 38292,
    "updated": "2026-01-29",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "zai-org/GLM-5.2": {
    "repo": "zai-org/GLM-5.2",
    "source": "hf",
-   "likes": 5227,
-   "downloads": 978765,
+   "kind": "model",
+   "likes": 5115,
+   "downloads": 1307808,
    "updated": "2026-09-01",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "zai-org/GLM-Image": {
    "repo": "zai-org/GLM-Image",
    "source": "hf",
-   "likes": 1134,
-   "downloads": 25154,
+   "kind": "model",
+   "likes": 1101,
+   "downloads": 27419,
    "updated": "2026-01-15",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "MMMU/MMMU": {
    "repo": "MMMU/MMMU",
    "source": "hf",
-   "likes": 352,
-   "downloads": 88440,
-   "updated": "2026-12-01",
-   "license": "NOASSERTION",
-   "kind": "dataset"
+   "kind": "dataset",
+   "likes": 343,
+   "downloads": 89750,
+   "updated": "2026-10-05",
+   "license": "apache-2.0",
+   "error": null
   },
   "Qwen/Qwen3-Embedding-8B": {
    "repo": "Qwen/Qwen3-Embedding-8B",
    "source": "hf",
+   "kind": "model",
    "likes": 874,
-   "downloads": 2162428,
-   "updated": "2026-12-01",
-   "license": "apache-2.0"
+   "downloads": 1808583,
+   "updated": "2025-07-07",
+   "license": "apache-2.0",
+   "error": null
   },
   "black-forest-labs/FLUX.1-schnell": {
    "repo": "black-forest-labs/FLUX.1-schnell",
    "source": "hf",
-   "likes": 7065,
-   "downloads": 294447,
-   "updated": "2026-12-01",
-   "license": "apache-2.0"
+   "kind": "model",
+   "likes": 7141,
+   "downloads": 284165,
+   "updated": "2026-11-19",
+   "license": "apache-2.0",
+   "error": null
   },
   "cais/mmlu": {
    "repo": "cais/mmlu",
    "source": "hf",
-   "likes": 902,
-   "downloads": 749908,
-   "updated": "2026-12-01",
+   "kind": "dataset",
+   "likes": 809,
+   "downloads": 1055698,
+   "updated": "2024-03-08",
    "license": "mit",
-   "kind": "dataset"
+   "error": null
   },
   "gaia-benchmark/GAIA": {
    "repo": "gaia-benchmark/GAIA",
    "source": "hf",
-   "likes": 1169,
-   "downloads": 37153,
-   "updated": "2026-12-01",
+   "kind": "dataset",
+   "likes": 1310,
+   "downloads": 33663,
+   "updated": "2025-10-28",
    "license": "NOASSERTION",
-   "kind": "dataset"
+   "error": null
   },
   "intfloat/e5-large-v2": {
    "repo": "intfloat/e5-large-v2",
    "source": "hf",
-   "likes": 294,
-   "downloads": 793010,
-   "updated": "2026-12-01",
-   "license": "mit"
+   "kind": "model",
+   "likes": 284,
+   "downloads": 663655,
+   "updated": "2025-02-17",
+   "license": "mit",
+   "error": null
   },
   "meta-llama/Llama-4-Scout-17B-16E-Instruct": {
    "repo": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
    "source": "hf",
-   "likes": 1406,
-   "downloads": 108094,
-   "updated": "2026-12-01",
-   "license": "llama4"
+   "kind": "model",
+   "likes": 1412,
+   "downloads": 101585,
+   "updated": "2025-05-22",
+   "license": "other",
+   "error": null
   },
   "mistralai/Mistral-Multimodal-Embed-1B": {
    "repo": "mistralai/Mistral-Multimodal-Embed-1B",
    "source": "hf",
-   "likes": 349,
-   "downloads": 5017,
+   "kind": "model",
+   "likes": 930,
+   "downloads": 24425,
    "updated": "2026-12-01",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "ibm-granite/granite-docling-v2-2b": {
    "repo": "ibm-granite/granite-docling-v2-2b",
    "source": "hf",
-   "likes": 416,
-   "downloads": 6054,
-   "updated": "2026-12-01",
-   "license": "apache-2.0"
+   "kind": "model",
+   "likes": 1247,
+   "downloads": 45116,
+   "updated": "2026-12-04",
+   "license": "apache-2.0",
+   "error": null
   },
   "Amazon-FMR/Ergo": {
    "repo": "Amazon-FMR/Ergo",
    "source": "hf",
    "kind": "model",
-   "likes": 2240,
-   "downloads": 17772,
+   "likes": 3325,
+   "downloads": 63730,
    "updated": "2026-12-04",
    "license": "other",
    "error": null
@@ -731,9 +904,9 @@
    "repo": "Qwen/Qwen4-35B-A3B",
    "source": "hf",
    "kind": "model",
-   "likes": 4280,
-   "downloads": 33535,
-   "updated": "2026-12-04",
+   "likes": 10276,
+   "downloads": 355962,
+   "updated": "2026-12-08",
    "license": "apache-2.0",
    "error": null
   },
@@ -741,8 +914,8 @@
    "repo": "black-forest-labs/flux-3-image-klein",
    "source": "hf",
    "kind": "model",
-   "likes": 1184,
-   "downloads": 120997,
+   "likes": 1345,
+   "downloads": 122421,
    "updated": "2026-11-19",
    "license": "other",
    "error": null
@@ -751,8 +924,8 @@
    "repo": "facebook/sam3",
    "source": "hf",
    "kind": "model",
-   "likes": 7792,
-   "downloads": 1574098,
+   "likes": 8902,
+   "downloads": 1161994,
    "updated": "2025-11-20",
    "license": "other",
    "error": null
@@ -761,8 +934,8 @@
    "repo": "higurashi-ai/Haru-4B",
    "source": "hf",
    "kind": "model",
-   "likes": 1252,
-   "downloads": 15446,
+   "likes": 1474,
+   "downloads": 19621,
    "updated": "2026-11-13",
    "license": "apache-2.0",
    "error": null
@@ -771,8 +944,8 @@
    "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "source": "hf",
    "kind": "model",
-   "likes": 1242,
-   "downloads": 1053547,
+   "likes": 1751,
+   "downloads": 1739056,
    "updated": "2026-11-24",
    "license": "apache-2.0",
    "error": null
@@ -781,9 +954,9 @@
    "repo": "thinkingmachines/Inkling-2-Mini",
    "source": "hf",
    "kind": "model",
-   "likes": 3969,
-   "downloads": 326255,
-   "updated": "2026-11-30",
+   "likes": 4568,
+   "downloads": 516525,
+   "updated": "2026-12-11",
    "license": "apache-2.0",
    "error": null
   },
@@ -791,9 +964,9 @@
    "repo": "openbmb/MiniCPM5-15B-A2.5B",
    "source": "hf",
    "kind": "model",
-   "likes": 665,
-   "downloads": 3773,
-   "updated": "2026-12-03",
+   "likes": 1442,
+   "downloads": 69041,
+   "updated": "2026-12-14",
    "license": "apache-2.0",
    "error": null
   },
@@ -801,8 +974,8 @@
    "repo": "Qwen/Qwen3.8-Flash-Next",
    "source": "hf",
    "kind": "model",
-   "likes": 7104,
-   "downloads": 663451,
+   "likes": 7499,
+   "downloads": 353418,
    "updated": "2026-11-07",
    "license": "other",
    "error": null
@@ -811,8 +984,8 @@
    "repo": "baidu/Unlimited-OCR",
    "source": "hf",
    "kind": "model",
-   "likes": 4946,
-   "downloads": 4828933,
+   "likes": 4976,
+   "downloads": 3783686,
    "updated": "2026-12-01",
    "license": "mit",
    "error": null
@@ -821,8 +994,8 @@
    "repo": "google/embeddinggemma-2",
    "source": "hf",
    "kind": "model",
-   "likes": 3293,
-   "downloads": 415016,
+   "likes": 3364,
+   "downloads": 241948,
    "updated": "2026-10-28",
    "license": "apache-2.0",
    "error": null
@@ -831,8 +1004,8 @@
    "repo": "google/cellgemma-e4b",
    "source": "hf",
    "kind": "model",
-   "likes": 593,
-   "downloads": 12619,
+   "likes": 995,
+   "downloads": 29316,
    "updated": "2026-12-01",
    "license": "apache-2.0",
    "error": null
@@ -841,9 +1014,9 @@
    "repo": "XHToken/Spark-X2.6-4B",
    "source": "hf",
    "kind": "model",
-   "likes": 999,
-   "downloads": 28997,
-   "updated": "2026-12-03",
+   "likes": 1046,
+   "downloads": 21825,
+   "updated": "2026-12-15",
    "license": "apache-2.0",
    "error": null
   },
@@ -851,8 +1024,8 @@
    "repo": "MiniMaxAI/MiniMax-H3",
    "source": "hf",
    "kind": "model",
-   "likes": 6891,
-   "downloads": 5518315,
+   "likes": 7422,
+   "downloads": 6284996,
    "updated": "2026-11-24",
    "license": "other",
    "error": null
@@ -861,8 +1034,8 @@
    "repo": "nvidia/Nemotron-Labs-Image-30B-A3B",
    "source": "hf",
    "kind": "model",
-   "likes": 573,
-   "downloads": 4258,
+   "likes": 639,
+   "downloads": 5542,
    "updated": "2026-12-01",
    "license": "other",
    "error": null
@@ -871,8 +1044,8 @@
    "repo": "Qwen/Qwen3.5-9B",
    "source": "hf",
    "kind": "model",
-   "likes": 2418,
-   "downloads": 5105547,
+   "likes": 2523,
+   "downloads": 4289804,
    "updated": "2026-03-02",
    "license": "apache-2.0",
    "error": null
@@ -881,9 +1054,9 @@
    "repo": "baidu/Unlimited-SVG",
    "source": "hf",
    "kind": "model",
-   "likes": 2491,
-   "downloads": 25432,
-   "updated": "2026-12-01",
+   "likes": 3459,
+   "downloads": 47014,
+   "updated": "2026-12-16",
    "license": "mit",
    "error": null
   },
@@ -891,8 +1064,8 @@
    "repo": "facebook/sam-3d-body-dinov3",
    "source": "hf",
    "kind": "model",
-   "likes": 2515,
-   "downloads": 26819,
+   "likes": 3339,
+   "downloads": 28466,
    "updated": "2025-12-10",
    "license": "other",
    "error": null
@@ -901,9 +1074,9 @@
    "repo": "moonshotai/Kimi-K3.1-Pro",
    "source": "hf",
    "kind": "model",
-   "likes": 1913,
-   "downloads": 137820,
-   "updated": "2026-11-25",
+   "likes": 2329,
+   "downloads": 171146,
+   "updated": "2026-12-17",
    "license": "other",
    "error": null
   },
@@ -911,8 +1084,8 @@
    "repo": "pyannote/speaker-diarization-community-1",
    "source": "hf",
    "kind": "model",
-   "likes": 5255,
-   "downloads": 4754666,
+   "likes": 5996,
+   "downloads": 4984307,
    "updated": "2025-09-29",
    "license": "cc-by-4.0",
    "error": null
@@ -921,9 +1094,9 @@
    "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
    "source": "hf",
    "kind": "model",
-   "likes": 571,
-   "downloads": 29840,
-   "updated": "2026-12-03",
+   "likes": 841,
+   "downloads": 76951,
+   "updated": "2026-12-17",
    "license": "apache-2.0",
    "error": null
   },
@@ -931,8 +1104,8 @@
    "repo": "black-forest-labs/flung-8b",
    "source": "hf",
    "kind": "model",
-   "likes": 350,
-   "downloads": 2217,
+   "likes": 648,
+   "downloads": 7632,
    "updated": "2026-12-04",
    "license": "cc-by-nc-4.0",
    "error": null
@@ -941,8 +1114,8 @@
    "repo": "kandinskylab/Kandinsky-ImageSR-2.0",
    "source": "hf",
    "kind": "model",
-   "likes": 1236,
-   "downloads": 10616,
+   "likes": 1493,
+   "downloads": 15050,
    "updated": "2026-12-02",
    "license": "mit",
    "error": null
@@ -950,66 +1123,80 @@
   "zai-org/GLM-5.3-Flash": {
    "repo": "zai-org/GLM-5.3-Flash",
    "source": "hf",
-   "likes": 3247,
-   "downloads": 5453920,
+   "kind": "model",
+   "likes": 3331,
+   "downloads": 4090457,
    "updated": "2026-10-15",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "CohereLabs/cohere-transcribe-2.0": {
    "repo": "CohereLabs/cohere-transcribe-2.0",
    "source": "hf",
-   "likes": 474,
-   "downloads": 3334,
-   "updated": "2026-12-07",
-   "license": "apache-2.0"
+   "kind": "model",
+   "likes": 1162,
+   "downloads": 36710,
+   "updated": "2026-12-14",
+   "license": "apache-2.0",
+   "error": null
   },
   "inclusionAI/Ming-Image-0.2-Design": {
    "repo": "inclusionAI/Ming-Image-0.2-Design",
    "source": "hf",
-   "likes": 490,
-   "downloads": 3689,
+   "kind": "model",
+   "likes": 524,
+   "downloads": 5638,
    "updated": "2026-12-01",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "Ekam/Libra-TTS": {
    "repo": "Ekam/Libra-TTS",
    "source": "hf",
-   "likes": 370,
-   "downloads": 6447,
+   "kind": "model",
+   "likes": 426,
+   "downloads": 9735,
    "updated": "2026-11-28",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "Cactus-Compute/mirage": {
    "repo": "Cactus-Compute/mirage",
    "source": "hf",
-   "likes": 761,
-   "downloads": 128759,
+   "kind": "model",
+   "likes": 1009,
+   "downloads": 146298,
    "updated": "2026-11-06",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "google/gemma-4-31B-it": {
    "repo": "google/gemma-4-31B-it",
    "source": "hf",
-   "likes": 4452,
-   "downloads": 5215186,
+   "kind": "model",
+   "likes": 4503,
+   "downloads": 5065676,
    "updated": "2026-07-20",
-   "license": "apache-2.0"
+   "license": "apache-2.0",
+   "error": null
   },
   "ResembleAI/chatterbox": {
    "repo": "ResembleAI/chatterbox",
    "source": "hf",
-   "likes": 1949,
-   "downloads": 3733132,
+   "kind": "model",
+   "likes": 1976,
+   "downloads": 4252677,
    "updated": "2026-06-10",
-   "license": "mit"
+   "license": "mit",
+   "error": null
   },
   "Nanbeige/Nanbeige4.3-3B": {
    "repo": "Nanbeige/Nanbeige4.3-3B",
    "source": "hf",
    "kind": "model",
-   "likes": 635,
-   "downloads": 2847,
-   "updated": "2026-12-10",
+   "likes": 1666,
+   "downloads": 16770,
+   "updated": "2026-12-11",
    "license": "apache-2.0",
    "error": null
   },
@@ -1017,9 +1204,9 @@
    "repo": "llamaindex/OCRia-nano",
    "source": "hf",
    "kind": "model",
-   "likes": 638,
-   "downloads": 40063,
-   "updated": "2026-12-10",
+   "likes": 824,
+   "downloads": 58209,
+   "updated": "2026-12-15",
    "license": "other",
    "error": null
   },
@@ -1027,8 +1214,8 @@
    "repo": "ideogram-ai/Ideogram-4.6-dev",
    "source": "hf",
    "kind": "model",
-   "likes": 831,
-   "downloads": 3749,
+   "likes": 1325,
+   "downloads": 8624,
    "updated": "2026-12-09",
    "license": "other",
    "error": null
@@ -1037,28 +1224,31 @@
    "repo": "CohereLabs/cohere-transcribe-2.0-nano",
    "source": "hf",
    "kind": "model",
-   "likes": 482,
-   "downloads": 18006,
-   "updated": "2026-12-11",
-   "license": "apache-2.0"
+   "likes": 644,
+   "downloads": 26796,
+   "updated": "2026-12-14",
+   "license": "apache-2.0",
+   "error": null
   },
   "ACE-Music/ACE-Music-V1-Flash": {
    "repo": "ACE-Music/ACE-Music-V1-Flash",
    "source": "hf",
    "kind": "model",
-   "likes": 434,
-   "downloads": 1251,
+   "likes": 1027,
+   "downloads": 7849,
    "updated": "2026-12-12",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "GensPI/Vidu-S3": {
    "repo": "GensPI/Vidu-S3",
    "source": "hf",
    "kind": "model",
-   "likes": 605,
+   "likes": 806,
    "downloads": 0,
    "updated": "2026-12-10",
-   "license": "other"
+   "license": "other",
+   "error": null
   },
   "01-ai/Yi": {
    "repo": "01-ai/Yi",
@@ -10714,8 +10904,8 @@
    "repo": "google/magenta-realtime-3",
    "source": "hf",
    "kind": "model",
-   "likes": 453,
-   "downloads": 14969,
+   "likes": 635,
+   "downloads": 21217,
    "updated": "2026-12-07",
    "license": "cc-by-4.0",
    "error": null
@@ -10724,8 +10914,8 @@
    "repo": "facebook/universal-brain-base",
    "source": "hf",
    "kind": "model",
-   "likes": 373,
-   "downloads": 35262,
+   "likes": 548,
+   "downloads": 52104,
    "updated": "2026-12-09",
    "license": "cc-by-nc-4.0",
    "error": null
@@ -10806,8 +10996,8 @@
    "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "source": "hf",
    "kind": "model",
-   "likes": 1996,
-   "downloads": 0,
+   "likes": 3409,
+   "downloads": 44508,
    "updated": "2026-12-14",
    "license": "mit",
    "error": null
@@ -10816,8 +11006,8 @@
    "repo": "Cloudflare/clef-2",
    "source": "hf",
    "kind": "model",
-   "likes": 327,
-   "downloads": 1537,
+   "likes": 484,
+   "downloads": 2855,
    "updated": "2026-12-11",
    "license": "apache-2.0",
    "error": null
@@ -10946,7 +11136,7 @@
    "repo": "SteelmanLabs/Dexter-1-0.8B",
    "source": "hf",
    "kind": "model",
-   "likes": 569,
+   "likes": 585,
    "downloads": 2962,
    "updated": "2026-12-11",
    "license": "apache-2.0",
@@ -10956,7 +11146,7 @@
    "repo": "weightspacelabs/theta-3B",
    "source": "hf",
    "kind": "model",
-   "likes": 568,
+   "likes": 571,
    "downloads": 4538,
    "updated": "2026-12-16",
    "license": "mit",
@@ -10966,7 +11156,7 @@
    "repo": "ukisai/Swift-Qwen4-35B-A3B",
    "source": "hf",
    "kind": "model",
-   "likes": 632,
+   "likes": 637,
    "downloads": 4901,
    "updated": "2026-12-11",
    "license": "apache-2.0",
@@ -10976,7 +11166,7 @@
    "repo": "facebook/grog3d",
    "source": "hf",
    "kind": "model",
-   "likes": 462,
+   "likes": 474,
    "downloads": 862,
    "updated": "2026-12-11",
    "license": "fair-noncommercial-research-license",
