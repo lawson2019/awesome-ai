@@ -160,5 +160,29 @@
   "notes": "本地配置管理器，不是模型网关；会改写各 CLI 的配置文件，团队共享前先备份；中转站和供应商条款与密钥安全要自行确认；切换后重启对应 CLI。",
   "alt": [],
   "scene": "模型与部署"
+ },
+ {
+  "id": "siri-llm",
+  "name": "Siri 大模型",
+  "zh": "把 iOS Siri 换成自配大模型",
+  "repo": "SirilLM/siri-llm",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "通过 Surge / Loon / Quantumult X / Stash / Shadowrocket / Egern 模块接管 iOS Siri 与写作、视觉智能的通用问答和画图请求，改路由到自配的 Grok、Claude、GPT、Gemini、DeepSeek、OpenAI 兼容或 Claude 中转服务，无需自建服务器，支持联网搜索、改图、自定义提示词与分项开关。",
+  "tags": [
+   "Siri",
+   "iOS",
+   "模型路由",
+   "MITM",
+   "中文"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "MIT；需要代理工具开启 MITM 并信任证书，在 iOS 设置 → 千问 → 反馈与申诉里打开设置面板；本质是重写 Siri / 千问流量，不是完整替换 Siri，系统更新可能导致规则失效；依赖所选模型商账号或中转站，联网搜索与改图可用性因服务商而异；仅部分工具经过真机验证（Quantumult X 运行与 Stash 未真机验证）；抓包改写有隐私与账号风控风险，仅在合规前提下使用。",
+  "alt": [
+   "farion1231/cc-switch",
+   "yetone/magpie"
+  ],
+  "scene": "工作与生活"
  }
 ]

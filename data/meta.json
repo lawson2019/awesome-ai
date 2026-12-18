@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-18",
- "count": 1773,
+ "count": 1783,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -11171,6 +11171,82 @@
    "stars": 2949,
    "updated": "2026-12-17",
    "license": "Apache-2.0"
+  },
+  "karpathy/autoresearch": {
+   "repo": "karpathy/autoresearch",
+   "stars": 102517,
+   "updated": "2026-03-26",
+   "license": "not specified"
+  },
+  "google-gemini/gemini-skills": {
+   "repo": "google-gemini/gemini-skills",
+   "stars": 5970,
+   "updated": "2026-12-17",
+   "license": "Apache-2.0"
+  },
+  "xikhar/papercraft": {
+   "repo": "xikhar/papercraft",
+   "stars": 4823,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "maobao-ai/banana3-25d-parallax": {
+   "repo": "maobao-ai/banana3-25d-parallax",
+   "stars": 1337,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "saadkamal/opensky": {
+   "repo": "saadkamal/opensky",
+   "stars": 4838,
+   "updated": "2026-12-17",
+   "license": "MIT"
+  },
+  "SirilLM/siri-llm": {
+   "repo": "SirilLM/siri-llm",
+   "stars": 1555,
+   "updated": "2026-12-17",
+   "license": "MIT"
+  },
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+   "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "hf",
+   "kind": "model",
+   "likes": 805,
+   "downloads": 0,
+   "updated": "2026-12-17",
+   "license": "other",
+   "error": null
+  },
+  "mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+   "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source": "hf",
+   "kind": "model",
+   "likes": 322,
+   "downloads": 0,
+   "updated": "2026-12-17",
+   "license": "other",
+   "error": null
+  },
+  "Zyphra/ZAYA1.5-8B-Diffusion": {
+   "repo": "Zyphra/ZAYA1.5-8B-Diffusion",
+   "source": "hf",
+   "kind": "model",
+   "likes": 312,
+   "downloads": 3673,
+   "updated": "2026-12-10",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "fishaudio/realtime1-mini-thinker": {
+   "repo": "fishaudio/realtime1-mini-thinker",
+   "source": "hf",
+   "kind": "model",
+   "likes": 330,
+   "downloads": 1418,
+   "updated": "2026-12-14",
+   "license": "other",
+   "error": null
   }
  }
 }

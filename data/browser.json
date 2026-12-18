@@ -2288,5 +2288,29 @@
    "trycua/cua"
   ],
   "scene": "数据与自动化"
+ },
+ {
+  "id": "opensky",
+  "name": "Opensky",
+  "zh": "跨平台语音桌面操作代理",
+  "repo": "saadkamal/opensky",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "OpenAI Skydive 的开源替代：macOS / Windows / Linux 桌面 Agent，用语音或文本让它打开应用、指向按钮、点击、滚动和跨窗口输入；可登录 ChatGPT、填自己的 API Key，或全本地接 Ollama / vLLM / Whisper。",
+  "tags": [
+   "电脑操作",
+   "语音交互",
+   "跨平台",
+   "本地模型",
+   "开源替代"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；Linux 下 X11、GNOME Wayland、Hyprland 各有不同配置，Sway / niri 的实验模式只支持单屏滚动 / 截图 / 打开 / 标注，语音与键盘命令受限，Linux 的 Whisper 语音需自行安装；macOS / Windows 安装即带语音；默认每日后台自动更新（约 130–190MB），企业环境需看更新策略；截图、麦克风与操作上下文可能发给所选模型商，敏感场景要用本地模型；采用 ChatGPT 登录或第三方模型时受各自条款与计费约束；自动化点击 / 输入有误操作风险。",
+  "alt": [
+   "walidboulanouar/freefall",
+   "lymvista/DeskDive"
+  ],
+  "scene": "数据与自动化"
  }
 ]

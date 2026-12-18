@@ -2491,5 +2491,77 @@
    "Future-House/paper-qa"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "gemini-skills",
+  "name": "Gemini API Skills",
+  "zh": "Google 官方 Gemini API 技能库",
+  "repo": "google-gemini/gemini-skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Google 官方维护的 Gemini API / SDK Agent Skills 库：覆盖文本、流式、函数调用、结构化输出、嵌入与 RAG、Live 实时音视频、Omni 视频、Genie 实时世界等，教编码 Agent 少写错 API；官方评估正确 API 代码率在 Gemini 3 Flash 上 87%、Gemini 3.1 Pro 上 96%。",
+  "tags": [
+   "Agent Skill",
+   "Gemini API",
+   "Google 官方",
+   "RAG",
+   "Live API"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；只解决 Gemini API / SDK 的用法与版本知识，不是通用编码技能；旧 `vertex-ai-api-dev` 已迁到 google/skills 仓库，Vertex / GCP 场景要去那边找；需要支持 Agent Skills 的客户端（Claude Code、Codex、Cursor、Gemini CLI、Antigravity 等）或 `npx skills add` / Context7 安装；API 模型名与功能迭代很快，使用前以当前文档为准；87% / 96% 是 Google 自家评估口径。",
+  "alt": [
+   "anthropics/skills",
+   "google/agents-cli"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "papercraft",
+  "name": "Papercraft",
+  "zh": "立体纸艺风格 Agent Skill",
+  "repo": "xikhar/papercraft",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给编码 Agent 的 pop-up 立体纸艺技能：用 three.js / Canvas 等从零搭出印刷卡纸折叠、薄切边、层叠软阴影与移轴微距镜头质感的游戏、交互场景、网页、动画和视频，内置纸艺结构套件、16+ 案例与 `capture.py` 静帧 / MP4 渲染脚本，支持 16:9、9:16、方形与 4K 输出。",
+  "tags": [
+   "Agent Skill",
+   "纸艺",
+   "Three.js",
+   "程序化渲染",
+   "视频"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "MIT；只针对 pop-up 纸艺这一种视觉风格，不是通用美术技能；需要支持 Agent Skills 的客户端，安装用 `npx skills add xikhar/papercraft` 或复制 `skills/papercraft/`；可完全本地写代码出图，若要让 Agent 生成概念图 / 视频可接本地、托管图像模型或 fal，第三方模型费用另计；`capture.py` 渲染 MP4 依赖本机浏览器 / Python 环境，4K 与长动画耗时高。",
+  "alt": [
+   "xikhar/pixelcore",
+   "doorlessai/explainer-video"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "banana3-25d-parallax",
+  "name": "banana3-25d-parallax",
+  "zh": "单图转 2.5D 视差短视频技能",
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "中文 Agent Skill：把一张静态图拆成 3–6 层原生透明 PNG，自动 ECC 对齐、色调锁与原图像素回贴，再用多平面 3D 针孔相机与 FFmpeg 渲染成 60fps 的 2.5D 视差短视频，内置 6 种运镜与 SSIM / PSNR / MAE 质检报告。",
+  "tags": [
+   "Agent Skill",
+   "2.5D",
+   "视差视频",
+   "Nano Banana 3",
+   "中文"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "notes": "MIT；核心拆层依赖 Antigravity 内置 Nano Banana 3（image-generator）或同等图像模型，最多 3 路并发防空控，模型配额受限时需去网页端补层；拆层会重绘部分细节，依赖 `verify_layers.py` 回贴与人工审图，复杂前景 / 透明发丝仍可能露缝；渲染需 Python、OpenCV、FFmpeg，1080×1920@60fps 8 秒约 27 秒；输出是 2.5D 视差不是真 3D，大幅转头 / 遮挡无法补全。",
+  "alt": [
+   "xikhar/papercraft",
+   "doorlessai/explainer-video"
+  ],
+  "scene": "内容创作"
  }
 ]

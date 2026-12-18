@@ -6176,5 +6176,105 @@
    "Qwen/Qwen4-35B-A3B"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "mistral-5-nano-preview",
+  "name": "Mistral 5 Nano Preview",
+  "zh": "单卡可跑的 95B MoE 预览模型",
+  "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Mistral 5 Nano Preview（NemoChonk 家族）：95.2B 总参数 / 6.7B 激活的 MoE，MXFP4 精度，单张 H100 / H200 可跑，支持 1M Token 上下文、文本与图像输入、low / high / max 三档推理强度，与 NVIDIA Nemotron Coalition 联合预训练。",
+  "tags": [
+   "MoE",
+   "Mistral",
+   "1M 上下文",
+   "多模态输入",
+   "预览版"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重采用 Mistral 5 Ecosystem Open-Weight License（基于 MIT 修改的开放权重许可，不是标准 OSI 许可）：若做 Model-as-a-Service 或年收入超过 10 亿美元，需先与 Mistral 单独签商业许可；Preview 权重随时可能变更 / 下线，下载量为 0 属刚发布；需 1×H100 或 1×H200（FP8）与 vLLM 支持，1M 上下文实际显存开销大；多模态只支持文本 + 图像输入、文本输出；基准为 Mistral 自测 / Artificial Analysis 口径，生产使用前需自评。",
+  "alt": [
+   "mistralai/Mixtral-8x7B-Instruct-v0.1",
+   "deepseek-ai/DeepSeek-V4.1-Flash"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "mistral-5-flash-preview",
+  "name": "Mistral 5 Flash Preview",
+  "zh": "主打 Agent 与编码的 422B MoE 预览模型",
+  "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Mistral 5 Flash Preview（NemoChonk 家族）：422.1B 总参数 / 24.1B 激活的 MoE，支持 1M 上下文、文本与图像输入及多档 reasoning effort，官方主打多步工具调用、长程任务与编码；Artificial Analysis Intelligence Index v5.0.2 得分 40.4。",
+  "tags": [
+   "MoE",
+   "Mistral",
+   "1M 上下文",
+   "Agentic",
+   "预览版"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Mistral 5 Ecosystem Open-Weight License：非标准 OSI 许可，Model-as-a-Service 或年收入超 10 亿美元需另签商业许可；Preview 权重；需 8×H100 / 4×H200 / 2×B200 或 2×B300 才能部署，家用显卡不现实；输入支持文本 + 图像、输出文本；综合分与 DeepSeek V4.1 Flash / GLM-5.3 的对比为 Mistral 引用的第三方榜单口径，编程 Agent Index 略低于 DeepSeek；下载量 0 且刚发布。",
+  "alt": [
+   "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "deepseek-ai/DeepSeek-V4.1-Flash"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "zaya1-5-8b-diffusion",
+  "name": "ZAYA1.5-8B-Diffusion",
+  "zh": "自投机块扩散解码的 8.8B MoE",
+  "repo": "Zyphra/ZAYA1.5-8B-Diffusion",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Zyphra 的 8.8B 总参数 / 1.3B 激活自投机扩散语言模型：同一套权重每个 forward 先用单步掩码扩散草拟 7 个 Token，再自回归验证，无损保持同温度下的输出分布，最高约 2.1× 解码加速；131,072 上下文，SWE-bench Verified 61.1%，vLLM 首日支持 Blackwell / H200 / DGX Spark / AMD MI355X。",
+  "tags": [
+   "扩散语言模型",
+   "自投机解码",
+   "MoE",
+   "Agent",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0；权重含 0.67B 扩散草拟头，checkpoint 共 9.5B 参数（常被误写成 8.8B）；需用 vLLM 的 `vllm/vllm-openai:zaya` / ROCm 镜像并加 `--speculative-config '{\"method\": \"single_forward\"}'`，旧版 vLLM 不支持；AMD MI355X 单 forward 并发上限 256，DGX Spark 需限制显存占用并建议 <32 并发；1,200 tok/s 单请求与 25,000+ 吞吐是 B200 自测，实际取决于草拟接受率；技术报告尚未发布；工具调用要配 zaya parser。",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4.1-Flash",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "realtime1-mini-thinker",
+  "name": "Fish Audio Realtime1-Mini-Thinker",
+  "zh": "全双工语音 Agent 的语音输入推理模型",
+  "repo": "fishaudio/realtime1-mini-thinker",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Fish Audio 全双工实时语音 Agent 背后的 35B-A3B 推理模型：通过因果流式音频编码器直接听 16kHz 原始音频（不先转写），在 `<think>` 内推理后输出可朗读回复或结构化工具调用，配 320ms 轮次检测器与 TTS 可组成 OpenAI Realtime 兼容语音 Agent。",
+  "tags": [
+   "实时语音",
+   "全双工",
+   "Voice Agent",
+   "MoE",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Fish Audio Community License 1.1（非标准开源：研究与非商用免费；年收入低于门槛的有限商用可用，其他商用与托管服务需单独书面授权，使用前读 LICENSE）；只输出文本 / 工具调用，需自行接 ATD 轮次检测器与流式 TTS（如 Fish Audio Drama 3 / S2-Pro）才能成为完整语音 Agent；上下文 262K，bfloat16 权重 35B 总参 / 3B 激活，需 GPU 推理；只明确支持 en / zh；内置 MTP 投机解码，自报性能依赖其生态组件。",
+  "alt": [
+   "QwenLM/Qwen3-Omni",
+   "fixie-ai/ultravox"
+  ],
+  "scene": "内容创作"
  }
 ]
