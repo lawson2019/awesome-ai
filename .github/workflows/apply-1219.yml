@@ -1,0 +1,33 @@
+name: apply-1219
+
+on:
+  push:
+    branches: [apply-1219]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Apply source package
+        run: |
+          set -eu
+          git config user.name "awesome-ai-bot"
+          git config user.email "actions@users.noreply.github.com"
+          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/src.tgz "https://aka.doubaocdn.com/s/e2nZmgLVUP"
+          ls -lh /tmp/src.tgz
+          tar -xzf /tmp/src.tgz -C .
+          python3 -c "import json;m=json.load(open('data/meta.json'));print('meta count',m['count'],m['generated_at'])"
+          git add -A
+          git diff --cached --stat | tail -6
+          git commit -q -m "feat: daily AI picks 2026-12-19 (1783 -> 1801, v0.17.12)"
+          git push origin HEAD:main
