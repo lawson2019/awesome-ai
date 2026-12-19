@@ -2563,5 +2563,119 @@
    "doorlessai/explainer-video"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "spec-kit",
+  "name": "GitHub Spec Kit",
+  "zh": "GitHub 规格驱动开发工具包",
+  "repo": "github/spec-kit",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "GitHub 官方 Spec-Driven Development 工具包：用 specify / plan / tasks 等命令让编码 Agent 先把规格、计划和任务写清楚再实现，支持扩展、预设、工作流与 bundle，可在主流编码 Agent 中使用。",
+  "tags": [
+   "Skill",
+   "规格驱动开发",
+   "SDD",
+   "GitHub",
+   "编码 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要 Python 3.11+、uv、Git 以及受支持的编码 Agent；扩展、预设和工作流要按需安装，生成的规格与任务文件会落在项目仓库内，应纳入代码审查；它是流程工具包，不替代 Agent 运行时。",
+  "alt": [
+   "Fission-AI/OpenSpec"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "openspec",
+  "name": "OpenSpec",
+  "zh": "轻量规格驱动开发框架",
+  "repo": "Fission-AI/OpenSpec",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "轻量规格驱动开发（SDD）框架：在写代码前把需求和场景写进 specs/ 与 changes/，为 Claude Code、Codex 等编码 Agent 提供提案、实现、归档工作流，并支持团队共享需求。",
+  "tags": [
+   "Skill",
+   "规格驱动开发",
+   "SDD",
+   "Markdown",
+   "编码 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "npm 安装需要 Node.js 22.20.0+，也可用 Homebrew；团队共享的 Stores 仍为 beta；工作流会在仓库生成 openspec/ 目录和较多 Markdown 文件，需要团队约定评审与归档；它不启动 Agent，本身不是运行时。",
+  "alt": [
+   "github/spec-kit"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "ppt-master",
+  "name": "PPT Master",
+  "zh": "原生可编辑 PPTX 生成工作流",
+  "repo": "hugohe3/ppt-master",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把 PDF、Word、网页或一段主题变成原生可编辑 PPTX 的 Agent 工作流：在支持 Agent 的 AI 工具里触发，内置 39 种原生信息图结构、版式与中英文字体测量，输出可继续编辑的 .pptx。",
+  "tags": [
+   "Skill",
+   "PPTX",
+   "幻灯片",
+   "文档转演示",
+   "内容创作"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "需要 Python 3.10–3.14 并运行 pip install -r requirements.txt；.doc/.odt/.rtf/.tex/.rst 等旧格式要额外装 Pandoc，Windows 还需处理 PATH 与 PowerShell 执行策略；ZIP 安装不能 git pull，需手动迁配置；图片授权会自动处理 CC0/CC BY 等，但第三方图标与商用素材仍需核对许可。",
+  "alt": [
+   "op7418/guizang-ppt-skill",
+   "ningzimu/codex-ppt-skill"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "jane-street-agent-skills",
+  "name": "Jane Street Agent Skills",
+  "zh": "Jane Street 苏格拉底导师技能",
+  "repo": "janestreet/agent_skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Jane Street 开源的第一个 Agent Skill：socratic-tutor 用连续提问代替直接给答案，引导学习者自己推导概念，适合接进支持 SKILL.md 的编码 Agent 做教学。",
+  "tags": [
+   "Skill",
+   "教学",
+   "苏格拉底提问",
+   "Jane Street",
+   "提示词"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仓库目前只包含 socratic-tutor 一个技能，是从 Jane Street 内部技能库挑出来的样本，不是多技能合集；官方明确不接受新增技能或改写现有文本的 PR；需要支持 Skill 的客户端，或把提示词手动粘进对话，不能当通用知识库使用。",
+  "alt": [
+   "google-gemini/gemini-skills"
+  ],
+  "scene": "学习与教学"
+ },
+ {
+  "id": "inference-optimisation-skill",
+  "name": "Inference Optimisation Skill",
+  "zh": "本地 LLM 推理优化技能",
+  "repo": "sybil-solutions/inference-optimisation-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给 Agent 用的本地 LLM 推理提速 Skill：先测硬件与理论天花板，再围绕 vLLM、SGLang、llama.cpp、ExLlama 的配置做单变量爬山，附带标准库 Python + bash 的 bench.py / mem.sh 测量脚本与常见坑清单。",
+  "tags": [
+   "Skill",
+   "推理优化",
+   "LLM 服务",
+   "基准测试",
+   "vLLM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要能运行本地 OpenAI 兼容服务器并允许执行基准脚本；它是测量与调参方法论，不会自动替你安装引擎或保证加速；不同 GPU、量化与上下文长度的结果不可直接套用，应保留每次实验的 ledger.jsonl 记录；支持 Claude Code 等 SKILL.md 客户端，也可按 PROMPT.md 手动执行。",
+  "alt": [],
+  "scene": "模型与部署"
  }
 ]

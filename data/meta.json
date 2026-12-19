@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-19",
- "count": 1783,
+ "count": 1801,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -11247,6 +11247,134 @@
    "stars": 2961,
    "updated": "2026-12-18",
    "license": "Apache-2.0"
+  },
+  "openclaw/openclaw": {
+   "repo": "openclaw/openclaw",
+   "stars": 396417,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "github/spec-kit": {
+   "repo": "github/spec-kit",
+   "stars": 156200,
+   "updated": "2026-12-17",
+   "license": "MIT"
+  },
+  "Fission-AI/OpenSpec": {
+   "repo": "Fission-AI/OpenSpec",
+   "stars": 77390,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "hugohe3/ppt-master": {
+   "repo": "hugohe3/ppt-master",
+   "stars": 85507,
+   "updated": "2026-12-18",
+   "license": "MIT"
+  },
+  "jamiepine/voicebox": {
+   "repo": "jamiepine/voicebox",
+   "stars": 63151,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "janestreet/agent_skills": {
+   "repo": "janestreet/agent_skills",
+   "stars": 20547,
+   "updated": "2026-11-30",
+   "license": "MIT"
+  },
+  "Lee-xeo/Claude-Cage": {
+   "repo": "Lee-xeo/Claude-Cage",
+   "stars": 12009,
+   "updated": "2026-12-18",
+   "license": "MIT"
+  },
+  "vxcontrol/pentagi": {
+   "repo": "vxcontrol/pentagi",
+   "stars": 36526,
+   "updated": "2026-12-05",
+   "license": "MIT"
+  },
+  "code-yeongyu/oh-my-openagent": {
+   "repo": "code-yeongyu/oh-my-openagent",
+   "stars": 71581,
+   "updated": "2026-12-18",
+   "license": "not identifiable by github"
+  },
+  "KKKKhazix/agent-autoloop": {
+   "repo": "KKKKhazix/agent-autoloop",
+   "stars": 7512,
+   "updated": "2026-12-18",
+   "license": "MIT"
+  },
+  "sybil-solutions/inference-optimisation-skill": {
+   "repo": "sybil-solutions/inference-optimisation-skill",
+   "stars": 3471,
+   "updated": "2026-11-16",
+   "license": "MIT"
+  },
+  "sfumato-ai/tela": {
+   "repo": "sfumato-ai/tela",
+   "stars": 2459,
+   "updated": "2026-12-18",
+   "license": "not identifiable by github"
+  },
+  "nihui/h3-ncnn-vulkan": {
+   "repo": "nihui/h3-ncnn-vulkan",
+   "stars": 2642,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "Tongyi-MAI/Z-Image-Turbo": {
+   "repo": "Tongyi-MAI/Z-Image-Turbo",
+   "source": "hf",
+   "kind": "model",
+   "likes": 5423,
+   "downloads": 842907,
+   "updated": "2026-01-30",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "Qwen/Qwen-Image-2.1": {
+   "repo": "Qwen/Qwen-Image-2.1",
+   "source": "hf",
+   "kind": "model",
+   "likes": 3831,
+   "downloads": 340445,
+   "updated": "2026-09-30",
+   "license": "other",
+   "error": null
+  },
+  "nvidia/personaplex-7b-v1": {
+   "repo": "nvidia/personaplex-7b-v1",
+   "source": "hf",
+   "kind": "model",
+   "likes": 3082,
+   "downloads": 311059,
+   "updated": "2026-03-02",
+   "license": "other",
+   "error": null
+  },
+  "apple/FLiTo": {
+   "repo": "apple/FLiTo",
+   "source": "hf",
+   "kind": "model",
+   "likes": 430,
+   "downloads": 0,
+   "updated": "2026-12-17",
+   "license": "apple-amlr",
+   "error": null
+  },
+  "LoyalAI/loyal-6gb": {
+   "repo": "LoyalAI/loyal-6gb",
+   "source": "hf",
+   "kind": "model",
+   "likes": 495,
+   "downloads": 147378,
+   "updated": "2026-12-18",
+   "license": "apache-2.0",
+   "error": null
   }
  }
 }

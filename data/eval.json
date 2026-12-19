@@ -2204,5 +2204,29 @@
    "BitterSecurity/Decepticon"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "pentagi",
+  "name": "PentAGI",
+  "zh": "自主渗透测试多 Agent 系统",
+  "repo": "vxcontrol/pentagi",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "在 Docker 沙箱里自主完成渗透测试的多 Agent 系统：内置浏览器、终端、代码执行、持久化 PostgreSQL+pgvector 与 REST/GraphQL API，可自动选择攻击工具镜像并按阶段汇总上下文。",
+  "tags": [
+   "安全与红队",
+   "渗透测试",
+   "多 Agent",
+   "Docker",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "安装通过 Docker Compose / Podman 部署，需要自备 LLM API 密钥并消耗较多容器与模型资源；仅限你拥有或获得明确授权的资产测试，EULA 已写明可接受使用范围；自动执行工具和应用变更前建议在隔离网络和最小权限环境里跑。",
+  "alt": [
+   "usestrix/strix",
+   "BitterSecurity/Decepticon"
+  ],
+  "scene": "模型与部署"
  }
 ]

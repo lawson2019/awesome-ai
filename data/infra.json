@@ -2895,5 +2895,40 @@
   "notes": "Apache-2.0；社区非官方项目，只测过 Protect 7.3.74 / 7.4.112 / 7.4.114，升级可能失效；事件描述要自备 Ollama 或视觉模型 API，人脸、车牌、转写默认关；CPU 只够做搜索，多路摄像头要 GPU；要在 Protect 里「接纳」虚拟设备，端口与网络按文档放行。",
   "alt": [],
   "scene": "工作与生活"
+ },
+ {
+  "id": "tela",
+  "name": "Tela",
+  "zh": "裸金属 C++/CUDA 媒体推理引擎",
+  "repo": "sfumato-ai/tela",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "面向生成媒体的裸金属 C++20 + CUDA 推理引擎：支持 MiniMax-H3 视频与音频、Ideogram 4.6 图像编辑和 2D/3D 放大，主打流式低显存（可下探到 3 GB VRAM）与低启动开销。",
+  "tags": [
+   "推理引擎",
+   "CUDA",
+   "C++",
+   "视频生成",
+   "图像编辑"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "当前为 beta，官方明确到 v1.0.0 前不作稳定承诺；许可为 BUSL-1.1，附加使用授权限制个人/学术/总财务低于 100 万美元等条件，超出范围或提供托管服务需商业授权，不属于 OSI 开源；预编译包面向 Linux/Windows x86_64 与 CUDA 12.8/13.4，部分权重还需在 Hugging Face 接受 license；示例性能为 RTX 4090 等特定配置。",
+  "alt": [
+   "leejet/stable-diffusion.cpp",
+   "nihui/h3-ncnn-vulkan"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
  }
 ]

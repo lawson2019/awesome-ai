@@ -5091,5 +5091,97 @@
    "crewAIInc/crewAI"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "zh": "本地优先个人 AI 助手平台",
+  "repo": "openclaw/openclaw",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "本地优先的个人 AI 助手平台：把 WhatsApp、Telegram、Slack、Discord、Signal、iMessage 等消息渠道接到同一个 Gateway，可调用语音、Canvas、摄像头、屏幕与设备本地操作，模型和 Agent Harness 均可插拔。",
+  "tags": [
+   "个人助理",
+   "本地优先",
+   "多消息渠道",
+   "Gateway",
+   "插件化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "安装需要 Node 24.16+（24.x）或 26.1+，安全版本建议 24.24+/26.15+；仓库是 pnpm workspace，根目录 npm install 不支持；功能横跨系统权限、设备节点和消息渠道，启用插件或对外暴露 Gateway 前要自行审查权限与网络面。",
+  "alt": [
+   "HKUDS/nanobot",
+   "tinyhumansai/openhuman"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "claude-cage",
+  "name": "Claude Cage",
+  "zh": "Claude 轻量虚拟机沙箱",
+  "repo": "Lee-xeo/Claude-Cage",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "为 Claude 打造的轻量 Debian 虚拟机工作台：安装包内置工作台与代理核心，支持多账号、远程部署和移动端操控，目标是让编码 Agent 在隔离环境里执行任务。",
+  "tags": [
+   "Agent Harness",
+   "虚拟机",
+   "沙箱",
+   "Claude",
+   "远程工作台"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "notes": "首次创建环境会下载 Debian 13 镜像和开发工具，不提供代理服务或 Claude 账号；核心 MIT，但随附的 Mihomo 按 GPL-3.0 分发，第三方组件许可各自不同；不是 Anthropic 官方工具，使用前要确认账号与网络合规。",
+  "alt": [
+   "NVIDIA/NemoClaw",
+   "autonomous-ai/openharness"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "oh-my-openagent",
+  "name": "OmO (oh-my-openagent)",
+  "zh": "一体化编码 Agent 运行时",
+  "repo": "code-yeongyu/oh-my-openagent",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "基于 pi 分支 senpi 的编码 Agent：一个 omo 命令内置跨源研究、技能按需加载、Git 仓库化记忆、浏览器与实验性电脑操作，目标是从调研一路做到演示文稿、前后端和代码交付。",
+  "tags": [
+   "Agent Harness",
+   "编码 Agent",
+   "技能",
+   "记忆",
+   "浏览器"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "代码为 Sustainable Use License 1.0（源码可见，仅限内部业务、非商业或个人使用，对外分发与托管有约束，不属于 OSI 开源）；内置记忆用旁路小模型做提醒会额外消耗 token；电脑操作仍标注 experimental，接入前先在隔离工作区验证。",
+  "alt": [
+   "autonomous-ai/openharness"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "agent-autoloop",
+  "name": "Agent Autoloop",
+  "zh": "极轻量 Agent 自动化中台",
+  "repo": "KKKKhazix/agent-autoloop",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "把 Claude Code、Codex 等已登录的终端编码 Agent 变成后台自动值班：支持 GitHub、运维告警等事件触发、任务队列与轮次续跑，遇到删数据、停服、花钱或对外发消息时推送飞书或桌面卡片等人工确认。",
+  "tags": [
+   "编码 Agent",
+   "后台自动化",
+   "事件触发",
+   "人工审批",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "需要 Node 24+、Git 和一个已登录的命令行 Agent，macOS/Linux 还需 curl；走第三方模型网关时要用启动脚本设置环境变量；等待人工回答时进程会退出并落盘状态，但事件源和插件仍需先配置，不适合直接放行高风险命令。",
+  "alt": [],
+  "scene": "编程开发"
  }
 ]

@@ -6276,5 +6276,29 @@
    "fixie-ai/ultravox"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "loyal-6gb",
+  "name": "Loyal 6GB",
+  "zh": "27B 三元权重端侧模型",
+  "repo": "LoyalAI/loyal-6gb",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "基于 Qwen3.8-27B 的 27B 三元权重模型：26.90B 参数、262K 上下文，几乎所有权重存为 -1/0/+1，整个模型连 tokenizer 和聊天模板压进 6.16 GB 的单个 GGUF，支持思考与工具调用，面向本地个人助理。",
+  "tags": [
+   "三元权重",
+   "GGUF",
+   "端侧",
+   "262K 上下文",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "这是首个 checkpoint，官方仍在继续训练，能力结论以自报基准为主；权重存放在旋转基，必须用 runtime 目录指定的 llama.cpp 提交并打补丁，普通 GGUF 加载器不能直接跑；6.16 GB 仅权重，262K 上下文的 KV cache 另算显存；基座为 Qwen3.8-27B，许可是 Apache-2.0。",
+  "alt": [
+   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  ],
+  "scene": "模型与部署"
  }
 ]
