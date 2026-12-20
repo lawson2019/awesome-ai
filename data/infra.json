@@ -2930,5 +2930,98 @@
     ]
    ]
   }
+ },
+ {
+  "id": "mflashkv",
+  "name": "MFlashKV",
+  "zh": "GPU 直连 KV Cache I/O 底座",
+  "repo": "MiniMax-AI/MFlashKV",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "MiniMax 开源的 GPU 发起型 KV Cache 分层 I/O 底座：GPU 内核直接读写本地 NVMe 或经 RoCEv2 访问远程存储，含 PureLRU 缓存管理器，支持 NVIDIA CUDA、AMD HIP、Moore Threads MUSA 与 Ascend。",
+  "tags": [
+   "KV Cache",
+   "KV 卸载",
+   "NVMe",
+   "RoCEv2",
+   "GPUDirect",
+   "MiniMax"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "是底层 I/O 与缓存库，不是开箱即用的推理引擎，需要自行接进推理运行时；CUDA 本地直连要求 Linux x86-64、Ampere+ 与 CUDA 12.2+，PureLRU 还要 Hopper+；target 内核模块激活时会接管所选 NVMe 控制器，别指向系统盘；ROCm/MUSA/Ascend 需要各自 SDK、网卡和驱动环境，入门先跑示例与自测。",
+  "alt": [
+   "LMCache/LMCache"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "sglang-omni",
+  "name": "SGLang-Omni",
+  "zh": "Omni 模型推理服务框架",
+  "repo": "sgl-project/sglang-omni",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "SGLang 团队的多模态 / 全双工 Omni 模型服务框架：把 ASR、TTS、语音对话和视觉理解拆成可组合 Stage，用 SPG 拓扑做多卡部署，提供流式输出与 OpenAI 兼容接口，已发布 v0.3.0。",
+  "tags": [
+   "SGLang",
+   "Omni",
+   "推理服务",
+   "TTS",
+   "ASR",
+   "全双工"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "当前 PyPI v0.3.0 安装要加 --prerelease=allow；主路径依赖 NVIDIA CUDA，Apple Silicon 仅 Qwen3-ASR 有实验性 MPS 路径；Omni 模型权重与内存需求差异大，部署前先对照 Cookbook 的模型指南；多阶段流水线要自行规划 GPU/进程拓扑，快速迭代期接口可能变动。",
+  "alt": [
+   "sgl-project/sglang"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "kimi-k3-in-c",
+  "name": "Kimi K3 in C",
+  "zh": "纯 C99 的 Kimi K3 推理器",
+  "repo": "FareedKhan-dev/kimi-k3-in-c",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "用 176 KB 纯 C99 写的 Kimi K3 推理引擎：2.78T 参数 MoE 模型从 1.56TB 权重文件流式读取，在 8GB 内存笔记本上以约 26.5 秒/token 跑通，不依赖 Python、PyTorch 或 GPU。",
+  "tags": [
+   "Kimi K3",
+   "C99",
+   "CPU 推理",
+   "流式权重",
+   "低内存",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是可交互的推理方案：普通笔记本实测约 26.5 秒/token，128GB 以上内存工作站约 5.6 秒/token；要准备 1.56TB 磁盘和很高的顺序读带宽；模型权重沿用 Kimi K3 自身许可，代码为独立许可；最后提交停在 2026-11，主要价值是极限低内存教学与验证。",
+  "scene": "模型与部署"
+ },
+ {
+  "id": "text-embeddings-inference",
+  "name": "Text Embeddings Inference",
+  "zh": "文本嵌入与重排推理服务",
+  "repo": "huggingface/text-embeddings-inference",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "Hugging Face 的文本嵌入与重排推理服务：Rust/Candle 实现，支持 BERT、Nomic、GTE、E5、Jina 等模型，带动态 batching、Flash Attention、ONNX/Safetensors、HTTP 与 gRPC 接口及 Prometheus/OTel 观测。",
+  "tags": [
+   "Embedding",
+   "Reranker",
+   "推理服务",
+   "Docker",
+   "Rust",
+   "Hugging Face"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只支持文档列出的嵌入 / 重排 / 序列分类架构，不是通用 LLM 服务器；GPU 需要 CUDA 12.2+，Volta 不支持、Turing 走实验镜像；gated 模型要 HF token，离线部署需先挂模型缓存；不同后端（Candle/ONNX）与 pool 配置行为不同，切换模型要重新核对 embedding 归一化与 batch 参数。",
+  "alt": [
+   "michaelfeil/infinity"
+  ],
+  "scene": "模型与部署"
  }
 ]

@@ -358,7 +358,7 @@
   "id": "giskard",
   "name": "Giskard",
   "zh": "智能体测试库",
-  "repo": "Giskard-AI/giskard",
+  "repo": "Giskard-AI/giskard-oss",
   "type": "评测与观测",
   "sub": "安全与红队",
   "summary": "面向 LLM Agent 的评测与测试库，可自动生成测试用例并做安全扫描与 RAG 检查。",
@@ -369,7 +369,7 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "v3 为全新重写，v2 的表格/ML 扫描已不再维护；用例生成依赖 LLM 打分，结果有波动。",
+  "notes": "仓库已迁到 Giskard-AI/giskard-oss；v3 为全新重写，v2 的表格/ML 扫描已不再维护；用例生成依赖 LLM 打分，结果有波动。",
   "alt": [
    "confident-ai/deepeval"
   ],
@@ -934,7 +934,7 @@
   "notes": "样本只覆盖 2022 至 2023 年的平台言论，不含新型攻击；仓库仅供研究，不得用于绕过防护。",
   "alt": [
    "NVIDIA/garak",
-   "Giskard-AI/giskard"
+   "Giskard-AI/giskard-oss"
   ],
   "scene": "模型与部署"
  },
@@ -1052,7 +1052,7 @@
   "notes": "面向通用机器学习模型，LLM 专属越狱与提示注入探针覆盖有限；攻击成功不等于线上真实可利用。",
   "alt": [
    "NVIDIA/garak",
-   "Giskard-AI/giskard"
+   "Giskard-AI/giskard-oss"
   ],
   "scene": "模型与部署"
  },
@@ -1250,7 +1250,7 @@
   "notes": "采用 AGPL-3.0，二次开发或商用集成需留意开源传染条款，部署要对接模型 API。",
   "alt": [
    "msoedov/agentic_security",
-   "Giskard-AI/giskard"
+   "Giskard-AI/giskard-oss"
   ],
   "scene": "模型与部署"
  },
@@ -1293,7 +1293,7 @@
   "doclang": "英文",
   "notes": "只做发现与复现验证，不替代人工漏洞定级；需在授权目标上使用，避免越权扫描。",
   "alt": [
-   "Giskard-AI/giskard",
+   "Giskard-AI/giskard-oss",
    "Trusted-AI/adversarial-robustness-toolbox"
   ],
   "scene": "模型与部署"

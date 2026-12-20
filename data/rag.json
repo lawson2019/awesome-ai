@@ -3205,5 +3205,50 @@
    "HKUDS/LightRAG"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "autorag",
+  "name": "AutoRAG",
+  "zh": "本地 Agent 文件搜索",
+  "repo": "Marker-Inc-Korea/AutoRAG",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "本地优先的 Agent 文件搜索与 RAG 引擎：无需 Docker，直接索引 PDF、Office、音视频、Gmail/Slack/Discord、Notion 与编码会话，提供混合检索、镜像 grep 与带引用的回答。",
+  "tags": [
+   "RAG",
+   "本地搜索",
+   "多模态索引",
+   "MCP",
+   "Agent",
+   "文件检索"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "要求 8GB 以上内存、Node 24+ 或 Bun 1.2+；首次索引大目录耗时且占磁盘，先留空间；KakaoTalk/iMessage/Apple Notes 仅 macOS；Gmail/Slack 等云源要 OAuth/API key，本地模型还得自备 Ollama/llama.cpp；桌面 App Dazzi 是独立商业产品，别与 Apache-2.0 引擎混为同一服务。",
+  "alt": [
+   "infiniflow/ragflow",
+   "Mintplex-Labs/anything-llm"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "sqlbot",
+  "name": "SQLBot",
+  "zh": "RAG 智能问数系统",
+  "repo": "dataease/SQLBot",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "DataEase 团队开源的对话式数据分析系统：用大模型结合 RAG 做 Text-to-SQL、数据库问答与可视化图表，支持工作空间/数据权限、自定义术语和 SQL 示例校准，并能通过 MCP 或 Web 嵌入集成。",
+  "tags": [
+   "Text-to-SQL",
+   "RAG",
+   "ChatBI",
+   "数据分析",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "许可证是 FIT2CLOUD Open Source License（GPLv3 加 logo/版权保留限制），衍生开发不能改标，商用要评估；官方部署用 Docker 并挂 PostgreSQL 与特权容器，生产要收紧权限；生成 SQL 的准确率依赖模型、术语库和示例配置，复杂跨表聚合仍要人工校验结果。",
+  "scene": "研究与分析"
  }
 ]

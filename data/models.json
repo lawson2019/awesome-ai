@@ -2179,7 +2179,7 @@
   "doclang": "英文",
   "notes": "预训练模型许可跟随对应数据集；全栈含 runtime，二次开发要同时理解训练与部署链路。",
   "alt": [
-   "FunAudioLLM/SenseVoice"
+   "QwenAudio/SenseVoice"
   ],
   "scene": "工作与生活"
  },
@@ -2240,7 +2240,7 @@
   "doclang": "中文",
   "notes": "GPL-3.0 有传染条款；权重从项目 wiki 下载，只覆盖普通话，方言与英文支持弱。",
   "alt": [
-   "FunAudioLLM/SenseVoice"
+   "QwenAudio/SenseVoice"
   ],
   "scene": "工作与生活"
  },
@@ -2288,7 +2288,7 @@
   "doclang": "英文",
   "notes": "识别翻译合成耦合在一个模型里，只想要转写时偏重；语种以中英为主，覆盖有限。",
   "alt": [
-   "FunAudioLLM/CosyVoice"
+   "QwenAudio/CosyVoice"
   ],
   "hubs": [
    {
@@ -6299,6 +6299,60 @@
   "alt": [
    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
   ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "kev",
+  "name": "Kev",
+  "zh": "Qwen 决策模型家族",
+  "repo": "jaredpalmer/kev",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "基于 Qwen3.5/3.8 的 0.8B–27B 决策模型家族：单次请求同时回答 yes/no、多选与评分问题并返回校准概率，附本地 OpenAI 风格服务、微调脚本、量化评估套件与一键部署技能。",
+  "tags": [
+   "决策模型",
+   "Qwen",
+   "本地推理",
+   "概率校准",
+   "微调",
+   "端侧"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "PyPI 名称冲突：pip install kev 是另一个 ORM，本项目要用 uv 从源码装，Python 3.12/3.13；0.8B 约 4GB GPU 可跑，27B 要 80GB GPU（bf16 约 51GB 权重+缓冲），96–128GB Mac 未实测；上下文上限 65536 tokens；默认服务无认证，暴露前设 KEV_API_KEY；基准和校准数据为项目自报。",
+  "scene": "模型与部署"
+ },
+ {
+  "id": "muse-glimmer-1-5",
+  "name": "Muse Glimmer 1.5 30B",
+  "zh": "30B 端侧多模态模型",
+  "repo": "meta-models/Muse-Glimmer-1.5-30B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Meta Superintelligence Labs 的 30B 端侧多模态模型：支持文本、图像与视频输入，1M+ tokens 上下文，面向 Agent 与编码工作流，提供 BF16 与 NVFP4/INT4 量化权重及 DFlash-2 投机解码草稿模型。",
+  "tags": [
+   "多模态",
+   "30B",
+   "Agent",
+   "长上下文",
+   "本地部署",
+   "Meta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "Apache-2.0 另有使用政策；HF 790 likes / 4,645 下载（12-20 快照），属于新模型且上游引擎原生支持尚未落地，需按 GETTING_STARTED 临时方案运行；不支持音频输入输出；4-bit 量化版面向 24/32GB 消费卡，边缘场景可能掉点；卡片自报安全拒答数据，部署仍要加护栏并限制高危动作。",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "also": {
+   "subs": [
+    [
+     "模型",
+     "端侧小模型"
+    ]
+   ]
+  },
   "scene": "模型与部署"
  }
 ]

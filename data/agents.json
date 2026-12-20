@@ -5183,5 +5183,71 @@
   "notes": "需要 Node 24+、Git 和一个已登录的命令行 Agent，macOS/Linux 还需 curl；走第三方模型网关时要用启动脚本设置环境变量；等待人工回答时进程会退出并落盘状态，但事件源和插件仍需先配置，不适合直接放行高风险命令。",
   "alt": [],
   "scene": "编程开发"
+ },
+ {
+  "id": "xiaozhi-esp32",
+  "name": "XiaoZhi ESP32",
+  "zh": "ESP32 语音助手固件",
+  "repo": "78/xiaozhi-esp32",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "开源 ESP32 AI 语音助手固件：支持流式 ASR/TTS、多种语音后端、MCP 设备控制与 IoT 接入，覆盖数十种芯片与百余款开发板，可烧录成常驻语音交互设备。",
+  "tags": [
+   "ESP32",
+   "语音助手",
+   "MCP",
+   "开源硬件",
+   "端侧 AI"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "是设备固件不是模型；编译需要 ESP-IDF v6.0.1+（5.x 不支持），Linux 比 Windows 体验更稳；需自备开发板、麦克风/扬声器和语音后端（可接官方服务或自建 xiaozhi-esp32-server）；不同板子的引脚、屏幕、唤醒词差异大，量产还要评估硬件认证与语音服务成本。",
+  "scene": "工作与生活"
+ },
+ {
+  "id": "osaurus",
+  "name": "Osaurus",
+  "zh": "macOS 本地 AI 助手",
+  "repo": "osaurus-ai/osaurus",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "Swift 写的 macOS 本地优先 AI 助手与 Agent 工作台：一个 Orchestrator 调度团队、记忆、工作流、自动化与渠道，支持本地模型或云模型，并提供 OpenAI/Anthropic/Ollama 兼容 API 与 MCP 双向接入。",
+  "tags": [
+   "macOS",
+   "本地助手",
+   "Agent 工作台",
+   "Apple Silicon",
+   "多模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅支持 macOS 15.5+ 与 Apple Silicon；沙箱 Linux VM 和 Apple Foundation Models 还要 macOS 26+；浏览器/电脑操作默认关闭，开启后按应用配自主权限；自建要 Xcode 26+、Git LFS 与 Metal Toolchain；渠道接入用严格 allowlist，换云模型前最好先开隐私过滤器。",
+  "alt": [
+   "openclaw/openclaw"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "memorilla",
+  "name": "Memorilla",
+  "zh": "潜语义记忆研究代码",
+  "repo": "snap-stanford/memorilla",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "Stanford SNAP 的潜语义记忆研究项目：把整个文档集合压缩成 16 个 query-dependent memory tokens 交给冻结 LLM，在长上下文与多文档问答中减少 token 用量的同时保持准确率。",
+  "tags": [
+   "Agent 记忆",
+   "潜语义记忆",
+   "长上下文",
+   "研究代码",
+   "冻结 LLM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "研究代码而非开箱即用产品；需要 Linux + CUDA GPU + Python 3.11，训练/评测在 H100 80GB 上跑，默认用冻结 Qwen3-8B 也要 80GB 级单卡；依赖 flash-attn 2.7.4；卡片给出的优于 Mem0/MemoRAG 的结果是自报基准，迁移到自有语料要重训与重评。",
+  "alt": [
+   "mem0ai/mem0"
+  ],
+  "scene": "研究与分析"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-20",
- "count": 1801,
+ "count": 1818,
  "repos": {
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
@@ -2368,18 +2368,6 @@
    "updated": "2026-08-04",
    "license": "not specified"
   },
-  "FunAudioLLM/CosyVoice": {
-   "repo": "FunAudioLLM/CosyVoice",
-   "stars": 24790,
-   "updated": "2026-12-11",
-   "license": "Apache-2.0"
-  },
-  "FunAudioLLM/SenseVoice": {
-   "repo": "FunAudioLLM/SenseVoice",
-   "stars": 9957,
-   "updated": "2026-12-16",
-   "license": "MIT"
-  },
   "Future-House/paper-qa": {
    "repo": "Future-House/paper-qa",
    "stars": 9796,
@@ -2426,12 +2414,6 @@
    "repo": "GetStream/Agents",
    "stars": 8251,
    "updated": "2026-12-19",
-   "license": "Apache-2.0"
-  },
-  "Giskard-AI/giskard": {
-   "repo": "Giskard-AI/giskard",
-   "stars": 6017,
-   "updated": "2026-12-18",
    "license": "Apache-2.0"
   },
   "GongRzhe/Office-Word-MCP-Server": {
@@ -11375,6 +11357,130 @@
    "stars": 2979,
    "updated": "2026-12-19",
    "license": "Apache-2.0"
+  },
+  "QwenAudio/CosyVoice": {
+   "repo": "QwenAudio/CosyVoice",
+   "stars": 24790,
+   "updated": "2026-12-11",
+   "license": "Apache-2.0"
+  },
+  "QwenAudio/SenseVoice": {
+   "repo": "QwenAudio/SenseVoice",
+   "stars": 9957,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "Giskard-AI/giskard-oss": {
+   "repo": "Giskard-AI/giskard-oss",
+   "stars": 6017,
+   "updated": "2026-12-18",
+   "license": "Apache-2.0"
+  },
+  "microsoft/SkillOpt": {
+   "repo": "microsoft/SkillOpt",
+   "stars": 20093,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "MiniMax-AI/MFlashKV": {
+   "repo": "MiniMax-AI/MFlashKV",
+   "stars": 3357,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "earthtojake/text-to-cad": {
+   "repo": "earthtojake/text-to-cad",
+   "stars": 29086,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "Vincentwei1021/video-shotcraft": {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "stars": 27980,
+   "updated": "2026-12-17",
+   "license": "Apache-2.0"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 8081,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+   "repo": "Marker-Inc-Korea/AutoRAG",
+   "stars": 6403,
+   "updated": "2026-12-19",
+   "license": "Apache-2.0"
+  },
+  "dataease/SQLBot": {
+   "repo": "dataease/SQLBot",
+   "stars": 7348,
+   "updated": "2026-12-18",
+   "license": "not identifiable by github"
+  },
+  "sgl-project/sglang-omni": {
+   "repo": "sgl-project/sglang-omni",
+   "stars": 2283,
+   "updated": "2026-12-20",
+   "license": "Apache-2.0"
+  },
+  "78/xiaozhi-esp32": {
+   "repo": "78/xiaozhi-esp32",
+   "stars": 34826,
+   "updated": "2026-12-15",
+   "license": "MIT"
+  },
+  "osaurus-ai/osaurus": {
+   "repo": "osaurus-ai/osaurus",
+   "stars": 8322,
+   "updated": "2026-12-20",
+   "license": "MIT"
+  },
+  "FareedKhan-dev/kimi-k3-in-c": {
+   "repo": "FareedKhan-dev/kimi-k3-in-c",
+   "stars": 13407,
+   "updated": "2026-11-16",
+   "license": "Apache-2.0"
+  },
+  "OpenMOSS/MOVA": {
+   "repo": "OpenMOSS/MOVA",
+   "stars": 1157,
+   "updated": "2026-11-26",
+   "license": "Apache-2.0"
+  },
+  "snap-stanford/memorilla": {
+   "repo": "snap-stanford/memorilla",
+   "stars": 1741,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "huggingface/text-embeddings-inference": {
+   "repo": "huggingface/text-embeddings-inference",
+   "stars": 5177,
+   "updated": "2026-12-02",
+   "license": "Apache-2.0"
+  },
+  "cactus-compute/jacobi": {
+   "repo": "cactus-compute/jacobi",
+   "stars": 6213,
+   "updated": "2026-12-19",
+   "license": "Apache-2.0"
+  },
+  "jaredpalmer/kev": {
+   "repo": "jaredpalmer/kev",
+   "stars": 10907,
+   "updated": "2026-12-18",
+   "license": "Apache-2.0"
+  },
+  "meta-models/Muse-Glimmer-1.5-30B": {
+   "repo": "meta-models/Muse-Glimmer-1.5-30B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 790,
+   "downloads": 4645,
+   "updated": "2026-12-18",
+   "license": "apache-2.0",
+   "error": null
   }
  }
 }

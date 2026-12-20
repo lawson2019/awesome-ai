@@ -2677,5 +2677,91 @@
   "notes": "需要能运行本地 OpenAI 兼容服务器并允许执行基准脚本；它是测量与调参方法论，不会自动替你安装引擎或保证加速；不同 GPU、量化与上下文长度的结果不可直接套用，应保留每次实验的 ledger.jsonl 记录；支持 Claude Code 等 SKILL.md 客户端，也可按 PROMPT.md 手动执行。",
   "alt": [],
   "scene": "模型与部署"
+ },
+ {
+  "id": "text-to-cad",
+  "name": "text-to-cad",
+  "zh": "文本转 CAD 技能包",
+  "repo": "earthtojake/text-to-cad",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给编码 Agent 用的 text-to-CAD 技能包：从自然语言生成可编辑的 CAD 零件与装配、STEP/STL/3MF/GLB 文件和物理渲染，还覆盖隐式 SDF、KiCad PCB 与 3D 打印检查。",
+  "tags": [
+   "CAD",
+   "text-to-CAD",
+   "STEP",
+   "3D 建模",
+   "Agent Skill",
+   "OpenCASCADE"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "安装脚本会自动装 uv 和 cad 命令行工具，需要 Python/OpenCASCADE 运行环境，Blender 渲染才需要 GPU；交付是工程 CAD 文件而非网格纹理，复杂装配、公差与制造可行性仍要人工复核；技能会调用本地 shell 和写文件，先在测试目录试。",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ]
+  },
+  "scene": "内容创作"
+ },
+ {
+  "id": "video-shotcraft",
+  "name": "video-shotcraft",
+  "zh": "产品宣传片生成技能",
+  "repo": "Vincentwei1021/video-shotcraft",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "把编码 Agent 变成产品宣传片导演：抓取真实产品页截图，用 Remotion 代码逐帧生成 50 多种镜头与转场、按节拍剪片并逐帧质检，导出 1080p MP4，附可拖拽调整的工作台。",
+  "tags": [
+   "宣传视频",
+   "Remotion",
+   "代码生成视频",
+   "产品发布",
+   "Agent Skill"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "notes": "不是视频生成模型，画面由截图、文案和代码绘制；需要 Node.js/npm 与 ffmpeg，抓页面装 Puppeteer，首次渲染会下 Headless Chrome；Remotion 对个人和小团队免费、公司需按其许可付费；Linux 无头渲染要按文档调并发与渲染参数，Freesound 音效按各自许可署名。",
+  "alt": [
+   "remotion-dev/remotion"
+  ],
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "代码生成视频"
+    ]
+   ]
+  },
+  "scene": "内容创作"
+ },
+ {
+  "id": "100x-engineer-skill",
+  "name": "100x Engineer Skill",
+  "zh": "把活干完的编码技能",
+  "repo": "DeadInternetStudios/100x-engineer-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "从 pstack 演进来的编码 Agent 技能：把需求写成不变量，用形式化检查、独立审查和真实运行验证反复打磨，支持 overnight 长时任务与多版本 PK，直到功能真正可用。",
+  "tags": [
+   "Agent Skill",
+   "形式化验证",
+   "自动测试",
+   "编码 Agent",
+   "长时任务"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "需要 Node.js 22+ 及能加载 SKILL.md 的 Agent（Claude Code、Codex、Cursor 等）；完整流程通常跑数小时，/100x-mockup 约 15 分钟但跳过独立复核；会以你的权限执行项目命令，并在 .100x/、verify/ 和家目录写文件；形式化检查只建模局部性质，不能证明整个系统正确；多轮审查很耗模型额度。",
+  "scene": "编程开发"
  }
 ]
