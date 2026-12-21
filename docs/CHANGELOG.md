@@ -1,3 +1,13 @@
+# 2026-12-22 · v0.17.16 · 全站移除「已知的坑」，全量扩写 1840 条项目介绍
+
+- **为什么做**：原 `notes` 只写限制与槽点，信息面偏窄；改为每条 150–250 字客观项目介绍，讲清定位、核心能力与使用场景，许可、部署形态、文档语言等硬信息继续留在规格字段。
+- **数据改写**：14 个 `data/*.json` 共 1840 条全部重写 `summary` 并删除 `notes` 字段；无条目增删、无分类调整，仍为 1840 条 / 8 类型 / 43 二级 / 7 场景，类型归属 1903 / 二级 1955 / 场景 1861、多归属 128（7.0%）均不变。新摘要长度实测 150–250 字（最短 150、平均 185.7、最长 250）。`artexpot` 与 `inference-optimisation-skill` 原摘要含旧口径措辞，已人工改写为中性客观说明。
+- **生成口径**：保留原摘要中已核验的事实，补充分类定位（type/sub 对应能力）、标签特征、部署形态与文档语言、使用场景；规则确定性生成，不引入未经核验的外部事实，不用「强大」「领先」等空泛形容。
+- **全站清理**：`entry.html` 删除 notes 块；卡片摘要取消 2 行截断、完整展示 150–250 字介绍并提高卡片高度预估；`index.html`、`base.html`、`about.html`、`README.md` 的 meta description 与文案全部移除「已知的坑」，改为 150–250 字项目介绍；`assets/app.js` 移除 notes 数据字段、搜索拼接、对比视图行与相关 i18n，`scripts/assign_scene.py` 不再读取 notes；`README`、`CONTRIBUTING`、Issue 模板、`docs/data-license.md`、`docs/community.md`、`docs/daily-runbook.md`、growth 材料与 banner 文案同步更新。
+- **接口口径**：`/api/entries/{id}.json`、`/api/by-type|by-sub|by-scene/*.json`、`/data/entries.json` 与 `/data/entries-lite.json` 全部不再包含 `notes`；`/api/search-index.json` 字段不变（本就无 notes，`summary` 现在是 150–250 字扩写版）；`/api/index.json` 的 description / caveats / field_notes 与 `/llms.txt` 更新为 summary + 规格字段口径。
+- **校验与版本**：`scripts/validate_data.py` 新增「禁止 `notes`」与「`summary` 必须 150–250 字」两项校验；`scripts/sync_docs.py` 的 about 英文计数匹配更新为 `the 1,840 entries include`；`scripts/build.py` 的 `APP_VERSION` 0.17.15 → 0.17.16。
+- **数据产物**：构建 `built 1840 entries -> dist/ (3758 files)`；`entries.json` / `entries-lite.json` 的 version 0.17.16、count 1840、generated_at 2026-12-21（沿用最新 main 的 meta 快照日期）；`validate_data.py`、`sync_docs.py --check`、构建均通过。
+
 # 2026-12-21 · v0.17.15 · 面向 Agent 的静态检索接口（API + llms.txt）
 
 - **为什么做**：让外部 Agent / LLM 能快速从站点检索条目，而不是抓 HTML 或把 2.3 MB 的 `entries.json` 整个塞进上下文；所有接口仍是 GitHub Pages 上的静态 JSON，带 CORS `*`，零后端、无需 Key。

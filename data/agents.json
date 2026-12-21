@@ -6,7 +6,7 @@
   "repo": "langchain-ai/langgraph",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "用状态图描述 Agent，生产环境里最常被选中的编排框架。",
+  "summary": "用状态图描述 Agent，生产环境里最常被选中的编排框架。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括编排、状态机、Python。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编排",
    "状态机",
@@ -14,7 +14,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "灵活换来的心智负担，简单任务会显得重。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -27,14 +26,13 @@
   "repo": "crewAIInc/crewAI",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "角色分工式多 Agent 框架，上手快，适合流程明确的任务。",
+  "summary": "角色分工式多 Agent 框架，上手快，适合流程明确的任务。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括多 Agent、Python。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "多 Agent",
    "Python"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "复杂分支与错误恢复不如图模型可控。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -47,14 +45,13 @@
   "repo": "microsoft/autogen",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "微软的多 Agent 对话框架，研究味重，能力全面。",
+  "summary": "微软的多 Agent 对话框架，研究味重，能力全面。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 多 Agent、微软 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "多 Agent",
    "微软"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "处在向 Agent Framework 合并的迁移期，教程容易对不上代码。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -67,7 +64,7 @@
   "repo": "openai/openai-agents-python",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "官方 Agent SDK，handoff、guardrail、tracing 都给齐了。",
+  "summary": "官方 Agent SDK，handoff、guardrail、tracing 都给齐了。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。从关键词看，它覆盖 官方、Agent SDK、Python 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "官方",
    "Agent SDK",
@@ -75,7 +72,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "深度绑定 OpenAI 生态，换模型要适配。",
   "alt": [
    "anthropics/claude-agent-sdk-python"
   ],
@@ -96,7 +92,7 @@
   "repo": "anthropics/claude-agent-sdk-python",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Claude 官方 Agent SDK，技能、子 Agent、沙箱、权限一次给全。",
+  "summary": "Claude 官方 Agent SDK，技能、子 Agent、沙箱、权限一次给全。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 官方、Agent SDK、技能 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "官方",
    "Agent SDK",
@@ -104,7 +100,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "能力与 Claude 生态强绑定，换模型基本要重写。",
   "alt": [
    "openai/openai-agents-python"
   ],
@@ -117,7 +112,7 @@
   "repo": "huggingface/smolagents",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "HF 的极简 Agent 库，核心思路是让模型直接写 Python 代码当动作。",
+  "summary": "HF 的极简 Agent 库，核心思路是让模型直接写 Python 代码当动作。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括轻量、代码执行、HF。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "轻量",
    "代码执行",
@@ -125,7 +120,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "代码执行必须配沙箱，安全边界要自己兜。",
   "alt": [
    "pydantic/pydantic-ai"
   ],
@@ -138,7 +132,7 @@
   "repo": "pydantic/pydantic-ai",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "把类型系统带进 Agent，结构化输出与依赖注入做得很干净。",
+  "summary": "把类型系统带进 Agent，结构化输出与依赖注入做得很干净。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。从关键词看，它覆盖 类型安全、结构化输出、Python 等方向。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "类型安全",
    "结构化输出",
@@ -146,7 +140,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生态比 LangGraph 小，复杂编排要自己补。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -159,7 +152,7 @@
   "repo": "agno-agi/agno",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "强调性能与内置记忆的 Agent 框架，多模态是一等公民。",
+  "summary": "强调性能与内置记忆的 Agent 框架，多模态是一等公民。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。项目特征包括轻量、记忆、多模态。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "轻量",
    "记忆",
@@ -167,7 +160,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "迭代很快，API 偶有破坏性变更。",
   "alt": [
    "pydantic/pydantic-ai"
   ],
@@ -180,14 +172,13 @@
   "repo": "mastra-ai/mastra",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "TS 侧的 Agent 框架，工作流、RAG、评测一套带走。",
+  "summary": "TS 侧的 Agent 框架，工作流、RAG、评测一套带走。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 TypeScript、工作流。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "TypeScript",
    "工作流"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "JS 生态，Python 团队慎入。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -198,7 +189,7 @@
   "repo": "OpenHands/OpenHands",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "自托管编码 Agent 控制台，统一运行 OpenHands、Claude Code、Codex 等后端，支持本地/远程/云端与自动化。",
+  "summary": "自托管编码 Agent 控制台，统一运行 OpenHands、Claude Code、Codex 等后端，支持本地/远程/云端与自动化。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。从关键词看，它覆盖 编码 Agent、自托管、Agent Canvas 等方向。项目支持自托管部署，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "编码 Agent",
    "自托管",
@@ -206,7 +197,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Agent Canvas 需要配置容器/VM 后端，资源消耗高；任务成功率仍依赖底层模型。",
   "alt": [
    "cline/cline"
   ],
@@ -219,7 +209,7 @@
   "repo": "Aider-AI/aider",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "终端里的结对编程工具，git 集成是它最舒服的地方。",
+  "summary": "终端里的结对编程工具，git 集成是它最舒服的地方。它定位于「Agent / 编码与开发 Agent」，内容聚焦代码生成、修改、审查和工程任务执行。从关键词看，它覆盖 编码 Agent、终端、Git 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "编码 Agent",
    "终端",
@@ -227,7 +217,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏改现有代码，不适合从零生成大项目。",
   "alt": [
    "cline/cline"
   ],
@@ -240,14 +229,13 @@
   "repo": "cline/cline",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "VS Code 里的自主编码 Agent，计划与执行分离，权限可控。",
+  "summary": "VS Code 里的自主编码 Agent，计划与执行分离，权限可控。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。项目支持自托管部署，主要文档语言为英文。核心标签包括编码 Agent、VS Code。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "编码 Agent",
    "VS Code"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "长任务容易跑偏，token 消耗要盯紧。",
   "alt": [
    "All-Hands-AI/OpenHands"
   ],
@@ -260,7 +248,7 @@
   "repo": "sst/opencode",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "开源编码 Agent，多模型可切换，TUI 体验完整。",
+  "summary": "开源编码 Agent，多模型可切换，TUI 体验完整。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。从关键词看，它覆盖 编码 Agent、TUI、多模型 等方向。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "编码 Agent",
    "TUI",
@@ -268,7 +256,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "仓库地址迁移过，认准新地址。",
   "alt": [
    "google-gemini/gemini-cli"
   ],
@@ -281,7 +268,7 @@
   "repo": "google-gemini/gemini-cli",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "Google 的终端 Agent，长上下文与免费额度是主要卖点。",
+  "summary": "Google 的终端 Agent，长上下文与免费额度是主要卖点。在索引中归入「Agent」下的「编码与开发 Agent」二级分类，核心关注点是代码生成、修改、审查和工程任务执行。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括编码 Agent、终端、Google。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "编码 Agent",
    "终端",
@@ -289,7 +276,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "免费额度与配额策略变化频繁。",
   "alt": [
    "sst/opencode"
   ],
@@ -302,7 +288,7 @@
   "repo": "openai/codex",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "OpenAI 的编码 Agent CLI，沙箱与审批机制做得很细。",
+  "summary": "OpenAI 的编码 Agent CLI，沙箱与审批机制做得很细。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括编码 Agent、终端、OpenAI。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "编码 Agent",
    "终端",
@@ -310,7 +296,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "与 ChatGPT 订阅绑定较深。",
   "alt": [
    "cline/cline"
   ],
@@ -323,7 +308,7 @@
   "repo": "aaif-goose/goose",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "aaif-goose 维护的开放 Agent 工具包与 CLI，可在本地或任意环境构建、运行可扩展 Agent。",
+  "summary": "aaif-goose 维护的开放 Agent 工具包与 CLI，可在本地或任意环境构建、运行可扩展 Agent。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。部署方面，项目支持自托管部署，文档语言是英文。从关键词看，它覆盖 编码 Agent、本地、可扩展 等方向。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "编码 Agent",
    "本地",
@@ -331,7 +316,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "仓库已从 block/goose 迁到 aaif-goose/goose（旧地址 301）；安装脚本与扩展路径以新仓库为准；中文资料仍少。",
   "alt": [
    "cline/cline"
   ],
@@ -344,7 +328,7 @@
   "repo": "google/adk-python",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Google 的 Agent 开发套件，多 Agent 编排与部署一体。",
+  "summary": "Google 的 Agent 开发套件，多 Agent 编排与部署一体。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以英文为主。项目特征包括编排、Google、部署。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编排",
    "Google",
@@ -352,7 +336,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "文档更新快于示例代码。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -365,7 +348,7 @@
   "repo": "langchain-ai/langchain",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "LLM 应用的老牌框架，生态最全，抽象层也最厚。",
+  "summary": "LLM 应用的老牌框架，生态最全，抽象层也最厚。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以英文为主。核心标签包括框架、生态、Python。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "框架",
    "生态",
@@ -373,7 +356,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "新项目建议直接用 LangGraph，别从链式 API 起步。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -386,7 +368,7 @@
   "repo": "reworkd/AgentGPT",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "填个目标它自己拆任务、搜资料、给结论，早期 AutoGPT 那波的代表作。",
+  "summary": "填个目标它自己拆任务、搜资料、给结论，早期 AutoGPT 那波的代表作。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。核心标签包括自主、任务拆解、Web。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "自主",
    "任务拆解",
@@ -394,7 +376,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "更新基本停了，任务一长就跑偏，只能当 Demo 看，别接生产。",
   "alt": [
    "khoj-ai/khoj"
   ],
@@ -407,7 +388,7 @@
   "repo": "khoj-ai/khoj",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "接自己的笔记、文档和邮件做检索问答，能自托管也能用桌面端。",
+  "summary": "接自己的笔记、文档和邮件做检索问答，能自托管也能用桌面端。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。从关键词看，它覆盖 个人助理、知识库、自托管 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "个人助理",
    "知识库",
@@ -415,7 +396,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "索引质量和文档格式强相关，PDF 表格多的库效果会明显掉。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -426,14 +406,13 @@
   "repo": "Significant-Gravitas/AutoGPT",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "老牌自主任务 Agent，把目标拆成计划并循环调用工具推进。",
+  "summary": "老牌自主任务 Agent，把目标拆成计划并循环调用工具推进。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目支持自托管部署，文档以英文为主。核心标签包括自主 Agent、任务自动化。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "自主 Agent",
    "任务自动化"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "平台与模板体量重，真实业务要自己拆工作流；部分市场模板依赖官方托管环境。",
   "alt": [
    "FoundationAgents/OpenManus"
   ],
@@ -446,7 +425,7 @@
   "repo": "FoundationAgents/MetaGPT",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "多 Agent 模拟软件公司，产品经理、工程师等角色分工协作交付方案。",
+  "summary": "多 Agent 模拟软件公司，产品经理、工程师等角色分工协作交付方案。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。项目支持自托管部署，主要文档语言为英文。项目特征包括多 Agent、角色分工、软件开发。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "多 Agent",
    "角色分工",
@@ -454,7 +433,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "角色协作演示味重，长程工程的错误恢复与真实代码落地能力偏弱。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -467,7 +445,7 @@
   "repo": "OpenBMB/ChatDev",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "多 Agent 模拟软件开发全流程，从需求到代码由分工对话推进。",
+  "summary": "多 Agent 模拟软件开发全流程，从需求到代码由分工对话推进。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。从关键词看，它覆盖 多 Agent、软件开发、模拟 等方向。项目支持自托管部署，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多 Agent",
    "软件开发",
@@ -475,7 +453,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "基于论文的流程模拟，真实仓库交付与工程维护能力有限，不建议直接上生产。",
   "alt": [
    "FoundationAgents/MetaGPT"
   ],
@@ -488,7 +465,7 @@
   "repo": "agentscope-ai/agentscope",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "阿里出品的多 Agent 框架，内置角色、消息与工具编排，偏研究原型。",
+  "summary": "阿里出品的多 Agent 框架，内置角色、消息与工具编排，偏研究原型。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。项目支持自托管部署，文档以双语为主。项目特征包括多 Agent、国产、Python。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多 Agent",
    "国产",
@@ -496,7 +473,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "框架偏研究原型，生产级部署、权限与监控文档不如商业平台齐全。",
   "alt": [
    "camel-ai/camel"
   ],
@@ -509,7 +485,7 @@
   "repo": "camel-ai/camel",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "角色扮演式多 Agent 研究框架，对话驱动两个或多个 Agent 协作。",
+  "summary": "角色扮演式多 Agent 研究框架，对话驱动两个或多个 Agent 协作。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 多 Agent、角色扮演、研究 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多 Agent",
    "角色扮演",
@@ -517,7 +493,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "研究导向，生产所需的记忆、观测与工具链要自己补，示例偏论文场景。",
   "alt": [
    "agentscope-ai/agentscope"
   ],
@@ -530,14 +505,13 @@
   "repo": "OpenBMB/XAgent",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "面向复杂长任务的自主 Agent，带分层规划与工具调用的研究原型。",
+  "summary": "面向复杂长任务的自主 Agent，带分层规划与工具调用的研究原型。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。从关键词看，它覆盖 自主 Agent、长任务 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "自主 Agent",
    "长任务"
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "实验室原型，长任务规划稳定性一般，工具生态与工程化配套有限。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
   ],
@@ -550,7 +524,7 @@
   "repo": "microsoft/semantic-kernel",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "微软的 Agent 开发框架，插件与函数调用体系成熟，主走 .NET。",
+  "summary": "微软的 Agent 开发框架，插件与函数调用体系成熟，主走 .NET。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括微软、插件、C#。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "微软",
    "插件",
@@ -558,7 +532,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "主生态在 .NET/C#，Python 侧功能与更新节奏明显滞后。",
   "alt": [
    "pydantic/pydantic-ai"
   ],
@@ -571,7 +544,7 @@
   "repo": "langchain-ai/deepagents",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "LangChain 出品的深度 Agent 框架，内置子任务拆解与长期记忆。",
+  "summary": "LangChain 出品的深度 Agent 框架，内置子任务拆解与长期记忆。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以英文为主。项目特征包括深度 Agent、子任务、记忆。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "深度 Agent",
    "子任务",
@@ -579,7 +552,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "建立在 LangChain 工具与模型适配层上，脱离该生态后收益打折。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -592,7 +564,7 @@
   "repo": "strands-agents/harness-sdk",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "亚马逊开源的生产级 Agent SDK，Python 与 TypeScript 双语言。",
+  "summary": "亚马逊开源的生产级 Agent SDK，Python 与 TypeScript 双语言。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，主要文档语言为英文。项目特征包括 Agent SDK、Amazon、TypeScript。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Agent SDK",
    "Amazon",
@@ -600,7 +572,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "文档示例围绕 AWS Bedrock 语境，接入其他模型要自行配置凭证与适配层。",
   "alt": [
    "openai/openai-agents-python"
   ],
@@ -613,7 +584,7 @@
   "repo": "lastmile-ai/mcp-agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "基于 MCP 工具协议的轻量编排层，用简单工作流模式组装 Agent。",
+  "summary": "基于 MCP 工具协议的轻量编排层，用简单工作流模式组装 Agent。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 MCP、编排、工作流 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "编排",
@@ -621,7 +592,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "迭代节奏慢于一线框架，复杂编排与生产部署的示例较少。",
   "alt": [
    "langchain-ai/deepagents"
   ],
@@ -634,7 +604,7 @@
   "repo": "microsoft/TaskWeaver",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。",
+  "summary": "微软代码优先的 Agent 框架，以插件和规划完成数据分析任务。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括代码优先、数据分析、插件。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "代码优先",
    "数据分析",
@@ -642,7 +612,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "定位偏数据分析任务，通用对话 Agent 与多轮工具协作不是主战场。",
   "alt": [
    "microsoft/semantic-kernel"
   ],
@@ -655,7 +624,7 @@
   "repo": "letta-ai/letta",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "有状态 Agent 平台，自带可编辑的长期记忆，能随对话自我更新。",
+  "summary": "有状态 Agent 平台，自带可编辑的长期记忆，能随对话自我更新。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。从关键词看，它覆盖 记忆、有状态、自托管 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "记忆",
    "有状态",
@@ -663,7 +632,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "记忆与工具调用强依赖模型的函数调用能力，长对话 token 随记忆增长较快。",
   "alt": [
    "mem0ai/mem0"
   ],
@@ -676,7 +644,7 @@
   "repo": "mem0ai/mem0",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "Agent 记忆层，给应用挂上可持久化、可检索的上下文记忆。",
+  "summary": "Agent 记忆层，给应用挂上可持久化、可检索的上下文记忆。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括记忆层、向量检索、API。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "记忆层",
    "向量检索",
@@ -684,7 +652,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生产记忆后端要自备向量库与效果评测，高级分析与团队协作功能在商业版。",
   "alt": [
    "topoteretes/cognee"
   ],
@@ -697,7 +664,7 @@
   "repo": "topoteretes/cognee",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "面向 Agent 的长期记忆平台，小模型抽取并构建可检索知识。",
+  "summary": "面向 Agent 的长期记忆平台，小模型抽取并构建可检索知识。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括记忆层、知识图谱、本地。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "记忆层",
    "知识图谱",
@@ -705,7 +672,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "记忆管线含抽取与图谱构建，小模型抽取质量不稳，部署链路偏重。",
   "alt": [
    "mem0ai/mem0"
   ],
@@ -718,7 +684,7 @@
   "repo": "n8n-io/n8n",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "带原生 AI 节点的可视化工作流平台，400+ 集成可自托管。",
+  "summary": "带原生 AI 节点的可视化工作流平台，400+ 集成可自托管。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括可视化、工作流、自动化。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "可视化",
    "工作流",
@@ -726,7 +692,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "主身份是通用工作流自动化，Agent 能力靠节点拼装；fair-code 许可，商用与白名单有条款限制。",
   "alt": [
    "langflow-ai/langflow"
   ],
@@ -744,7 +709,7 @@
   "repo": "langflow-ai/langflow",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "拖拽式搭建与部署 Agent 和工作流，原型验证速度快。",
+  "summary": "拖拽式搭建与部署 Agent 和工作流，原型验证速度快。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 可视化、拖拽、原型 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "可视化",
    "拖拽",
@@ -752,7 +717,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "拖拽搭原型快，复杂业务逻辑落到代码后可维护性一般。",
   "alt": [
    "n8n-io/n8n"
   ],
@@ -765,7 +729,7 @@
   "repo": "dataelement/bisheng",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "国产企业级 Agent 平台，集成 Agent、工作流、知识库与桌面接入。",
+  "summary": "国产企业级 Agent 平台，集成 Agent、工作流、知识库与桌面接入。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括国产、企业级、工作流。部署方面，项目支持自托管部署，文档语言是中文。",
   "tags": [
    "国产",
    "企业级",
@@ -773,7 +737,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "企业级组件多，部署链路长，轻量单 Agent 场景显得偏重。",
   "alt": [
    "labring/FastGPT"
   ],
@@ -786,7 +749,7 @@
   "repo": "coze-dev/coze-studio",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "扣子平台核心引擎开源版，低代码可视化搭建、调试与部署 Agent。",
+  "summary": "扣子平台核心引擎开源版，低代码可视化搭建、调试与部署 Agent。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。核心标签包括国产、可视化、Agent 平台。项目支持自托管部署，文档以双语为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "国产",
    "可视化",
@@ -794,7 +757,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "开源版不含云端插件商店与部分托管能力，部署依赖数据库、对象存储等组件。",
   "alt": [
    "dataelement/bisheng"
   ],
@@ -807,7 +769,7 @@
   "repo": "triggerdotdev/trigger.dev",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "持久化执行的 Agent 与工作流运行时，失败可恢复、步骤可追溯。",
+  "summary": "持久化执行的 Agent 与工作流运行时，失败可恢复、步骤可追溯。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括持久化、工作流、TypeScript。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "持久化",
    "工作流",
@@ -815,7 +777,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "TypeScript 技术栈，Python 团队无法直接复用；自托管文档与示例偏少。",
   "alt": [
    "n8n-io/n8n"
   ],
@@ -828,7 +789,7 @@
   "repo": "FoundationAgents/OpenManus",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "MetaGPT 团队的 Manus 轻量复刻，单仓可跑的自主 Agent 原型。",
+  "summary": "MetaGPT 团队的 Manus 轻量复刻，单仓可跑的自主 Agent 原型。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。项目特征包括自主 Agent、原型、复刻。项目支持自托管部署，文档以双语为主。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "自主 Agent",
    "原型",
@@ -836,7 +797,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "轻量复刻原型，工具与记忆从简，复杂任务落地需要二次开发。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
   ],
@@ -849,7 +809,7 @@
   "repo": "zeroclaw-labs/zeroclaw",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "单 Rust 二进制的个人 Agent 运行时，接 20+ 模型、30+ 渠道，工具与 MCP 本地执行。",
+  "summary": "单 Rust 二进制的个人 Agent 运行时，接 20+ 模型、30+ 渠道，工具与 MCP 本地执行。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目特征包括 Rust、本地、多渠道。部署方面，项目支持自托管部署，文档语言是英文。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "Rust",
    "本地",
@@ -857,7 +817,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "配置驱动，复杂对话流程要自己写工具与规则；文档以英文为主，社区资料少。",
   "alt": [
    "HKUDS/nanobot"
   ],
@@ -870,7 +829,7 @@
   "repo": "elie222/inbox-zero",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "专注邮箱的 AI 助理，整理收件箱、起草回复、管理日历与附件，可从 Slack/Telegram 指挥。",
+  "summary": "专注邮箱的 AI 助理，整理收件箱、起草回复、管理日历与附件，可从 Slack/Telegram 指挥。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括邮件、个人助理、草稿。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "邮件",
    "个人助理",
@@ -878,7 +837,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "AGPL-3.0 且附额外条款，商用分发需谨慎；深度绑定 Gmail/Outlook 授权，iOS 端未开源。",
   "alt": [
    "khoj-ai/khoj"
   ],
@@ -891,7 +849,7 @@
   "repo": "shiwenwen/hope-agent",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "跨设备桌面 AI 助理，带记忆与自主目标，可 headless 常驻 NAS 或云端，各聊天应用可达。",
+  "summary": "跨设备桌面 AI 助理，带记忆与自主目标，可 headless 常驻 NAS 或云端，各聊天应用可达。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。项目特征包括桌面、记忆、常驻。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "桌面",
    "记忆",
@@ -899,7 +857,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "桌面端体验为主，headless 常驻的文档较少；自主目标跑偏时需要人工及时回收。",
   "alt": [
    "Significant-Gravitas/AutoGPT"
   ],
@@ -912,7 +869,7 @@
   "repo": "HKUDS/nanobot",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "轻量自托管 Python 个人 Agent，接 15+ 聊天应用、MCP 工具、长期记忆与定时任务。",
+  "summary": "轻量自托管 Python 个人 Agent，接 15+ 聊天应用、MCP 工具、长期记忆与定时任务。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。部署方面，项目支持自托管部署，文档语言是双语。从关键词看，它覆盖 个人助理、自托管、多渠道 等方向。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "个人助理",
    "自托管",
@@ -920,7 +877,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "渠道与插件多，长对话记忆膨胀后 token 开销要盯；配置项分散，初次梳理费时。",
   "alt": [
    "zhayujie/CowAgent"
   ],
@@ -933,7 +889,7 @@
   "repo": "agentscope-ai/QwenPaw",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "AgentScope 出品的个人助理，定时播报、文档处理、网页订阅与自定义工作流跨渠道推送。",
+  "summary": "AgentScope 出品的个人助理，定时播报、文档处理、网页订阅与自定义工作流跨渠道推送。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。核心标签包括个人助理、国产、定时任务。项目支持自托管部署，主要文档语言为双语。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "个人助理",
    "国产",
@@ -941,7 +897,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "偏渠道运营与定时任务，深度长程规划能力一般；技能插件生态仍在扩充。",
   "alt": [
    "agentscope-ai/agentscope"
   ],
@@ -954,7 +909,7 @@
   "repo": "zhayujie/CowAgent",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "开源个人 Agent 兼可扩展 Harness，长期记忆、知识库与自进化支持多模型多渠道。",
+  "summary": "开源个人 Agent 兼可扩展 Harness，长期记忆、知识库与自进化支持多模型多渠道。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括个人助理、记忆、Harness。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "个人助理",
    "记忆",
@@ -962,7 +917,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "记忆与自进化模块偏重，隐私数据留存策略要自己配；渠道接入文档较分散。",
   "alt": [
    "HKUDS/nanobot"
   ],
@@ -983,7 +937,7 @@
   "repo": "matthiasn/lotti",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "本地端到端加密的任务、工时与日志本，Agent 读记录提建议，改动由你确认后落库。",
+  "summary": "本地端到端加密的任务、工时与日志本，Agent 读记录提建议，改动由你确认后落库。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。核心标签包括第二大脑、本地加密、日志。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "第二大脑",
    "本地加密",
@@ -991,7 +945,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "单人自用体系，团队协作与外部工具集成少；GPL-3.0 许可，嵌入产品需注意传染。",
   "alt": [
    "letta-ai/letta"
   ],
@@ -1004,7 +957,7 @@
   "repo": "makecindy/cindy",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "开源个人 Agent，电脑与手机共享同一会话，可远程操作桌面并接入自备模型。",
+  "summary": "开源个人 Agent，电脑与手机共享同一会话，可远程操作桌面并接入自备模型。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。项目特征包括个人助理、跨设备、桌面操作。项目支持自托管部署，主要文档语言为双语。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "个人助理",
    "跨设备",
@@ -1012,7 +965,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "模型用量仍走所接供应商账号计费；远程桌面与设备同步要开启相应权限，跨端稳定性依赖网络。",
   "alt": [
    "agent0ai/agent-zero"
   ],
@@ -1036,7 +988,7 @@
   "repo": "zi-yue-1129/DATAGEN",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "多 Agent 分工完成数据分析、可视化与报告生成，基于 LangChain 与 LangGraph 搭建。",
+  "summary": "多 Agent 分工完成数据分析、可视化与报告生成，基于 LangChain 与 LangGraph 搭建。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目特征包括数据分析、报告、多 Agent。项目支持自托管部署，主要文档语言为英文。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "数据分析",
    "报告",
@@ -1044,7 +996,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "演示味较重，真实数据接入与图表口径要自己校验；分析结论需人工复核后再使用。",
   "alt": [
    "microsoft/TaskWeaver"
   ],
@@ -1057,7 +1008,7 @@
   "repo": "TauricResearch/TradingAgents",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向金融投研的多 Agent 系统，分析师、交易员、风控等角色辩论协作产出研究结论。",
+  "summary": "面向金融投研的多 Agent 系统，分析师、交易员、风控等角色辩论协作产出研究结论。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。项目特征包括金融、投研、多 Agent。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "金融",
    "投研",
@@ -1065,7 +1016,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "结论不构成投资建议，行情与新闻源质量决定输出；辩论轮次多，token 成本随深度上升。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -1076,7 +1026,7 @@
   "repo": "jiwoochris/artex-global",
   "type": "评测与观测",
   "sub": "安全与红队",
-  "summary": "LLM 多 Agent 驱动的自主渗透测试系统，从侦察到后渗透流程化推进并生成报告。",
+  "summary": "LLM 多 Agent 驱动的自主渗透测试系统，从侦察到后渗透流程化推进并生成报告。它定位于「评测与观测 / 安全与红队」，内容聚焦提示注入、越狱、Agent 安全与渗透测试等安全工具或靶场。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括安全、渗透测试、多 Agent。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "安全",
    "渗透测试",
@@ -1084,7 +1034,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "仅限授权环境使用，误扫真实目标有法律风险；工具链与靶场覆盖要自行补齐。",
   "alt": [],
   "scene": "工作与生活",
   "also": {
@@ -1106,7 +1055,7 @@
   "repo": "assafelovic/gpt-researcher",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "规划与执行 Agent 拆分研究问题，并行检索、筛选上下文并产出带引用的研究报告。",
+  "summary": "规划与执行 Agent 拆分研究问题，并行检索、筛选上下文并产出带引用的研究报告。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。项目支持自托管部署，文档以双语为主。从关键词看，它覆盖 深度研究、报告、引用 等方向。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "深度研究",
    "报告",
@@ -1114,7 +1063,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "报告质量受搜索源与抓取限制，引用仍需人工核对；并行检索一多，API 账单上涨明显。",
   "alt": [
    "dzhng/deep-research"
   ],
@@ -1132,7 +1080,7 @@
   "repo": "yilewang/llm-for-zotero",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "嵌入 Zotero 阅读器，围绕你的文献库提问、总结论文、对比图表并直接存笔记。",
+  "summary": "嵌入 Zotero 阅读器，围绕你的文献库提问、总结论文、对比图表并直接存笔记。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。核心标签包括文献、阅读、笔记。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "文献",
    "阅读",
@@ -1140,7 +1088,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "绑定 Zotero 工作流，脱离文献库价值有限；AGPL-3.0 许可，商用分发需留意条款。",
   "alt": [
    "khoj-ai/khoj"
   ],
@@ -1158,7 +1105,7 @@
   "repo": "RUC-NLPIR/Arbor",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "给定基准与目标后自主提假设、改代码、跑真实实验，只保留在验证集上站住的改进。",
+  "summary": "给定基准与目标后自主提假设、改代码、跑真实实验，只保留在验证集上站住的改进。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目支持自托管部署，文档以双语为主。项目特征包括科研、自主实验、假设树。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "科研",
    "自主实验",
@@ -1166,7 +1113,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "需要能跑代码实验的环境，算力与数据集自备；科研之外的通用任务适配有限。",
   "alt": [],
   "scene": "工作与生活",
   "also": {
@@ -1182,7 +1128,7 @@
   "repo": "dzhng/deep-research",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "代码精简的深度研究参考实现，搜索查询与结果处理循环迭代，逐步收敛研究方向。",
+  "summary": "代码精简的深度研究参考实现，搜索查询与结果处理循环迭代，逐步收敛研究方向。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 深度研究、参考实现、精简 等方向。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "深度研究",
    "参考实现",
@@ -1190,7 +1136,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "便于二次开发，但生产所需的记忆、重试与报告排版要自己补；默认工具链有限。",
   "alt": [
    "assafelovic/gpt-researcher"
   ],
@@ -1208,7 +1153,7 @@
   "repo": "ArvinLovegood/go-stock",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "接大模型做行情、资讯与财务分析的股票助手，数据留本地，支持多市场。",
+  "summary": "接大模型做行情、资讯与财务分析的股票助手，数据留本地，支持多市场。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。核心标签包括金融、股票分析、本地数据。部署方面，项目支持自托管部署，文档语言是中文。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "金融",
    "股票分析",
@@ -1216,7 +1161,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "AI 解读不构成投资建议；行情与资讯来自第三方接口，GPLv3 协议分发与商用需注意传染条款。",
   "alt": [
    "TauricResearch/TradingAgents"
   ],
@@ -1229,7 +1173,7 @@
   "repo": "kyegomez/swarms",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "Python 企业级多 Agent 编排框架，顺序、并发与层级三种 Harness，接 MCP 与技能。",
+  "summary": "Python 企业级多 Agent 编排框架，顺序、并发与层级三种 Harness，接 MCP 与技能。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。部署方面，项目支持自托管部署，文档语言是双语。项目特征包括多 Agent、编排、Python。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "多 Agent",
    "编排",
@@ -1237,7 +1181,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "迭代快，API 与文档偶有错位；图加速等可选依赖要额外安装配置。",
   "alt": [
    "VRSEN/agency-swarm"
   ],
@@ -1250,7 +1193,7 @@
   "repo": "EverMind-AI/Raven",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "生成 DAG 编排多个专长 Agent，自带研究、编码、设计、值班 Agent，轨迹按时间线回放。",
+  "summary": "生成 DAG 编排多个专长 Agent，自带研究、编码、设计、值班 Agent，轨迹按时间线回放。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。核心标签包括 DAG、多 Agent、轨迹观测。项目支持自托管部署，文档以双语为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "DAG",
    "多 Agent",
@@ -1258,7 +1201,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "自改进叙事重，长程自主跑演示项目 token 成本高，稳定性仍依赖底层模型。",
   "alt": [
    "kyegomez/swarms"
   ],
@@ -1282,7 +1224,7 @@
   "repo": "VRSEN/agency-swarm",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "在 OpenAI Agents SDK 上扩展，按现实公司组织结构定义角色并编排协作 swarm。",
+  "summary": "在 OpenAI Agents SDK 上扩展，按现实公司组织结构定义角色并编排协作 swarm。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。核心标签包括多 Agent、组织架构、OpenAI。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多 Agent",
    "组织架构",
@@ -1290,7 +1232,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "建立在 OpenAI Agents SDK 之上，换模型生态要适配；v0.x 到新版有迁移成本。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -1303,7 +1244,7 @@
   "repo": "aden-hive/hive",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "女王 Agent 先试做摸清任务，再把平行子任务分给 worker，结果进共享台账可审计续跑。",
+  "summary": "女王 Agent 先试做摸清任务，再把平行子任务分给 worker，结果进共享台账可审计续跑。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。项目支持自托管部署，文档以双语为主。从关键词看，它覆盖 多 Agent、并行、审计 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多 Agent",
    "并行",
@@ -1311,7 +1252,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "长任务的失败恢复与结果持久化要自己接存储；分工模式偏固定套路。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -1324,7 +1264,7 @@
   "repo": "open-multi-agent/open-multi-agent",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "自托管 TypeScript Agent 运行时，带人工审批门，运行记录可离线检查，无遥测。",
+  "summary": "自托管 TypeScript Agent 运行时，带人工审批门，运行记录可离线检查，无遥测。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。项目支持自托管部署，文档以双语为主。核心标签包括 TypeScript、审批、审计。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "TypeScript",
    "审批",
@@ -1332,7 +1272,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "TS 技术栈，Python 团队无法直接复用；生产部署与高可用示例偏少。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -1345,7 +1284,7 @@
   "repo": "langroid/langroid",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "成熟的 Python 多 Agent 编程框架，消息驱动角色协作，工具与任务组合方式直接。",
+  "summary": "成熟的 Python 多 Agent 编程框架，消息驱动角色协作，工具与任务组合方式直接。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 Python、多 Agent、消息驱动。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "Python",
    "多 Agent",
@@ -1353,7 +1292,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "贡献以邀请制为主，文档偏研究项目，生产记忆与观测要自行补齐。",
   "alt": [
    "camel-ai/camel"
   ],
@@ -1366,7 +1304,7 @@
   "repo": "agentuniverse-ai/agentUniverse",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "蚂蚁开源的多 Agent 框架，内置多种协作模式组件，便于把领域经验沉淀进角色。",
+  "summary": "蚂蚁开源的多 Agent 框架，内置多种协作模式组件，便于把领域经验沉淀进角色。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 国产、协作模式、Python 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "国产",
    "协作模式",
@@ -1374,7 +1312,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "协作模式偏模板化，要定制非常规流程需深入框架内部改造。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -1387,7 +1324,7 @@
   "repo": "LazyAGI/LazyLLM",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "低代码搭建多 Agent 应用，主打原型快速验证、坏例回流与迭代优化的工作流。",
+  "summary": "低代码搭建多 Agent 应用，主打原型快速验证、坏例回流与迭代优化的工作流。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括低代码、国产、迭代。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "低代码",
    "国产",
@@ -1395,7 +1332,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "每环节只精选少量工具，特殊工具链要自行接入；低代码抽象下复杂分支控制力有限。",
   "alt": [
    "agentscope-ai/agentscope"
   ],
@@ -1408,7 +1344,7 @@
   "repo": "xerrors/Yuxi",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "可私有部署的企业智能体基座，知识库、子 Agent、沙盒与权限分级一套管理。",
+  "summary": "可私有部署的企业智能体基座，知识库、子 Agent、沙盒与权限分级一套管理。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。项目支持自托管部署，主要文档语言为双语。项目特征包括国产、企业级、权限。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "国产",
    "企业级",
@@ -1416,7 +1352,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "初始化要外部模型 API Key，知识库与沙盒组件部署链路长；偏内部团队场景。",
   "alt": [
    "dataelement/bisheng"
   ],
@@ -1429,7 +1364,7 @@
   "repo": "cft0808/edict",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "按三省六部制度拆分的 12 角色多 Agent 系统，带规划审核与实时看板。",
+  "summary": "按三省六部制度拆分的 12 角色多 Agent 系统，带规划审核与实时看板。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。部署方面，项目支持自托管部署，文档语言是双语。项目特征包括多智能体、分权审核、看板。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "多智能体",
    "分权审核",
@@ -1437,7 +1372,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "流程角色按固定剧本拆分，灵活度不如通用编排框架；演示看板可用模拟数据，真实跑通需配模型接口。",
   "alt": [
    "camel-ai/camel"
   ],
@@ -1450,7 +1384,7 @@
   "repo": "TencentCloud/Octop",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "腾讯开源的自托管助理，单进程启动，多用户、多 Agent 并行且彼此协作。",
+  "summary": "腾讯开源的自托管助理，单进程启动，多用户、多 Agent 并行且彼此协作。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。项目特征包括国产、自托管、多用户。项目支持自托管部署，主要文档语言为双语。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "国产",
    "自托管",
@@ -1458,7 +1392,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "多用户权限隔离与生产部署细节需对照文档，默认配置偏个人与小团队。",
   "alt": [
    "FoundationAgents/OpenManus"
   ],
@@ -1471,7 +1404,7 @@
   "repo": "withastro/flue",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "可编程 TypeScript Harness 框架，Agent 即函数，模型、沙箱、技能与工具显式组合。",
+  "summary": "可编程 TypeScript Harness 框架，Agent 即函数，模型、沙箱、技能与工具显式组合。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 TypeScript、Harness、沙箱 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "TypeScript",
    "Harness",
@@ -1479,7 +1412,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "新项目示例与踩坑资料少；Agent 即函数的范式与传统 SDK 写法差别大，上手陡。",
   "alt": [
    "anthropics/claude-agent-sdk-python"
   ],
@@ -1492,7 +1424,7 @@
   "repo": "VoltAgent/voltagent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "开源 TypeScript Agent 框架，记忆、护栏、工具、语音与工作流一体，配 Ops 控制台。",
+  "summary": "开源 TypeScript Agent 框架，记忆、护栏、工具、语音与工作流一体，配 Ops 控制台。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。部署方面，项目支持自托管部署，文档语言是双语。从关键词看，它覆盖 TypeScript、护栏、可观测 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "TypeScript",
    "护栏",
@@ -1500,7 +1432,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "框架本身开源，部署、评测、成本等 Ops 能力集中在 VoltOps 控制台。",
   "alt": [
    "mastra-ai/mastra"
   ],
@@ -1513,7 +1444,7 @@
   "repo": "ageerle/ruoyi-ai",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Java 全栈企业 Agent 平台，多 Agent 协作、主管模式编排、RAG 与可视化工作流。",
+  "summary": "Java 全栈企业 Agent 平台，多 Agent 协作、主管模式编排、RAG 与可视化工作流。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。部署方面，项目支持自托管部署，文档语言是双语。项目特征包括国产、Java、企业级。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "国产",
    "Java",
@@ -1521,7 +1452,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "若依系 Java 工程栈，Python 团队接入成本高；组件多，轻量单 Agent 场景偏重。",
   "alt": [
    "dataelement/bisheng"
   ],
@@ -1534,7 +1464,7 @@
   "repo": "activepieces/activepieces",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "类 Zapier 的开源自动化平台，连接器按类型安全 Pieces 开发，可直接暴露为 MCP。",
+  "summary": "类 Zapier 的开源自动化平台，连接器按类型安全 Pieces 开发，可直接暴露为 MCP。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以英文为主。项目特征包括自动化、集成、MCP。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "自动化",
    "集成",
@@ -1542,7 +1472,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "社区版 MIT，企业级功能走商业许可；连接器数量与成熟度仍不及 n8n。",
   "alt": [
    "n8n-io/n8n"
   ],
@@ -1560,7 +1489,7 @@
   "repo": "griptape-ai/griptape",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Python 模块化框架，Agent、管线、工作流与 RAG 抽象分层清晰，便于逐步组装。",
+  "summary": "Python 模块化框架，Agent、管线、工作流与 RAG 抽象分层清晰，便于逐步组装。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。从关键词看，它覆盖 Python、模块化、工作流 等方向。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Python",
    "模块化",
@@ -1568,7 +1497,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "抽象偏保守，新 Agent 范式跟进慢于一线框架；深度定制要吃透其结构模型。",
   "alt": [
    "pydantic/pydantic-ai"
   ],
@@ -1581,7 +1509,7 @@
   "repo": "langbot-app/LangBot",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "生产级 IM 机器人开发平台，把 LLM 接到微信、Telegram、飞书等聊天渠道。",
+  "summary": "生产级 IM 机器人开发平台，把 LLM 接到微信、Telegram、飞书等聊天渠道。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 IM 机器人、插件、多渠道。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "IM 机器人",
    "插件",
@@ -1589,7 +1517,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "渠道接入受各平台风控与协议限制，部分平台需要自建号或企业资质；复杂编排仍要写插件代码。",
   "alt": [
    "coze-dev/coze-studio"
   ],
@@ -1602,7 +1529,7 @@
   "repo": "MervinPraison/PraisonAI",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "可完全离线运行的 Python Agent 框架，团队、工作流、记忆与工具一套带齐。",
+  "summary": "可完全离线运行的 Python Agent 框架，团队、工作流、记忆与工具一套带齐。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括本地、离线、Python。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "本地",
    "离线",
@@ -1610,7 +1537,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "发版迭代很快，API 偶有变动；合规私有等高级能力在商业早期版。",
   "alt": [
    "agno-agi/agno"
   ],
@@ -1623,7 +1549,7 @@
   "repo": "bytedance/flowgram.ai",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "带画布、表单与变量作用域的工作流开发框架，帮你快速搭出自己的 AI 工作流平台。",
+  "summary": "带画布、表单与变量作用域的工作流开发框架，帮你快速搭出自己的 AI 工作流平台。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。核心标签包括可视化、前端框架、工作流。项目支持自托管部署，主要文档语言为双语。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "可视化",
    "前端框架",
@@ -1631,7 +1557,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "它是造平台的工具包，不是开箱即用的 Agent 产品；二次开发要懂前端工程。",
   "alt": [
    "langflow-ai/langflow"
   ],
@@ -1644,7 +1569,7 @@
   "repo": "QwenLM/Qwen-Agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "通义官方 Agent 框架，覆盖函数调用、规划、记忆、代码解释器与浏览器助手。",
+  "summary": "通义官方 Agent 框架，覆盖函数调用、规划、记忆、代码解释器与浏览器助手。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以双语为主。从关键词看，它覆盖 国产、官方、Python 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "国产",
    "官方",
@@ -1652,7 +1577,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "围绕 Qwen 模型能力设计，换其他模型时部分工具链要自行适配。",
   "alt": [
    "pydantic/pydantic-ai"
   ],
@@ -1665,7 +1589,7 @@
   "repo": "PySpur-Dev/pyspur",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "面向 Agent 工作流的可视化迭代场，测试用例、节点交互与输出在一处调试。",
+  "summary": "面向 Agent 工作流的可视化迭代场，测试用例、节点交互与输出在一处调试。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括可视化、调试、原型。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "可视化",
    "调试",
@@ -1673,7 +1597,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏原型调试，生产部署、权限与治理能力有限；节点一多维护成本上升。",
   "alt": [
    "simstudioai/sim"
   ],
@@ -1686,7 +1609,7 @@
   "repo": "1Panel-dev/MaxKB",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "开源企业级智能体平台，内置 RAG 知识库、工作流编排与 MCP 工具调用。",
+  "summary": "开源企业级智能体平台，内置 RAG 知识库、工作流编排与 MCP 工具调用。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括知识库、工作流、企业落地。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "知识库",
    "工作流",
@@ -1694,7 +1617,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "平台依赖后端数据库与向量组件，私有化部署要预留运维成本；深度定制需二次开发前端。",
   "alt": [
    "labring/FastGPT"
   ],
@@ -1718,7 +1640,7 @@
   "repo": "simstudioai/sim",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "可视化搭建、部署并监控 Agent 与工作流，原型到上线在同一工作台完成。",
+  "summary": "可视化搭建、部署并监控 Agent 与工作流，原型到上线在同一工作台完成。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。从关键词看，它覆盖 可视化、工作流、TypeScript 等方向。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "可视化",
    "工作流",
@@ -1726,7 +1648,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "复杂业务逻辑落到代码后可维护性一般，团队协作与部署能力云版更全。",
   "alt": [
    "langflow-ai/langflow"
   ],
@@ -1747,7 +1668,7 @@
   "repo": "openai/swarm",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "OpenAI 出的轻量多 Agent 编排实验件，靠 Agent 间交接函数串起会话流程。",
+  "summary": "OpenAI 出的轻量多 Agent 编排实验件，靠 Agent 间交接函数串起会话流程。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。从关键词看，它覆盖 多Agent、交接、教学实验 等方向。项目支持自托管部署，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多Agent",
    "交接",
@@ -1755,7 +1676,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "官方已明确被 Agents SDK 取代，仓库不再加新特性，生产环境别直接上。",
   "alt": [
    "microsoft/autogen",
    "crewAIInc/crewAI"
@@ -1777,7 +1697,7 @@
   "repo": "kortix-ai/CompanyOS",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "把数据源、Agent、技能、记忆与连接器收进自有 Git 仓库，定时与事件触发并行跑 Agent。",
+  "summary": "把数据源、Agent、技能、记忆与连接器收进自有 Git 仓库，定时与事件触发并行跑 Agent。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括编排、团队、技能记忆。部署方面，项目提供部分自托管能力，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编排",
    "团队",
@@ -1785,7 +1705,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "Elastic License 2.0 限制竞争性托管商用；长驻 Agent 跑在云电脑上，算力成本另算。",
   "alt": [
    "coze-dev/coze-studio",
    "n8n-io/n8n"
@@ -1799,7 +1718,7 @@
   "repo": "mdiri-ai/SoduWork",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "多 Harness 自托管团队引擎，一个 Agent 干活、另一个按验收标准评审，人签字后才收尾。",
+  "summary": "多 Harness 自托管团队引擎，一个 Agent 干活、另一个按验收标准评审，人签字后才收尾。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以双语为主。核心标签包括多Agent、评审闸门、团队。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多Agent",
    "评审闸门",
@@ -1807,7 +1726,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "依赖 Python 3.12 与 Node 22，接入的各编码 Harness 仍要自备账号与模型额度。",
   "alt": [
    "crewAIInc/crewAI",
    "PySpur-Dev/pyspur"
@@ -1821,7 +1739,7 @@
   "repo": "golutra/golutra",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Tauri 桌面端把现有编码 CLI 收进一个面板，并行执行、注入指令、跟踪日志，可存工作流模板。",
+  "summary": "Tauri 桌面端把现有编码 CLI 收进一个面板，并行执行、注入指令、跟踪日志，可存工作流模板。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目特征包括编排、桌面、并行。项目支持自托管部署，文档以双语为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编排",
    "桌面",
@@ -1829,7 +1747,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "BSL 1.1 许可，商用上线前要核对转化条款；自身不提供模型，用量仍走各 CLI 订阅。",
   "alt": [
    "conductor-oss/conductor",
    "simstudioai/sim"
@@ -1843,7 +1760,7 @@
   "repo": "evalstate/fast-agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "命令行里搭、跑、评 Agent 的轻量框架，内置子 Agent、技能注册表与 MCP/ACP/A2A 接入。",
+  "summary": "命令行里搭、跑、评 Agent 的轻量框架，内置子 Agent、技能注册表与 MCP/ACP/A2A 接入。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。核心标签包括 Agent框架、评测、多协议。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "Agent框架",
    "评测",
@@ -1851,7 +1768,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "定位偏开发与评测壳，生产级权限控制与观测要自己补；pip 包名 fast-agent-mcp 别装错。",
   "alt": [
    "huggingface/smolagents",
    "pydantic/pydantic-ai"
@@ -1876,7 +1792,7 @@
   "repo": "langchain4j/langchain4j",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "JVM 上对齐 LangChain 的开发库，一套接口接 20+ 模型与向量库，工具调用、RAG、护栏齐全。",
+  "summary": "JVM 上对齐 LangChain 的开发库，一套接口接 20+ 模型与向量库，工具调用、RAG、护栏齐全。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目支持自托管部署，主要文档语言为英文。项目特征包括 Java、LLM框架、工具调用。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Java",
    "LLM框架",
@@ -1884,7 +1800,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Java 17 起步，模型与向量存储各有独立 starter 依赖，版本要对齐，升级时逐组件核对。",
   "alt": [
    "langchain-ai/langchain",
    "microsoft/semantic-kernel"
@@ -1898,7 +1813,7 @@
   "repo": "MemTensor/MemOS",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "给 Agent 做长期记忆的 OS，记忆按图组织可查改，支持多模态、多知识库隔离与异步写入。",
+  "summary": "给 Agent 做长期记忆的 OS，记忆按图组织可查改，支持多模态、多知识库隔离与异步写入。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。从关键词看，它覆盖 记忆、多模态、图谱 等方向。部署方面，项目支持自托管部署，文档语言是双语。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "记忆",
    "多模态",
@@ -1906,7 +1821,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "记忆模块偏重，多知识库与并发调度要额外部署组件；召回效果依赖入库切分与标注质量。",
   "alt": [
    "mem0ai/mem0",
    "letta-ai/letta"
@@ -1920,7 +1834,7 @@
   "repo": "volcengine/OpenViking",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "把知识、记忆和技能统一成 viking:// 虚拟文件系统，Agent 按目录检索，先读摘要再看原文。",
+  "summary": "把知识、记忆和技能统一成 viking:// 虚拟文件系统，Agent 按目录检索，先读摘要再看原文。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括上下文、记忆、文件系统。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "上下文",
    "记忆",
@@ -1928,7 +1842,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "火山引擎出品，Studio 与部分托管能力绑自家云；分层索引构建耗时随文档量上升。",
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
@@ -1942,7 +1855,7 @@
   "repo": "TencentCloud/TencentDB-Agent-Memory",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "团队级记忆服务，把对话、文档、代码沉淀成聊天记忆、技能、Wiki 与代码图谱，多 Agent 共用。",
+  "summary": "团队级记忆服务，把对话、文档、代码沉淀成聊天记忆、技能、Wiki 与代码图谱，多 Agent 共用。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 团队记忆、共享、代码图谱 等方向。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "团队记忆",
    "共享",
@@ -1950,7 +1863,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "要起 memory-core、hub 与代理多个服务，MongoDB 后端仍是实验性；迁移工具只覆盖 v2/v3。",
   "alt": [
    "mem0ai/mem0",
    "doobidoo/mcp-memory-service"
@@ -1964,7 +1876,7 @@
   "repo": "spacedriveapp/spacebot",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "单 Rust 二进制常驻 Agent 骨架，消息线程化不阻塞，跨聊天平台共享记忆与任务队列。",
+  "summary": "单 Rust 二进制常驻 Agent 骨架，消息线程化不阻塞，跨聊天平台共享记忆与任务队列。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目支持自托管部署，文档以英文为主。核心标签包括常驻、多渠道、任务队列。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "常驻",
    "多渠道",
@@ -1972,7 +1884,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏社区与团队运营场景，深度单任务规划能力有限；状态与记忆本地落盘，备份策略要自己定。",
   "alt": [
    "n8n-io/n8n",
    "activepieces/activepieces"
@@ -1986,7 +1897,7 @@
   "repo": "EKKOLearnAI/ekko-studio",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "本地优先的桌面与 Web 工作室，串起多个 Agent 运行时，可视化编排流程并设人工审批闸门。",
+  "summary": "本地优先的桌面与 Web 工作室，串起多个 Agent 运行时，可视化编排流程并设人工审批闸门。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。从关键词看，它覆盖 工作室、可视化流程、多Agent 等方向。项目支持自托管部署，文档以双语为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "工作室",
    "可视化流程",
@@ -1994,7 +1905,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "BSL 1.1 许可，商业分发先读条款；前身 Hermes Studio 改名，旧包名命令兼容但文档以新名为准。",
   "alt": [
    "simstudioai/sim",
    "PySpur-Dev/pyspur"
@@ -2016,7 +1926,7 @@
   "repo": "camel-ai/owl",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "基于 CAMEL 的多智能体协作框架，面向真实任务自动化，GAIA 等开放榜单上跑分靠前。",
+  "summary": "基于 CAMEL 的多智能体协作框架，面向真实任务自动化，GAIA 等开放榜单上跑分靠前。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。从关键词看，它覆盖 多Agent、CAMEL、任务自动化 等方向。项目支持自托管部署，主要文档语言为双语。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多Agent",
    "CAMEL",
@@ -2024,7 +1934,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "工具链依赖 Node 与 Playwright MCP，多模态工具要配对应模型；研究取向，工程化封装偏薄。",
   "alt": [
    "camel-ai/camel",
    "microsoft/autogen"
@@ -2038,7 +1947,7 @@
   "repo": "kuafuai/DevOpsGPT",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "把自然语言需求拆成任务并驱动 DevOps 工具链产出可运行软件，多 Agent 协作完成开发与校验。",
+  "summary": "把自然语言需求拆成任务并驱动 DevOps 工具链产出可运行软件，多 Agent 协作完成开发与校验。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括研发、需求拆解、多Agent。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "研发",
    "需求拆解",
@@ -2046,7 +1955,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "企业版功能（存量工程分析、模型选型）不在开源范围；代码质量强依赖所接模型与提示工程。",
   "alt": [
    "OpenBMB/ChatDev",
    "FoundationAgents/MetaGPT"
@@ -2060,7 +1968,7 @@
   "repo": "AstrBotDevs/AstrBot",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "接 QQ、企微、飞书、钉钉、Telegram 等 IM 的开源自建助理，带插件、MCP、技能、知识库与沙箱。",
+  "summary": "接 QQ、企微、飞书、钉钉、Telegram 等 IM 的开源自建助理，带插件、MCP、技能、知识库与沙箱。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目支持自托管部署，主要文档语言为双语。项目特征包括 IM渠道、插件、自托管。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "IM渠道",
    "插件",
@@ -2068,7 +1976,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "AGPL-3.0，二次开发对外服务需开源改动；渠道与插件多，初次配置和沙箱权限梳理费时。",
   "alt": [
    "langbot-app/LangBot",
    "HKUDS/nanobot"
@@ -2082,7 +1989,7 @@
   "repo": "ChatGPTNextWeb/NextChat",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "自托管的多模型对话界面，接各家大模型与 Ollama，支持插件、MCP 工具和企业知识库权限管理。",
+  "summary": "自托管的多模型对话界面，接各家大模型与 Ollama，支持插件、MCP 工具和企业知识库权限管理。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。部署方面，项目支持自托管部署，文档语言是双语。从关键词看，它覆盖 聊天前端、多模型、私有化 等方向。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "聊天前端",
    "多模型",
@@ -2090,7 +1997,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "核心是对话界面，Agent 编排与长期记忆弱于专用框架；MCP 需开编译开关，企业版功能不开源。",
   "alt": [
    "khoj-ai/khoj",
    "HKUDS/nanobot"
@@ -2104,7 +2010,7 @@
   "repo": "leon-ai/leon",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "演进多年的开源个人助理，技能模块化，2.0 桌面端重做中，可本地起 Web 预览先体验。",
+  "summary": "演进多年的开源个人助理，技能模块化，2.0 桌面端重做中，可本地起 Web 预览先体验。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。从关键词看，它覆盖 个人助理、技能、本地 等方向。项目支持自托管部署，文档以双语为主。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "个人助理",
    "技能",
@@ -2112,7 +2018,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "2.0 alpha 未发布，旧文档与 develop 分支脱节；要求 Node 24，新 Web 应用仍在打磨，别当稳定生产用。",
   "alt": [
    "khoj-ai/khoj",
    "shiwenwen/hope-agent"
@@ -2126,7 +2031,7 @@
   "repo": "xming521/WeClone",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "从聊天记录与数字生活提炼人物画像、偏好与说话风格，作为记忆供个人助理和分身调用。",
+  "summary": "从聊天记录与数字生活提炼人物画像、偏好与说话风格，作为记忆供个人助理和分身调用。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。项目特征包括数字分身、记忆、隐私。项目支持自托管部署，主要文档语言为双语。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "数字分身",
    "记忆",
@@ -2134,7 +2039,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "AGPL-3.0；画像依赖本人聊天数据，抽取走外部模型 API，敏感信息分级与导出要自己把控。",
   "alt": [
    "letta-ai/letta",
    "mem0ai/mem0"
@@ -2148,7 +2052,7 @@
   "repo": "sigoden/aichat",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "Rust 写的 LLM CLI，REPL 对话、Shell 助手、RAG 与工具 Agent 一体。",
+  "summary": "Rust 写的 LLM CLI，REPL 对话、Shell 助手、RAG 与工具 Agent 一体。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 CLI、Shell助手、多供应商 等方向。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "CLI",
    "Shell助手",
@@ -2156,7 +2060,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "配置分散在主题、模型与 RAG 多套文件里；Shell 助手执行命令前仍要人工核对，避免误操作。",
   "alt": [
    "HKUDS/nanobot",
    "google-gemini/gemini-cli"
@@ -2170,7 +2073,7 @@
   "repo": "nano-muse/nanoMuse",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "手机、桌面、Web 与中继同仓的开源个人 Agent，带记忆与撤销前确认，模型和中继都可自建。",
+  "summary": "手机、桌面、Web 与中继同仓的开源个人 Agent，带记忆与撤销前确认，模型和中继都可自建。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。项目特征包括跨设备、个人助理、常驻。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "跨设备",
    "个人助理",
@@ -2178,7 +2081,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "GPL-3.0-or-later；社区中继送免费模型额度，长期自用建议换自建中继与自备模型 Key。",
   "alt": [
    "zeroclaw-labs/zeroclaw",
    "shiwenwen/hope-agent"
@@ -2192,7 +2094,7 @@
   "repo": "Tracer-Cloud/opensre",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "读失败的 CI 运行记录，定位根因并给出待你复核的修复补丁，自带模型即可自托管。",
+  "summary": "读失败的 CI 运行记录，定位根因并给出待你复核的修复补丁，自带模型即可自托管。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目特征包括 SRE、CI修复、根因分析。部署方面，项目支持自托管部署，文档语言是英文。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "SRE",
    "CI修复",
@@ -2200,7 +2102,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "公开 Alpha，接口与集成仍在变；定位质量依赖日志与堆栈信息量，私有构建环境权限要单独打通。",
   "alt": [
    "microsoft/TaskWeaver",
    "SWE-agent/SWE-agent"
@@ -2214,7 +2115,7 @@
   "repo": "HKUDS/Vibe-Trading",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "一条命令给 Agent 接上行情、回测、期权与研报能力，多因子归因并出交易观点，只读工具起步。",
+  "summary": "一条命令给 Agent 接上行情、回测、期权与研报能力，多因子归因并出交易观点，只读工具起步。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。从关键词看，它覆盖 交易、回测、量化 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "交易",
    "回测",
@@ -2222,7 +2123,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "行情上游常反爬变动，回测结果不代表实盘收益；项目不构成投资建议，下单决策需自行判断。",
   "alt": [
    "TauricResearch/TradingAgents",
    "ArvinLovegood/go-stock"
@@ -2236,7 +2136,7 @@
   "repo": "simonlin1212/TradingAgents-astock",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "TradingAgents 的 A 股深度改造，七位分析师按 A 股规则辩论决策，接东财新浪等免费数据源。",
+  "summary": "TradingAgents 的 A 股深度改造，七位分析师按 A 股规则辩论决策，接东财新浪等免费数据源。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。核心标签包括 A股、多Agent、投研。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "A股",
    "多Agent",
@@ -2244,7 +2144,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "面向研究教学，不构成投资建议；免费数据源有频控与缺失，财报与龙虎榜覆盖需自行核验。",
   "alt": [
    "TauricResearch/TradingAgents",
    "ArvinLovegood/go-stock"
@@ -2258,7 +2157,7 @@
   "repo": "nightly-labs/openbot",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "本地优先桌面工作台，给每个 Agent 独立会话与工作区，带队列、压缩、Agent 间消息与文件互传。",
+  "summary": "本地优先桌面工作台，给每个 Agent 独立会话与工作区，带队列、压缩、Agent 间消息与文件互传。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。核心标签包括多Agent、工作台、队列。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多Agent",
    "工作台",
@@ -2266,7 +2165,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "默认 danger-full-access 且不逐次确认，只运行信任的 Agent；混合 PolyForm 许可，商用前先核对条款。",
   "alt": [
    "EKKOLearnAI/ekko-studio",
    "simstudioai/sim"
@@ -2292,7 +2190,7 @@
   "repo": "bytedance/deer-flow",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "字节开源的 SuperAgent harness，编排子 Agent、记忆与沙箱，把调研、编码到产出串成长程任务。",
+  "summary": "字节开源的 SuperAgent harness，编排子 Agent、记忆与沙箱，把调研、编码到产出串成长程任务。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。从关键词看，它覆盖 编排、子Agent、沙箱 等方向。项目支持自托管部署，文档以双语为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编排",
    "子Agent",
@@ -2300,7 +2198,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "本地起服务要 Node 22、pnpm、uv 与 nginx，模型凭证自备；沙箱和前端组件多，首次部署链路长。",
   "alt": [
    "evalstate/fast-agent",
    "langchain-ai/langgraph"
@@ -2314,7 +2211,7 @@
   "repo": "MemPalace/mempalace",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "本地优先的 Agent 记忆系统，原文存储、后端可插拔，LongMemEval 上零 API 调用取得较高召回。",
+  "summary": "本地优先的 Agent 记忆系统，原文存储、后端可插拔，LongMemEval 上零 API 调用取得较高召回。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括记忆、本地、可插拔。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "记忆",
    "本地",
@@ -2322,7 +2219,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "README 提示 Claude Code 会话 30 天不挂自动保存钩子会过期；召回依赖入库切分，换后端要迁数据。",
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
@@ -2336,7 +2232,7 @@
   "repo": "The-Pocket/PocketFlow",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "百行代码的极简 LLM 框架，用节点与流水线定义 Agent 流程，也支持 Agent 动态搭建子流程。",
+  "summary": "百行代码的极简 LLM 框架，用节点与流水线定义 Agent 流程，也支持 Agent 动态搭建子流程。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。核心标签包括 LLM框架、极简、编排。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "LLM框架",
    "极简",
@@ -2344,7 +2240,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "核心刻意压到极简，生产需自补持久化、重试与观测；文档以 cookbook 示例为主，工程指引偏少。",
   "alt": [
    "huggingface/smolagents",
    "pydantic/pydantic-ai"
@@ -2358,7 +2253,7 @@
   "repo": "alibaba/spring-ai-alibaba",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "面向 Java 的 Agentic AI 框架，模型调用、工具、RAG 与编排按 Starter 组装。",
+  "summary": "面向 Java 的 Agentic AI 框架，模型调用、工具、RAG 与编排按 Starter 组装。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目支持自托管部署，主要文档语言为英文。项目特征包括 Java、Spring、Agent框架。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Java",
    "Spring",
@@ -2366,7 +2261,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "绑定 Spring Boot 版本体系，各 Starter 要与 BOM 对齐；仅 JVM 可用，升级跟随 Spring 发布节奏。",
   "alt": [
    "langchain4j/langchain4j",
    "microsoft/semantic-kernel"
@@ -2380,7 +2274,7 @@
   "repo": "rowboatlabs/rowboat",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "把多个 Agent 拉进同一群聊协作完成目标，服务端可自托管，Agent 经 MCP 接入。",
+  "summary": "把多个 Agent 拉进同一群聊协作完成目标，服务端可自托管，Agent 经 MCP 接入。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。项目支持自托管部署，文档以英文为主。核心标签包括多Agent、群聊协作、自托管。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多Agent",
    "群聊协作",
@@ -2388,7 +2282,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "语音输入输出需另配 Deepgram、ElevenLabs 密钥；团队空间按域名隔离，多人部署要管服务端与账号。",
   "alt": [
    "camel-ai/owl",
    "VRSEN/agency-swarm"
@@ -2402,7 +2295,7 @@
   "repo": "Canner/WrenAI",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向 Agent 的开源 GenBI，在治理过的语义层上生成受控 SQL、部署看板，接 22+ 数据源，可离线部署。",
+  "summary": "面向 Agent 的开源 GenBI，在治理过的语义层上生成受控 SQL、部署看板，接 22+ 数据源，可离线部署。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目支持自托管部署，主要文档语言为英文。核心标签包括 BI、Text-to-SQL、数据治理。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "BI",
    "Text-to-SQL",
@@ -2410,7 +2303,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "仓库按路径分 Apache/CC/AGPL 多许可；语义模型要先绑定目录建模，数据源连接器按 extras 按需安装。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -2421,7 +2313,7 @@
   "repo": "google-research/paper-orchestra",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "Google 研究的多 Agent 论文写作框架，提纲、综述、分节撰写、润色与绘图分工协作产出 LaTeX 稿件。",
+  "summary": "Google 研究的多 Agent 论文写作框架，提纲、综述、分节撰写、润色与绘图分工协作产出 LaTeX 稿件。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括多Agent、论文写作、研究。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "多Agent",
    "论文写作",
@@ -2429,7 +2321,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏论文复现性质，跑通要 Conda 环境与模型 API Key；图表文献质量依赖底层模型，工程化需自补。",
   "alt": [
    "assafelovic/gpt-researcher",
    "K-Dense-AI/scientific-agent-skills"
@@ -2448,7 +2339,7 @@
   "repo": "BuilderIO/agent-native",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "TypeScript Agent 应用框架，能力定义为 action 并配套专用 UI，自主执行与界面渲染一套组装。",
+  "summary": "TypeScript Agent 应用框架，能力定义为 action 并配套专用 UI，自主执行与界面渲染一套组装。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，文档以英文为主。核心标签包括 TypeScript、前端嵌入式、Action。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "TypeScript",
    "前端嵌入式",
@@ -2456,7 +2347,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏前端嵌入式 Agent，后台长程任务要另接运行时；UI 组件与 action 绑定较深，换框架成本不低。",
   "alt": [
    "mastra-ai/mastra",
    "VoltAgent/voltagent"
@@ -2470,7 +2360,7 @@
   "repo": "Upsonic/Upsonic",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Python 自主 Agent 框架，既搭传统工作流 Agent，也做带工具与监控的自主协作体。",
+  "summary": "Python 自主 Agent 框架，既搭传统工作流 Agent，也做带工具与监控的自主协作体。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目特征包括 Python、自主 Agent、工具调用。项目支持自托管部署，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Python",
    "自主 Agent",
@@ -2478,7 +2368,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "2026 年中后提交放缓，API 稳定性需自行锁定版本；生产部署要补自己的观测与重试。",
   "alt": [
    "pydantic/pydantic-ai",
    "griptape-ai/griptape"
@@ -2492,7 +2381,7 @@
   "repo": "JetBrains/koog",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "JetBrains 出的 Kotlin/JVM Agent 框架，可预测地编排模型调用、工具与多步流程。",
+  "summary": "JetBrains 出的 Kotlin/JVM Agent 框架，可预测地编排模型调用、工具与多步流程。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。从关键词看，它覆盖 Kotlin、JVM、JetBrains 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "Kotlin",
    "JVM",
@@ -2500,7 +2389,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "JVM 生态专属，Python/TS 团队无现成迁移；文档与 API 仍在随版本打磨，示例覆盖偏少。",
   "alt": [
    "langchain4j/langchain4j",
    "microsoft/semantic-kernel"
@@ -2514,7 +2402,7 @@
   "repo": "google/adk-go",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Google ADK 的 Go 工具包，代码优先构建、评测并部署多步 AI Agent 应用。",
+  "summary": "Google ADK 的 Go 工具包，代码优先构建、评测并部署多步 AI Agent 应用。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 Go、官方 SDK、编排。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Go",
    "官方 SDK",
@@ -2522,7 +2410,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "与 Python 版 ADK 能力不完全对齐，部分高层编排概念要自己补；Go 生态示例少于 Python 版。",
   "alt": [
    "openai/openai-agents-python",
    "lastmile-ai/mcp-agent"
@@ -2536,7 +2423,7 @@
   "repo": "iflytek/astron-agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "讯飞企业级 Agentic 工作流平台，可视化编排工具、知识与人审节点，商业友好可私有化。",
+  "summary": "讯飞企业级 Agentic 工作流平台，可视化编排工具、知识与人审节点，商业友好可私有化。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。核心标签包括企业级、工作流、私有化。项目支持自托管部署，主要文档语言为双语。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "企业级",
    "工作流",
@@ -2544,7 +2431,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "企业部署要带知识库、权限与观测组件；深度能力与讯飞云端服务存在绑定，离线功能需核对。",
   "alt": [
    "dataelement/bisheng",
    "1Panel-dev/MaxKB"
@@ -2558,7 +2444,7 @@
   "repo": "EverMind-AI/EverOS",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "本地优先的跨 Agent 记忆层，Markdown 原生存储，给不同助手共享同一套长期记忆。",
+  "summary": "本地优先的跨 Agent 记忆层，Markdown 原生存储，给不同助手共享同一套长期记忆。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 记忆层、本地优先、Markdown 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "记忆层",
    "本地优先",
@@ -2566,7 +2452,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "记忆质量依赖写入与召回策略，敏感信息要自行分级；多端同步机制仍在迭代，冲突合并需留意。",
   "alt": [
    "mem0ai/mem0",
    "MemPalace/mempalace"
@@ -2580,7 +2465,7 @@
   "repo": "Ar9av/obsidian-wiki",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "和 Agent 一起长大的数字大脑，把讨论结论沉淀成双链知识，提问时按既有认知作答。",
+  "summary": "和 Agent 一起长大的数字大脑，把讨论结论沉淀成双链知识，提问时按既有认知作答。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。适用于「研究与分析」场景，覆盖论文、推理、RAG、知识库、评测与数据分析等用途。项目特征包括记忆、双链笔记、知识沉淀。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "记忆",
    "双链笔记",
@@ -2588,7 +2473,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "基于 Obsidian 目录组织，脱离该工作流价值打折；记忆检索靠本地索引，大规模知识库要评估性能。",
   "alt": [
    "volcengine/OpenViking",
    "topoteretes/cognee"
@@ -2602,7 +2486,7 @@
   "repo": "ModelEngine-Group/nexent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "零代码生成生产级 Agent 的平台，统一工具、技能、记忆与编排，带约束、反馈回路与控制面。",
+  "summary": "零代码生成生产级 Agent 的平台，统一工具、技能、记忆与编排，带约束、反馈回路与控制面。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括低代码、控制面、企业部署。项目支持自托管部署，文档以双语为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "低代码",
    "控制面",
@@ -2610,7 +2494,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "平台抽象层厚，复杂定制仍需写插件；私有化部署依赖 Docker 与配套中间件，先算运维成本。",
   "alt": [
    "coze-dev/coze-studio",
    "dataelement/bisheng"
@@ -2624,7 +2507,7 @@
   "repo": "SolaceProducts/solace-agent-mesh",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "以事件 Broker 为中枢的 Agent 开发运行时，托管 Agent、工具调用与会话、评估与观测。",
+  "summary": "以事件 Broker 为中枢的 Agent 开发运行时，托管 Agent、工具调用与会话、评估与观测。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。核心标签包括事件驱动、运行时、企业级。项目支持自托管部署，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "事件驱动",
    "运行时",
@@ -2632,7 +2515,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "BUSL-1.1 许可商用受限，仓库为只读镜像不接外部 PR；落地要带 Solace Broker，运维链路偏重。",
   "alt": [
    "crewAIInc/crewAI",
    "VRSEN/agency-swarm"
@@ -2646,7 +2528,7 @@
   "repo": "EvoMap/evolver",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Agent 自进化引擎，从运行表现里沉淀记忆、技能与演化资产，过程可审计回放。",
+  "summary": "Agent 自进化引擎，从运行表现里沉淀记忆、技能与演化资产，过程可审计回放。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括自进化、技能沉淀、可审计。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "自进化",
    "技能沉淀",
@@ -2654,7 +2536,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "作者公告将转向 source-available，后续许可可能变化；GPL 传染性要求衍生项目同样开源。",
   "alt": [
    "langchain-ai/deepagents",
    "kyegomez/swarms"
@@ -2668,7 +2549,7 @@
   "repo": "OpenByteInc/QuantDinger",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "自托管量化研究 Agent 操作系统，把交易想法、回测与研究流程串成多 Agent 协作链路。",
+  "summary": "自托管量化研究 Agent 操作系统，把交易想法、回测与研究流程串成多 Agent 协作链路。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。项目支持自托管部署，主要文档语言为双语。核心标签包括量化、回测、自托管。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "量化",
    "回测",
@@ -2676,7 +2557,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "不提供投资建议，策略盈亏自负；回测数据与行情源需自行配置，实盘下单要再接风控。",
   "alt": [
    "TauricResearch/TradingAgents",
    "HKUDS/Vibe-Trading"
@@ -2690,7 +2570,7 @@
   "repo": "Fei-Craft/DS-Bot",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "基于 DeepSeek Harness 的长驻 Bot 团队，主从 Bot 分工，可作桌面应用或插件运行。",
+  "summary": "基于 DeepSeek Harness 的长驻 Bot 团队，主从 Bot 分工，可作桌面应用或插件运行。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括长驻 Bot、Harness 插件、分工协作。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "长驻 Bot",
    "Harness 插件",
@@ -2698,7 +2578,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "强依赖 DSH 运行时版本，升级 harness 可能破坏插件；机器人人设与工具配置分散在多个目录。",
   "alt": [
    "VRSEN/agency-swarm",
    "open-multi-agent/open-multi-agent"
@@ -2712,7 +2591,7 @@
   "repo": "ForeactLabs/OpenExecutive",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "虚拟高管团队多 Agent 系统，带审批层级、额度范围与知识系统对接，规范人与 Agent 协作。",
+  "summary": "虚拟高管团队多 Agent 系统，带审批层级、额度范围与知识系统对接，规范人与 Agent 协作。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括组织治理、审批流、多 Agent。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "组织治理",
    "审批流",
@@ -2720,7 +2599,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "流程偏组织治理，轻量任务上手成本不低；企业知识系统对接需要自行实现连接器。",
   "alt": [
    "kortix-ai/CompanyOS",
    "VRSEN/agency-swarm"
@@ -2734,7 +2612,7 @@
   "repo": "Anil-matcha/suparagent",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "AI 同事工作台，给每个 Agent 命名、分配工作区，共享会话、记忆、例行任务与审批。",
+  "summary": "AI 同事工作台，给每个 Agent 命名、分配工作区，共享会话、记忆、例行任务与审批。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。从关键词看，它覆盖 团队协作、工作区、BYOK 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "团队协作",
    "工作区",
@@ -2742,7 +2620,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "自带引擎与账号需自备，托管服务是另一条产品线；多人协作权限模型仍在完善。",
   "alt": [
    "VRSEN/agency-swarm",
    "rowboatlabs/rowboat"
@@ -2764,7 +2641,7 @@
   "repo": "2FastLabs/agent-squad",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "轻量多 Agent 框架，Python/TS 云端编排、Swift 端侧运行，按决策模型路由分工。",
+  "summary": "轻量多 Agent 框架，Python/TS 云端编排、Swift 端侧运行，按决策模型路由分工。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。核心标签包括多语言、端侧、路由分工。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多语言",
    "端侧",
@@ -2772,7 +2649,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "三语言实现功能不对齐，端侧能力最薄；调度模型质量决定分工效果，复杂流程要自己补状态管理。",
   "alt": [
    "langroid/langroid",
    "agentuniverse-ai/agentUniverse"
@@ -2786,7 +2662,7 @@
   "repo": "Alibaba-NLP/DeepResearch",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "通义深度研究 Agent，放出 30B-A3B 配套模型，多轮检索、综述与引用核对产出研究报告。",
+  "summary": "通义深度研究 Agent，放出 30B-A3B 配套模型，多轮检索、综述与引用核对产出研究报告。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。项目支持自托管部署，文档以英文为主。项目特征包括深度研究、开源模型、报告生成。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "深度研究",
    "开源模型",
@@ -2794,7 +2670,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "报告质量依赖后端模型与检索源，本地跑 30B 要备好显存；论文式长文仍需人工核对事实。",
   "alt": [
    "assafelovic/gpt-researcher",
    "dzhng/deep-research"
@@ -2813,7 +2688,7 @@
   "repo": "Narcooo/inkos",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向小说、剧本、互动影游与翻译的故事创作 Agent，管理人设、情节与多语言产出。",
+  "summary": "面向小说、剧本、互动影游与翻译的故事创作 Agent，管理人设、情节与多语言产出。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。部署方面，项目支持自托管部署，文档语言是双语。项目特征包括故事创作、剧本、多语言。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "故事创作",
    "剧本",
@@ -2821,7 +2696,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "AGPL 传染性强，网络服务化部署要开源衍生代码；长篇结构连贯性需要反复迭代大纲。",
   "alt": [
    "zenstory-ai/oh-story-claudecode",
    "PenglongHuang/chinese-novelist-skill"
@@ -2840,7 +2714,7 @@
   "repo": "WecoAI/aideml",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "树搜索式机器学习工程 Agent，自主起草、调试并 benchmark 模型代码，迭代改进方案。",
+  "summary": "树搜索式机器学习工程 Agent，自主起草、调试并 benchmark 模型代码，迭代改进方案。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括 AutoML、树搜索、实验迭代。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "AutoML",
    "树搜索",
@@ -2848,7 +2722,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "每轮实验都消耗算力与训练预算，小数据集也可能跑多轮；产出代码仍需人工复核才可上生产。",
   "alt": [
    "microsoft/TaskWeaver",
    "zi-yue-1129/DATAGEN"
@@ -2862,7 +2735,7 @@
   "repo": "bowang-lab/MedRAX",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向胸片的医学推理 Agent，结合影像解读与文献证据给出诊断思路，附工具调用链路。",
+  "summary": "面向胸片的医学推理 Agent，结合影像解读与文献证据给出诊断思路，附工具调用链路。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目特征包括医疗影像、胸片、研究原型。项目支持自托管部署，文档以英文为主。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "医疗影像",
    "胸片",
@@ -2870,7 +2743,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "研究原型不替代放射科医师诊断，模型泛化受训练数据集限制；接入院内影像系统需另做合规评估。",
   "alt": [
    "RUC-NLPIR/Arbor",
    "yilewang/llm-for-zotero"
@@ -2889,7 +2761,7 @@
   "repo": "chatboxai/chatbox",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "多模型 AI 对话客户端社区版，桌面与移动端统一接入各家 API，管理会话与参数。",
+  "summary": "多模型 AI 对话客户端社区版，桌面与移动端统一接入各家 API，管理会话与参数。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。从关键词看，它覆盖 对话客户端、多模型、桌面端 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "对话客户端",
    "多模型",
@@ -2897,7 +2769,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "GPL 许可，二次分发要开源；模型与额度走自备 Key，云端账号风控由对应服务商决定。",
   "alt": [
    "ChatGPTNextWeb/NextChat",
    "sigoden/aichat"
@@ -2911,7 +2782,7 @@
   "repo": "Fosowl/agenticSeek",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "全本地私有 Manus 替代，不调付费 API，在本机沙箱里自主完成检索、写文件与操作任务。",
+  "summary": "全本地私有 Manus 替代，不调付费 API，在本机沙箱里自主完成检索、写文件与操作任务。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。从关键词看，它覆盖 本地优先、自主任务、沙箱 等方向。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "本地优先",
    "自主任务",
@@ -2919,7 +2790,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "本地跑对机器配置要求高，模型能力上限受端侧权重约束；沙箱隔离与文件权限要自行把关。",
   "alt": [
    "FoundationAgents/OpenManus",
    "zeroclaw-labs/zeroclaw"
@@ -2933,7 +2803,7 @@
   "repo": "open-jarvis/OpenJarvis",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "装在个人设备上的私人 AI，本地调度语音、工具与设备能力，做日常任务助手。",
+  "summary": "装在个人设备上的私人 AI，本地调度语音、工具与设备能力，做日常任务助手。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 端侧、语音助手、个人设备 等方向。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "端侧",
    "语音助手",
@@ -2941,7 +2811,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "项目较新，工具与设备覆盖有限；端侧模型与唤醒链路在不同硬件上兼容性需实测。",
   "alt": [
    "leon-ai/leon",
    "shiwenwen/hope-agent"
@@ -2955,7 +2824,7 @@
   "repo": "elie222/rakazo",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "可自托管的 AI 队友，带记忆、例行任务、浏览器与电脑操作、沙箱和子 Agent 委派。",
+  "summary": "可自托管的 AI 队友，带记忆、例行任务、浏览器与电脑操作、沙箱和子 Agent 委派。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目支持自托管部署，主要文档语言为双语。项目特征包括自托管、电脑操作、子 Agent。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "自托管",
    "电脑操作",
@@ -2963,7 +2832,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "电脑操作面广，授权与沙箱边界要配紧；团队共享电脑是可选模式，敏感会话默认私有化。",
   "alt": [
    "xming521/WeClone",
    "Anil-matcha/suparagent"
@@ -2992,7 +2860,7 @@
   "repo": "openai/openai-agents-js",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "OpenAI Agents SDK 的 JS/TS 实现，编排多 Agent 工作流与语音 Agent，后端可换。",
+  "summary": "OpenAI Agents SDK 的 JS/TS 实现，编排多 Agent 工作流与语音 Agent，后端可换。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。核心标签包括 TypeScript、官方 SDK、多 Agent。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "TypeScript",
    "官方 SDK",
@@ -3000,7 +2868,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "与 Python 版能力对齐中，部分工具与 tracing 生态仍偏 Python；类型与 API 随版本演进，示例要核对版本。",
   "alt": [
    "openai/openai-agents-python",
    "mastra-ai/mastra"
@@ -3022,7 +2889,7 @@
   "repo": "SkyworkAI/DeepResearchAgent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "分层多 Agent 系统，用资源协议层与自进化协议层管理生命周期、版本追踪与可审计回滚的改进闭环。",
+  "summary": "分层多 Agent 系统，用资源协议层与自进化协议层管理生命周期、版本追踪与可审计回滚的改进闭环。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目支持自托管部署，主要文档语言为双语。从关键词看，它覆盖 自进化、分层多 Agent、协议层 等方向。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "自进化",
    "分层多 Agent",
@@ -3030,7 +2897,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "协议层偏重资源注册与版本治理，轻量任务配置成本不低；研究取向，生产部署要另补观测与重试。",
   "alt": [
    "EvoMap/evolver",
    "dzhng/deep-research"
@@ -3052,7 +2918,7 @@
   "repo": "ANative-Lab/EvoAgentX",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "面向自进化 Agent 生态的框架，组织角色、记忆与演化算子，让 Agent 在运行中迭代改进自身策略。",
+  "summary": "面向自进化 Agent 生态的框架，组织角色、记忆与演化算子，让 Agent 在运行中迭代改进自身策略。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括自进化、生态系统、记忆。项目支持自托管部署，文档以双语为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "自进化",
    "生态系统",
@@ -3060,7 +2926,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "自进化闭环与算子覆盖仍在迭代，策略改进质量依赖评测信号；仓库页许可探测未识别，LICENSE 文件为 MIT。",
   "alt": [
    "EvoMap/evolver",
    "langchain-ai/deepagents"
@@ -3074,7 +2939,7 @@
   "repo": "github/squad",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "人主导的 AI 专家团队，在仓库里跨会话保留上下文，经 Copilot 等客户端分工推进项目并留审批节点。",
+  "summary": "人主导的 AI 专家团队，在仓库里跨会话保留上下文，经 Copilot 等客户端分工推进项目并留审批节点。按能力划分，它属于「Agent / 多智能体」方向，主要围绕多个不同角色 Agent 的协同任务组织展开。项目特征包括人在环、分工协作、仓库上下文。部署方面，项目支持自托管部署，文档语言是双语。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "人在环",
    "分工协作",
@@ -3082,7 +2947,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "成员跑在已安装的编码客户端里，本身不自带模型；上下文随仓库文件沉淀，跨项目迁移需要手动导出。",
   "alt": [
    "VRSEN/agency-swarm",
    "2FastLabs/agent-squad"
@@ -3096,7 +2960,7 @@
   "repo": "MaxMiksa/Autonomous-Company",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "PC 上 24/7 运转的自主公司框架，定义十四个角色 Agent，按工作流分工研究、产出与跟进任务。",
+  "summary": "PC 上 24/7 运转的自主公司框架，定义十四个角色 Agent，按工作流分工研究、产出与跟进任务。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。部署方面，项目支持自托管部署，文档语言是双语。从关键词看，它覆盖 角色分工、自主运行、本地看板 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "角色分工",
    "自主运行",
@@ -3104,7 +2968,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "底层驱动 Claude Code 或 Codex CLI，需自备对应账号；角色定义偏模板，真实业务流程与权限要自行配置。",
   "alt": [
    "kortix-ai/CompanyOS",
    "ForeactLabs/OpenExecutive"
@@ -3118,7 +2981,7 @@
   "repo": "n8n-io/nod",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "n8n 出品的开源个人 Agent，在本机浏览器里处理账单、通话准备与退订试用，动作前先向你确认。",
+  "summary": "n8n 出品的开源个人 Agent，在本机浏览器里处理账单、通话准备与退订试用，动作前先向你确认。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。项目特征包括个人助理、浏览器操作、本机运行。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "个人助理",
    "浏览器操作",
@@ -3126,7 +2989,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "浏览器动作在真实站点执行，确认与授权边界要配紧；模型与额度自备，网页改版后自动化步骤可能失效。",
   "alt": [
    "Fosowl/agenticSeek",
    "FoundationAgents/OpenManus"
@@ -3151,7 +3013,7 @@
   "repo": "gptme/gptme",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "终端里的个人 Agent，可写文件、跑命令、浏览网页，接入 MCP 与 ACP 工具并带护栏与自主模式。",
+  "summary": "终端里的个人 Agent，可写文件、跑命令、浏览网页，接入 MCP 与 ACP 工具并带护栏与自主模式。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。从关键词看，它覆盖 终端、本地工具、MCP 接入 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "终端",
    "本地工具",
@@ -3159,7 +3021,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "终端内可写文件并执行命令，沙箱与文件权限要自行收紧；编码与通用任务混用，长程任务状态管理偏薄。",
   "alt": [
    "sigoden/aichat",
    "open-jarvis/OpenJarvis"
@@ -3173,7 +3034,7 @@
   "repo": "Mirix-AI/MIRIX",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "多 Agent 个人助理，六类记忆组件分工管理，通过屏幕观察与日常对话沉淀长期记忆，本地存储并支持检索。",
+  "summary": "多 Agent 个人助理，六类记忆组件分工管理，通过屏幕观察与日常对话沉淀长期记忆，本地存储并支持检索。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。项目支持自托管部署，文档以英文为主。核心标签包括记忆系统、屏幕观察、多 Agent。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "记忆系统",
    "屏幕观察",
@@ -3181,7 +3042,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "持续采集屏幕内容涉及隐私，数据虽落本地仍要自行分级；依赖 PostgreSQL，图记忆可选 Neo4j，部署不轻。",
   "alt": [
    "mem0ai/mem0",
    "EverMind-AI/EverOS"
@@ -3195,7 +3055,7 @@
   "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "AI 原生长篇小说系统，用 Agent、世界观与写法引擎加 RAG，从一句灵感走到分章完稿与存稿。",
+  "summary": "AI 原生长篇小说系统，用 Agent、世界观与写法引擎加 RAG，从一句灵感走到分章完稿与存稿。在索引中归入「Agent」下的「垂直与办公 Agent」二级分类，核心关注点是客服、销售、法务、招聘、办公等具体业务场景。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。核心标签包括网文写作、长篇生产、RAG。部署方面，项目支持自托管部署，文档语言是中文。",
   "tags": [
    "网文写作",
    "长篇生产",
@@ -3203,7 +3063,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "AGPL-3.0 网络服务化要开源衍生代码；长篇连贯依赖大纲与记忆条目，初稿仍需人工润色后才可发布。",
   "alt": [
    "Narcooo/inkos",
    "PenglongHuang/chinese-novelist-skill"
@@ -3222,7 +3081,7 @@
   "repo": "GetStream/Agents",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Stream 的 Go 后端 SDK，用于构建文本、语音与视频 Agent，提供会话、工具与工作流等后端能力支撑。",
+  "summary": "Stream 的 Go 后端 SDK，用于构建文本、语音与视频 Agent，提供会话、工具与工作流等后端能力支撑。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括 Go、后端 SDK、多模态 Agent。项目提供部分自托管能力，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Go",
    "后端 SDK",
@@ -3230,7 +3089,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "SDK 开源可自建，但生产级会话、语音与推送能力多依赖 Stream 托管后端，脱离云服务需自行补齐。",
   "alt": [
    "openai/openai-agents-python",
    "huggingface/smolagents"
@@ -3244,7 +3102,7 @@
   "repo": "lsdefine/GenericAgent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "精简自进化自主 Agent 框架，约三百行种子代码与九个原子工具，循环本体不到一百行，便于二次改造。",
+  "summary": "精简自进化自主 Agent 框架，约三百行种子代码与九个原子工具，循环本体不到一百行，便于二次改造。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目特征包括极简框架、自主执行、可改造。部署方面，项目支持自托管部署，文档语言是双语。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "极简框架",
    "自主执行",
@@ -3252,7 +3110,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "框架刻意保持精简，生产所需的权限隔离、记忆持久化与观测都要自行补上；官方站点外的商业合作方勿混淆。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -3265,7 +3122,7 @@
   "repo": "builderz-labs/mission-control",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "自托管 Agent 控制面，本地 SQLite 后端，集中派发任务、查看运行、复盘失败并追踪运行花费。",
+  "summary": "自托管 Agent 控制面，本地 SQLite 后端，集中派发任务、查看运行、复盘失败并追踪运行花费。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目特征包括控制面、运行追踪、本地存储。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "控制面",
    "运行追踪",
@@ -3273,7 +3130,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "面向本地团队调度编码类运行时，跨团队权限与长期留存能力有限；花费统计依赖接入运行时回传的数据。",
   "alt": [
    "n8n-io/n8n"
   ],
@@ -3297,7 +3153,7 @@
   "repo": "Nasiko-Labs/nasiko",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "团队 Agent 开放运行时，统一查看编码 Agent 运行情况与成本，按所选模型路由并部署治理。",
+  "summary": "团队 Agent 开放运行时，统一查看编码 Agent 运行情况与成本，按所选模型路由并部署治理。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括运行时、成本路由、团队治理。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "运行时",
    "成本路由",
@@ -3305,7 +3161,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "文档与部分能力围绕托管服务展开，自部署可用范围需对照官方说明；模型路由与账单数据要自行核对口径。",
   "alt": [
    "n8n-io/nod"
   ],
@@ -3318,7 +3173,7 @@
   "repo": "google-antigravity/antigravity-sdk-python",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Antigravity 的 Python SDK，封装有状态基础设施与 Agent 循环，业务层无需自己搭建运行时。",
+  "summary": "Antigravity 的 Python SDK，封装有状态基础设施与 Agent 循环，业务层无需自己搭建运行时。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。部署方面，项目提供部分自托管能力，文档语言是英文。核心标签包括 Python SDK、有状态运行时、官方。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Python SDK",
    "有状态运行时",
@@ -3326,7 +3181,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "SDK 依赖编译后的运行时与 Antigravity/Gemini 后端环境，本地脱离对应服务难以完整跑通示例流程。",
   "alt": [
    "openai/openai-agents-python",
    "anthropics/claude-agent-sdk-python"
@@ -3340,7 +3194,7 @@
   "repo": "heymrun/heym",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "可自托管的 Agent 系统运行时与平台，支持可视化编排、运行观测、评测与管控，接入模型、工具、MCP 与知识库。",
+  "summary": "可自托管的 Agent 系统运行时与平台，支持可视化编排、运行观测、评测与管控，接入模型、工具、MCP 与知识库。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。从关键词看，它覆盖 自托管、编排平台、观测评测 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "自托管",
    "编排平台",
@@ -3348,7 +3202,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "平台覆盖面广意味着配置项较多，初次部署要梳理模型、工具与知识库接入；部分模块成熟度仍在快速迭代。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -3372,7 +3225,7 @@
   "repo": "Tencent/LoopForge",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "腾讯出品的自托管工作区，以 LOOP 流程组织编码 Agent 交付软件，支持两种工作模式与本地/云端部署。",
+  "summary": "腾讯出品的自托管工作区，以 LOOP 流程组织编码 Agent 交付软件，支持两种工作模式与本地/云端部署。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。部署方面，项目提供部分自托管能力，文档语言是双语。从关键词看，它覆盖 工作流、编码交付、腾讯 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "工作流",
    "编码交付",
@@ -3380,7 +3233,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "本地模式已标注弃用，新部署更偏云端工作区；流程模板与企业内工具的打通需要按文档另行配置。",
   "alt": [
    "n8n-io/n8n"
   ],
@@ -3393,7 +3245,7 @@
   "repo": "nanocodexyz/nanocode",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Rust 编写的嵌入式 Agent SDK，单一运行时把编码能力集成进应用，供上层产品内嵌自主执行 Agent。",
+  "summary": "Rust 编写的嵌入式 Agent SDK，单一运行时把编码能力集成进应用，供上层产品内嵌自主执行 Agent。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 Rust、嵌入式、SDK。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "Rust",
    "嵌入式",
@@ -3401,7 +3253,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "定位被产品内嵌的底层运行时，上层对话界面与业务编排仍需自行开发；周边语言绑定与文档相对有限。",
   "alt": [
    "huggingface/smolagents"
   ],
@@ -3414,7 +3265,7 @@
   "repo": "tutti-os/tutti",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "多人多 Agent 实时协作空间，连接既有 Agent 与订阅额度，人和 Agent 在同一环境内分工协作完成项目。",
+  "summary": "多人多 Agent 实时协作空间，连接既有 Agent 与订阅额度，人和 Agent 在同一环境内分工协作完成项目。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。项目提供部分自托管能力，主要文档语言为双语。从关键词看，它覆盖 多智能体、协作空间、实时 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多智能体",
    "协作空间",
@@ -3422,7 +3273,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "开源版与托管 VM 版能力有差异，部分内置应用与账号额度走托管服务；自部署可用范围以开源仓库为准。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -3435,7 +3285,7 @@
   "repo": "DemonDamon/AgenticX",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "统一 Agent 技术栈，横跨 Python 运行时、桌面端与企业侧，提供基础能力、示例与可扩展的多组件架构。",
+  "summary": "统一 Agent 技术栈，横跨 Python 运行时、桌面端与企业侧，提供基础能力、示例与可扩展的多组件架构。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。项目特征包括技术栈、Python 运行时、企业侧。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "技术栈",
    "Python 运行时",
@@ -3443,7 +3293,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "组件跨桌面与企业多个层次，上手前需按架构文档厘清各模块边界；示例覆盖度随开发进度逐步完善。",
   "alt": [
    "microsoft/autogen"
   ],
@@ -3456,7 +3305,7 @@
   "repo": "777genius/agent-teams-ai",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "分层团队式多智能体系统，给每个成员分配角色、团队负责人统筹层级，Agent 间分工、委派、沟通并互审产出。",
+  "summary": "分层团队式多智能体系统，给每个成员分配角色、团队负责人统筹层级，Agent 间分工、委派、沟通并互审产出。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括团队分层、委派互审、多角色。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "团队分层",
    "委派互审",
@@ -3464,7 +3313,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0 许可，SaaS 或闭源分发需谨慎合规；层级越深协调开销越大，任务拆解质量直接影响产出。",
   "alt": [
    "crewAIInc/crewAI"
   ],
@@ -3477,7 +3325,7 @@
   "repo": "career-ops-hq/career-ops",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "开源求职 Agent，自动梳理简历、岗位匹配与投递跟进流程，辅助求职者系统化推进职位搜寻。",
+  "summary": "开源求职 Agent，自动梳理简历、岗位匹配与投递跟进流程，辅助求职者系统化推进职位搜寻。在索引中归入「Agent」下的「垂直与办公 Agent」二级分类，核心关注点是客服、销售、法务、招聘、办公等具体业务场景。项目支持自托管部署，文档以英文为主。核心标签包括求职、简历匹配、流程跟进。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "求职",
    "简历匹配",
@@ -3485,7 +3333,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "岗位信息与投递渠道依赖接入的来源，命中率受简历与岗位描述质量影响；不同地区招聘平台覆盖并不均衡。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3496,7 +3343,7 @@
   "repo": "HKUDS/DeepTutor",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "终身个性化辅导 Agent，围绕学习者知识画像规划讲解、练习与复盘，提供 CLI 与本地可跑的教学流程。",
+  "summary": "终身个性化辅导 Agent，围绕学习者知识画像规划讲解、练习与复盘，提供 CLI 与本地可跑的教学流程。在索引中归入「Agent」下的「垂直与办公 Agent」二级分类，核心关注点是客服、销售、法务、招聘、办公等具体业务场景。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。核心标签包括教育辅导、个性化、知识画像。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "教育辅导",
    "个性化",
@@ -3504,7 +3351,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "教学效果依赖模型讲解能力与错题反馈数据，学科覆盖以实验场景为主；长期画像需要持续对话积累。",
   "alt": [],
   "scene": "工作与生活",
   "also": {
@@ -3520,7 +3366,7 @@
   "repo": "ZJU-REAL/Easel",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向社媒创作者的开源内容工作台，串联 Agent、账号画像、内容技能与媒体工具，完成选题、创作、发布与复盘。",
+  "summary": "面向社媒创作者的开源内容工作台，串联 Agent、账号画像、内容技能与媒体工具，完成选题、创作、发布与复盘。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目提供部分自托管能力，文档以双语为主。核心标签包括社媒运营、内容工作台、选题复盘。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "社媒运营",
    "内容工作台",
@@ -3528,7 +3374,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "发布到具体平台需要授权对应账号，平台接口变动可能影响自动发布；账号画像与内容风格需在使用中逐步校准。",
   "alt": [],
   "scene": "工作与生活",
   "also": {
@@ -3544,7 +3389,7 @@
   "repo": "ghostwright/phantom",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "自带一台电脑的 AI 同事，为 Agent 保留持久记忆与桌面会话，接手任务时无需每次从零交代背景。",
+  "summary": "自带一台电脑的 AI 同事，为 Agent 保留持久记忆与桌面会话，接手任务时无需每次从零交代背景。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目特征包括持久记忆、桌面环境、长期会话。项目提供部分自托管能力，文档以英文为主。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "持久记忆",
    "桌面环境",
@@ -3552,7 +3397,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "同时提供托管版与自托管路径，托管功能与额度以官网为准；长期积累的记忆与文件需自行备份与清理。",
   "alt": [
    "letta-ai/letta"
   ],
@@ -3565,7 +3409,7 @@
   "repo": "wangrongding/wechat-bot",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "基于 Wechaty 的 IM Agent，把微信、Telegram、WhatsApp 消息转给多家大模型回复。",
+  "summary": "基于 Wechaty 的 IM Agent，把微信、Telegram、WhatsApp 消息转给多家大模型回复。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。项目特征包括 IM 接入、消息路由、多模型。项目支持自托管部署，文档以双语为主。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "IM 接入",
    "消息路由",
@@ -3573,7 +3417,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "个人微信扫码登录存在账号风控风险，生产环境建议优先用官方 Bot API 渠道；渠道连接稳定性随平台政策波动。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3584,7 +3427,7 @@
   "repo": "PaperDebugger/paperdebugger",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "插件化多智能体学术写作助手，对接 Overleaf 检查论文论证与表达，给出修改建议辅助投稿打磨。",
+  "summary": "插件化多智能体学术写作助手，对接 Overleaf 检查论文论证与表达，给出修改建议辅助投稿打磨。在索引中归入「Agent」下的「垂直与办公 Agent」二级分类，核心关注点是客服、销售、法务、招聘、办公等具体业务场景。从关键词看，它覆盖 科研写作、Overleaf、多智能体 等方向。项目提供部分自托管能力，主要文档语言为英文。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "科研写作",
    "Overleaf",
@@ -3592,7 +3435,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "AGPL-3.0 许可，闭源商用需谨慎合规；修改建议需作者结合领域判断，不替代导师与审稿意见。",
   "alt": [],
   "scene": "工作与生活",
   "also": {
@@ -3608,7 +3450,7 @@
   "repo": "vercel/eve",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Vercel 开源的 Agent 框架，以文件系统为创作界面组织指令、工具、技能与定时任务，本地起终端 UI 调试。",
+  "summary": "Vercel 开源的 Agent 框架，以文件系统为创作界面组织指令、工具、技能与定时任务，本地起终端 UI 调试。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 Agent 框架、文件系统、TypeScript。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Agent 框架",
    "文件系统",
@@ -3616,7 +3458,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "默认模型走内置 AI 网关，更换 Provider 需自行配置；框架聚焦本地工程结构，生产部署另接运行环境。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3627,7 +3468,7 @@
   "repo": "embabel/embabel-agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "JVM 上的 Agent 流编排框架，混合 LLM 提示交互、代码与领域模型，提供可复用的流程抽象。",
+  "summary": "JVM 上的 Agent 流编排框架，混合 LLM 提示交互、代码与领域模型，提供可复用的流程抽象。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目提供部分自托管能力，文档以英文为主。核心标签包括 JVM、流程编排、Agent 框架。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "JVM",
    "流程编排",
@@ -3635,7 +3476,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "框架本体可自托管，配套 hub.embabel.com 托管目录为可选；JVM 技术栈接入需对应语言生态。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3646,7 +3486,7 @@
   "repo": "google/adk-java",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Google 官方 Java 版 Agent 开发套件，代码优先构建、评测与部署 Agent，支持工具与会话编排。",
+  "summary": "Google 官方 Java 版 Agent 开发套件，代码优先构建、评测与部署 Agent，支持工具与会话编排。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 Java、官方、Agent 套件 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Java",
    "官方",
@@ -3654,7 +3494,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "与官方 Python / Go ADK 同口径；企业部署的模型接入与凭据配置需按文档自行管理。",
   "alt": [
    "google/adk-python"
   ],
@@ -3667,7 +3506,7 @@
   "repo": "langchain-ai/langgraphjs",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "LangGraph 的 JS 实现，以图结构构建可恢复、有状态的语言 Agent，支持节点、边与中断恢复。",
+  "summary": "LangGraph 的 JS 实现，以图结构构建可恢复、有状态的语言 Agent，支持节点、边与中断恢复。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 LangGraph、TypeScript、图编排 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "LangGraph",
    "TypeScript",
@@ -3675,7 +3514,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "与 Python 版 LangGraph 能力对齐情况以官方文档为准；图状态与持久化需自行配置存储后端。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -3688,7 +3526,7 @@
   "repo": "github/gh-aw",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "GitHub 官方 Agent 工作流，基于 Actions 编排任务与安全校验，issue、PR 或定时触发执行。",
+  "summary": "GitHub 官方 Agent 工作流，基于 Actions 编排任务与安全校验，issue、PR 或定时触发执行。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 GitHub Actions、工作流、官方 等方向。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "GitHub Actions",
    "工作流",
@@ -3696,7 +3534,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "流程定义在仓库内，执行运行于 GitHub Actions 平台；权限与 Secrets 需按最小范围配置。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3707,7 +3544,7 @@
   "repo": "ApodexAI/FrontierAgent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "自带命令行 TUI 的 ReAct Agent 框架，提供工具调用、记忆与多步推理编排，可对接在线服务能力。",
+  "summary": "自带命令行 TUI 的 ReAct Agent 框架，提供工具调用、记忆与多步推理编排，可对接在线服务能力。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 ReAct、CLI TUI、Agent 框架。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "ReAct",
    "CLI TUI",
@@ -3715,7 +3552,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "同时提供 Apodex 在线服务，自托管范围以开源仓库为准；工具与模型接入需对照文档配置。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3726,7 +3562,7 @@
   "repo": "ag2ai/ag2",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "AG2（原 AutoGen）开源 AgentOS，支持多 Agent 对话协作、工具调用与会话编排。",
+  "summary": "AG2（原 AutoGen）开源 AgentOS，支持多 Agent 对话协作、工具调用与会话编排。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。项目特征包括多智能体、AgentOS、Python。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "多智能体",
    "AgentOS",
@@ -3734,7 +3570,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "由 AutoGen 分支演进，接口与历史版本存在差异；复杂多 Agent 拓扑的稳定性需结合业务压测。",
   "alt": [
    "microsoft/autogen"
   ],
@@ -3747,7 +3582,7 @@
   "repo": "SciSharp/BotSharp",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": ".NET 生态的开源多智能体应用框架，把大模型接入现有业务系统，编排对话、工具与插件能力。",
+  "summary": ".NET 生态的开源多智能体应用框架，把大模型接入现有业务系统，编排对话、工具与插件能力。在索引中归入「Agent」下的「多智能体」二级分类，核心关注点是多个不同角色 Agent 的协同任务组织。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 C#/.NET、多智能体、业务接入。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "C#/.NET",
    "多智能体",
@@ -3755,7 +3590,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "面向 .NET 技术栈落地，模型 Provider 与工具插件需按框架约定接入；文档完整度低于主流 Python 框架。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3766,7 +3600,7 @@
   "repo": "langchain-ai/langgraph-swarm-py",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "基于 LangGraph 的 Python 群集式多智能体库，Agent 间按角色动态交接任务并共享状态协作。",
+  "summary": "基于 LangGraph 的 Python 群集式多智能体库，Agent 间按角色动态交接任务并共享状态协作。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。核心标签包括多智能体、群集协作、Python。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多智能体",
    "群集协作",
@@ -3774,7 +3608,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "属于 LangGraph 生态的多 Agent 模式库，生产调度与状态持久化仍需自行补齐。",
   "alt": [
    "langchain-ai/langgraph"
   ],
@@ -3787,7 +3620,7 @@
   "repo": "open-webui/open-webui",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "最流行的自托管 LLM 对话界面，多模型、RAG、工具与权限一应俱全。",
+  "summary": "最流行的自托管 LLM 对话界面，多模型、RAG、工具与权限一应俱全。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。从关键词看，它覆盖 自托管、对话界面、多模型、RAG 等方向。项目支持自托管部署，文档以双语为主。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "自托管",
    "对话界面",
@@ -3796,7 +3629,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "功能多、资源占用高，生产要配鉴权。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3807,7 +3639,7 @@
   "repo": "elizaOS/eliza",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "面向社交与自主 Agent 的多 Agent 运行时，插件、记忆与链上能力齐全。",
+  "summary": "面向社交与自主 Agent 的多 Agent 运行时，插件、记忆与链上能力齐全。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。从关键词看，它覆盖 多Agent、运行时、插件、社交 等方向。项目支持自托管部署，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "多Agent",
    "运行时",
@@ -3816,7 +3648,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生态偏加密与社交，企业场景需评估。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -3835,7 +3666,7 @@
   "repo": "FlowiseAI/Flowise",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "拖拽式 LLM/Agent 流程编排，节点覆盖模型、工具、RAG 与条件分支。",
+  "summary": "拖拽式 LLM/Agent 流程编排，节点覆盖模型、工具、RAG 与条件分支。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括低代码、可视化、LLM、工作流。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "低代码",
    "可视化",
@@ -3844,7 +3675,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "复杂逻辑仍要写代码，版本升级注意迁移。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3855,7 +3685,7 @@
   "repo": "CopilotKit/CopilotKit",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "把 Agent 对话、工具调用与状态同步嵌进 React 应用的 UI 与运行时框架。",
+  "summary": "把 Agent 对话、工具调用与状态同步嵌进 React 应用的 UI 与运行时框架。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。项目支持自托管部署，主要文档语言为英文。核心标签包括 React、Agent UI、应用集成、SDK。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "React",
    "Agent UI",
@@ -3864,7 +3694,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "前端耦合较深，非 React 栈要另选。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3875,7 +3704,7 @@
   "repo": "vercel/ai",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "TypeScript 侧 Agent、工具调用与流式输出的统一 SDK，前端 Agent 应用常用底座。",
+  "summary": "TypeScript 侧 Agent、工具调用与流式输出的统一 SDK，前端 Agent 应用常用底座。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。项目特征包括 TypeScript、SDK、流式、工具调用。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "TypeScript",
    "SDK",
@@ -3884,7 +3713,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏应用层，复杂编排要配其他框架。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3895,7 +3723,7 @@
   "repo": "lobehub/lobehub",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "开源 AI 团队工作台，把多模型聊天、Super-Agents、插件与知识库整合到同一协作空间。",
+  "summary": "开源 AI 团队工作台，把多模型聊天、Super-Agents、插件与知识库整合到同一协作空间。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。核心标签包括 AI 团队、多模型、插件、知识库。项目支持自托管部署，主要文档语言为双语。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "AI 团队",
    "多模型",
@@ -3904,7 +3732,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "仓库从 lobehub/lobe-chat 迁到 lobehub/lobehub（旧地址 301）；产品已从聊天助手扩展到团队 Super-Agents 工作台，部署资源与配置成本不低。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3915,7 +3742,7 @@
   "repo": "CherryHQ/cherry-studio",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "中文桌面 AI 助手客户端，聚合多模型、知识库、MCP 与写作场景。",
+  "summary": "中文桌面 AI 助手客户端，聚合多模型、知识库、MCP 与写作场景。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。项目支持自托管部署，主要文档语言为中文。项目特征包括桌面、中文、多模型、MCP。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "桌面",
    "中文",
@@ -3924,7 +3751,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "桌面客户端，团队协作与权限较弱。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3935,7 +3761,7 @@
   "repo": "mnotgod96/AppAgent",
   "type": "Agent",
   "sub": "移动端 Agent",
-  "summary": "让多模态模型直接操作手机 App 的学术与工程基线，支持探索与回放。",
+  "summary": "让多模态模型直接操作手机 App 的学术与工程基线，支持探索与回放。它定位于「Agent / 移动端 Agent」，内容聚焦手机或移动设备上的跨应用操作与任务执行。核心标签包括移动端、GUI、多模态、基线。项目支持自托管部署，文档以英文为主。在「数据与自动化」场景下，可服务于爬虫、浏览器与电脑操作、RPA、数据管道等任务。",
   "tags": [
    "移动端",
    "GUI",
@@ -3944,7 +3770,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "依赖 ADB 与模拟器，稳定性有限。",
   "alt": [],
   "scene": "数据与自动化"
  },
@@ -3955,7 +3780,7 @@
   "repo": "OpenBB-finance/OpenBB",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "开源金融数据与研究平台，聚合行情、基本面与宏观数据，可接 AI 分析。",
+  "summary": "开源金融数据与研究平台，聚合行情、基本面与宏观数据，可接 AI 分析。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括金融、投研、数据平台、行情。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "金融",
    "投研",
@@ -3964,7 +3789,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "数据源许可各异，商用要逐项核对。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -3975,7 +3799,7 @@
   "repo": "Julep-ai/julep",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "带持久状态、可回放与定时触发的多 Agent 编排框架。",
+  "summary": "带持久状态、可回放与定时触发的多 Agent 编排框架。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 多Agent、持久化、回放、工作流 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "多Agent",
    "持久化",
@@ -3984,7 +3808,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "概念多，简单任务会显得重。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -3995,7 +3818,7 @@
   "repo": "deepseek-ai/deepseek-harness",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "DeepSeek 官方插件化 Agent 运行框架，强调一切皆插件与可组合。",
+  "summary": "DeepSeek 官方插件化 Agent 运行框架，强调一切皆插件与可组合。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，文档以双语为主。从关键词看，它覆盖 DeepSeek、插件化、Agent运行时、官方 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "DeepSeek",
    "插件化",
@@ -4004,7 +3827,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "生态较新，文档与示例在补。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -4015,7 +3837,7 @@
   "repo": "NousResearch/hermes-agent",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Nous Research 的 Agent 框架，强调记忆、技能与随使用持续成长。",
+  "summary": "Nous Research 的 Agent 框架，强调记忆、技能与随使用持续成长。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 Agent、记忆、技能、成长。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "Agent",
    "记忆",
@@ -4024,7 +3846,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需长期使用才体现记忆优势。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -4035,7 +3856,7 @@
   "repo": "paperclipai/paperclip",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "开源团队 Agent 管理应用，统一分配、监督与追踪多个工作 Agent。",
+  "summary": "开源团队 Agent 管理应用，统一分配、监督与追踪多个工作 Agent。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。核心标签包括 Agent管理、团队、协作、监督。项目支持自托管部署，文档以英文为主。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "Agent管理",
    "团队",
@@ -4044,7 +3865,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "偏团队流程，个人使用会重。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4055,7 +3875,7 @@
   "repo": "supermemoryai/supermemory",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "把用户资料、对话与文档压成可检索的记忆层，官方称在 LongMemEval/LoCoMo/ConvoMem 上做到 95% Recall@15、上下文压到 0.6%。",
+  "summary": "把用户资料、对话与文档压成可检索的记忆层，官方称在 LongMemEval/LoCoMo/ConvoMem 上做到 95% Recall@15、上下文压到 0.6%。在索引中归入「Agent」下的「记忆」二级分类，核心关注点是 Agent 的长期记忆存储、检索和跨会话上下文管理。核心标签包括记忆层、上下文压缩、可自托管。部署方面，项目支持自托管部署，文档语言是双语。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "记忆层",
    "上下文压缩",
@@ -4064,7 +3884,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "有 hosted API 与自托管两条路，接法就是一个 add/search 接口；benchmark 数字来自官方自述，没有第三方复现。",
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
@@ -4078,7 +3897,7 @@
   "repo": "NevaMind-AI/memU",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "轻量记忆系统，把每次会话蒸馏成一份可读的 LLM Wiki，跨会话、跨 agent、跨设备共用；自带 Claude Code、Codex、Cursor 等宿主的适配器。",
+  "summary": "轻量记忆系统，把每次会话蒸馏成一份可读的 LLM Wiki，跨会话、跨 agent、跨设备共用；自带 Claude Code、Codex、Cursor 等宿主的适配器。在索引中归入「Agent」下的「记忆」二级分类，核心关注点是 Agent 的长期记忆存储、检索和跨会话上下文管理。核心标签包括个人记忆、Wiki 形态、宿主适配、Python。部署方面，项目支持自托管部署，文档语言是英文。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "个人记忆",
    "Wiki 形态",
@@ -4087,7 +3906,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "README 标 Apache-2.0 但 GitHub 未识别到 license 文件，商用前自己确认；记忆以 Wiki 形式落盘，好处是可人工改，坏处是量大了要自己治理。",
   "alt": [
    "mem0ai/mem0",
    "MemPalace/mempalace"
@@ -4101,7 +3919,7 @@
   "repo": "ruvnet/ruflo",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "挂在 Claude Code、Codex 外面的元 harness：npx 初始化后接管任务拆解与多 agent 协作，官方定位是 swarm 式并发跑长任务。",
+  "summary": "挂在 Claude Code、Codex 外面的元 harness：npx 初始化后接管任务拆解与多 agent 协作，官方定位是 swarm 式并发跑长任务。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括元 harness、swarm、Claude Code、Codex。",
   "tags": [
    "元 harness",
    "swarm",
@@ -4110,7 +3928,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "靠 npm 装，Node 环境；星数涨得极快（8 万+）但生态还很新，README 里一半篇幅在导流自家 ruOS 桌面端，评估时先看代码不看宣传。",
   "alt": [
    "deepseek-ai/deepseek-harness",
    "NousResearch/hermes-agent"
@@ -4124,7 +3941,7 @@
   "repo": "666ghj/MiroFish",
   "type": "Agent",
   "sub": "多智能体",
-  "summary": "多智能体推演台：喂进新闻、报告或小说当种子信息，自动生成沙盘与 agent 群体，跑出对事件走向的推演结果。",
+  "summary": "多智能体推演台：喂进新闻、报告或小说当种子信息，自动生成沙盘与 agent 群体，跑出对事件走向的推演结果。它定位于「Agent / 多智能体」，内容聚焦多个不同角色 Agent 的协同任务组织。从关键词看，它覆盖 群体智能、推演、沙盘 等方向。项目提供部分自托管能力，主要文档语言为双语。在「研究与分析」场景下，可服务于论文、推理、RAG、知识库、评测与数据分析等任务。",
   "tags": [
    "群体智能",
    "推演",
@@ -4133,7 +3950,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "输出是推演叙事而非可执行产物，当研究/演示玩具看更合适；AGPL-3.0，闭源集成要谨慎；有 Docker 部署但配置项不少。",
   "alt": [
    "666ghj/BettaFish",
    "langchain-ai/langgraph"
@@ -4147,7 +3963,7 @@
   "repo": "yc-software/qm",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "给团队用的多人在线 Agent Harness：每个人有独立工作区与记忆，也能在 Slack 频道、群聊里和 Agent 协作；自带沙箱、定时任务与 Web 应用，跑在自己的云和模型上。",
+  "summary": "给团队用的多人在线 Agent Harness：每个人有独立工作区与记忆，也能在 Slack 频道、群聊里和 Agent 协作；自带沙箱、定时任务与 Web 应用，跑在自己的云和模型上。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括团队协作、多人在线、Slack、自托管。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "团队协作",
    "多人在线",
@@ -4156,7 +3972,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Node 24+，部署链路偏长（Postgres、Redis、对象存储等），按官方一键部署模板起步更稳；Slack 接入需要管理员权限，Agent 的常驻任务会产生持续模型费用。",
   "alt": [
    "andrewyng/openworker",
    "deepseek-ai/deepseek-harness"
@@ -4170,7 +3985,7 @@
   "repo": "andrewyng/openworker",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Andrew Ng 团队的桌面 AI 同事：在本机读写文件、跑命令、连 GitHub、Slack、邮件，带审批、审计和沙箱；同仓提供 Rust/TypeScript Harness SDK，可把同一套 Agent 循环嵌进自己的应用。",
+  "summary": "Andrew Ng 团队的桌面 AI 同事：在本机读写文件、跑命令、连 GitHub、Slack、邮件，带审批、审计和沙箱；同仓提供 Rust/TypeScript Harness SDK，可把同一套 Agent 循环嵌进自己的应用。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，主要文档语言为英文。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "桌面 Agent",
    "Harness SDK",
@@ -4179,7 +3994,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "桌面端和 SDK 是两套引擎（桌面 Python、SDK Rust），别把两者的行为当成一致；Windows 构建尚未代码签名，安装会被 SmartScreen 拦；SDK 仍在快速演进，接口可能变。",
   "alt": [
    "yc-software/qm",
    "All-Hands-AI/OpenHands"
@@ -4193,7 +4007,7 @@
   "repo": "plastic-labs/honcho",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "把消息、事件和用户、群组、项目建模成可查询的长期记忆：后台推理出 peer representation，再按会话取上下文、搜索或自然语言洞察，Python/TS SDK 可接任意模型。",
+  "summary": "把消息、事件和用户、群组、项目建模成可查询的长期记忆：后台推理出 peer representation，再按会话取上下文、搜索或自然语言洞察，Python/TS SDK 可接任意模型。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。核心标签包括长期记忆、用户建模、FastAPI、自托管。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "长期记忆",
    "用户建模",
@@ -4202,7 +4016,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0，商用集成要评估传染性；自托管栈要 Postgres、Redis 和一个 LLM provider key，deriver 的后台推理会产生额外 token 成本；托管版是 api.honcho.dev。",
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
@@ -4216,7 +4029,7 @@
   "repo": "tigerless-labs/agent-memory",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "给 Agent 用的长期记忆运行时：Markdown 文件是唯一真相，SQLite FTS5 索引可随时重建；按 L0 摘要→大纲→全文分层召回，写入在会话边界自动触发，睡眠期做整合与遗忘，不需要额外 API key。",
+  "summary": "给 Agent 用的长期记忆运行时：Markdown 文件是唯一真相，SQLite FTS5 索引可随时重建；按 L0 摘要→大纲→全文分层召回，写入在会话边界自动触发，睡眠期做整合与遗忘，不需要额外 API key。在索引中归入「Agent」下的「记忆」二级分类，核心关注点是 Agent 的长期记忆存储、检索和跨会话上下文管理。项目特征包括长期记忆、Markdown、SQLite、Claude Code。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "长期记忆",
    "Markdown",
@@ -4226,7 +4039,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "0.1.0，尚无 PyPI release，要从 checkout 安装，Python 3.12+；Codex 的 hook 有 trust prompt，Store 在 workspace 外要加 writable_roots；睡眠期删除只提案不自动执行；它依赖宿主 Agent 的 CLI 做判断，不是独立聊天模型。",
   "alt": [
    "mem0ai/mem0",
    "MemTensor/MemOS"
@@ -4240,7 +4052,7 @@
   "repo": "Human-Agent-Society/reef",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "夹在 Agent 与模型之间的自改进基础设施：记录每次模型调用和反馈（测试结果、评分、用户评价），据此训练新权重或进化 Agent Harness（提示、规则、技能），并在 Agent 继续运行时切换服务版本。",
+  "summary": "夹在 Agent 与模型之间的自改进基础设施：记录每次模型调用和反馈（测试结果、评分、用户评价），据此训练新权重或进化 Agent Harness（提示、规则、技能），并在 Agent 继续运行时切换服务版本。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。项目特征包括自改进 Agent、Harness 优化、反馈训练、SGLang。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "自改进 Agent",
    "Harness 优化",
@@ -4250,7 +4062,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "训练权重需要 GPU 镜像（Slime/SGLang 或 Tinker），只有改 Harness 才能无 GPU 跑；PyPI 版本落后于 docs，recipes/examples 要用 checkout；它是研究/生产基础设施，不是开箱即用聊天壳；接现有 Agent 要改 OpenAI 兼容端点。",
   "alt": [
    "yc-software/qm",
    "andrewyng/openworker"
@@ -4264,7 +4075,7 @@
   "repo": "ParadevAI/Paradev",
   "type": "Agent",
   "sub": "ADE / 工作台",
-  "summary": "开源的编码 Agent 工作台：每个任务独立 worktree / 分支 / 终端，可并行跑 Claude Code、Codex 等 CLI Agent，支持本地、云端和手机端查看进度、审 diff、合并 PR；自带 CLI、SDK 与 MCP server。",
+  "summary": "开源的编码 Agent 工作台：每个任务独立 worktree / 分支 / 终端，可并行跑 Claude Code、Codex 等 CLI Agent，支持本地、云端和手机端查看进度、审 diff、合并 PR；自带 CLI、SDK 与 MCP server。在索引中归入「Agent」下的「ADE / 工作台」二级分类，核心关注点是 Agent 的创建、运行、调试和检查等开发环境与工作台。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "编码 Agent",
    "并行 worktree",
@@ -4274,7 +4085,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "macOS 稳定，Linux 只有实验性 AppImage，Windows 尚未支持；本地工作区免费，但云端工作区、移动端和自动化属于付费计划；Agent 状态上报因 CLI 而异，部分只能报完成不能报等待输入。",
   "alt": [
    "stablyai/orca"
   ],
@@ -4295,7 +4105,7 @@
   "repo": "ccch1mneyyy/dsh-Go",
   "type": "Agent",
   "sub": "移动端 Agent",
-  "summary": "把 DeepSeek Harness 装进 Android 手机的第三方客户端：内置 Ubuntu / Node / DSH 环境，免 Root、免 Termux，可本机跑 Agent，也可远程连电脑；支持聊天、图片、语音输入、工具审批和手机屏幕操控。",
+  "summary": "把 DeepSeek Harness 装进 Android 手机的第三方客户端：内置 Ubuntu / Node / DSH 环境，免 Root、免 Termux，可本机跑 Agent，也可远程连电脑；支持聊天、图片、语音输入、工具审批和手机屏幕操控。它定位于「Agent / 移动端 Agent」，内容聚焦手机或移动设备上的跨应用操作与任务执行。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "DeepSeek Harness",
    "Android",
@@ -4305,7 +4115,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "非官方项目；Android 8+，只提供 APK 侧载，iOS 没有公开安装包，鸿蒙仍在推进；本机环境约占 1GB，手机操控要无障碍 / Shizuku 权限，模型请求仍按你的 API 账户计费，敏感操作不要开免确认。",
   "alt": [
    "deepseek-ai/deepseek-harness",
    "helloHub1212/dsh-windows-mcp"
@@ -4327,7 +4136,7 @@
   "repo": "MemMachine/MemMachine",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "面向 Agent 的开源长期记忆层：把工作记忆、情节记忆和用户画像分开存储，情节记忆走图数据库、画像走 SQL，提供 Python / TypeScript SDK、REST API 和 MCP server，可接 LangChain、LangGraph、CrewAI、Dify 等。",
+  "summary": "面向 Agent 的开源长期记忆层：把工作记忆、情节记忆和用户画像分开存储，情节记忆走图数据库、画像走 SQL，提供 Python / TypeScript SDK、REST API 和 MCP server，可接 LangChain、LangGraph、CrewAI、Dify 等。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。核心标签包括长期记忆、情节记忆、Neo4j、MCP。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "长期记忆",
    "情节记忆",
@@ -4337,7 +4146,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "不是 pip 装完就能用的库，要先起 MemMachine Server 并准备 Neo4j / SQL，执行 schema prepare；记忆抽取和召回质量依赖配置与模型，跨会话不等于自动理解；自托管要自己管图数据库和备份。",
   "alt": [
    "mem0ai/mem0",
    "tigerless-labs/agent-memory"
@@ -4351,7 +4159,7 @@
   "repo": "NVIDIA/NemoClaw",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "NVIDIA 的 Agent 沙箱部署栈：用一份 YAML 描述 Agent、模型、工具和网络策略，通过 plan/apply 在 NVIDIA OpenShell 沙箱里运行 OpenClaw、Hermes、LangChain Deep Agents，支持托管推理、MCP、挂载存储和 Kubernetes/OpenShift。",
+  "summary": "NVIDIA 的 Agent 沙箱部署栈：用一份 YAML 描述 Agent、模型、工具和网络策略，通过 plan/apply 在 NVIDIA OpenShell 沙箱里运行 OpenClaw、Hermes、LangChain Deep Agents，支持托管推理、MCP、挂载存储和 Kubernetes/OpenShift。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。",
   "tags": [
    "Agent 沙箱",
    "OpenShell",
@@ -4361,7 +4169,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "main 分支现在是 v0 的 legacy 安装器，v1 的 Agent Configs 在 v1 分支 / 文档，别照着 main README 装错；需要 OpenShell 与容器 / 集群环境，Windows ARM64 只能走 WSL2 源码安装；支持的 Agent 与平台组合有限，先看 limits 再选型。",
   "scene": "模型与部署"
  },
  {
@@ -4371,7 +4178,7 @@
   "repo": "LumineResearch/Lumine2",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "开源通用游戏 Agent：看 720p 屏幕、以 5Hz 观察、30Hz 输出键鼠动作，基于 Qwen3.5-9B 和 SASH 双时间尺度记忆，能在单张 RTX 5090 上与游戏同跑，官方称可零样本通关未见过的主流 3A 游戏。",
+  "summary": "开源通用游戏 Agent：看 720p 屏幕、以 5Hz 观察、30Hz 输出键鼠动作，基于 Qwen3.5-9B 和 SASH 双时间尺度记忆，能在单张 RTX 5090 上与游戏同跑，官方称可零样本通关未见过的主流 3A 游戏。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。项目特征包括游戏 Agent、Qwen3.5-9B、实时推理、键鼠控制。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "游戏 Agent",
    "Qwen3.5-9B",
@@ -4381,7 +4188,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "目前只在 RTX 5090 和 H100 上测过，峰值约 14.1GB 显存；服务端 Linux/WSL2，客户端 Windows，会发送真实 OS 级键鼠输入，可能影响游戏窗口外；务必在专用机器 / 虚拟机运行并人工监督，Ctrl+F12 可急停。",
   "alt": [
    "Qwen/Qwen3.5-9B",
    "OpenInterpreter/open-interpreter"
@@ -4406,7 +4212,7 @@
   "repo": "microsoft/FreeHand",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "微软的极简 Agent Harness：约 200 字运行时说明、一个 bash 工具，让模型自己管理上下文，用更少脚手架换更低成本。",
+  "summary": "微软的极简 Agent Harness：约 200 字运行时说明、一个 bash 工具，让模型自己管理上下文，用更少脚手架换更低成本。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 Harness、极简、上下文管理。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Harness",
    "极简",
@@ -4414,7 +4220,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Alpha；没有沙箱，命令按当前用户权限执行且不二次确认，必须放容器/VM；弱模型上不如传统 Harness，官方只建议前沿模型。",
   "alt": [
    "andrewyng/openworker"
   ],
@@ -4427,7 +4232,7 @@
   "repo": "CaviraOSS/LongMemory",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "本地优先的 Agent 持久记忆引擎，SQLite 存证、时间与来源，支持 MCP、CLI、HTTP 和 VS Code，跨会话召回。",
+  "summary": "本地优先的 Agent 持久记忆引擎，SQLite 存证、时间与来源，支持 MCP、CLI、HTTP 和 VS Code，跨会话召回。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括长期记忆、SQLite、MCP。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "长期记忆",
    "SQLite",
@@ -4435,7 +4240,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "以 SQLite 本地存储为核心，跨设备/团队同步要自己解决；主引擎是 TypeScript，Python 只是 SDK，别把它当完整 Python 服务。",
   "alt": [
    "mem0ai/mem0"
   ],
@@ -4448,7 +4252,7 @@
   "repo": "agentscope-ai/ReMe",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "把对话与资料整理成可读可改的 Markdown 记忆库，BM25/嵌入/双链召回，多个 Agent 共用同一工作区并持续演进。",
+  "summary": "把对话与资料整理成可读可改的 Markdown 记忆库，BM25/嵌入/双链召回，多个 Agent 共用同一工作区并持续演进。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。项目特征包括记忆、Markdown、知识库。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "记忆",
    "Markdown",
@@ -4456,7 +4260,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "记忆以 Markdown 文件为准，索引可重建；跨 Agent 共享要统一工作区权限；Proactive Runtime 依赖外部 Agent 运行时，不是开箱即用的托管服务。",
   "alt": [
    "MemMachine/MemMachine"
   ],
@@ -4469,7 +4272,7 @@
   "repo": "different-ai/openwork",
   "type": "Agent",
   "sub": "ADE / 工作台",
-  "summary": "Claude Cowork 的开源替代：桌面端让 Agent 在本地文件上干活，复用 Skills/MCP，支持多模型与团队共享。",
+  "summary": "Claude Cowork 的开源替代：桌面端让 Agent 在本地文件上干活，复用 Skills/MCP，支持多模型与团队共享。在索引中归入「Agent」下的「ADE / 工作台」二级分类，核心关注点是 Agent 的创建、运行、调试和检查等开发环境与工作台。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 Cowork、桌面、MCP。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "Cowork",
    "桌面",
@@ -4477,7 +4280,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "桌面端核心 MIT，但 `/ee` 目录是 Enterprise Edition 许可，商用要分开确认；依赖 OpenCode，复杂任务仍受底层模型与工具链限制。",
   "alt": [
    "andrewyng/openworker"
   ],
@@ -4490,7 +4292,7 @@
   "repo": "openinterpreter/openinterpreter",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "面向低成本开源模型的终端编码 Agent，Rust 实现，兼容 Codex 式界面，可接 Kimi、DeepSeek、Qwen 等模型。",
+  "summary": "面向低成本开源模型的终端编码 Agent，Rust 实现，兼容 Codex 式界面，可接 Kimi、DeepSeek、Qwen 等模型。它定位于「Agent / 编码与开发 Agent」，内容聚焦代码生成、修改、审查和工程任务执行。从关键词看，它覆盖 编码 Agent、终端、开源模型 等方向。项目支持自托管部署，文档以双语为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编码 Agent",
    "终端",
@@ -4498,7 +4300,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "产品已转向面向开源模型的终端编码 Agent，旧版自然语言操作电脑的用法不再是主线；迁移前确认 CLI 与配置差异。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -4509,7 +4310,7 @@
   "repo": "hindsightai/hindsight",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "面向 Agent 的长期记忆系统：retain / recall / reflect 三接口，把对话与事实抽取成可检索记忆，强调让 Agent 学习而不只是回放历史。",
+  "summary": "面向 Agent 的长期记忆系统：retain / recall / reflect 三接口，把对话与事实抽取成可检索记忆，强调让 Agent 学习而不只是回放历史。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 Agent Memory、长期记忆。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Agent Memory",
    "长期记忆",
@@ -4517,7 +4318,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "OSS 与 Hindsight Cloud 分开；记忆抽取依赖 LLM / embedding / reranker，离线与成本要预估；图谱和记忆需要清理策略，否则噪声会累积；官方 benchmark 为自报，迁移前用自有数据复测。",
   "alt": [
    "mem0ai/mem0",
    "topoteretes/cognee"
@@ -4531,7 +4331,7 @@
   "repo": "tinyhumansai/openhuman",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Rust 写的轻量 Agent Harness：桌面应用 + 可嵌入库，宣称单台 10 美元 VPS 可跑 500+ Agent，强调低开销与本地优先。",
+  "summary": "Rust 写的轻量 Agent Harness：桌面应用 + 可嵌入库，宣称单台 10 美元 VPS 可跑 500+ Agent，强调低开销与本地优先。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。从关键词看，它覆盖 Agent Harness、Rust、本地优先、Early Beta 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "Agent Harness",
    "Rust",
@@ -4540,7 +4340,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Early beta，接口和行为会变；GPL-3.0，商用分发要确认；500 agents / 10 美元 VPS 是官方 benchmark，真实任务受模型与工具调用成本影响；local-only 模式会关闭远程附件抓取。",
   "alt": [
    "microsoft/FreeHand"
   ],
@@ -4553,7 +4352,7 @@
   "repo": "ethanplusai/sellbird",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "跑在 Claude / ChatGPT 订阅里的开源销售外呼 Agent：找公司、找决策人、校验邮箱、写个性化冷邮件、发送并处理回复，默认人工审批后才发出。",
+  "summary": "跑在 Claude / ChatGPT 订阅里的开源销售外呼 Agent：找公司、找决策人、校验邮箱、写个性化冷邮件、发送并处理回复，默认人工审批后才发出。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。部署方面，项目支持自托管部署，文档语言是英文。核心标签包括销售、冷邮件、审批。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "销售",
    "冷邮件",
@@ -4562,7 +4361,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0；默认不发送，必须人工审批；需要 Gmail / M365 / SMTP 与联系人数据，注意隐私与反垃圾合规；冷邮件效果依赖名单质量，别把它当群发器。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4573,7 +4371,7 @@
   "repo": "algorithmicsuperintelligence/openevolve",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "AlphaEvolve 的开源实现：用 LLM 变异程序，结合 MAP-Elites 与岛屿种群做进化搜索，面向可自动评分的算法和代码优化任务。",
+  "summary": "AlphaEvolve 的开源实现：用 LLM 变异程序，结合 MAP-Elites 与岛屿种群做进化搜索，面向可自动评分的算法和代码优化任务。在索引中归入「Agent」下的「编码与开发 Agent」二级分类，核心关注点是代码生成、修改、审查和工程任务执行。项目特征包括 AlphaEvolve、进化搜索、MAP-Elites、代码优化。项目支持自托管部署，主要文档语言为英文。适用于「研究与分析」场景，覆盖论文、推理、RAG、知识库、评测与数据分析等用途。",
   "tags": [
    "AlphaEvolve",
    "进化搜索",
@@ -4582,7 +4380,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "进化搜索会大量调用 LLM，成本和运行时间要先估算；需要可自动评分的任务，主观任务不适合；官方 benchmark 结果迁移到自有代码库时要重设 evaluator。",
   "alt": [],
   "scene": "研究与分析"
  },
@@ -4593,7 +4390,7 @@
   "repo": "onehumanbeing/esp32-iphone-agent",
   "type": "Agent",
   "sub": "移动端 Agent",
-  "summary": "用一块约 7 美元的 ESP32-S3 给 AI 加上“眼睛和手”：AirPlay 镜像 iPhone 屏幕，USB HID 模拟触摸和输入，不需要越狱、Mac 或开发者账号。",
+  "summary": "用一块约 7 美元的 ESP32-S3 给 AI 加上“眼睛和手”：AirPlay 镜像 iPhone 屏幕，USB HID 模拟触摸和输入，不需要越狱、Mac 或开发者账号。在索引中归入「Agent」下的「移动端 Agent」二级分类，核心关注点是手机或移动设备上的跨应用操作与任务执行。核心标签包括 iPhone、ESP32、Computer Use、USB HID。部署方面，项目支持自托管部署，文档语言是双语。在「数据与自动化」场景下，可服务于爬虫、浏览器与电脑操作、RPA、数据管道等任务。",
   "tags": [
    "iPhone",
    "ESP32",
@@ -4603,7 +4400,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "需要 iPhone 和 ESP32-S3 板子；AirPlay 镜像、USB HID 和权限配置都有硬件门槛，长期运行还会受手机锁屏和省电策略影响。Android 端另有 App，但体验与 iOS 不同。",
   "alt": [
    "andee"
   ],
@@ -4616,7 +4412,7 @@
   "repo": "AienTech/dossier",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "自托管的求职工作台：一份职业档案生成多版简历和求职信，按职位描述匹配差距，自动跟踪申请进度，并只使用档案里已有的事实。",
+  "summary": "自托管的求职工作台：一份职业档案生成多版简历和求职信，按职位描述匹配差距，自动跟踪申请进度，并只使用档案里已有的事实。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。核心标签包括求职、简历、求职信、自托管。项目支持自托管部署，主要文档语言为英文。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。",
   "tags": [
    "求职",
    "简历",
@@ -4626,7 +4422,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0，商用或二次分发要注意开源义务；自动职位搜索依赖外部站点，站点改版会失效。AI 只基于档案改写，不会补你不存在的经历。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4637,7 +4432,7 @@
   "repo": "genkit-ai/genkit",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Google 开源的 Agent 应用框架，JS/Go/Python/Dart 共用模型、工具调用、RAG 与可观测接口。",
+  "summary": "Google 开源的 Agent 应用框架，JS/Go/Python/Dart 共用模型、工具调用、RAG 与可观测接口。按能力划分，它属于「Agent / 编排架构」方向，主要围绕 Agent 与多 Agent 的流程、角色、状态和协作方式展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 Agent 框架、多语言、RAG、可观测。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Agent 框架",
    "多语言",
@@ -4647,7 +4442,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Python SDK 仍是 Beta、Dart 是 Preview，生产优先 JS/TS 与 Go；部署到 Firebase/Cloud Run 最顺，其他平台需自行接插件。",
   "alt": [
    "langchain-ai/langchain",
    "microsoft/semantic-kernel"
@@ -4661,7 +4455,7 @@
   "repo": "HolmesGPT/holmesgpt",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "CNCF Sandbox 的 SRE Agent，接 Prometheus、K8s、Datadog 等可观测数据，自动查生产故障根因。",
+  "summary": "CNCF Sandbox 的 SRE Agent，接 Prometheus、K8s、Datadog 等可观测数据，自动查生产故障根因。在索引中归入「Agent」下的「垂直与办公 Agent」二级分类，核心关注点是客服、销售、法务、招聘、办公等具体业务场景。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 SRE、故障排查、Kubernetes、可观测 等方向。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。",
   "tags": [
    "SRE",
    "故障排查",
@@ -4671,7 +4465,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需要自备 LLM API key 和至少一个可观测数据源；Operator 模式要跑在 K8s 并配好 RBAC；查询大日志依赖工具输出限额，不要直接放开全量数据。",
   "alt": [
    "k8sgpt-ai/k8sgpt"
   ],
@@ -4695,7 +4488,7 @@
   "repo": "autonomous-ai/openharness",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "把 Claude Code、Codex、Cursor 等 Agent 放进同一终端工作台，跨本机、服务器和 GPU 机分屏协作。",
+  "summary": "把 Claude Code、Codex、Cursor 等 Agent 放进同一终端工作台，跨本机、服务器和 GPU 机分屏协作。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 Agent Harness、多机、终端、端到端加密。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "Agent Harness",
    "多机",
@@ -4705,7 +4498,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "桌面端目前提供 macOS/Linux，Windows 未在下载页列出；跨机中继默认走官方 relay，语音不端到端加密；自托管需部署 daemon/relay。",
   "alt": [
    "stablyai/orca",
    "slopus/happy"
@@ -4719,7 +4511,7 @@
   "repo": "google-research/harness2",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "Google Research 的递归 Agent Harness 框架：模型权重不变，任务级用 Propose–Probe–Compose 迭代当前执行的 harness，外层再把改进沉淀成可复用的 harness。",
+  "summary": "Google Research 的递归 Agent Harness 框架：模型权重不变，任务级用 Propose–Probe–Compose 迭代当前执行的 harness，外层再把改进沉淀成可复用的 harness。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。在「研究与分析」场景下，可服务于论文、推理、RAG、知识库、评测与数据分析等任务。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "Agent Harness",
    "递归优化",
@@ -4728,7 +4520,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "研究代码，不是开箱即用的生产 harness；跑 benchmark 要配 Vertex AI 项目和模型 ID，部分任务还依赖 Docker、Pandoc 与 Poppler。先看 docs/SETUP.md，别把论文里的配置直接当生产方案。",
   "alt": [
    "microsoft/FreeHand",
    "truefoundry/trueforge"
@@ -4742,7 +4533,7 @@
   "repo": "truefoundry/trueforge",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "把模型、MCP 工具、Skill、沙箱和人工审批串成可复用 Agent 的开源运行时；自带聊天 UI/SDK，可本地单进程或 Postgres+Redis 托管部署。",
+  "summary": "把模型、MCP 工具、Skill、沙箱和人工审批串成可复用 Agent 的开源运行时；自带聊天 UI/SDK，可本地单进程或 Postgres+Redis 托管部署。按能力划分，它属于「Agent / Agent Harness」方向，主要围绕单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳展开。从关键词看，它覆盖 Agent Harness、MCP、沙箱、人工审批 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "Agent Harness",
    "MCP",
@@ -4752,7 +4543,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "本地模式默认无登录、数据落在 SQLite，只适合本机试用，别直接暴露公网；托管模式要 Postgres+Redis，沙箱目前主要接 Daytona，换供应商要自己适配。",
   "alt": [
    "google-research/harness2",
    "microsoft/FreeHand"
@@ -4766,7 +4556,7 @@
   "repo": "zilliztech/memsearch",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "把编码 Agent 的会话记忆落成可读 Markdown，再用 Milvus 影子索引做分层召回、混合检索和去重，支持 Claude Code、Codex、DSH 等插件。",
+  "summary": "把编码 Agent 的会话记忆落成可读 Markdown，再用 Milvus 影子索引做分层召回、混合检索和去重，支持 Claude Code、Codex、DSH 等插件。它定位于「Agent / 记忆」，内容聚焦 Agent 的长期记忆存储、检索和跨会话上下文管理。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 Agent Memory、Markdown、Milvus、混合检索。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "Agent Memory",
    "Markdown",
@@ -4776,7 +4566,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Markdown 是事实源，Milvus 只是可重建索引；默认 ONNX bge-m3 首次会下载约 558MB 模型；跨 Agent 共享记忆要统一 embedding 和摘要配置，否则召回质量会飘。",
   "alt": [
    "TencentCloud/TencentDB-Agent-Memory",
    "aiming-lab/SimpleMem"
@@ -4790,7 +4579,7 @@
   "repo": "xai-org/grok-build",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "SpaceXAI（xAI）开源的终端编码 Agent：Rust 写的全屏 TUI，能读代码库、改文件、跑 shell、搜网页，既交互运行，也能无头跑脚本 / CI，或经 ACP 嵌进编辑器；预编译包覆盖 macOS、Linux、Windows。",
+  "summary": "SpaceXAI（xAI）开源的终端编码 Agent：Rust 写的全屏 TUI，能读代码库、改文件、跑 shell、搜网页，既交互运行，也能无头跑脚本 / CI，或经 ACP 嵌进编辑器；预编译包覆盖 macOS、Linux、Windows。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，主要文档语言为英文。核心标签包括编码 Agent、Rust、TUI、ACP。",
   "tags": [
    "编码 Agent",
    "Rust",
@@ -4799,7 +4588,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "仓库是从 SpaceXAI monorepo 定期同步的 Rust 源码，公开树最后一次提交是 2026-09-29，版本节奏看 x.ai/build changelog，不要拿提交时间判断是否停更；从源码构建要先装 DotSlash 和 protoc，普通用户直接装预编译二进制更省事；ACP 集成需要编辑器侧支持。",
   "alt": [
    "openai/codex",
    "deepseek-ai/deepseek-harness"
@@ -4813,7 +4601,7 @@
   "repo": "amosblomqvist/learnharness",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "把「学会一件难事」拆成测量、规划、教学、练习四个阶段的 Agent harness：先探测你现有理解，再生成依赖图逐层教学，用持久知识图谱跨会话保留学习状态，桌面版可带 PDF、图片等原始文件。",
+  "summary": "把「学会一件难事」拆成测量、规划、教学、练习四个阶段的 Agent harness：先探测你现有理解，再生成依赖图逐层教学，用持久知识图谱跨会话保留学习状态，桌面版可带 PDF、图片等原始文件。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。在「学习与教学」场景下，可服务于教程、课程、清单、路线与面试等任务。项目特征包括学习、知识图谱、桌面应用。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "学习",
    "知识图谱",
@@ -4822,7 +4610,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0，桌面版从官网或 GitHub Releases 下载；要自备模型 API key、订阅连接、Claude Code CLI 或 OpenAI 兼容端点，网页搜索与听写还要另配服务 key；本地存储不等于离线推理，模型请求仍会把任务上下文发到所选 provider。",
   "alt": [],
   "scene": "学习与教学"
  },
@@ -4833,7 +4620,7 @@
   "repo": "dataelement/dsh-desktop",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "Dataelem 基于 DeepSeek Harness 做的桌面 Agent 应用：补强多模型接入与图片输入，内置 Word / Excel / PPT 模板成稿，带工作台应用市场、Preset 导入导出和手机扫码接管，开源版 MIT。",
+  "summary": "Dataelem 基于 DeepSeek Harness 做的桌面 Agent 应用：补强多模型接入与图片输入，内置 Word / Excel / PPT 模板成稿，带工作台应用市场、Preset 导入导出和手机扫码接管，开源版 MIT。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。部署方面，项目支持自托管部署，文档语言是中文。从关键词看，它覆盖 桌面客户端、Office 模板、工作台、中文 等方向。",
   "tags": [
    "桌面客户端",
    "Office 模板",
@@ -4842,7 +4629,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "开源版与企业版并行，官网分发安装包，仓库主要放客户端与文档；Office 三件套依赖随附 Python 与 Office 处理依赖，生成可编辑 DOCX/XLSX/PPTX，但复杂排版仍要人工复核；手机连接走 Cloudflare Quick Tunnel，中国大陆备用 Pinggy 约 60 分钟后失效。",
   "alt": [
    "deepseek-ai/deepseek-harness",
    "iOfficeAI/AionUi"
@@ -4856,7 +4642,7 @@
   "repo": "zai-org/ZCode",
   "type": "Agent",
   "sub": "ADE / 工作台",
-  "summary": "Z.ai 开源的 AI 编程工作台：桌面应用、浏览器界面和终端 Agent 三端共用后端与 Agent 运行时，仓库包含客户端、服务端、共享 UI 以及 CLI 源码，当前版本 v4.2.0。",
+  "summary": "Z.ai 开源的 AI 编程工作台：桌面应用、浏览器界面和终端 Agent 三端共用后端与 Agent 运行时，仓库包含客户端、服务端、共享 UI 以及 CLI 源码，当前版本 v4.2.0。它定位于「Agent / ADE / 工作台」，内容聚焦 Agent 的创建、运行、调试和检查等开发环境与工作台。部署方面，项目支持自托管部署，文档语言是中文。项目特征包括编程工作台、桌面、Web、CLI。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "编程工作台",
    "桌面",
@@ -4865,7 +4651,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "monorepo 把 Node 24.14.0 与 pnpm 10.33.2 卡得很死，先按 mise.toml 对齐再跑 pnpm bootstrap；桌面端用 Electron，Web 模式默认只监听 127.0.0.1，开放局域网要显式 --host 0.0.0.0 并处理访问令牌；版本更新很密，升级前先看 README 的版本段。",
   "alt": [
    "pingdotgg/t3code",
    "Kilo-Org/kilocode"
@@ -4879,7 +4664,7 @@
   "repo": "HKUDS/Game-Anything",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "港大数据智能实验室的 Agent 原生游戏学习平台：把想学的主题生成可交互游戏，配 ga CLI、技能包和离线素材库，同一套游戏环境也能给 Agent 做强化学习与评测。",
+  "summary": "港大数据智能实验室的 Agent 原生游戏学习平台：把想学的主题生成可交互游戏，配 ga CLI、技能包和离线素材库，同一套游戏环境也能给 Agent 做强化学习与评测。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。主要面向学习与教学场景，可用于教程、课程、清单、路线与面试。从关键词看，它覆盖 教育、游戏生成、Agent、CLI 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "教育",
    "游戏生成",
@@ -4888,7 +4673,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "MIT；跑起来要 Node 20.10+ 与 Python 3.10+；生成的是模板化 2D/3D 小游戏，复杂玩法仍要改代码；外部图像 / 视频 provider（Nano Banana 3、HappyWan、Seedance、MiniMax M4）要另配 key，离线素材目前只有 84 个起步资源。",
   "alt": [],
   "scene": "学习与教学"
  },
@@ -4899,7 +4683,7 @@
   "repo": "DIYgod/pinky",
   "type": "Agent",
   "sub": "移动端 Agent",
-  "summary": "把真机交给 Agent 的跨平台方案：桌面客户端经 MCP 连接 Claude Code、Codex、Cursor 等，直接操作 iPhone / Android，付款、发消息等敏感动作由网关强制人工批准，可随时接管。",
+  "summary": "把真机交给 Agent 的跨平台方案：桌面客户端经 MCP 连接 Claude Code、Codex、Cursor 等，直接操作 iPhone / Android，付款、发消息等敏感动作由网关强制人工批准，可随时接管。它定位于「Agent / 移动端 Agent」，内容聚焦手机或移动设备上的跨应用操作与任务执行。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。核心标签包括移动端、MCP、人工审批、跨平台。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "移动端",
    "MCP",
@@ -4908,7 +4692,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "Apache-2.0；Android 10–17、iOS 16+，iOS 17.4–26 要在 Mac 上用 Xcode 装一次手机端；审批规则要自己配，默认只拦付款等少数动作，批量脚本仍可能做出意外操作；桌面端 16–22MB、无 Electron，手机端要保持前台与无障碍 / 投屏权限。",
   "alt": [
    "droidrun/mobilerun"
   ],
@@ -4921,7 +4704,7 @@
   "repo": "Taku-OS/taku-os",
   "type": "Agent",
   "sub": "移动端 Agent",
-  "summary": "基于 Android 17 的开源手机系统：Agent 是系统的一部分，能跨 App、相机、传感器和系统设置执行任务，还能按需生成小应用；仓库开放 Agent UI、SDK、插件宿主和 ROM 集成工具。",
+  "summary": "基于 Android 17 的开源手机系统：Agent 是系统的一部分，能跨 App、相机、传感器和系统设置执行任务，还能按需生成小应用；仓库开放 Agent UI、SDK、插件宿主和 ROM 集成工具。按能力划分，它属于「Agent / 移动端 Agent」方向，主要围绕手机或移动设备上的跨应用操作与任务执行展开。从关键词看，它覆盖 Android、系统级 Agent、BYOK、ROM 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "Android",
    "系统级 Agent",
@@ -4930,7 +4713,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "Apache-2.0；目前只验证 Pixel 9（tokay），其他机型未验证；要解锁 bootloader 刷机，官方明确警告不要刷主力机或银行手机；模型走 BYOK 或 ChatGPT 订阅；能力矩阵以 docs/current-status.md 为准，部分系统接口仍是实验状态。",
   "alt": [
    "droidrun/mobilerun"
   ],
@@ -4943,7 +4725,7 @@
   "repo": "simplexai-labs/linger",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "跑在本机的常驻个人 Agent：用 Strata / PolyStrata 把 125B 级模型压进 8–24GB 显存档位，邮件、聊天、会议沉淀成共享记忆，一句话拉起 Agent 团队并调用浏览器。",
+  "summary": "跑在本机的常驻个人 Agent：用 Strata / PolyStrata 把 125B 级模型压进 8–24GB 显存档位，邮件、聊天、会议沉淀成共享记忆，一句话拉起 Agent 团队并调用浏览器。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。适用于「工作与生活」场景，覆盖办公文档、会议、助理、客服销售、个人生活等用途。从关键词看，它覆盖 本地优先、个人助理、125B、量化 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "本地优先",
    "个人助理",
@@ -4952,7 +4734,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "修改版 Apache-2.0：对外提供托管服务、或去掉前端 LOGO / 版权信息要单独商用授权；125B 是 2–4bit 量化后的效果，质量与全精度有差距，8GB 档位解码约 50–94 tok/s；本地权重与记忆索引占几十 GB，首次配置要下模型；macOS / Windows / Linux 都有安装包。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4963,7 +4744,7 @@
   "repo": "agentes-chat/agentes-chat",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "可自托管的团队聊天，Agent 是正式成员：在频道和私信里带角色、归属、MCP 工具和独立工作机，后端可接 Claude、ChatGPT / Codex、Gemini、Grok。",
+  "summary": "可自托管的团队聊天，Agent 是正式成员：在频道和私信里带角色、归属、MCP 工具和独立工作机，后端可接 Claude、ChatGPT / Codex、Gemini、Grok。按能力划分，它属于「Agent / 垂直与办公 Agent」方向，主要围绕客服、销售、法务、招聘、办公等具体业务场景展开。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括团队协作、自托管、多智能体、MCP。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "团队协作",
    "自托管",
@@ -4972,7 +4753,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0，自托管免费，改代码对外提供或换品牌转售要商业授权；两个容器：Postgres 18 + pgvector 与 Bun 应用，可选 Tailscale 上内网 HTTPS；Agent 各跑在容器工作机里，内存随 Agent 数量线性涨；PUBLIC_URL 必须写对外真实地址，否则登录回调会失败。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -4983,7 +4763,7 @@
   "repo": "nexu-io/opengame",
   "type": "Agent",
   "sub": "垂直与办公 Agent",
-  "summary": "面向游戏开发的 Agent 工作台：25 个可玩模板 + 22 种本地编码 Agent，能改编玩法、换美术、跑测试，并把 3D / 小游戏与试玩广告发布到 TapTap、微信、抖音、Telegram、itch.io 等渠道。",
+  "summary": "面向游戏开发的 Agent 工作台：25 个可玩模板 + 22 种本地编码 Agent，能改编玩法、换美术、跑测试，并把 3D / 小游戏与试玩广告发布到 TapTap、微信、抖音、Telegram、itch.io 等渠道。它定位于「Agent / 垂直与办公 Agent」，内容聚焦客服、销售、法务、招聘、办公等具体业务场景。核心标签包括游戏开发、Agent 工作台、小游戏、买量。部署方面，项目支持自托管部署，文档语言是英文。主要面向内容创作场景，可用于图像、视频、音频、3D、设计与写作。",
   "tags": [
    "游戏开发",
    "Agent 工作台",
@@ -4992,7 +4772,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；要 Node.js 22.18+，Agent 本身仍要自备 CLI 与模型额度；模板是起步脚手架，复杂玩法要落到 Unity / Unreal 工程里改；各发布渠道要单独申请开发者资质，试玩广告平台的审核标准差异很大。",
   "alt": [],
   "scene": "内容创作"
  },
@@ -5003,7 +4782,7 @@
   "repo": "sarvarbekabdupattoyev/dictator-win",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "把 Hermes Agent 包成 Windows 桌面助手的开源客户端：用 UI Automation 管桌面应用与 Chrome、读 Outlook 日历、按计划或通过 Telegram 机器人下达任务，配 Hindsight + PostgreSQL 的 Deep Memory 记住长期事实，可本机跑或 Docker 隔离。",
+  "summary": "把 Hermes Agent 包成 Windows 桌面助手的开源客户端：用 UI Automation 管桌面应用与 Chrome、读 Outlook 日历、按计划或通过 Telegram 机器人下达任务，配 Hindsight + PostgreSQL 的 Deep Memory 记住长期事实，可本机跑或 Docker 隔离。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "Windows",
    "桌面 Agent",
@@ -5013,7 +4792,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；Windows 10 1809+ 64 位，安装包约 4MB 但会联网装 Python 3.12、Hermes、Whisper、Ollama 等，要 5–20 分钟；是 Telegram 版 Dictator（macOS）的独立移植，非官方；用云模型时记忆抽取会把对话片段发出去；Docker 隔离模式要 Docker Desktop。",
   "alt": [
    "NousResearch/hermes-agent",
    "hindsightai/hindsight"
@@ -5027,7 +4805,7 @@
   "repo": "sherwinvishesh/clara",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "给用编码 Agent 的软件团队做的项目管理板：看板是仓库里 .clara/ 目录下的 Markdown，人和 Agent 都通过 CLI、网页或 19 个 MCP 工具领单，Agent 各占一个 git worktree 干活、交回评审；旁边还有一棵把笔记、工单与代码串起来的项目知识图谱。",
+  "summary": "给用编码 Agent 的软件团队做的项目管理板：看板是仓库里 .clara/ 目录下的 Markdown，人和 Agent 都通过 CLI、网页或 19 个 MCP 工具领单，Agent 各占一个 git worktree 干活、交回评审；旁边还有一棵把笔记、工单与代码串起来的项目知识图谱。在索引中归入「Agent」下的「编排架构」二级分类，核心关注点是 Agent 与多 Agent 的流程、角色、状态和协作方式。项目特征包括项目管理、编码 Agent、MCP、Markdown。",
   "tags": [
    "项目管理",
    "编码 Agent",
@@ -5037,7 +4815,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；要 Node 22+；无服务器、无数据库、无遥测，网页看板只监听 127.0.0.1；Agent 不能自己改完成状态或指定评审人，要人批准；一次配置支持 7 种编码 Agent；工单与历史都在 git 里合并，记得配好分支保护。",
   "alt": [
    "paperclipai/paperclip",
    "stablyai/orca"
@@ -5051,7 +4828,7 @@
   "repo": "MiniMax-AI/minimax-code",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "MiniMax 开源的终端编码 Agent 与本地运行时 mcode：交互式 TUI、无头 CLI、TypeScript / Python SDK 与 ACP 服务器共用一套会话存储，默认用 QuickJS 做程序化工具调用（run_code），并开源了长程协调者 Bunny（子 Agent、24 小时后台任务、多工作线与产物库）。",
+  "summary": "MiniMax 开源的终端编码 Agent 与本地运行时 mcode：交互式 TUI、无头 CLI、TypeScript / Python SDK 与 ACP 服务器共用一套会话存储，默认用 QuickJS 做程序化工具调用（run_code），并开源了长程协调者 Bunny（子 Agent、24 小时后台任务、多工作线与产物库）。它定位于「Agent / Agent Harness」，内容聚焦单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "编码 Agent",
    "Harness",
@@ -5061,7 +4838,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "MIT（第一方代码；third_party/pi-mono 与 sandbox-runtime 按原许可，见 LICENSE-STATUS.md）；一键安装脚本会自备 Node 运行时，Alpine / musl Linux 不支持；要 MiniMax 账号（国内 / 国际区）或有额度的 BYOK（OpenAI / Anthropic / Gemini 等协议）；Bunny 协调者与 /space 等仍是 Preview；官方技术报告里「同 Token 更省、基准第一」是自家 230 任务口径。",
   "alt": [
    "openai/codex",
    "google-gemini/gemini-cli"
@@ -5075,7 +4851,7 @@
   "repo": "future-agi/omega",
   "type": "Agent",
   "sub": "编排架构",
-  "summary": "Future AGI 的 TypeScript Agent 运行时：在自家 Node 进程里跑单个 Agent 到多 Agent 团队（defineCrew、弹性编组、结构化辩论、共享预算与实时干预），支持持续数天到数周的长时任务（持久化工作流与租约），配 CLI / TUI、本地 Studio、Docker 栈与 Python 客户端 omega-client。",
+  "summary": "Future AGI 的 TypeScript Agent 运行时：在自家 Node 进程里跑单个 Agent 到多 Agent 团队（defineCrew、弹性编组、结构化辩论、共享预算与实时干预），支持持续数天到数周的长时任务（持久化工作流与租约），配 CLI / TUI、本地 Studio、Docker 栈与 Python 客户端 omega-client。它定位于「Agent / 编排架构」，内容聚焦 Agent 与多 Agent 的流程、角色、状态和协作方式。",
   "tags": [
    "Agent 框架",
    "多智能体",
@@ -5085,7 +4861,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；核心运行时是 TypeScript（Node.js ≥22.18），Python 只能通过 omega-client 调 omega serve；CLI / TUI 默认发匿名使用事件和脱敏崩溃报告（可关），CI 里不发；Linux 上聊天 shell 沙箱要非特权 user namespaces（Ubuntu 23.10+ 默认限制，要调内核参数）；macOS 没 CI；基准与 harness 对比是自家口径。",
   "alt": [
    "langchain-ai/langgraph",
    "crewAIInc/crewAI"
@@ -5099,7 +4874,7 @@
   "repo": "openclaw/openclaw",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "本地优先的个人 AI 助手平台：把 WhatsApp、Telegram、Slack、Discord、Signal、iMessage 等消息渠道接到同一个 Gateway，可调用语音、Canvas、摄像头、屏幕与设备本地操作，模型和 Agent Harness 均可插拔。",
+  "summary": "本地优先的个人 AI 助手平台：把 WhatsApp、Telegram、Slack、Discord、Signal、iMessage 等消息渠道接到同一个 Gateway，可调用语音、Canvas、摄像头、屏幕与设备本地操作，模型和 Agent Harness 均可插拔。在索引中归入「Agent」下的「个人助理」二级分类，核心关注点是日程、邮件、会议与信息整理等个人事务协助。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "个人助理",
    "本地优先",
@@ -5109,7 +4884,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "安装需要 Node 24.16+（24.x）或 26.1+，安全版本建议 24.24+/26.15+；仓库是 pnpm workspace，根目录 npm install 不支持；功能横跨系统权限、设备节点和消息渠道，启用插件或对外暴露 Gateway 前要自行审查权限与网络面。",
   "alt": [
    "HKUDS/nanobot",
    "tinyhumansai/openhuman"
@@ -5123,7 +4897,7 @@
   "repo": "Lee-xeo/Claude-Cage",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "为 Claude 打造的轻量 Debian 虚拟机工作台：安装包内置工作台与代理核心，支持多账号、远程部署和移动端操控，目标是让编码 Agent 在隔离环境里执行任务。",
+  "summary": "为 Claude 打造的轻量 Debian 虚拟机工作台：安装包内置工作台与代理核心，支持多账号、远程部署和移动端操控，目标是让编码 Agent 在隔离环境里执行任务。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目特征包括 Agent Harness、虚拟机、沙箱、Claude。部署方面，项目支持自托管部署，文档语言是中文。",
   "tags": [
    "Agent Harness",
    "虚拟机",
@@ -5133,7 +4907,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "首次创建环境会下载 Debian 13 镜像和开发工具，不提供代理服务或 Claude 账号；核心 MIT，但随附的 Mihomo 按 GPL-3.0 分发，第三方组件许可各自不同；不是 Anthropic 官方工具，使用前要确认账号与网络合规。",
   "alt": [
    "NVIDIA/NemoClaw",
    "autonomous-ai/openharness"
@@ -5147,7 +4920,7 @@
   "repo": "code-yeongyu/oh-my-openagent",
   "type": "Agent",
   "sub": "Agent Harness",
-  "summary": "基于 pi 分支 senpi 的编码 Agent：一个 omo 命令内置跨源研究、技能按需加载、Git 仓库化记忆、浏览器与实验性电脑操作，目标是从调研一路做到演示文稿、前后端和代码交付。",
+  "summary": "基于 pi 分支 senpi 的编码 Agent：一个 omo 命令内置跨源研究、技能按需加载、Git 仓库化记忆、浏览器与实验性电脑操作，目标是从调研一路做到演示文稿、前后端和代码交付。在索引中归入「Agent」下的「Agent Harness」二级分类，核心关注点是单 Agent 的循环、上下文、工具、权限与沙箱等运行外壳。项目支持自托管部署，文档以英文为主。核心标签包括 Agent Harness、编码 Agent、技能、记忆。",
   "tags": [
    "Agent Harness",
    "编码 Agent",
@@ -5157,7 +4930,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "代码为 Sustainable Use License 1.0（源码可见，仅限内部业务、非商业或个人使用，对外分发与托管有约束，不属于 OSI 开源）；内置记忆用旁路小模型做提醒会额外消耗 token；电脑操作仍标注 experimental，接入前先在隔离工作区验证。",
   "alt": [
    "autonomous-ai/openharness"
   ],
@@ -5170,7 +4942,7 @@
   "repo": "KKKKhazix/agent-autoloop",
   "type": "Agent",
   "sub": "编码与开发 Agent",
-  "summary": "把 Claude Code、Codex 等已登录的终端编码 Agent 变成后台自动值班：支持 GitHub、运维告警等事件触发、任务队列与轮次续跑，遇到删数据、停服、花钱或对外发消息时推送飞书或桌面卡片等人工确认。",
+  "summary": "把 Claude Code、Codex 等已登录的终端编码 Agent 变成后台自动值班：支持 GitHub、运维告警等事件触发、任务队列与轮次续跑，遇到删数据、停服、花钱或对外发消息时推送飞书或桌面卡片等人工确认。在索引中归入「Agent」下的「编码与开发 Agent」二级分类，核心关注点是代码生成、修改、审查和工程任务执行。从关键词看，它覆盖 编码 Agent、后台自动化、事件触发、人工审批 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "编码 Agent",
    "后台自动化",
@@ -5180,7 +4952,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "需要 Node 24+、Git 和一个已登录的命令行 Agent，macOS/Linux 还需 curl；走第三方模型网关时要用启动脚本设置环境变量；等待人工回答时进程会退出并落盘状态，但事件源和插件仍需先配置，不适合直接放行高风险命令。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -5191,7 +4962,7 @@
   "repo": "78/xiaozhi-esp32",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "开源 ESP32 AI 语音助手固件：支持流式 ASR/TTS、多种语音后端、MCP 设备控制与 IoT 接入，覆盖数十种芯片与百余款开发板，可烧录成常驻语音交互设备。",
+  "summary": "开源 ESP32 AI 语音助手固件：支持流式 ASR/TTS、多种语音后端、MCP 设备控制与 IoT 接入，覆盖数十种芯片与百余款开发板，可烧录成常驻语音交互设备。它定位于「Agent / 个人助理」，内容聚焦日程、邮件、会议与信息整理等个人事务协助。项目特征包括 ESP32、语音助手、MCP、开源硬件。部署方面，项目支持自托管部署，文档语言是双语。主要面向工作与生活场景，可用于办公文档、会议、助理、客服销售、个人生活。",
   "tags": [
    "ESP32",
    "语音助手",
@@ -5201,7 +4972,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "是设备固件不是模型；编译需要 ESP-IDF v6.0.1+（5.x 不支持），Linux 比 Windows 体验更稳；需自备开发板、麦克风/扬声器和语音后端（可接官方服务或自建 xiaozhi-esp32-server）；不同板子的引脚、屏幕、唤醒词差异大，量产还要评估硬件认证与语音服务成本。",
   "scene": "工作与生活"
  },
  {
@@ -5211,7 +4981,7 @@
   "repo": "osaurus-ai/osaurus",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "Swift 写的 macOS 本地优先 AI 助手与 Agent 工作台：一个 Orchestrator 调度团队、记忆、工作流、自动化与渠道，支持本地模型或云模型，并提供 OpenAI/Anthropic/Ollama 兼容 API 与 MCP 双向接入。",
+  "summary": "Swift 写的 macOS 本地优先 AI 助手与 Agent 工作台：一个 Orchestrator 调度团队、记忆、工作流、自动化与渠道，支持本地模型或云模型，并提供 OpenAI/Anthropic/Ollama 兼容 API 与 MCP 双向接入。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目特征包括 macOS、本地助手、Agent 工作台、Apple Silicon。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "macOS",
    "本地助手",
@@ -5221,7 +4991,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "仅支持 macOS 15.5+ 与 Apple Silicon；沙箱 Linux VM 和 Apple Foundation Models 还要 macOS 26+；浏览器/电脑操作默认关闭，开启后按应用配自主权限；自建要 Xcode 26+、Git LFS 与 Metal Toolchain；渠道接入用严格 allowlist，换云模型前最好先开隐私过滤器。",
   "alt": [
    "openclaw/openclaw"
   ],
@@ -5234,7 +5003,7 @@
   "repo": "snap-stanford/memorilla",
   "type": "Agent",
   "sub": "记忆",
-  "summary": "Stanford SNAP 的潜语义记忆研究项目：把整个文档集合压缩成 16 个 query-dependent memory tokens 交给冻结 LLM，在长上下文与多文档问答中减少 token 用量的同时保持准确率。",
+  "summary": "Stanford SNAP 的潜语义记忆研究项目：把整个文档集合压缩成 16 个 query-dependent memory tokens 交给冻结 LLM，在长上下文与多文档问答中减少 token 用量的同时保持准确率。按能力划分，它属于「Agent / 记忆」方向，主要围绕 Agent 的长期记忆存储、检索和跨会话上下文管理展开。主要面向研究与分析场景，可用于论文、推理、RAG、知识库、评测与数据分析。项目特征包括 Agent 记忆、潜语义记忆、长上下文、研究代码。",
   "tags": [
    "Agent 记忆",
    "潜语义记忆",
@@ -5244,7 +5013,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "研究代码而非开箱即用产品；需要 Linux + CUDA GPU + Python 3.11，训练/评测在 H100 80GB 上跑，默认用冻结 Qwen3-8B 也要 80GB 级单卡；依赖 flash-attn 2.7.4；卡片给出的优于 Mem0/MemoRAG 的结果是自报基准，迁移到自有语料要重训与重评。",
   "alt": [
    "mem0ai/mem0"
   ],
@@ -5257,7 +5025,7 @@
   "repo": "fastrepl/anarlog",
   "type": "Agent",
   "sub": "个人助理",
-  "summary": "基于 GPUI 的本地优先 AI 会议记事本，支持实时转写、会议纪要与对话，数据存在本地 SQLite，可选本地模型或自带 API Key。",
+  "summary": "基于 GPUI 的本地优先 AI 会议记事本，支持实时转写、会议纪要与对话，数据存在本地 SQLite，可选本地模型或自带 API Key。按能力划分，它属于「Agent / 个人助理」方向，主要围绕日程、邮件、会议与信息整理等个人事务协助展开。项目特征包括会议、语音转写、本地优先、MCP。部署方面，项目支持自托管部署，文档语言是英文。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。",
   "tags": [
    "会议",
    "语音转写",
@@ -5266,7 +5034,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "macOS 15+ 为主支持，Windows/Linux 仍是 Beta；实时本地转写依赖 Apple Silicon，其他平台需选 Whisper 或外部服务；Pro 云同步默认开启，可手动关闭；共享笔记/文件夹会发送摘要与文本；MIT。",
   "scene": "工作与生活"
  }
 ]

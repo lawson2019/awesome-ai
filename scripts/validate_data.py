@@ -138,8 +138,13 @@ def main() -> int:
             fail(f"{e['id']}: host `{e.get('host')}` not in {list(HOST_LABEL)}")
         if not e.get("doclang"):
             fail(f"{e['id']}: missing doclang")
-        if not e.get("summary"):
+        if "notes" in e:
+            fail(f"{e['id']}: `notes` has been removed; fold factual context into summary")
+        summary = e.get("summary") or ""
+        if not summary:
             fail(f"{e['id']}: missing summary")
+        if not 150 <= len(summary) <= 250:
+            fail(f"{e['id']}: summary must be 150–250 chars (got {len(summary)})")
 
     if quiet:
         print(f"OK {total} entries")

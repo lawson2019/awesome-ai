@@ -6,7 +6,7 @@
   "repo": "modelcontextprotocol/servers",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "官方维护的参考 server 集合，文件系统、Git、数据库、抓取都有现成实现。",
+  "summary": "官方维护的参考 server 集合，文件系统、Git、数据库、抓取都有现成实现。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括 MCP、官方、参考实现。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "官方",
@@ -14,7 +14,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "官方实现不等于生产级，部分 server 仍标 experimental。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -27,7 +26,7 @@
   "repo": "modelcontextprotocol/python-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "写 MCP server 与 client 的官方 Python 实现，协议细节都在这里对齐。",
+  "summary": "写 MCP server 与 client 的官方 Python 实现，协议细节都在这里对齐。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。项目特征包括 MCP、SDK、Python。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "SDK",
@@ -35,7 +34,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "低层 API 偏啰嗦，日常开发建议直接上 FastMCP。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -48,7 +46,7 @@
   "repo": "modelcontextprotocol/typescript-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 TS 实现，Node 与前端工具链接 MCP 的首选。",
+  "summary": "官方 TS 实现，Node 与前端工具链接 MCP 的首选。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 MCP、SDK、TypeScript。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "SDK",
@@ -56,7 +54,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "2.x 拆包后有破坏性变更，注意版本。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -69,7 +66,7 @@
   "repo": "PrefectHQ/fastmcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "把 MCP server 写成几个装饰器，是目前最省事的开发方式。",
+  "summary": "把 MCP server 写成几个装饰器，是目前最省事的开发方式。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括 MCP、框架、Python。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "框架",
@@ -77,7 +74,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "项目已迁移到 PrefectHQ；高层封装省事，但协议细节仍要回读 MCP 规范。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
@@ -98,7 +94,7 @@
   "repo": "modelcontextprotocol/registry",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方注册表服务，给 server 一个可发现的权威入口。",
+  "summary": "官方注册表服务，给 server 一个可发现的权威入口。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 MCP、注册表、官方。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "注册表",
@@ -106,7 +102,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生态仍在收敛，很多 server 尚未登记。",
   "alt": [
    "punkpeye/awesome-mcp-servers"
   ],
@@ -119,7 +114,7 @@
   "repo": "mcp-use/mcp-use",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "把任意 MCP server 直接挂到 LangChain 风格 Agent 上的客户端库。",
+  "summary": "把任意 MCP server 直接挂到 LangChain 风格 Agent 上的客户端库。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 MCP、客户端、集成。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "客户端",
@@ -127,7 +122,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "抽象层较薄，异常处理要自己补。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -140,7 +134,7 @@
   "repo": "upstash/context7",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "给编码 Agent 喂最新文档的 MCP server，解决库版本对不上的问题。",
+  "summary": "给编码 Agent 喂最新文档的 MCP server，解决库版本对不上的问题。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 MCP、文档、RAG 等方向。项目提供部分自托管能力，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "文档",
@@ -148,7 +142,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "依赖它的云端索引，私有库覆盖有限。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -159,7 +152,7 @@
   "repo": "github/github-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "GitHub 官方 MCP，仓库、Issue、PR、代码搜索都能直接给 Agent 用。",
+  "summary": "GitHub 官方 MCP，仓库、Issue、PR、代码搜索都能直接给 Agent 用。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。核心标签包括 MCP、官方、GitHub。项目支持自托管部署，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "官方",
@@ -167,7 +160,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "权限范围要给窄，别直接上全仓 token。",
   "alt": [
    "modelcontextprotocol/servers"
   ],
@@ -180,7 +172,7 @@
   "repo": "microsoft/playwright-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "用可访问性树驱动浏览器，比截图方案稳定得多。",
+  "summary": "用可访问性树驱动浏览器，比截图方案稳定得多。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 MCP、浏览器、自动化。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "浏览器",
@@ -188,7 +180,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "复杂页面仍会卡住，建议配超时与重试。",
   "alt": [
    "oraios/serena"
   ],
@@ -201,7 +192,7 @@
   "repo": "oraios/serena",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "基于 LSP 的代码理解 MCP，按符号而不是按文本改代码。",
+  "summary": "基于 LSP 的代码理解 MCP，按符号而不是按文本改代码。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、代码理解、LSP 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "MCP",
    "代码理解",
@@ -209,7 +200,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "语言支持取决于 LSP 质量，小众语言体验一般。",
   "alt": [
    "github/github-mcp-server"
   ],
@@ -222,7 +212,7 @@
   "repo": "modelcontextprotocol/inspector",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 MCP 调试工具，可视化查看 server 的工具、资源与报错，排障首选。",
+  "summary": "官方 MCP 调试工具，可视化查看 server 的工具、资源与报错，排障首选。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。核心标签包括 MCP、调试、官方。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "调试",
@@ -230,7 +220,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "内置的 mcpdo 连接 CLI 仍是 experimental，输出结构后续可能调整。",
   "alt": [
    "modelcontextprotocol/servers"
   ],
@@ -243,7 +232,7 @@
   "repo": "modelcontextprotocol/go-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 Go 实现，与 Google 合作维护，写 Go 语言 MCP server/client 的基准库。",
+  "summary": "官方 Go 实现，与 Google 合作维护，写 Go 语言 MCP server/client 的基准库。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。从关键词看，它覆盖 MCP、SDK、Go 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "SDK",
@@ -251,7 +240,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生态成熟度不及 Python/TS SDK，部分协议新特性跟进相对滞后。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
@@ -264,7 +252,7 @@
   "repo": "modelcontextprotocol/csharp-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 C# 实现，与微软合作维护，.NET 工程接入 MCP 的起点。",
+  "summary": "官方 C# 实现，与微软合作维护，.NET 工程接入 MCP 的起点。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 MCP、SDK、C#。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "SDK",
@@ -272,7 +260,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "以 .NET 8+ 为目标框架，老版本 .NET Framework 项目不能直接套用。",
   "alt": [
    "modelcontextprotocol/typescript-sdk"
   ],
@@ -285,7 +272,7 @@
   "repo": "modelcontextprotocol/rust-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 Rust 实现，适合把 MCP 工具链编译进原生二进制服务。",
+  "summary": "官方 Rust 实现，适合把 MCP 工具链编译进原生二进制服务。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、SDK、Rust 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "MCP",
    "SDK",
@@ -293,7 +280,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "API 随协议版本调整较频繁，锁定版本时要逐条对照 changelog。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
@@ -306,7 +292,7 @@
   "repo": "microsoft/mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "微软官方 monorepo，集中放 Azure、Fabric 等 MCP server 的源码与工程基建。",
+  "summary": "微软官方 monorepo，集中放 Azure、Fabric 等 MCP server 的源码与工程基建。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。核心标签包括 MCP、官方、Azure。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "官方",
@@ -314,7 +300,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "单仓多 server，发布节奏按子项目走，升级时要分别看各 server 的 changelog。",
   "alt": [
    "awslabs/mcp"
   ],
@@ -327,7 +312,7 @@
   "repo": "awslabs/mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "AWS 官方维护的一组 server，覆盖 EKS、ECR、Finch 等云上资源操作。",
+  "summary": "AWS 官方维护的一组 server，覆盖 EKS、ECR、Finch 等云上资源操作。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 MCP、官方、AWS 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "官方",
@@ -335,7 +320,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "现行版本只支持 stdio，SSE 已在大版本中移除，Streamable HTTP 仍在开发。",
   "alt": [
    "microsoft/mcp"
   ],
@@ -348,7 +332,7 @@
   "repo": "cloudflare/mcp-server-cloudflare",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Cloudflare 官方多产品 MCP，把 DNS、Workers、浏览器渲染等能力开放给 Agent。",
+  "summary": "Cloudflare 官方多产品 MCP，把 DNS、Workers、浏览器渲染等能力开放给 Agent。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。项目特征包括 MCP、官方、Cloudflare。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "官方",
@@ -356,7 +340,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "旧 /sse 路径已 410 下线，客户端要改连 /mcp；部分产品功能属付费套餐。",
   "alt": [
    "awslabs/mcp"
   ],
@@ -369,7 +352,7 @@
   "repo": "docker/mcp-gateway",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Docker 官方 MCP 网关插件，统一托管多个 server 并处理密钥与 OAuth 流程。",
+  "summary": "Docker 官方 MCP 网关插件，统一托管多个 server 并处理密钥与 OAuth 流程。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。从关键词看，它覆盖 MCP、网关、Docker 等方向。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "网关",
@@ -377,7 +360,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "密钥依赖 Docker Desktop 的 secrets 管理，无头 Linux 环境不能照搬桌面配置。",
   "alt": [
    "metatool-ai/metamcp"
   ],
@@ -390,7 +372,7 @@
   "repo": "metatool-ai/metamcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "一个 Docker 里跑的 MCP 聚合、编排与中间件网关，可给 server 分组挂公共端点。",
+  "summary": "一个 Docker 里跑的 MCP 聚合、编排与中间件网关，可给 server 分组挂公共端点。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。从关键词看，它覆盖 MCP、网关、聚合 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "网关",
@@ -398,7 +380,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "作者公开承认近期维护延迟，目前仅保证合并 PR，新功能排期不确定。",
   "alt": [
    "IBM/mcp-context-forge"
   ],
@@ -411,7 +392,7 @@
   "repo": "sparfenyuk/mcp-proxy",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "在 stdio 与 SSE/Streamable HTTP 之间双向桥接，让本地 server 能接远程客户端。",
+  "summary": "在 stdio 与 SSE/Streamable HTTP 之间双向桥接，让本地 server 能接远程客户端。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 MCP、代理、传输。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "代理",
@@ -419,7 +400,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只做传输层转发，鉴权与工具白名单需要在两侧另行配置。",
   "alt": [
    "docker/mcp-gateway"
   ],
@@ -432,7 +412,7 @@
   "repo": "IBM/mcp-context-forge",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "IBM 出品的 AI 网关，在 MCP/A2A/REST 前统一鉴权、限流、护栏与服务发现。",
+  "summary": "IBM 出品的 AI 网关，在 MCP/A2A/REST 前统一鉴权、限流、护栏与服务发现。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 MCP、网关、权限。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "网关",
@@ -440,7 +420,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "本地开发也必须配 JWT_SECRET_KEY 与 AUTH_ENCRYPTION_SECRET，缺密钥直接起不来。",
   "alt": [
    "metatool-ai/metamcp"
   ],
@@ -453,7 +432,7 @@
   "repo": "invariantlabs-ai/mcp-scan",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Snyk 旗下 Agent 组件扫描器，查已装 MCP server 与 skill 里的注入和恶意载荷。",
+  "summary": "Snyk 旗下 Agent 组件扫描器，查已装 MCP server 与 skill 里的注入和恶意载荷。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。项目特征包括安全、扫描、MCP。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "安全",
    "扫描",
@@ -461,7 +440,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "扫描会按配置拉起 stdio server 并发出网络请求，评估第三方配置时务必先放进沙箱。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -483,7 +461,7 @@
   "repo": "crystaldba/postgres-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "带索引建议、执行计划与健康检查的 Postgres server，可配只读模式与安全 SQL 解析。",
+  "summary": "带索引建议、执行计划与健康检查的 Postgres server，可配只读模式与安全 SQL 解析。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 MCP、数据库、PostgreSQL。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "数据库",
@@ -491,7 +469,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "SSE 与 HTTP 传输默认不带鉴权，暴露到公网前必须自己再加一层认证。",
   "alt": [
    "benborla/mcp-server-mysql"
   ],
@@ -504,7 +481,7 @@
   "repo": "benborla/mcp-server-mysql",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "只读访问 MySQL 的 MCP server，供 Agent 读库表结构并执行只读查询。",
+  "summary": "只读访问 MySQL 的 MCP server，供 Agent 读库表结构并执行只读查询。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目特征包括 MCP、数据库、MySQL。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "数据库",
@@ -512,7 +489,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "默认只读，写操作要靠环境变量显式打开；远程模式用 bearer token 鉴权。",
   "alt": [
    "crystaldba/postgres-mcp"
   ],
@@ -525,7 +501,7 @@
   "repo": "exa-labs/exa-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Exa 语义搜索与网页抓取 MCP，给 Agent 带来按语义检索网页的能力。",
+  "summary": "Exa 语义搜索与网页抓取 MCP，给 Agent 带来按语义检索网页的能力。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。核心标签包括 MCP、搜索、爬虫。项目提供部分自托管能力，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "搜索",
@@ -533,7 +509,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "匿名托管版有限流，更高额度与 Exa Agent 能力需要 OAuth 或自备 API key。",
   "alt": [
    "tavily-ai/tavily-mcp"
   ],
@@ -546,7 +521,7 @@
   "repo": "tavily-ai/tavily-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "面向 Agent 的搜索 MCP，提供实时网页搜索、正文提取、站点地图与爬取。",
+  "summary": "面向 Agent 的搜索 MCP，提供实时网页搜索、正文提取、站点地图与爬取。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 MCP、搜索、研究。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "MCP",
    "搜索",
@@ -554,7 +529,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "必须自备 Tavily API key，按调用量计费，匿名无法直接使用。",
   "alt": [
    "exa-labs/exa-mcp-server"
   ],
@@ -567,7 +541,7 @@
   "repo": "BrowserMCP/mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "通过浏览器扩展把当前 Chrome 标签页交给 Agent 控制，复用已登录的会话状态。",
+  "summary": "通过浏览器扩展把当前 Chrome 标签页交给 Agent 控制，复用已登录的会话状态。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 MCP、浏览器、自动化 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "浏览器",
@@ -575,7 +549,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需要 Node 24 与 Chromium 内核浏览器，Firefox 没有 debugger API 无法支持；扩展首启要手动核对六位码。",
   "alt": [
    "microsoft/playwright-mcp"
   ],
@@ -588,7 +561,7 @@
   "repo": "AgentDeskAI/browser-tools-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "在 Cursor 等 IDE 里直接读取浏览器控制台日志、网络请求与页面源码的调试 server。",
+  "summary": "在 Cursor 等 IDE 里直接读取浏览器控制台日志、网络请求与页面源码的调试 server。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 MCP、浏览器、调试。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "浏览器",
@@ -596,7 +569,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "要求 Node 22.19 以上；Windows 下 npx 找不到时要改用 cmd /c 调用。",
   "alt": [
    "microsoft/playwright-mcp"
   ],
@@ -609,7 +581,7 @@
   "repo": "sooperset/mcp-atlassian",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "对接 Confluence 与 Jira 的 MCP server，让 Agent 读文档、查工单并检索项目。",
+  "summary": "对接 Confluence 与 Jira 的 MCP server，让 Agent 读文档、查工单并检索项目。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 MCP、协作、Jira 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "协作",
@@ -617,7 +589,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Cloud 版要个人 API token，Server/Data Center 改用 PAT；权限范围建议给到最小必要。",
   "alt": [
    "larksuite/lark-openapi-mcp"
   ],
@@ -630,7 +601,7 @@
   "repo": "larksuite/lark-openapi-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "飞书官方 OpenAPI MCP，把云文档、消息、日历等接口封装成 Agent 可调用的工具。",
+  "summary": "飞书官方 OpenAPI MCP，把云文档、消息、日历等接口封装成 Agent 可调用的工具。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 MCP、飞书、协作 等方向。部署方面，项目支持自托管部署，文档语言是双语。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "飞书",
@@ -638,7 +609,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "以用户身份调用要自建飞书应用并配 OAuth 回调 localhost:3000/callback；版本仍标 Beta，接口可能调整。",
   "alt": [
    "sooperset/mcp-atlassian"
   ],
@@ -651,7 +621,7 @@
   "repo": "Joooook/12306-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "非官方 12306 余票查询 MCP，让 Agent 按日期、区间与车次检索火车票。",
+  "summary": "非官方 12306 余票查询 MCP，让 Agent 按日期、区间与车次检索火车票。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。项目特征包括 MCP、出行、中文数据。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "MCP",
    "出行",
@@ -659,7 +629,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "依赖非官方页面接口，12306 改版可能随时失效；运行需 Node 18+，调试模式另需 Node 22.19+。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -670,7 +639,7 @@
   "repo": "antvis/mcp-server-chart",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "蚂蚁 AntV 出品的图表 MCP，26+ 图表类型把结构化数据交给 Agent 直接出图。",
+  "summary": "蚂蚁 AntV 出品的图表 MCP，26+ 图表类型把结构化数据交给 Agent 直接出图。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目提供部分自托管能力，文档以英文为主。从关键词看，它覆盖 MCP、可视化、图表 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "可视化",
@@ -678,7 +647,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "默认走公共渲染服务，私有化部署要自配渲染器与 SERVICE_ID；数据出本地需评估。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -689,7 +657,7 @@
   "repo": "iFurySt/RedNote-MCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "小红书内容访问 MCP，基于 Playwright 让 Agent 读笔记、搜帖子与取评论。",
+  "summary": "小红书内容访问 MCP，基于 Playwright 让 Agent 读笔记、搜帖子与取评论。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 MCP、小红书、中文数据。项目支持自托管部署，文档以中文为主。",
   "tags": [
    "MCP",
    "小红书",
@@ -697,7 +665,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "首次 init 扫码登录，cookie 存本地 ~/.mcp/rednote/cookies.json；登录态过期要重新扫码，账号有风控风险。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -708,7 +675,7 @@
   "repo": "caol64/wenyan-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "文颜 MCP，把 Markdown 排版后一键发布到微信公众号、知乎与今日头条。",
+  "summary": "文颜 MCP，把 Markdown 排版后一键发布到微信公众号、知乎与今日头条。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。核心标签包括 MCP、公众号、排版。部署方面，项目支持自托管部署，文档语言是中文。适用于「内容创作」场景，覆盖图像、视频、音频、3D、设计与写作等用途。",
   "tags": [
    "MCP",
    "公众号",
@@ -716,7 +683,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "发布依赖公众号后台登录态，文章先进草稿箱，封面与摘要仍需人工在后台确认。",
   "alt": [],
   "scene": "内容创作"
  },
@@ -727,7 +693,7 @@
   "repo": "GLips/Figma-Context-MCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 Figma 设计稿的布局与组件信息喂给编码 Agent，减少对着截图猜样式。",
+  "summary": "把 Figma 设计稿的布局与组件信息喂给编码 Agent，减少对着截图猜样式。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、设计、Figma 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "MCP",
    "设计",
@@ -735,7 +701,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "必须自己在 Figma 后台生成个人 access token；只能读取账号有权限访问的文件。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -746,7 +711,7 @@
   "repo": "GongRzhe/Office-Word-MCP-Server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "用 python-docx 读写 Word 文档的 MCP server，让 Agent 生成与修改 .docx。",
+  "summary": "用 python-docx 读写 Word 文档的 MCP server，让 Agent 生成与修改 .docx。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目支持自托管部署，文档以英文为主。核心标签包括 MCP、Office、文档。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "Office",
@@ -754,7 +719,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "单人维护的社区实现，复杂排版（样式继承、目录域）支持有限，复杂模板要手工补。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -765,7 +729,7 @@
   "repo": "modelcontextprotocol/java-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "官方 Java 实现，同步异步两套 API，写 JVM 侧 MCP server 与 client 的基准库。",
+  "summary": "官方 Java 实现，同步异步两套 API，写 JVM 侧 MCP server 与 client 的基准库。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 MCP、SDK、Java。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "SDK",
@@ -773,7 +737,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "要求 Java 17+；低层 API 偏细，Spring AI 工程可优先看其集成封装，新特性跟进要对照 changelog。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
@@ -786,7 +749,7 @@
   "repo": "cortex-docs/cortex",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "从 OpenAPI、GraphQL、gRPC 等规范一次生成文档、类型 SDK 与 MCP server。",
+  "summary": "从 OpenAPI、GraphQL、gRPC 等规范一次生成文档、类型 SDK 与 MCP server。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，文档以英文为主。核心标签包括 MCP、代码生成、API 规范。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "代码生成",
@@ -794,7 +757,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "生成质量取决于源规范完整度；规范缺错误模型或鉴权说明时，产出的工具描述要人工补。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -805,7 +767,7 @@
   "repo": "oomol-lab/open-connector",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "一次授权接入 1700+ SaaS，经 SDK、CLI、MCP 与 OpenAPI 暴露给 Agent。",
+  "summary": "一次授权接入 1700+ SaaS，经 SDK、CLI、MCP 与 OpenAPI 暴露给 Agent。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 MCP、连接器、OAuth。项目提供部分自托管能力，文档以双语为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "连接器",
@@ -813,7 +775,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "要求 Node.js 22+；provider 目录来自官方托管 catalog，自托管时可用连接器范围受目录覆盖限制。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -824,7 +785,7 @@
   "repo": "aipotheosis-labs/aci",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "开源工具调用平台，把 600+ 工具经统一函数调用或一个 MCP server 接到各类 Agent。",
+  "summary": "开源工具调用平台，把 600+ 工具经统一函数调用或一个 MCP server 接到各类 Agent。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括 MCP、工具集成、OAuth。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "MCP",
    "工具集成",
@@ -832,7 +793,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "开源核心可自托管，部分工具目录与托管服务走商业云；OAuth 授权链路与权限映射需按策略复核。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -843,7 +803,7 @@
   "repo": "nitrocloudofficial/nitrostack",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "TypeScript 全栈框架，用装饰器与依赖注入写可测试、可部署的生产级 MCP server。",
+  "summary": "TypeScript 全栈框架，用装饰器与依赖注入写可测试、可部署的生产级 MCP server。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。从关键词看，它覆盖 MCP、框架、TypeScript 等方向。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "框架",
@@ -851,7 +811,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "框架较新，抽象绑定到它的 widget 与 DI 模型；脱离框架后工具定义的迁移成本要提前评估。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -864,7 +823,7 @@
   "repo": "ravitemer/mcphub.nvim",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Neovim 内管理、测试与调用 MCP server，和常用聊天插件打通成编辑工作流。",
+  "summary": "Neovim 内管理、测试与调用 MCP server，和常用聊天插件打通成编辑工作流。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 MCP、Neovim、客户端 等方向。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "Neovim",
@@ -872,7 +831,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只服务 Neovim 生态，需配合聊天类插件使用；Lua 配置与各 server 传输方式要分别核对。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -883,7 +841,7 @@
   "repo": "yvgude/lean-ctx",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "夹在 Agent 与信息源之间的上下文网关，按任务筛相关内容、做访问控制并留交付证据。",
+  "summary": "夹在 Agent 与信息源之间的上下文网关，按任务筛相关内容、做访问控制并留交付证据。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目特征包括 MCP、上下文、网关。项目支持自托管部署，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "上下文",
@@ -891,7 +849,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "混合许可，OSS 可本地经 CLI、MCP、hooks 与 proxy 跑；裁剪效果缺公开基准，规则仍在收敛。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -902,7 +859,7 @@
   "repo": "homeassistant-ai/ha-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "87 个工具把 Home Assistant 的设备、自动化与状态交给 Agent 查询和操控。",
+  "summary": "87 个工具把 Home Assistant 的设备、自动化与状态交给 Agent 查询和操控。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 MCP、智能家居、Home Assistant 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "智能家居",
@@ -910,7 +867,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "要填 HA 地址与长效令牌；写配置类工具已移到 beta 通道，默认先按只读评估。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -921,7 +877,7 @@
   "repo": "MiniMax-AI/MiniMax-MCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "官方 MCP，把 MiniMax 语音合成、文生图与文生视频 API 开放给 Agent 调用。",
+  "summary": "官方 MCP，把 MiniMax 语音合成、文生图与文生视频 API 开放给 Agent 调用。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目提供部分自托管能力，文档语言是英文。项目特征包括 MCP、官方、多模态。在「内容创作」场景下，可服务于图像、视频、音频、3D、设计与写作等任务。",
   "tags": [
    "MCP",
    "官方",
@@ -929,7 +885,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "必须自备 MiniMax API key，语音、图片、视频生成按量计费；工具返回的是云端产物链接。",
   "alt": [],
   "scene": "内容创作",
   "also": {
@@ -955,7 +910,7 @@
   "repo": "zcaceres/markdownify-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 PDF、图片、音频、Office 文档与网页统一转成可读 Markdown 给 Agent。",
+  "summary": "把 PDF、图片、音频、Office 文档与网页统一转成可读 Markdown 给 Agent。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括 MCP、文档解析、Markdown。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "MCP",
    "文档解析",
@@ -963,7 +918,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "环境要装 Bun、Node 22、uv 与 Python 3.11+；音频转写另需转写模型，复杂表格易丢结构。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -985,7 +939,7 @@
   "repo": "zhizhuodemao/js-reverse-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "有头 Chrome 调试、断点与网络分析，把前端 JS 行为组织成 Agent 可操作的工具。",
+  "summary": "有头 Chrome 调试、断点与网络分析，把前端 JS 行为组织成 Agent 可操作的工具。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目特征包括 MCP、JS 逆向、CDP。项目支持自托管部署，文档以中文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "JS 逆向",
@@ -993,7 +947,6 @@
   ],
   "host": "yes",
   "doclang": "中文",
-  "notes": "反检测靠自维护 Patchright fork，强反爬站点还要另接 CloakBrowser 或代理；调试会话状态要自行清理。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -1004,7 +957,7 @@
   "repo": "epiral/bb-browser",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "CLI 加 MCP，让 Agent 复用本机 Chrome 已登录会话检索各站点并读取页面。",
+  "summary": "CLI 加 MCP，让 Agent 复用本机 Chrome 已登录会话检索各站点并读取页面。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目特征包括 MCP、浏览器、登录态。项目支持自托管部署，主要文档语言为双语。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "浏览器",
@@ -1012,7 +965,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "站点封装都是非官方逆向页面，登录态与账号有风控风险；Node 18+，建议用独立浏览器配置文件跑。",
   "alt": [
    "BrowserMCP/mcp"
   ],
@@ -1025,7 +977,7 @@
   "repo": "bethington/ghidra-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "200+ 工具把 Ghidra 的反编译、符号与批处理能力开放给 Agent 做逆向分析。",
+  "summary": "200+ 工具把 Ghidra 的反编译、符号与批处理能力开放给 Agent 做逆向分析。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括 MCP、逆向、Ghidra。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "逆向",
@@ -1033,7 +985,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需本机装好 Ghidra 与对应 Python/Java 环境；工具懒加载注册，大工程首次索引耗时明显。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -1044,7 +995,7 @@
   "repo": "karust/openserp",
   "type": "工具与协议",
   "sub": "爬虫与采集",
-  "summary": "自托管的多引擎网页搜索，浏览器渲染后返回排序结果与正文 Markdown，可挂 MCP。",
+  "summary": "自托管的多引擎网页搜索，浏览器渲染后返回排序结果与正文 Markdown，可挂 MCP。在索引中归入「工具与协议」下的「爬虫与采集」二级分类，核心关注点是网页或结构化数据的抓取、抽取、清洗与采集调度。项目特征包括 MCP、搜索、自托管。项目支持自托管部署，主要文档语言为英文。在「数据与自动化」场景下，可服务于爬虫、浏览器与电脑操作、RPA、数据管道等任务。",
   "tags": [
    "MCP",
    "搜索",
@@ -1052,7 +1003,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "每个查询都起真实浏览器，资源消耗远大于 API 搜索；搜索引擎反爬升级后对应引擎可能失效。",
   "alt": [
    "tavily-ai/tavily-mcp"
   ],
@@ -1065,7 +1015,7 @@
   "repo": "doobidoo/mcp-memory-service",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "自托管的 Agent 记忆后端，REST 加 MCP 存决策与知识图谱，跨会话检索复用。",
+  "summary": "自托管的 Agent 记忆后端，REST 加 MCP 存决策与知识图谱，跨会话检索复用。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 MCP、记忆、知识图谱 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "记忆",
@@ -1073,7 +1023,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "自带自动归纳，写入前要核对合并结果；存储随使用增长，私有数据不宜接云端实例。",
   "alt": [
    "mem0ai/mem0"
   ],
@@ -1086,7 +1035,7 @@
   "repo": "ahujasid/mcp-for-blender",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 Blender 的建模与场景操作暴露给任意 LLM，用自然语言搭 3D 场景。",
+  "summary": "把 Blender 的建模与场景操作暴露给任意 LLM，用自然语言搭 3D 场景。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目特征包括 MCP、Blender、3D。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "Blender",
@@ -1094,7 +1043,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "非 Blender 基金会官方插件，需在 Blender 内装对应 Python 扩展；版本错配时桥接连不上。",
   "alt": [
    "CoplayDev/unity-mcp"
   ],
@@ -1107,7 +1055,7 @@
   "repo": "DayuanJiang/next-ai-draw-io",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "用自然语言在真实 draw.io 画布上画和改架构图、流程图，改动落回可编辑文件。",
+  "summary": "用自然语言在真实 draw.io 画布上画和改架构图、流程图，改动落回可编辑文件。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。核心标签包括 MCP、图表、draw.io。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "MCP",
    "图表",
@@ -1115,7 +1063,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "AI 生成的布局需人工微调；桌面端、Web 端与 MCP 三种形态功能不完全对齐。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -1126,7 +1073,7 @@
   "repo": "CoplayDev/unity-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "在 AI 助手与 Unity 编辑器之间搭桥，管理资产、场景与脚本并自动跑任务。",
+  "summary": "在 AI 助手与 Unity 编辑器之间搭桥，管理资产、场景与脚本并自动跑任务。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括 MCP、Unity、游戏开发。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "Unity",
@@ -1134,7 +1081,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "第三方社区维护，需本机打开 Unity Editor；插件与编辑器版本要对应，旧版本接口可能不兼容。",
   "alt": [
    "ahujasid/mcp-for-blender"
   ],
@@ -1147,7 +1093,7 @@
   "repo": "wonderwhy-er/DesktopCommanderMCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "给 Agent 终端执行、文件检索与差异改文件能力，直接在本机代码与目录上干活。",
+  "summary": "给 Agent 终端执行、文件检索与差异改文件能力，直接在本机代码与目录上干活。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括 MCP、终端、文件系统。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "终端",
@@ -1155,7 +1101,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "权限覆盖命令执行与文件写入，等于把本机 shell 交给模型；建议限目录并先审工具白名单。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -1174,7 +1119,7 @@
   "repo": "54yyyu/zotero-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "连接本地 Zotero 文献库，让 Agent 检索、阅读、引用并批注论文。",
+  "summary": "连接本地 Zotero 文献库，让 Agent 检索、阅读、引用并批注论文。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 MCP、文献、Zotero 等方向。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "文献",
@@ -1182,7 +1127,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "依赖本机 Zotero 运行与本地数据库，换电脑要同步库文件；全文解析质量受 PDF 排版影响。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -1198,7 +1142,7 @@
   "repo": "czlonkowski/n8n-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "让 Agent 调试、编辑、校验并测试任意 n8n 实例里的自动化工作流。",
+  "summary": "让 Agent 调试、编辑、校验并测试任意 n8n 实例里的自动化工作流。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、n8n、工作流 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "n8n",
@@ -1206,7 +1150,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "通过 n8n API key 接入，能改流程定义，生产实例建议先给只读或指向测试环境。",
   "alt": [],
   "scene": "编程开发",
   "also": {
@@ -1222,7 +1165,7 @@
   "repo": "atilaahmettaner/tradingview-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "39 个工具取加密、股票、外汇与期货的筛盘、多周期技术分析与情绪数据。",
+  "summary": "39 个工具取加密、股票、外汇与期货的筛盘、多周期技术分析与情绪数据。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 MCP、行情、技术分析 等方向。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "MCP",
    "行情",
@@ -1230,7 +1173,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "行情来自非官方连接通道，接口可能随时调整；托管版 TradingMCP 额外计费，自托管只取公开数据。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -1241,7 +1183,7 @@
   "repo": "casdoor/casdoor",
   "type": "推理与训练",
   "sub": "API 网关与路由",
-  "summary": "开源 IAM 服务端，除 OAuth/OIDC/SAML 外也讲 MCP，给 Agent 接入统一身份与鉴权。",
+  "summary": "开源 IAM 服务端，除 OAuth/OIDC/SAML 外也讲 MCP，给 Agent 接入统一身份与鉴权。在索引中归入「推理与训练」下的「API 网关与路由」二级分类，核心关注点是多模型或多供应商的请求路由、配额管理与统一接口。项目支持自托管部署，主要文档语言为英文。项目特征包括 MCP、鉴权、IAM。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。",
   "tags": [
    "MCP",
    "鉴权",
@@ -1249,7 +1191,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "主体是身份平台，MCP 只是其接入协议之一；自托管要维护完整用户、组织与策略面，配置成本不低。",
   "alt": [],
   "scene": "模型与部署"
  },
@@ -1260,7 +1201,7 @@
   "repo": "vybenetwork/solana-mcp-vybe",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Vybe 链上数据 MCP 的注册表元数据与 Claude 插件清单，发布 41 个只读查询工具。",
+  "summary": "Vybe 链上数据 MCP 的注册表元数据与 Claude 插件清单，发布 41 个只读查询工具。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 MCP、注册表、Solana。项目主要提供云端服务，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "注册表",
@@ -1268,7 +1209,6 @@
   ],
   "host": "no",
   "doclang": "英文",
-  "notes": "本仓只存清单与元数据，运行中的远程 server 在另一仓库；工具只读行情与记录，不代签交易。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -1279,7 +1219,7 @@
   "repo": "archestra-ai/archestra",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "企业级 AI 平台，带 MCP 注册表、网关与编排，前置 SSO/RBAC、护栏和链路观测。",
+  "summary": "企业级 AI 平台，带 MCP 注册表、网关与编排，前置 SSO/RBAC、护栏和链路观测。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目特征包括 MCP、网关、注册中心。部署方面，项目提供部分自托管能力，文档语言是英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "MCP",
    "网关",
@@ -1287,7 +1227,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "开源 AGPL 与企业版功能分层，部署要带 SSO、沙箱与观测组件；MCP 注册网关只是其中一个模块。",
   "alt": [
    "IBM/mcp-context-forge"
   ],
@@ -1300,7 +1239,7 @@
   "repo": "googleapis/mcp-toolbox",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "谷歌官方数据库 MCP server，接 Agent 与 IDE 直连企业库。",
+  "summary": "谷歌官方数据库 MCP server，接 Agent 与 IDE 直连企业库。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 MCP、数据库、NL2SQL。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "数据库",
@@ -1308,7 +1247,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "直连生产库要先配好只读账号与权限边界；自定义工具框架偏后端工程，前端体验需自己包。",
   "alt": [
    "crystaldba/postgres-mcp",
    "benborla/mcp-server-mysql"
@@ -1322,7 +1260,7 @@
   "repo": "getsentry/MobileBuildMCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "给 iOS/macOS 项目的 MCP server 与 CLI，把构建、签名、工程检查交给 Agent。",
+  "summary": "给 iOS/macOS 项目的 MCP server 与 CLI，把构建、签名、工程检查交给 Agent。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括 MCP、iOS、构建。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "iOS",
@@ -1330,7 +1268,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "依赖 Node 18+ 与本机 Xcode 工具链，Windows/Linux 上能跑的苹果构建动作有限。",
   "alt": [
    "CursorTouch/Windows-MCP",
    "ahujasid/mcp-for-blender"
@@ -1344,7 +1281,7 @@
   "repo": "xerj-org/xerj",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "单 Rust 二进制的本地搜索引擎，索引代码、文档、日志与 PDF 做 BM25/向量混合检索。",
+  "summary": "单 Rust 二进制的本地搜索引擎，索引代码、文档、日志与 PDF 做 BM25/向量混合检索。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括 MCP、本地检索、混合搜索。项目支持自托管部署，文档以双语为主。",
   "tags": [
    "MCP",
    "本地检索",
@@ -1352,7 +1289,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "Query-1 仍是 rc 阶段，答不上来会回 UNKNOWN；无向量模型与 GPU 依赖，大索引内存占用要压测。",
   "alt": [
    "upstash/context7",
    "exa-labs/exa-mcp-server"
@@ -1366,7 +1302,7 @@
   "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "接自有 GSC、GA4 与广告账号的 SEO MCP，查排名流量关键词与竞品差距，反链数据走 DataForSEO。",
+  "summary": "接自有 GSC、GA4 与广告账号的 SEO MCP，查排名流量关键词与竞品差距，反链数据走 DataForSEO。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。核心标签包括 MCP、SEO、数据分析。部署方面，项目提供部分自托管能力，文档语言是英文。",
   "tags": [
    "MCP",
    "SEO",
@@ -1374,7 +1310,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "技能包 MIT，但连接器与数据走 Ryze 托管服务；反链竞品数据依赖 DataForSEO 配额，写操作需审批。",
   "alt": [
    "tavily-ai/tavily-mcp",
    "exa-labs/exa-mcp-server"
@@ -1388,7 +1323,7 @@
   "repo": "firecrawl/firecrawl-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Firecrawl 官方连接器，把网页搜索、抓取、站点地图与监控接到任意 MCP 客户端，走同一账号额度。",
+  "summary": "Firecrawl 官方连接器，把网页搜索、抓取、站点地图与监控接到任意 MCP 客户端，走同一账号额度。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、网页抓取、搜索 等方向。项目提供部分自托管能力，主要文档语言为英文。",
   "tags": [
    "MCP",
    "网页抓取",
@@ -1396,7 +1331,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "抓取能力与配额绑 Firecrawl 账号，自托管替代要另配爬虫栈；重度抓取账单随页面量上涨。",
   "alt": [
    "jae-jae/fetcher-mcp",
    "jina-ai/reader"
@@ -1418,7 +1352,7 @@
   "repo": "nanbingxyz/5ire",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "跨平台桌面 AI 助手兼 MCP 客户端，接多家模型与 Ollama，可挂工具与知识库。",
+  "summary": "跨平台桌面 AI 助手兼 MCP 客户端，接多家模型与 Ollama，可挂工具与知识库。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。项目特征包括 MCP客户端、桌面、多模型。项目支持自托管部署，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP客户端",
    "桌面",
@@ -1426,7 +1360,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "工具功能依赖 Python、Node 与 uv 运行时，不装齐工具调不起来；客户端与 MCP server 清单要自行维护。",
   "alt": [
    "mcp-use/mcp-use"
   ],
@@ -1439,7 +1372,7 @@
   "repo": "moyangzhan/langchain4j-aideepin",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Spring Boot + Vue 的 AI 应用平台，聊天、知识库、工作流外接 MCP 市场。",
+  "summary": "Spring Boot + Vue 的 AI 应用平台，聊天、知识库、工作流外接 MCP 市场。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。项目特征包括 MCP市场、Java、应用平台。项目支持自托管部署，文档以双语为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP市场",
    "Java",
@@ -1447,7 +1380,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "本质是整套 AI 应用平台，MCP 市场只是模块之一；Java 栈部署偏重，单为 MCP 接入不必上整套。",
   "alt": [
    "dataelement/bisheng",
    "langbot-app/LangBot"
@@ -1461,7 +1393,7 @@
   "repo": "ChromeDevTools/chrome-devtools-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Chrome 团队官方 MCP，让编码 Agent 接入实时 Chrome，做页面自动化、性能剖析与调试。",
+  "summary": "Chrome 团队官方 MCP，让编码 Agent 接入实时 Chrome，做页面自动化、性能剖析与调试。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 MCP、浏览器调试、性能分析 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "MCP",
    "浏览器调试",
@@ -1469,7 +1401,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "驱动本地 Chrome/Chromium，调试能力受浏览器权限与版本限制；工具随 Chrome 发布节奏更新。",
   "alt": [
    "microsoft/playwright-mcp",
    "AgentDeskAI/browser-tools-mcp"
@@ -1483,7 +1414,7 @@
   "repo": "DeusData/codebase-memory-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "本地代码智能图谱 MCP，把代码、文档与基础设施连成持久图，给 Agent 精确的评审与检索上下文。",
+  "summary": "本地代码智能图谱 MCP，把代码、文档与基础设施连成持久图，给 Agent 精确的评审与检索上下文。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目支持自托管部署，主要文档语言为英文。核心标签包括 MCP、代码图谱、本地。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "代码图谱",
@@ -1491,7 +1422,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "17 个工具围绕本地索引，大仓库建图耗时；图谱要随代码变更定期重建，否则引用关系会失真。",
   "alt": [
    "oraios/serena",
    "upstash/context7"
@@ -1505,7 +1435,7 @@
   "repo": "zilliztech/claude-context",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Zilliz 出的代码检索 MCP，把整个代码库建成可语义检索的上下文，编码 Agent 直接按片段查用。",
+  "summary": "Zilliz 出的代码检索 MCP，把整个代码库建成可语义检索的上下文，编码 Agent 直接按片段查用。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目支持自托管部署，文档语言是英文。核心标签包括 MCP、代码检索、语义搜索。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "代码检索",
@@ -1513,7 +1443,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "要求 Node 20+，索引在本地构建；跨会话长期记忆被官方引导到另一个 memsearch 插件，本仓库偏代码检索。",
   "alt": [
    "oraios/serena",
    "upstash/context7"
@@ -1527,7 +1456,7 @@
   "repo": "idosal/git-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "远程 MCP 把任意 GitHub 仓库转成文档与代码上下文，客户端加个 SSE 地址就能直接问答。",
+  "summary": "远程 MCP 把任意 GitHub 仓库转成文档与代码上下文，客户端加个 SSE 地址就能直接问答。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目提供部分自托管能力，文档以英文为主。核心标签包括 MCP、仓库上下文、文档。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "MCP",
    "仓库上下文",
@@ -1535,7 +1464,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "默认走 gitmcp.io 公共端点索引公开仓库；私有仓库需自托管，公共端点有速率限制且不存查询。",
   "alt": [
    "upstash/context7",
    "github/github-mcp-server"
@@ -1549,7 +1477,7 @@
   "repo": "callstack/agent-device",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Callstack 的 Agent 设备层：CLI、MCP 服务与 Node API 控制移动与网页设备。",
+  "summary": "Callstack 的 Agent 设备层：CLI、MCP 服务与 Node API 控制移动与网页设备。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 MCP、设备控制、Node 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "设备控制",
@@ -1557,7 +1485,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "设备能力按平台分层，移动端操控仍要连真机或模拟器；API 面向 Node 栈，其他语言需自行封装。",
   "alt": [
    "wonderwhy-er/DesktopCommanderMCP",
    "getsentry/MobileBuildMCP"
@@ -1571,7 +1498,7 @@
   "repo": "KnockOutEZ/wigolo",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "本地优先的网页情报 MCP，搜索、抓取、爬取与研究不过云不计费，任意 MCP 客户端或 REST 都能调。",
+  "summary": "本地优先的网页情报 MCP，搜索、抓取、爬取与研究不过云不计费，任意 MCP 客户端或 REST 都能调。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 MCP、网页检索、本地 等方向。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "MCP",
    "网页检索",
@@ -1579,7 +1506,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0 许可，集成到网络服务须开源衍生代码；抓取覆盖依赖本地索引与所选数据源。",
   "alt": [
    "exa-labs/exa-mcp-server",
    "tavily-ai/tavily-mcp"
@@ -1601,7 +1527,7 @@
   "repo": "hi-godot/godot-ai",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 Claude Code、Codex 等 MCP 客户端接到运行中的 Godot 编辑器，读写场景节点并驱动调试。",
+  "summary": "把 Claude Code、Codex 等 MCP 客户端接到运行中的 Godot 编辑器，读写场景节点并驱动调试。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。项目特征包括游戏引擎、编辑器接入、本地。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "游戏引擎",
    "编辑器接入",
@@ -1609,7 +1535,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "编辑器需保持开启并 attach 本地服务，裸 HTTP 入口不带鉴权，别暴露到公网。",
   "alt": [
    "CoplayDev/unity-mcp",
    "ahujasid/mcp-for-blender"
@@ -1623,7 +1548,7 @@
   "repo": "MinishLab/semble",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "面向 Agent 的本地代码检索引擎，按语义定位符号与调用关系，声称比同类少用约九成 token。",
+  "summary": "面向 Agent 的本地代码检索引擎，按语义定位符号与调用关系，声称比同类少用约九成 token。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 代码检索、本地索引、省 token 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "代码检索",
    "本地索引",
@@ -1631,7 +1556,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "索引质量依赖仓库语言覆盖，冷门语言符号解析会退化；检索结果仍需 Agent 自行判断引用是否准确。",
   "alt": [
    "oraios/serena",
    "DeusData/codebase-memory-mcp"
@@ -1645,7 +1569,7 @@
   "repo": "makenotion/notion-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Notion 官方自托管参考实现，把页面、数据库与搜索开放给 MCP 客户端读写。",
+  "summary": "Notion 官方自托管参考实现，把页面、数据库与搜索开放给 MCP 客户端读写。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。部署方面，项目提供部分自托管能力，文档语言是英文。项目特征包括知识库、官方实现、读写。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "知识库",
    "官方实现",
@@ -1653,7 +1577,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "数据仍在 Notion 云端，需 OAuth 授权；官方更推荐远程托管 MCP，本仓功能跟进可能滞后。",
   "alt": [
    "github/github-mcp-server",
    "sooperset/mcp-atlassian"
@@ -1667,7 +1590,7 @@
   "repo": "MarkusPfundstein/mcp-obsidian",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "经 Obsidian 本地 REST 插件把笔记库暴露成 MCP，Agent 可检索、读写双链笔记。",
+  "summary": "经 Obsidian 本地 REST 插件把笔记库暴露成 MCP，Agent 可检索、读写双链笔记。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 笔记、双链、本地 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "笔记",
    "双链",
@@ -1675,7 +1598,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "必须先装社区版 Local REST API 插件并配证书，纯文件库直连不支持；附件与模板语法覆盖不全。",
   "alt": [
    "zilliztech/claude-context",
    "54yyyu/zotero-mcp"
@@ -1689,7 +1611,7 @@
   "repo": "samuelgursky/davinci-resolve-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 DaVinci Resolve 剪辑台接上 MCP，Agent 可操作时间线、素材与调色参数。",
+  "summary": "把 DaVinci Resolve 剪辑台接上 MCP，Agent 可操作时间线、素材与调色参数。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为双语。核心标签包括视频剪辑、桌面软件、桥接。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "视频剪辑",
    "桌面软件",
@@ -1697,7 +1619,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "需本机装有 Resolve Studio 并加载桥接脚本，版本更新后脚本接口可能对不上；不直接渲染离线成片。",
   "alt": [
    "ahujasid/mcp-for-blender",
    "kajisho5/ffmpeg-skill"
@@ -1711,7 +1632,7 @@
   "repo": "CodeGraphContext/CodeGraphContext",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把本地仓库建成可查询代码图，MCP 服务加 CLI 双通道给 Agent 评审与跳转上下文。",
+  "summary": "把本地仓库建成可查询代码图，MCP 服务加 CLI 双通道给 Agent 评审与跳转上下文。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目支持自托管部署，文档以双语为主。从关键词看，它覆盖 代码图谱、评审上下文、本地索引 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "代码图谱",
    "评审上下文",
@@ -1719,7 +1640,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "建图要跑一遍索引，大型 monorepo 首次耗时不短；图随代码演进需定期重建才不漂移。",
   "alt": [
    "oraios/serena"
   ],
@@ -1732,7 +1652,7 @@
   "repo": "haris-musa/excel-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "让 AI 客户端创建、读写 Excel 并出图表，覆盖公式、样式与多表操作。",
+  "summary": "让 AI 客户端创建、读写 Excel 并出图表，覆盖公式、样式与多表操作。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 表格、自动化、本地文件 等方向。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "表格",
    "自动化",
@@ -1740,7 +1660,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "复杂宏与透视表支持有限，写入前最好留备份；大批量单元格操作会拖慢文件保存。",
   "alt": [
    "GongRzhe/Office-Word-MCP-Server",
    "antvis/mcp-server-chart"
@@ -1754,7 +1673,7 @@
   "repo": "stickerdaniel/linkedin-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "开源 LinkedIn MCP，给兼容客户端读取档案、职位并发起互动的工具通道。",
+  "summary": "开源 LinkedIn MCP，给兼容客户端读取档案、职位并发起互动的工具通道。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目提供部分自托管能力，文档以英文为主。核心标签包括职业社交、非官方接口、数据读取。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "职业社交",
    "非官方接口",
@@ -1762,7 +1681,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "走非官方接口，受 LinkedIn 风控与改版影响大，自动化动作容易触发账号限制；不要高频群发。",
   "alt": [
    "exa-labs/exa-mcp-server",
    "Ryze-AI-Adgent/open-seo-mcp-skills"
@@ -1776,7 +1694,7 @@
   "repo": "Minidoracat/mcp-feedback-enhanced",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "编码 Agent 缺信息时可暂停提问，把表单、选项与文件反馈回传给用户再继续执行。",
+  "summary": "编码 Agent 缺信息时可暂停提问，把表单、选项与文件反馈回传给用户再继续执行。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目支持自托管部署，主要文档语言为双语。核心标签包括人机交互、断点追问、增强 fork。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "人机交互",
    "断点追问",
@@ -1784,7 +1702,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "原版作者已停更，本仓为增强 fork；交互组件依赖宿主前端渲染，纯终端客户端展示会降级。",
   "alt": [
    "wonderwhy-er/DesktopCommanderMCP",
    "googleapis/mcp-toolbox"
@@ -1798,7 +1715,7 @@
   "repo": "grafana/mcp-grafana",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Grafana 官方 MCP 服务，Agent 可查数据源、仪表盘与告警并解释观测指标。",
+  "summary": "Grafana 官方 MCP 服务，Agent 可查数据源、仪表盘与告警并解释观测指标。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括可观测、官方实现、指标查询。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "可观测",
    "官方实现",
@@ -1806,7 +1723,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "权限跟随所接 Grafana 账号，敏感查询需先收窄数据源；provisioning 等写操作覆盖有限。",
   "alt": [
    "czlonkowski/n8n-mcp",
    "googleapis/mcp-toolbox"
@@ -1831,7 +1747,7 @@
   "repo": "laravel/boost",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Laravel 官方 MCP 服务，给本地 AI 编码助手提供框架约定、脚手架与项目上下文。",
+  "summary": "Laravel 官方 MCP 服务，给本地 AI 编码助手提供框架约定、脚手架与项目上下文。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。核心标签包括 PHP 框架、官方实现、编码上下文。项目支持自托管部署，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "PHP 框架",
    "官方实现",
@@ -1839,7 +1755,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只覆盖 Laravel 生态，非 PHP 项目用不上；命令与模板随框架版本演进，旧项目适配要核对。",
   "alt": [
    "github/github-mcp-server",
    "oraios/serena"
@@ -1853,7 +1768,7 @@
   "repo": "taylorwilsdon/google_workspace_mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "一个 MCP 服务串联 Gmail、日历、文档、表格、幻灯片与任务等 Workspace 工具。",
+  "summary": "一个 MCP 服务串联 Gmail、日历、文档、表格、幻灯片与任务等 Workspace 工具。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 办公套件、OAuth、多工具 等方向。项目提供部分自托管能力，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "办公套件",
    "OAuth",
@@ -1861,7 +1776,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "需 Google OAuth 授权并配置云控制台凭据，部分操作受账号域策略限制；非官方实现，接口可能变动。",
   "alt": [
    "sooperset/mcp-atlassian",
    "larksuite/lark-openapi-mcp"
@@ -1875,7 +1789,7 @@
   "repo": "neka-nat/freecad-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "FreeCAD 建模软件的 MCP 服务，Agent 可读写零件、草图与装配体参数。",
+  "summary": "FreeCAD 建模软件的 MCP 服务，Agent 可读写零件、草图与装配体参数。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 CAD、建模、桌面软件 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "CAD",
    "建模",
@@ -1883,7 +1797,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "几何操作粒度偏基础，复杂曲面要分步搭；插件 API 跟随 FreeCAD 更新，偶有兼容断层。",
   "alt": [
    "ahujasid/mcp-for-blender",
    "CoplayDev/unity-mcp"
@@ -1897,7 +1810,7 @@
   "repo": "punitarani/fli",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "航班搜索 MCP 加 Python 库，按日期、城市查询 Google Flights 比价结果。",
+  "summary": "航班搜索 MCP 加 Python 库，按日期、城市查询 Google Flights 比价结果。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括出行、比价、公开数据。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "出行",
    "比价",
@@ -1905,7 +1818,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "数据来自公开页面抓取，无官方航空接口保证，限流或改版会影响结果；不含订票下单能力。",
   "alt": [
    "Joooook/12306-mcp",
    "exa-labs/exa-mcp-server"
@@ -1924,7 +1836,7 @@
   "repo": "blazickjp/arxiv-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "本地 arxiv 文献 MCP，按关键词检索论文并取原始 LaTeX 章节做综述与引用核对。",
+  "summary": "本地 arxiv 文献 MCP，按关键词检索论文并取原始 LaTeX 章节做综述与引用核对。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 学术文献、LaTeX、本地 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "学术文献",
    "LaTeX",
@@ -1932,7 +1844,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只覆盖 arxiv 预印本，正式期刊与引文上下文不全；长论文抽取章节时格式会有损耗。",
   "alt": [
    "54yyyu/zotero-mcp",
    "Orchestra-Research/AI-Research-SKILLs"
@@ -1951,7 +1862,7 @@
   "repo": "openags/paper-search-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "多来源论文检索下载的 MCP、CLI 与技能包，优先开放公开渠道找 arxiv 等文献。",
+  "summary": "多来源论文检索下载的 MCP、CLI 与技能包，优先开放公开渠道找 arxiv 等文献。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 学术检索、多来源、下载 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "学术检索",
    "多来源",
@@ -1959,7 +1870,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "免费优先策略下部分付费期刊取不到全文；检索召回偏宽，相关性需要 Agent 二次筛选。",
   "alt": [
    "54yyyu/zotero-mcp"
   ],
@@ -1977,7 +1887,7 @@
   "repo": "bytebase/dbhub",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "面向数据库的 MCP 服务，按 token 预算给出表结构、样本行与查询建议，支持多种 SQL 库。",
+  "summary": "面向数据库的 MCP 服务，按 token 预算给出表结构、样本行与查询建议，支持多种 SQL 库。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 数据库、上下文压缩、只读 等方向。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "数据库",
    "上下文压缩",
@@ -1985,7 +1895,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只读上下文为主，写操作与变更需另走 Bytebase 审批链路；大库枚举 schema 前要先限定库表。",
   "alt": [
    "crystaldba/postgres-mcp",
    "benborla/mcp-server-mysql"
@@ -1999,7 +1908,7 @@
   "repo": "tirth8205/code-review-graph",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "本地优先的代码知识图，通过 MCP 与 CLI 给编码工具精确的评审与跳转上下文。",
+  "summary": "本地优先的代码知识图，通过 MCP 与 CLI 给编码工具精确的评审与跳转上下文。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目特征包括代码图谱、评审、本地索引。项目支持自托管部署，主要文档语言为双语。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "代码图谱",
    "评审",
@@ -2007,7 +1916,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "建图占本地存储，分支切换后要重算；图覆盖不到的生成代码仍需全文检索兜底。",
   "alt": [
    "oraios/serena"
   ],
@@ -2020,7 +1928,7 @@
   "repo": "open-webui/mcpo",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "把任意 MCP 服务代理成标准 OpenAPI HTTP 服务，带交互文档与 API Key 鉴权。",
+  "summary": "把任意 MCP 服务代理成标准 OpenAPI HTTP 服务，带交互文档与 API Key 鉴权。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 协议代理、OpenAPI、鉴权 等方向。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "协议代理",
    "OpenAPI",
@@ -2028,7 +1936,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "只做协议转译，工具权限与鉴权策略要自行配置；长连接与流式工具在 HTTP 化后能力会折损。",
   "alt": [
    "sparfenyuk/mcp-proxy",
    "metatool-ai/metamcp"
@@ -2042,7 +1949,7 @@
   "repo": "tadata-org/fastapi_mcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "装饰器方式把 FastAPI 接口直接暴露成 MCP 工具，复用现有后端路由与鉴权逻辑。",
+  "summary": "装饰器方式把 FastAPI 接口直接暴露成 MCP 工具，复用现有后端路由与鉴权逻辑。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括 SDK、FastAPI、路由复用。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "SDK",
    "FastAPI",
@@ -2050,7 +1957,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "2025 年后更新放缓，参数映射以 FastAPI 类型为准，复杂嵌套模型转工具 schema 要手动校验。",
   "alt": [
    "jlowin/fastmcp",
    "modelcontextprotocol/python-sdk"
@@ -2064,7 +1970,7 @@
   "repo": "jacob-bd/gemini-notebook-mcp-cli",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把 NotebookLM 知识库接成 CLI 与 MCP 服务，Agent 可拉取笔记、问答并生成音频摘要。",
+  "summary": "把 NotebookLM 知识库接成 CLI 与 MCP 服务，Agent 可拉取笔记、问答并生成音频摘要。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目提供部分自托管能力，文档以英文为主。项目特征包括知识库、非官方接口、CLI。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "知识库",
    "非官方接口",
@@ -2072,7 +1978,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "走非官方 Google 登录，凭据加密存本机钥匙串，账号受 Google 风控与改版影响；不支持离线库。",
   "alt": [
    "54yyyu/zotero-mcp"
   ],
@@ -2085,7 +1990,7 @@
   "repo": "giancarloerra/SocratiCode",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "本地私有代码库智能引擎，混合语义检索与代码图，以 MCP、插件或技能形式给 AI 提供全库上下文。",
+  "summary": "本地私有代码库智能引擎，混合语义检索与代码图，以 MCP、插件或技能形式给 AI 提供全库上下文。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，文档以英文为主。核心标签包括代码检索、代码图、本地索引。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "代码检索",
    "代码图",
@@ -2093,7 +1998,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "AGPL-3.0 传染性强，网络服务化要开源衍生代码；大仓首次建索引耗时，冷门语言解析会退化。",
   "alt": [
    "oraios/serena"
   ],
@@ -2106,7 +2010,7 @@
   "repo": "chongdashu/unreal-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "客户端经 MCP 用自然语言操控 Unreal Engine，读写关卡场景并触发编辑器调试流程。",
+  "summary": "客户端经 MCP 用自然语言操控 Unreal Engine，读写关卡场景并触发编辑器调试流程。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。项目特征包括游戏引擎、编辑器接入、本地。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "游戏引擎",
    "编辑器接入",
@@ -2114,7 +2018,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需在运行中的 UE5 编辑器内挂载插件并保持连接，裸本地入口不带鉴权，不要直接暴露到公网。",
   "alt": [
    "CoplayDev/unity-mcp",
    "hi-godot/godot-ai"
@@ -2128,7 +2031,7 @@
   "repo": "jgravelle/jcodemunch-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "用 tree-sitter AST 按符号而非文件检索源码，单次查找比 grep 后通读平均少耗约九成 token。",
+  "summary": "用 tree-sitter AST 按符号而非文件检索源码，单次查找比 grep 后通读平均少耗约九成 token。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括代码检索、AST 索引、省 token。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "代码检索",
    "AST 索引",
@@ -2136,7 +2039,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "符号解析质量受语言覆盖影响，冷门语言或宏展开场景定位会退化，结果仍需 Agent 自行判断引用是否准确。",
   "alt": [
    "oraios/serena",
    "MinishLab/semble"
@@ -2150,7 +2052,7 @@
   "repo": "WordPress/mcp-adapter",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "WordPress 官方 MCP 适配包，把文章、媒体、站点设置等能力以 MCP 工具暴露给 Agent 调用。",
+  "summary": "WordPress 官方 MCP 适配包，把文章、媒体、站点设置等能力以 MCP 工具暴露给 Agent 调用。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 内容管理、官方适配、站点接入 等方向。项目支持自托管部署，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "内容管理",
    "官方适配",
@@ -2158,7 +2060,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "走站点自身权限体系，写操作前要确认登录用户角色；GPL-2.0 许可分发与二次发布需保留授权。",
   "alt": [
    "makenotion/notion-mcp-server",
    "GongRzhe/Office-Word-MCP-Server"
@@ -2172,7 +2073,7 @@
   "repo": "fatwang2/search2ai",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "自托管搜索网关，把已配置的搜索与网页抽取服务经 MCP、HTTP API 或 JS 库接给 Agent，限流可轮换。",
+  "summary": "自托管搜索网关，把已配置的搜索与网页抽取服务经 MCP、HTTP API 或 JS 库接给 Agent，限流可轮换。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括搜索、网页抽取、自托管。项目提供部分自托管能力，主要文档语言为双语。",
   "tags": [
    "搜索",
    "网页抽取",
@@ -2180,7 +2081,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "本体可自托管，但实际检索结果依赖你配置的搜索供应商额度，被限流后需手动或自动切换备用渠道。",
   "alt": [
    "upstash/context7",
    "exa-labs/exa-mcp-server"
@@ -2194,7 +2094,7 @@
   "repo": "chrisryugj/korean-law-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把韩国法制处四十余个 API 收成十个工具，检索法令判例与行政规则，并对照原文核验法条引用。",
+  "summary": "把韩国法制处四十余个 API 收成十个工具，检索法令判例与行政规则，并对照原文核验法条引用。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。项目特征包括法律检索、韩国法规、引用核验。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "法律检索",
    "韩国法规",
@@ -2202,7 +2102,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "数据源为韩国政府公开接口，条文更新与接口可用性依赖对方；结论不能替代执业律师的正式法律意见。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -2213,7 +2112,7 @@
   "repo": "skyhook-io/radar",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "单文件开源 Kubernetes UI，内置 MCP 服务让 Agent 直接排查集群资源、事件与工作负载状态。",
+  "summary": "单文件开源 Kubernetes UI，内置 MCP 服务让 Agent 直接排查集群资源、事件与工作负载状态。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。从关键词看，它覆盖 Kubernetes、排障、单二进制 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "Kubernetes",
    "排障",
@@ -2221,7 +2120,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Agent 能读到集群资源状态，写操作与变更仍受你配置的 kubeconfig 权限约束，先给最小权限再接入。",
   "alt": [
    "grafana/mcp-grafana"
   ],
@@ -2234,7 +2132,7 @@
   "repo": "zinja-coder/jadx-ai-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "JADX 插件加 MCP 服务，让大模型在会话中拆解 APK、定位漏洞并辅助 Android 逆向分析。",
+  "summary": "JADX 插件加 MCP 服务，让大模型在会话中拆解 APK、定位漏洞并辅助 Android 逆向分析。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 Android、逆向分析、插件接入 等方向。项目支持自托管部署，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Android",
    "逆向分析",
@@ -2242,7 +2140,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "面向授权样本与安全研究场景，分析受混淆与加固程度影响；请勿用于未授权应用的破解或绕过。",
   "alt": [
    "bethington/ghidra-mcp"
   ],
@@ -2255,7 +2152,7 @@
   "repo": "duty1g/x64dbg-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "为 x64dbg 调试器接入 MCP，Agent 可下断点、读寄存器与内存、跟踪调用流做逆向分析。",
+  "summary": "为 x64dbg 调试器接入 MCP，Agent 可下断点、读寄存器与内存、跟踪调用流做逆向分析。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括动态调试、逆向分析、本地工具。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "动态调试",
    "逆向分析",
@@ -2263,7 +2160,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需要在 Windows 调试环境内加载对应插件并保持调试器开启，反汇编与内存解读仍需人工复核结论。",
   "alt": [
    "bethington/ghidra-mcp"
   ],
@@ -2276,7 +2172,7 @@
   "repo": "Gentleman-Programming/engram",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "编码 Agent 持久记忆系统，SQLite 存决策与上下文，提供 MCP、HTTP、CLI 与 TUI 多种入口。",
+  "summary": "编码 Agent 持久记忆系统，SQLite 存决策与上下文，提供 MCP、HTTP、CLI 与 TUI 多种入口。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。项目特征包括持久记忆、本地存储、多入口。项目提供部分自托管能力，主要文档语言为英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "持久记忆",
    "本地存储",
@@ -2284,7 +2180,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "记忆召回依赖本地索引质量，陈旧决策不会自动过期；可切云端同步，但同步后数据存放位置要自行评估。",
   "alt": [
    "doobidoo/mcp-memory-service",
    "mem0ai/mem0"
@@ -2298,7 +2193,7 @@
   "repo": "jau123/MeiGen-AI-Design-MCP",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "开源 MCP 设计工具集，在兼容 MCP Apps 的客户端里调用最新模型生成灵感图与短视频素材。",
+  "summary": "开源 MCP 设计工具集，在兼容 MCP Apps 的客户端里调用最新模型生成灵感图与短视频素材。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。主要面向内容创作场景，可用于图像、视频、音频、3D、设计与写作。项目特征包括图像生成、视频生成、设计素材。部署方面，项目提供部分自托管能力，文档语言是双语。",
   "tags": [
    "图像生成",
    "视频生成",
@@ -2306,7 +2201,6 @@
   ],
   "host": "partial",
   "doclang": "双语",
-  "notes": "生图与生视频走外部模型接口，需自备对应 Key 并按调用计费；可交互界面随客户端支持程度不同。",
   "alt": [],
   "scene": "内容创作",
   "also": {
@@ -2332,7 +2226,7 @@
   "repo": "Coding-Solo/godot-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Godot 引擎 MCP 服务，提供启动编辑器、运行项目、抓取调试输出等工具，供编码 Agent 驱动开发。",
+  "summary": "Godot 引擎 MCP 服务，提供启动编辑器、运行项目、抓取调试输出等工具，供编码 Agent 驱动开发。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目特征包括游戏引擎、编辑器接入、本地。项目支持自托管部署，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "游戏引擎",
    "编辑器接入",
@@ -2340,7 +2234,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Agent 操作的是编辑器会话内的场景与节点，项目脚本逻辑仍需作者评审；插件需随 Godot 版本匹配。",
   "alt": [
    "hi-godot/godot-ai",
    "CoplayDev/unity-mcp"
@@ -2354,7 +2247,7 @@
   "repo": "chrisryugj/kordoc",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "把韩国 HWP、HWPX、PDF 与扫描公文解析成 Markdown，也可反向回填 HWPX 表单。",
+  "summary": "把韩国 HWP、HWPX、PDF 与扫描公文解析成 Markdown，也可反向回填 HWPX 表单。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。核心标签包括文档解析、公文处理、格式转换。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "文档解析",
    "公文处理",
@@ -2362,7 +2255,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "复杂合并单元格与扫描件识别准确率依赖排版规整度，正式归档前需人工核对表格与署名字段。",
   "alt": [
    "GongRzhe/Office-Word-MCP-Server",
    "haris-musa/excel-mcp-server"
@@ -2387,7 +2279,7 @@
   "repo": "modelcontextprotocol/php-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "MCP 官方 PHP SDK，框架无关地实现服务端与客户端，覆盖工具、资源、提示词、传输与会话授权。",
+  "summary": "MCP 官方 PHP SDK，框架无关地实现服务端与客户端，覆盖工具、资源、提示词、传输与会话授权。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，主要文档语言为英文。项目特征包括官方 SDK、PHP、服务端客户端。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "官方 SDK",
    "PHP",
@@ -2395,7 +2287,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "协议双时代的握手与授权流程都需自行接入；仓库许可文件未标准标注，商用前先核对官方许可条款。",
   "alt": [
    "modelcontextprotocol/python-sdk",
    "modelcontextprotocol/java-sdk"
@@ -2409,7 +2300,7 @@
   "repo": "modelcontextprotocol/swift-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "MCP 官方 Swift SDK，同时实现客户端与服务端组件，供 Apple 平台应用按协议接入模型工具。",
+  "summary": "MCP 官方 Swift SDK，同时实现客户端与服务端组件，供 Apple 平台应用按协议接入模型工具。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括官方 SDK、Swift、Apple 平台。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "官方 SDK",
    "Swift",
@@ -2417,7 +2308,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "主要面向 Apple 生态，跨平台服务端能力有限；许可标注不完整，分发前需确认官方授权条款。",
   "alt": [
    "modelcontextprotocol/typescript-sdk"
   ],
@@ -2430,7 +2320,7 @@
   "repo": "modelcontextprotocol/kotlin-sdk",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "MCP 官方 Kotlin 多平台 SDK，JVM、Native、JS、Wasm 目标均可实现协议客户端与服务端。",
+  "summary": "MCP 官方 Kotlin 多平台 SDK，JVM、Native、JS、Wasm 目标均可实现协议客户端与服务端。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。从关键词看，它覆盖 官方 SDK、Kotlin、多平台 等方向。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "官方 SDK",
    "Kotlin",
@@ -2438,7 +2328,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "多平台各目标的成熟度不一，Native 与 Wasm 端示例较少；许可标注待补全，商用前核对官方条款。",
   "alt": [
    "modelcontextprotocol/java-sdk",
    "modelcontextprotocol/typescript-sdk"
@@ -2452,7 +2341,7 @@
   "repo": "MCP-UI-Org/mcp-ui",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "MCP UI SDK，为 MCP 工具构建图表、表单、仪表盘等可交互界面组件，并在合规客户端内联渲染。",
+  "summary": "MCP UI SDK，为 MCP 工具构建图表、表单、仪表盘等可交互界面组件，并在合规客户端内联渲染。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，主要文档语言为英文。项目特征包括界面组件、MCP Apps、前端集成。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "界面组件",
    "MCP Apps",
@@ -2460,7 +2349,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "组件能否内联渲染取决于客户端对 MCP Apps 的支持程度，老版本客户端只能退回普通工具调用。",
   "alt": [
    "mcp-use/mcp-use"
   ],
@@ -2473,7 +2361,7 @@
   "repo": "basementstudio/xmcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "TypeScript 版 MCP 框架，沿用既有 TS 技术栈编写并发布 MCP 服务端，附带工具与资源封装。",
+  "summary": "TypeScript 版 MCP 框架，沿用既有 TS 技术栈编写并发布 MCP 服务端，附带工具与资源封装。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括 TypeScript、服务端框架、封装层。项目支持自托管部署，文档以英文为主。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "TypeScript",
    "服务端框架",
@@ -2481,7 +2369,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "核心说明在 packages/xmcp 子目录文档中；框架较新，跨版本兼容性与生产案例还在积累阶段。",
   "alt": [
    "jlowin/fastmcp",
    "mcp-use/mcp-use"
@@ -2495,7 +2382,7 @@
   "repo": "supercorp-ai/supergateway",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "一条命令把 stdio 型 MCP 服务转成 SSE 或 WebSocket 端点，便于跨机调试与远端连接。",
+  "summary": "一条命令把 stdio 型 MCP 服务转成 SSE 或 WebSocket 端点，便于跨机调试与远端连接。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 协议桥接、远程接入、调试 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "协议桥接",
    "远程接入",
@@ -2503,7 +2390,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "转发层本身不带鉴权与加密，公网暴露时要额外套反向代理和访问控制，避免工具被任意调用。",
   "alt": [
    "sparfenyuk/mcp-proxy"
   ],
@@ -2516,7 +2402,7 @@
   "repo": "AmoyLab/Unla",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "MCP 网关，不改代码把既有 REST API 与 MCP 服务统一封装成标准 MCP 端点供 Agent 调用。",
+  "summary": "MCP 网关，不改代码把既有 REST API 与 MCP 服务统一封装成标准 MCP 端点供 Agent 调用。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。部署方面，项目支持自托管部署，文档语言是双语。项目特征包括协议转换、API 接入、网关。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "协议转换",
    "API 接入",
@@ -2524,7 +2410,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "项目仍在快速迭代，向后兼容不做百分百保证；接口鉴权与参数映射需要按 API 文档逐项配置。",
   "alt": [
    "mcp-use/mcp-use"
   ],
@@ -2537,7 +2422,7 @@
   "repo": "samanhappy/mcphub",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "开源自托管 MCP 网关与控制面，在 AI 客户端与 MCP 服务之间统一接入、连接、管控本地与远程服务。",
+  "summary": "开源自托管 MCP 网关与控制面，在 AI 客户端与 MCP 服务之间统一接入、连接、管控本地与远程服务。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 网关、控制面、自托管 等方向。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "网关",
    "控制面",
@@ -2545,7 +2430,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "作为统一入口需要维护服务清单与鉴权配置，接入的工具权限越大，控制面自身的安全边界越要收紧。",
   "alt": [
    "metatool-ai/metamcp"
   ],
@@ -2558,7 +2442,7 @@
   "repo": "ascending-llc/jarvis-registry",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "企业级 MCP 网关与注册表，集中鉴权、访问控制与可观测，把内部工具安全接到各类 Copilot 与 Agent。",
+  "summary": "企业级 MCP 网关与注册表，集中鉴权、访问控制与可观测，把内部工具安全接到各类 Copilot 与 Agent。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。从关键词看，它覆盖 注册表、访问控制、可观测 等方向。项目支持自托管部署，文档以英文为主。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "注册表",
    "访问控制",
@@ -2566,7 +2450,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "定位企业内网接入场景，身份与权限体系需要对接组织目录；开源版与商业版能力边界以官方文档为准。",
   "alt": [
    "modelcontextprotocol/registry"
   ],
@@ -2579,7 +2462,7 @@
   "repo": "agentic-community/mcp-gateway-registry",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "统一的 Agent 与 MCP 服务注册表加网关，集中收录服务元数据并代理 AI 开发工具到后端的连接。",
+  "summary": "统一的 Agent 与 MCP 服务注册表加网关，集中收录服务元数据并代理 AI 开发工具到后端的连接。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括注册表、网关、元数据。项目支持自托管部署，主要文档语言为英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "注册表",
    "网关",
@@ -2587,7 +2470,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "README 篇幅受 CI 限制，设计与配置细节散落在 docs 目录；社区项目，生产落地前需评估维护节奏。",
   "alt": [
    "modelcontextprotocol/registry",
    "metatool-ai/metamcp"
@@ -2601,7 +2483,7 @@
   "repo": "davepoon/buildwithclaude",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "面向 Claude Code 的插件市场与发现平台，汇编精选的技能、Agent、命令、钩子、插件与市场清单。",
+  "summary": "面向 Claude Code 的插件市场与发现平台，汇编精选的技能、Agent、命令、钩子、插件与市场清单。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。部署方面，项目提供部分自托管能力，文档语言是英文。核心标签包括技能市场、资源发现、Claude 生态。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "技能市场",
    "资源发现",
@@ -2609,7 +2491,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "收录内容多为社区第三方项目，质量与维护状态参差，安装前需逐条核查权限与更新情况。",
   "alt": [
    "agentskills/agentskills"
   ],
@@ -2622,7 +2503,7 @@
   "repo": "jgraph/drawio-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "draw.io 官方 MCP 服务，让 LLM 在编辑器里创建、打开并编辑流程图与架构图。",
+  "summary": "draw.io 官方 MCP 服务，让 LLM 在编辑器里创建、打开并编辑流程图与架构图。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「工作与生活」场景下，可服务于办公文档、会议、助理、客服销售、个人生活等任务。从关键词看，它覆盖 图表、官方、编辑器接入 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "图表",
    "官方",
@@ -2630,7 +2511,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "图表结构与连线仍需人工检查可读性；服务依赖本地 draw.io 编辑器运行，浏览器版能力受限。",
   "alt": [],
   "scene": "工作与生活"
  },
@@ -2641,7 +2521,7 @@
   "repo": "grab/cursor-talk-to-figma-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Figma 双向 MCP 接入，AI Agent 读取设计稿并回写图层、样式与组件到 Figma 文件。",
+  "summary": "Figma 双向 MCP 接入，AI Agent 读取设计稿并回写图层、样式与组件到 Figma 文件。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括设计工具、双向读写、Figma。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "设计工具",
    "双向读写",
@@ -2649,7 +2529,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "写操作受 Figma 文件权限与节点结构约束，批量改稿前先备份；接入需完成 Figma 侧授权。",
   "alt": [
    "GLips/Figma-Context-MCP"
   ],
@@ -2662,7 +2541,7 @@
   "repo": "excalidraw/excalidraw-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Excalidraw MCP 应用服务，流式推送手绘风格草图，支持视口跟随与全屏交互编辑。",
+  "summary": "Excalidraw MCP 应用服务，流式推送手绘风格草图，支持视口跟随与全屏交互编辑。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。核心标签包括白板草图、MCP Apps、画布。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "白板草图",
    "MCP Apps",
@@ -2670,7 +2549,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "交互界面依赖客户端对 MCP Apps 的支持，不支持时只能退回普通工具调用；许可标注不完整，商用前核对。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -2681,7 +2559,7 @@
   "repo": "supabase/mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Supabase 官方 MCP，把项目数据库、表与后端能力接给 Cursor、Claude 等 Agent 查询。",
+  "summary": "Supabase 官方 MCP，把项目数据库、表与后端能力接给 Cursor、Claude 等 Agent 查询。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。从关键词看，它覆盖 后端服务、数据库、官方 等方向。项目提供部分自托管能力，文档以英文为主。",
   "tags": [
    "后端服务",
    "数据库",
@@ -2689,7 +2567,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "可接云端 Supabase 项目，自托管 Supabase 需自行部署；写库操作要按最小权限配置数据库角色。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -2700,7 +2577,7 @@
   "repo": "containers/kubernetes-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Kubernetes MCP 服务，封装集群资源查看、排障与常用运维命令，供 Agent 直接操作集群。",
+  "summary": "Kubernetes MCP 服务，封装集群资源查看、排障与常用运维命令，供 Agent 直接操作集群。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。项目支持自托管部署，主要文档语言为英文。核心标签包括 Kubernetes、运维排障、容器。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "Kubernetes",
    "运维排障",
@@ -2708,7 +2585,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Agent 可用操作受 kubeconfig 权限约束，生产集群建议只读接入；敏感变更仍需人工复核后执行。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -2719,7 +2595,7 @@
   "repo": "zereight/gitlab-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "GitLab MCP 服务，提供项目、合并请求、议题、流水线与 Wiki 等数百个工具给 Agent 调用。",
+  "summary": "GitLab MCP 服务，提供项目、合并请求、议题、流水线与 Wiki 等数百个工具给 Agent 调用。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。核心标签包括代码托管、研发流程、多语言。项目支持自托管部署，主要文档语言为双语。",
   "tags": [
    "代码托管",
    "研发流程",
@@ -2727,7 +2603,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "工具数量多，token 开销随发现工具增长；写操作需配置对应项目权限令牌，注意令牌过期与 scope。",
   "alt": [
    "github/github-mcp-server"
   ],
@@ -2740,7 +2615,7 @@
   "repo": "HexRaysSA/ida-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Hex-Rays 官方 IDA Pro MCP 服务，把反汇编、调试与分析能力接给 AI 助手做逆向研究。",
+  "summary": "Hex-Rays 官方 IDA Pro MCP 服务，把反汇编、调试与分析能力接给 AI 助手做逆向研究。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。从关键词看，它覆盖 逆向分析、官方、调试器 等方向。项目支持自托管部署，主要文档语言为英文。",
   "tags": [
    "逆向分析",
    "官方",
@@ -2748,7 +2623,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "需自备合法授权的 IDA Pro 环境，结论供授权样本研究使用；反汇编解读仍需安全人员复核。",
   "alt": [
    "bethington/ghidra-mcp"
   ],
@@ -2761,7 +2635,7 @@
   "repo": "matlab/matlab-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "MathWorks 官方 MATLAB MCP 服务，AI 应用可启停 MATLAB、执行脚本并读取计算结果。",
+  "summary": "MathWorks 官方 MATLAB MCP 服务，AI 应用可启停 MATLAB、执行脚本并读取计算结果。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。项目特征包括科学计算、官方、脚本执行。部署方面，项目支持自托管部署，文档语言是双语。",
   "tags": [
    "科学计算",
    "官方",
@@ -2769,7 +2643,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "运行端需安装 MATLAB 并持有有效许可，计算环境与工具箱版本会影响可调用函数范围。",
   "alt": [],
   "scene": "编程开发"
  },
@@ -2780,7 +2653,7 @@
   "repo": "mongodb-js/mongodb-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "MongoDB 官方 MCP，连接数据库与 Atlas，让 Agent 查询集合、文档与索引结构。",
+  "summary": "MongoDB 官方 MCP，连接数据库与 Atlas，让 Agent 查询集合、文档与索引结构。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。从关键词看，它覆盖 数据库、官方、文档查询 等方向。项目提供部分自托管能力，文档以英文为主。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "数据库",
    "官方",
@@ -2788,7 +2661,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "可连本地库或 Atlas 云实例，连接凭证需按最小权限发放；聚合与查询性能受数据量与索引设计影响。",
   "alt": [
    "crystaldba/postgres-mcp"
   ],
@@ -2801,7 +2673,7 @@
   "repo": "brave/brave-search-mcp-server",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Brave Search 官方 MCP 服务，接入网页、本地商户、地点与图片视频搜索结果供 Agent 检索。",
+  "summary": "Brave Search 官方 MCP 服务，接入网页、本地商户、地点与图片视频搜索结果供 Agent 检索。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目提供部分自托管能力，文档语言是英文。从关键词看，它覆盖 网页搜索、官方、本地检索 等方向。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "网页搜索",
    "官方",
@@ -2809,7 +2681,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "检索走 Brave Search API，需自备 API Key 并按调用量计费；结果覆盖与排序以 Brave 索引为准。",
   "alt": [
    "exa-labs/exa-mcp-server",
    "tavily-ai/tavily-mcp"
@@ -2823,7 +2694,7 @@
   "repo": "MicrosoftDocs/mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Microsoft Learn 官方文档 MCP 服务，让 AI 助手直接检索最新官方文档，减少版本过期带来的幻觉。",
+  "summary": "Microsoft Learn 官方文档 MCP 服务，让 AI 助手直接检索最新官方文档，减少版本过期带来的幻觉。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。核心标签包括文档检索、官方、知识来源。项目支持自托管部署，文档以英文为主。",
   "tags": [
    "文档检索",
    "官方",
@@ -2831,7 +2702,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "数据源为微软在线文档，离线环境不可用；文档更新节奏快，引用 API 时仍需核对对应版本页面。",
   "alt": [
    "upstash/context7"
   ],
@@ -2844,7 +2714,7 @@
   "repo": "mark3labs/mcp-go",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Go 语言 MCP SDK，封装服务端与客户端实现，用 Go 快速开发带工具、资源与提示词的 MCP 服务。",
+  "summary": "Go 语言 MCP SDK，封装服务端与客户端实现，用 Go 快速开发带工具、资源与提示词的 MCP 服务。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括 Go、SDK、服务端客户端。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "Go",
    "SDK",
@@ -2852,7 +2722,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "第三方实现，与官方协议版本的跟进节奏需留意；复杂传输与授权流程要按文档自行接入。",
   "alt": [
    "modelcontextprotocol/go-sdk"
   ],
@@ -2865,7 +2734,7 @@
   "repo": "yjacquin/fast-mcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Ruby 语言 MCP 实现，用简洁表达把 AI 模型接入 Ruby 应用，封装协议通信与工具注册。",
+  "summary": "Ruby 语言 MCP 实现，用简洁表达把 AI 模型接入 Ruby 应用，封装协议通信与工具注册。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，主要文档语言为英文。项目特征包括 Ruby、SDK、应用接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Ruby",
    "SDK",
@@ -2873,7 +2742,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "社区第三方实现，生态与示例少于主流语言 SDK；协议新特性的支持进度需对照仓库更新记录。",
   "alt": [
    "modelcontextprotocol/python-sdk"
   ],
@@ -2886,7 +2754,7 @@
   "repo": "openclaw/mcporter",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "TypeScript 运行时与命令行工具，在脚本、CLI 与 Agent 中发现并调用 MCP 服务的工具。",
+  "summary": "TypeScript 运行时与命令行工具，在脚本、CLI 与 Agent 中发现并调用 MCP 服务的工具。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。核心标签包括 TypeScript、客户端、脚本调用。部署方面，项目支持自托管部署，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "TypeScript",
    "客户端",
@@ -2894,7 +2762,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "定位是把 MCP 工具带进脚本侧运行，服务端开发仍需另选框架；远端服务连接配置要自行管理。",
   "alt": [
    "mcp-use/mcp-use"
   ],
@@ -2907,7 +2774,7 @@
   "repo": "ArcadeAI/arcade-mcp",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "Arcade MCP 服务框架与工具开发库，用于构建内部 API、自定义 OAuth 与领域集成类 MCP 工具。",
+  "summary": "Arcade MCP 服务框架与工具开发库，用于构建内部 API、自定义 OAuth 与领域集成类 MCP 工具。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。核心标签包括框架、工具库、OAuth。部署方面，项目提供部分自托管能力，文档语言是英文。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。",
   "tags": [
    "框架",
    "工具库",
@@ -2915,7 +2782,6 @@
   ],
   "host": "partial",
   "doclang": "英文",
-  "notes": "部分托管能力依赖 Arcade 平台目录，自建工具的鉴权与部署需对照官方文档配置。",
   "alt": [
    "jlowin/fastmcp"
   ],
@@ -2928,7 +2794,7 @@
   "repo": "punkpeye/mcp-remote",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "把只支持本地 stdio 的 MCP 客户端连到远程 MCP 服务，自带鉴权，解决本地安装服务的远程接入。",
+  "summary": "把只支持本地 stdio 的 MCP 客户端连到远程 MCP 服务，自带鉴权，解决本地安装服务的远程接入。它定位于「工具与协议 / MCP 开发与生态」，内容聚焦 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，文档以英文为主。从关键词看，它覆盖 协议桥接、远程接入、鉴权 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "协议桥接",
    "远程接入",
@@ -2936,7 +2802,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "转发链路的鉴权与加密需按部署环境配置，公网开放时要额外限制来源，避免工具被未授权调用。",
   "alt": [
    "sparfenyuk/mcp-proxy"
   ],
@@ -2949,7 +2814,7 @@
   "repo": "mcpjungle/MCPJungle",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "把全部 MCP 服务收敛到同一端点后的网关与管理台，统一接入本地与远程服务并做连接管控。",
+  "summary": "把全部 MCP 服务收敛到同一端点后的网关与管理台，统一接入本地与远程服务并做连接管控。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 网关、服务管理、统一端点 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "网关",
    "服务管理",
@@ -2957,7 +2822,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "作为统一入口需要维护服务清单与连接配置，接入工具的权限越大，网关自身边界越要收紧。",
   "alt": [
    "metatool-ai/metamcp"
   ],
@@ -2970,7 +2834,7 @@
   "repo": "pathintegral-institute/mcpm.sh",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "跨平台本地 MCP 包管理器与注册表 CLI，搜索、添加、配置 MCP 服务，支持路由、配置档与远程源。",
+  "summary": "跨平台本地 MCP 包管理器与注册表 CLI，搜索、添加、配置 MCP 服务，支持路由、配置档与远程源。在索引中归入「工具与协议」下的「MCP 开发与生态」二级分类，核心关注点是 MCP 客户端、开发框架、注册表与配套生态工具。项目特征包括包管理、注册表、CLI。项目支持自托管部署，主要文档语言为双语。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
   "tags": [
    "包管理",
    "注册表",
@@ -2978,7 +2842,6 @@
   ],
   "host": "yes",
   "doclang": "双语",
-  "notes": "远程源收录内容质量参差，安装第三方服务前需核查其权限与维护状态；配置档切换注意环境隔离。",
   "alt": [
    "modelcontextprotocol/registry"
   ],
@@ -2991,7 +2854,7 @@
   "repo": "stacklok/toolhive",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "企业级 MCP 运行平台，在现有 K8s 基础设施上安全运行服务，提供隔离与 token 节省。",
+  "summary": "企业级 MCP 运行平台，在现有 K8s 基础设施上安全运行服务，提供隔离与 token 节省。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 企业平台、Kubernetes、安全隔离 等方向。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "企业平台",
    "Kubernetes",
@@ -2999,7 +2862,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "面向平台工程场景，部署与策略配置需要 K8s 与运维基础；单机轻量使用略显偏重。",
   "alt": [
    "metatool-ai/metamcp"
   ],
@@ -3012,7 +2874,7 @@
   "repo": "stripe/agent-toolkit",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "Stripe 官方支付域 Agent 工具包，封装客户、账单、支付链接等 API 为工具。",
+  "summary": "Stripe 官方支付域 Agent 工具包，封装客户、账单、支付链接等 API 为工具。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。核心标签包括支付、Stripe、官方、MCP。部署方面，项目支持自托管部署，文档语言是英文。在「数据与自动化」场景下，可服务于爬虫、浏览器与电脑操作、RPA、数据管道等任务。",
   "tags": [
    "支付",
    "Stripe",
@@ -3021,7 +2883,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "涉及真实资金，先在测试模式验证。",
   "alt": [],
   "scene": "数据与自动化"
  },
@@ -3032,7 +2893,7 @@
   "repo": "openai/mcpfs",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "OpenAI 开源的 MCP 开发 demo：把一个或多个 MCP server 暴露成只读文件系统，Linux 下用 FUSE 本地挂载，或经 vhost-user virtio-fs 挂进虚拟机；资源和 skill 文件可直接用 Unix 工具读，工具当 shell 命令跑。",
+  "summary": "OpenAI 开源的 MCP 开发 demo：把一个或多个 MCP server 暴露成只读文件系统，Linux 下用 FUSE 本地挂载，或经 vhost-user virtio-fs 挂进虚拟机；资源和 skill 文件可直接用 Unix 工具读，工具当 shell 命令跑。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "MCP",
    "FUSE",
@@ -3041,7 +2902,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "官方明确是 developer demo，不是生产级；只支持 Linux，需要 /dev/fuse 与 fusermount3；挂载时会把 server 目录全量处理，慢或坏 server 会拖住整个 mount；只读，写操作仍要回到 MCP 工具；只应对你信任的 MCP server 使用。",
   "alt": [
    "modelcontextprotocol/servers",
    "PrefectHQ/fastmcp"
@@ -3055,7 +2915,7 @@
   "repo": "sai2fast/zword",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "给 Agent 用的逆向引擎：Rust 实现，读可执行文件、固件、IPA / APK、内核缓存，把机器码反编译成带类型的 C，并原生提供 MCP server，一次调用返回函数、调用者、伪代码和字节级证据。",
+  "summary": "给 Agent 用的逆向引擎：Rust 实现，读可执行文件、固件、IPA / APK、内核缓存，把机器码反编译成带类型的 C，并原生提供 MCP server，一次调用返回函数、调用者、伪代码和字节级证据。按能力划分，它属于「工具与协议 / MCP 服务」方向，主要围绕面向 Agent 的 MCP 工具、数据源与外部服务接入展开。从关键词看，它覆盖 逆向工程、反编译、MCP、Rust 等方向。部署方面，项目支持自托管部署，文档语言是英文。",
   "tags": [
    "逆向工程",
    "反编译",
@@ -3064,7 +2924,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；反编译「可读」不等于「可还原编译」，作者用重编译执行做门槛测试，但覆盖面有限；只做静态分析，加壳 / 混淆样本效果明显下降；桌面预览版与 CLI 共用同一个 server，大二进制全量扫会吃内存。",
   "alt": [
    "bethington/ghidra-mcp"
   ],
@@ -3077,7 +2936,7 @@
   "repo": "EL4CTEO/rust-blender-mcp",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "用 Rust 重写的 Blender MCP：21 个带类型的工具覆盖建模、材质、UV、烘焙、动画、渲染与导出，一次批量调用最多 200 个且全成全败，每次修改都是一个可回滚的 undo 事务，还能把多角度视图渲成一张图给模型看。",
+  "summary": "用 Rust 重写的 Blender MCP：21 个带类型的工具覆盖建模、材质、UV、烘焙、动画、渲染与导出，一次批量调用最多 200 个且全成全败，每次修改都是一个可回滚的 undo 事务，还能把多角度视图渲成一张图给模型看。在索引中归入「工具与协议」下的「MCP 服务」二级分类，核心关注点是面向 Agent 的 MCP 工具、数据源与外部服务接入。部署方面，项目支持自托管部署，文档语言是英文。核心标签包括 MCP、Blender、Rust、3D 建模。",
   "tags": [
    "MCP",
    "Blender",
@@ -3086,7 +2945,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；需 Blender 4.2+，安装时会把同版本桥接扩展装进 Blender；Python 执行默认 guarded，可用 --exec off 全关；Sketchfab 与 Poly Pizza 要自备 Key；「30x 快」是作者对 mcp-for-blender 2.4.1 在 Windows 11 + Blender 5.3 的自测，换环境要复测。",
   "alt": [
    "ahujasid/mcp-for-blender",
    "CoplayDev/unity-mcp"
@@ -3100,7 +2958,7 @@
   "repo": "NVlabs/nanolize",
   "type": "工具与协议",
   "sub": "MCP 开发与生态",
-  "summary": "NVIDIA Labs 的仓库瘦身工具：装好后对编码 Agent 说一句 nanolize 加仓库名，Agent 就按它的流程把仓库重写成行为等价、Token 更省的 nano 版；提供 Claude Code / Codex 插件和 nanolize serve 的 MCP server。",
+  "summary": "NVIDIA Labs 的仓库瘦身工具：装好后对编码 Agent 说一句 nanolize 加仓库名，Agent 就按它的流程把仓库重写成行为等价、Token 更省的 nano 版；提供 Claude Code / Codex 插件和 nanolize serve 的 MCP server。按能力划分，它属于「工具与协议 / MCP 开发与生态」方向，主要围绕 MCP 客户端、开发框架、注册表与配套生态工具展开。从关键词看，它覆盖 MCP、编码 Agent、代码瘦身、NVIDIA 等方向。",
   "tags": [
    "MCP",
    "编码 Agent",
@@ -3109,7 +2967,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "Apache-2.0；要 Python 3.11+、Git 和一个已登录的编码 Agent，Claude Code / Gemini runner 还要 bubblewrap；重写靠 Agent 跑，原有测试必须能跑才能验等价；官方 23 个仓库 1318 项检查全过，但复杂仓库仍要人复核；整个过程会消耗 Agent 的 token 与时间。",
   "alt": [
    "mksglu/context-mode",
    "vercel-labs/skills"
@@ -3123,7 +2980,7 @@
   "repo": "QwinkleTee/fastsh",
   "type": "工具与协议",
   "sub": "MCP 服务",
-  "summary": "给 Windows 上的编码 Agent 用的常驻命令壳：单 exe，59 个内置命令在进程内直接跑并带 64MB 缓存，一次批量收 10–15 条命令，外部命令结束立刻回收管道，消掉 PowerShell 冷启动与 25–60 秒 EOF 挂起；也内置 MCP server 与网页蒸馏。",
+  "summary": "给 Windows 上的编码 Agent 用的常驻命令壳：单 exe，59 个内置命令在进程内直接跑并带 64MB 缓存，一次批量收 10–15 条命令，外部命令结束立刻回收管道，消掉 PowerShell 冷启动与 25–60 秒 EOF 挂起；也内置 MCP server 与网页蒸馏。它定位于「工具与协议 / MCP 服务」，内容聚焦面向 Agent 的 MCP 工具、数据源与外部服务接入。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。",
   "tags": [
    "Windows",
    "Shell",
@@ -3132,7 +2989,6 @@
   ],
   "host": "yes",
   "doclang": "英文",
-  "notes": "MIT；只支持 Windows 10/11 x64；加速倍数与 48% API 省钱是作者在 22 项检查与 django 仓库上的自测；会把 150KB 级网页 / 日志压成 9KB 内的结构图，细节可能丢；安装脚本可预览可撤销，但会改 PATH 和终端集成。",
   "alt": [
    "wonderwhy-er/DesktopCommanderMCP",
    "mksglu/context-mode"

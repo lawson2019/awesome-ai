@@ -13,7 +13,7 @@
 
   <text x="72" y="180" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="700" fill="#ecebf5">从「有哪些」到<tspan fill="#b8f45f">「该用哪个」</tspan></text>
   <text x="72" y="230" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#a9a4bd">中文优先的 AI 开源索引 · 模型 / Agent / MCP / Skill / 推理 / RAG</text>
-  <text x="72" y="260" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#726d88">104 个项目 · 10 个类型 · 6 个场景 · 每条都标注许可、最后提交和已知的坑</text>
+  <text x="72" y="260" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#726d88">1840 个项目 · 8 个类型 · 43 个二级 · 7 个场景 · 每条都有 150–250 字项目介绍</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#726d88">
     <rect x="72" y="300" width="150" height="46" fill="#12141d" stroke="#262a3a" stroke-width="2"/>

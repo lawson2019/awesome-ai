@@ -37,7 +37,7 @@ SITE_URL = os.environ.get("SITE_URL", "https://example.github.io").rstrip("/")
 
 HIGH_STAR = 10000
 TOP_N = 30
-APP_VERSION = "0.17.15"
+APP_VERSION = "0.17.16"
 FEED_N = 30
 API_SCHEMA_VERSION = 1
 
@@ -121,8 +121,7 @@ FIELD_NOTES = {
     "subs": "全部二级归属，[{type, sub}]，主二级在首位",
     "scenes": "全部场景归属（主场景在首位）",
     "tags": "人工标签数组",
-    "summary": "中文摘要",
-    "notes": "人工撰写的「已知的坑」与限制",
+    "summary": "中文项目介绍（150–250 字，客观说明定位、核心能力与使用场景）",
     "host": "可自托管程度：yes / partial / no",
     "doclang": "文档语言：英文 / 中文 / 双语",
     "source": "github 或 hf",
@@ -334,7 +333,7 @@ def load() -> tuple[list[dict], dict, str, list[dict]]:
             else:
                 row["date_short"] = updated[5:]
             row["search"] = " ".join(
-                [row["name"], row.get("zh", ""), row.get("summary", ""), row.get("notes", ""),
+                [row["name"], row.get("zh", ""), row.get("summary", ""),
                  row.get("type", ""), row.get("sub", ""), row.get("scene", ""), row.get("repo", ""),
                  " ".join(row.get("tags", []))]
             ).lower().replace('"', " ")
@@ -597,7 +596,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
     sub_total = sum(len(v) for v in SUBS.values())
     api_index = {
         "name": "awesome-ai",
-        "description": "中文优先的 AI 开源选型索引：每条带中文摘要、已知的坑与每日指标快照。",
+        "description": "中文优先的 AI 开源选型索引：每条带 150–250 字中文项目介绍与每日指标快照。",
         "schema_version": API_SCHEMA_VERSION,
         "version": APP_VERSION,
         "generated_at": generated,
@@ -618,7 +617,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
             "count": total,
             "fields": SEARCH_INDEX_FIELDS,
             "sort": "GitHub stars / Hugging Face likes descending (default order)",
-            "note": "No server-side ?q= parameter: download once and filter locally. This index carries summary/tags for recall; fetch /api/entries/{id}.json for full notes, license and links.",
+            "note": "No server-side ?q= parameter: download once and filter locally. This index carries the full 150–250 character summary plus tags for recall; fetch /api/entries/{id}.json for license, metrics and links.",
         },
         "field_notes": FIELD_NOTES,
         "type_count": len(TYPES),
@@ -631,7 +630,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
         "caveats": [
             "指标是抓取快照，不应作为实时 star / likes / downloads 数据源。",
             "lic_norm 只是归一简称，选型前仍需核对原文许可；lic_cat 是粗分类，不构成法律意见。",
-            "notes 是中文人工提示，包含已知限制与坑。",
+            "summary 是 150–250 字中文项目介绍，说明定位、核心能力与使用场景；许可与平台信息以 license / host / doclang 字段为准。",
             "GitHub Pages CDN 缓存约 10 分钟，偶发 503 可重试 2–3 次。",
         ],
     }
@@ -640,7 +639,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
     lines = [
         "# awesome-ai",
         "",
-        f"> 中文优先的 AI 开源选型索引：每条带中文摘要与「已知的坑」。当前 {total} 条 / "
+        f"> 中文优先的 AI 开源选型索引：每条带 150–250 字中文项目介绍。当前 {total} 条 / "
         f"{len(TYPES)} 类型 / {sub_total} 二级 / {len(SCENES)} 场景；版本 v{APP_VERSION}，数据日期 {generated}。",
         "",
         f"站点：{base_url}/ · 仓库：https://github.com/{repo} · 数据许可：CC0-1.0",
@@ -654,7 +653,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
         "2. 按分类或场景浏览：直接拉对应分片，例如 "
         "`api/by-type/{type_slug}.json`、`api/by-sub/{type_slug}/{sub_slug}.json`、`api/by-scene/{scene_slug}.json`。",
         f"3. 自由关键词检索：拉一次 [{endpoints['search_index']}]({endpoints['search_index']})（精简索引，含 name / zh / repo / tags / summary / 指标），在本地匹配并过滤；不要为单次查询拉全量 entries.json。",
-        "4. 对 3–8 条候选调用 `api/entries/{id}.json` 取完整字段（notes / license / 指标），再给出推荐或引用。",
+        "4. 对 3–8 条候选调用 `api/entries/{id}.json` 取完整字段（summary / license / 指标 / 链接），再给出推荐或引用。",
         "5. 仅做整库离线分析时才拉 `data/entries-lite.json` 或 `data/entries.json`。",
         "",
         "## 端点",
@@ -663,7 +662,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
         "| --- | --- | --- |",
         f"| 机器目录 | {endpoints['catalog']} | 分类 slug、计数、字段说明、端点模板 |",
         f"| 轻量搜索索引 | {endpoints['search_index']} | 全量条目，供一次下载后本地过滤 |",
-        "| 单条详情 | `api/entries/{id}.json` | 完整 notes、许可、指标、链接 |",
+        "| 单条详情 | `api/entries/{id}.json` | 完整项目介绍、许可、指标、链接 |",
         "| 类型分片 | `api/by-type/{type_slug}.json` | 该类型全部条目（精简字段） |",
         "| 二级分片 | `api/by-sub/{type_slug}/{sub_slug}.json` | 该二级全部条目（精简字段） |",
         "| 场景分片 | `api/by-scene/{scene_slug}.json` | 该场景全部条目（精简字段） |",
@@ -692,7 +691,7 @@ def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, gene
         "- `type/sub/scene` 是主分类，`types/subs/scenes` 是全部归属（含主分类，可多归属）；分片按归属计数，"
         "所以分类计数之和可大于条目总数，`count` 仍是去重条目数。",
         "- `stars`（GitHub）与 `likes/downloads`（Hugging Face）互斥，另一侧为 null；`source` 标明来源。",
-        "- `notes` 是人工写的已知限制；`lic_cat` 只把许可粗分为 permissive / copyleft / nc / unknown，"
+        "- `summary` 是 150–250 字中文项目介绍；`lic_cat` 只把许可粗分为 permissive / copyleft / nc / unknown，"
         "选型前仍需读 `license` / 项目原文。",
         "",
         "## 限制",
@@ -871,7 +870,7 @@ def main() -> int:
     )
 
     LITE_FIELDS = ["id", "name", "zh", "repo", "type", "sub", "types", "subs",
-                   "scene", "scenes", "tags", "summary", "notes", "alt", "updated",
+                   "scene", "scenes", "tags", "summary", "alt", "updated",
                    "stars", "fresh", "hist_ref", "lic_norm", "doclang", "host"]
     lite = [{k: r.get(k) for k in LITE_FIELDS} for r in rows]
     (DIST / "data" / "entries-lite.json").write_text(

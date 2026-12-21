@@ -101,7 +101,7 @@ def sync_readme(text: str, total: int, nt: int, ns: int, nsc: int, scene_hits: C
 
 def sync_about(text: str, total: int, nt: int, ns: int, nsc: int) -> Syncer:
     s = Syncer("site/templates/about.html", text)
-    s.sub(r"the [\d,]+ summaries and pitfalls", lambda m: f"the {total:,} summaries and pitfalls")
+    s.sub(r"the [\d,]+ entries include", lambda m: f"the {total:,} entries include")
     s.sub(r"当前收录 <b>\d+ 条</b>", lambda m: f"当前收录 <b>{total} 条</b>")
     s.sub(r"selection index of [\d,]+ open-source projects",
           lambda m: f"selection index of {total:,} open-source projects")

@@ -1,12 +1,12 @@
 # 每日 AI 项目收录 Runbook（智能体执行手册）
 
-本文件给每天 09:00（北京时间）的「每日AI项目收录」定时任务使用，把已经踩过的坑固化下来：每次从远端最新 `main` 出发，扫描 → 核验 → 入库 → 校验 → 构建 → 上线 → 核对，全程可复现。
+本文件给每天 09:00（北京时间）的「每日AI项目收录」定时任务使用，把已验证的流程与注意事项固化下来：每次从远端最新 `main` 出发，扫描 → 核验 → 入库 → 校验 → 构建 → 上线 → 核对，全程可复现。
 
 ## 0. 事实与红线
 
 - 仓库 `https://github.com/lawson2019/awesome-ai`，站点 `https://lawson2019.github.io/awesome-ai/`；默认分支 `main`，push `main` 触发 `build-and-deploy`，发布到 `gh-pages` 分支。
-- 基线与分类以远端 `main` 的 `data/meta.json`、`scripts/taxonomy.py` 为准，**不要在指令里写死数字**（截至 2026-12-17：1773 条 / 8 类型 / 43 二级 / 7 场景）。
-- 收录门槛：GitHub 仓库 star ≥ 1000；Hugging Face likes ≥ 300 或 downloads ≥ 30 万。例外只给明确有选型价值的项目，并在 `notes` 与 `CHANGELOG` 写明理由，不做静默放行。
+- 基线与分类以远端 `main` 的 `data/meta.json`、`scripts/taxonomy.py` 为准，**不要在指令里写死数字**。
+- 收录门槛：GitHub 仓库 star ≥ 1000；Hugging Face likes ≥ 300 或 downloads ≥ 30 万。例外只给明确有选型价值的项目，并在 `summary` 与 `CHANGELOG` 写明理由，不做静默放行。
 - 宁缺毋滥，不凑数；优先补覆盖薄弱的二级 / 场景。过滤重复仓库、纯清单 / 教程、无代码或无模型页、明显停滞、与 AI 无关的项目。
 - 构建失败不得 push；不伪造 star / likes / downloads / 许可 / 更新时间；报告里不出现 token、cookie。
 - 不创建新的定时任务；不要回退 v15 的 Harness / ADE / 编排架构三分，不要回退 v15.2 的默认星数排序。
@@ -44,17 +44,19 @@ cd /tmp/awesome-ai-MMDD
   - star：抓 `https://github.com/<owner>/<repo>` HTML 里的 `"stargazerCount":数字`；
   - 最后提交：读 `https://github.com/<owner>/<repo>/commits/<branch>.atom` 的 `<updated>`（默认分支可从 HTML 或 `https://api.github.com/repos/<repo>` 取）；
   - 许可：`https://img.shields.io/github/license/<owner>/<repo>.json` 的 `message`（或 GitHub API `license.spdx_id`），拿不到时看仓库 LICENSE 文件，不要猜；
-  - 功能与坑：抓 raw README / 页面，notes 写可核验的具体限制。
+  - 功能与介绍：抓 raw README / 页面，`summary` 写 150–250 字客观介绍（定位、核心能力、使用场景），只写可核验事实。
   - 批量：`python3 scripts/verify_batch.py candidates.json out.json`。
 - Hugging Face 模型：
   - `https://huggingface.co/api/models/<id>`：`likes`、`downloads`、`lastModified`、`tags` 里的 `license:xxx`；
   - gated 401/403/404 可回退 `https://huggingface.co/api/datasets/<id>` 判断是否数据集；
   - 模型卡：`https://huggingface.co/<id>/raw/main/README.md`。
-- 门槛不达标但确有选型价值的例外：`notes` 写「例外收录：…」，`CHANGELOG` 同样写明理由；长期不达标按普通规则复核是否移出。
+- 门槛不达标但确有选型价值的例外：在 `summary` 中写明「例外收录：…」及理由，`CHANGELOG` 同样记录；长期不达标按普通规则复核是否移出。
 
 ## 4. 写入数据与文档
 
-- 条目 JSON 格式：读同文件里已有条目，`json.dumps(list, ensure_ascii=False, indent=1)` 写回；字段顺序一般为 `id, name, zh, repo, [source:"hf"], type, sub, summary, tags, host, doclang, notes, alt, [hubs], scene, [also]`。HF 条目必须带 `"source": "hf"`；`alt` 只能是库内已有 repo；`host` ∈ `yes|partial|no`；多归属上限：类型 ≤3、二级 ≤3、场景 ≤2。
+- 条目 JSON 格式：读同文件里已有条目，`json.dumps(list, ensure_ascii=False, indent=1)` 写回；字段顺序一般为 `id, name, zh, repo, [source:"hf"], type, sub, summary, tags, host, doclang, alt, [hubs], scene, [also]`。
+- `summary` 必须为 150–250 字中文介绍，客观说明定位、核心能力与使用场景；许可、部署形态、文档语言等硬信息放规格字段，不写避坑提示或局限清单。`notes` 字段已彻底移除，`validate_data.py` 会拒绝 `notes` 并检查摘要长度。
+- HF 条目必须带 `"source": "hf"`；`alt` 只能是库内已有 repo；`host` ∈ `yes|partial|no`；多归属上限：类型 ≤3、二级 ≤3、场景 ≤2。
 - 建议写一个一次性 `add_MMDD.py`：按文件映射（browser / infra / devtools / skills / mcp / agents / training / eval / models / media / rag / …）追加；写完立刻 `validate_data.py`。
 - 同步 `data/meta.json`：
   - 新 GitHub 条目：`{"repo": "...", "stars": 1234, "updated": "YYYY-MM-DD", "license": "MIT"}`，必须是当轮抓到的真实值；
@@ -133,7 +135,7 @@ BASE_PATH=/awesome-ai SITE_URL=https://lawson2019.github.io python3 scripts/buil
 ## 7. 线上核对
 
 - `curl -s https://lawson2019.github.io/awesome-ai/data/entries.json`：`version` = 新版本、`count` = 新总数、`generated_at` = 当天；当天新增的 id 全部在列。`entries-lite.json` 同步一致。
-- `https://lawson2019.github.io/awesome-ai/about/`：`1,773 summaries` / `1773 条` / `当前 1773` 等四处计数与 `sync_docs.py` 一致。
+- `https://lawson2019.github.io/awesome-ai/about/`：about 页条目数与 `sync_docs.py` / `data/meta.json` 一致。
 - 抽查几条新条目详情页 `entry/<id>/` 200；Pages CDN 偶发 503 / 超时，重试 2–3 次再判定。
 - `git ls-remote https://github.com/lawson2019/awesome-ai.git refs/heads/gh-pages` 的最新提交应为 `deploy: <SHA>`；`main` 最新提交若是 `chore: 每日 star 快照 [skip ci]`，其 `data/meta.json` 的 `count` 应与线上一致。
 - 线上核对通过后再给用户发日报（新增清单 + 调整 + 计数 + 构建 / 部署 / 线上结果）。

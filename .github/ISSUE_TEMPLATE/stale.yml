@@ -18,7 +18,7 @@ body:
         - 已归档 / 停止维护
         - star / 许可 / 最后提交 不对
         - 分类放错了
-        - 摘要或「已知的坑」不准确
+        - 项目介绍不准确
     validations:
       required: true
   - type: textarea

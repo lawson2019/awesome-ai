@@ -69,15 +69,8 @@ body:
   - type: textarea
     id: summary
     attributes:
-      label: summary（40–60 字，说清楚它是什么、解决什么具体问题；不要写「强大」「领先」这类形容词）
-      placeholder: 它能做什么、凭什么被收录，有什么适用边界。
-    validations:
-      required: true
-  - type: textarea
-    id: notes
-    attributes:
-      label: notes（已知的坑，必须具体、可核验：版本 / 功能名 / 平台限制 / 许可边界；不要写空话）
-      placeholder: 哪个版本有 bug、哪个功能要额外付费、哪个平台不支持、许可有什么商用限制。
+      label: summary（150–250 字客观项目介绍：定位、核心能力与使用场景；不要写「强大」「领先」这类形容词，也不要写避坑提示或局限清单）
+      placeholder: 它是什么、能做什么、适合什么场景；只写可核验的事实。
     validations:
       required: true
   - type: input

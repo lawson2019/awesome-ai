@@ -2,7 +2,7 @@
 {% from "_macros.html" import card, icon, scene_icon, ghmark %}
 
 {% block title %}awesome-ai · 中文优先的 AI 开源索引（{{ total }} 条）{% endblock %}
-{% block description %}中文优先的 AI 开源索引：{{ total }} 条，覆盖模型、Agent Harness / ADE / 编排架构、MCP 与 Skill、检索、推理、评测、生成媒体。每条标注 star、最后提交、许可与已知的坑，支持多分类归属。{% endblock %}
+{% block description %}中文优先的 AI 开源索引：{{ total }} 条，覆盖模型、Agent Harness / ADE / 编排架构、MCP 与 Skill、检索、推理、评测、生成媒体。每条标注 star、最后提交、许可与 150–250 字项目介绍，支持多分类归属。{% endblock %}
 
 {% block content %}
 <div class="wrap">
@@ -46,8 +46,8 @@
     <section class="hero">
       <p class="kicker" data-i18n="idx.kicker">AWESOME-AI · 选型索引</p>
       <h1><span class="zh-only">从「有哪些」<br>到<b class="hl">「该用哪个」</b></span><span class="en-only">From "what exists"<br>to <b class="hl">"what to use"</b></span></h1>
-      <p class="zh-only">按你要解决的问题找项目：能力、活跃度、许可、部署形态，还有别人踩过的坑。star 只是热度，不是可用性。</p>
-      <p class="en-only">Find projects by the problem you are solving: capability, maintenance, license and deployment, plus known pitfalls. Stars measure attention, not usability.</p>
+      <p class="zh-only">按你要解决的问题找项目：能力、活跃度、许可、部署形态，以及每一条 150–250 字的完整项目介绍。star 只是热度，不是可用性。</p>
+      <p class="en-only">Find projects by the problem you are solving: capability, maintenance, license and deployment, with a full 150–250 character editorial overview for every entry. Stars measure attention, not usability.</p>
       <div class="hero-meta">
         <div class="readout"><b>{{ total }}</b><span data-i18n="idx.readout.total">个项目</span></div>
         <div class="readout"><b>{{ type_counts.values()|sum }}</b><span data-i18n="idx.readout.types">类型归属</span></div>

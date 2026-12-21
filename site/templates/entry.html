@@ -75,10 +75,6 @@
           {% endfor %}
         </div>
 
-        {% if e.notes %}
-        <div class="note note-inline"><p><b data-i18n="entry.pitfalls">已知的坑：</b>{{ e.notes }}</p></div>
-        {% endif %}
-
         <div class="block">
           <h2 data-i18n="entry.tags">标签与归属</h2>
           <div class="tags">
@@ -192,7 +188,7 @@
           </div>
         </div>
         <p class="spec-note">
-          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；项目介绍为人工整理。</span>
           <span>{{ generated_at }}</span>
         </p>
       </aside>

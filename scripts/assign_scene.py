@@ -83,7 +83,7 @@ KEYWORDS = {
 def assign(e: dict) -> str:
     base, w = BASE.get((e.get("type"), e.get("sub")), ("工作与生活", 2))
     text = " ".join([e.get("name", ""), e.get("zh", "") or "", e.get("summary", "") or "",
-                     e.get("notes", "") or "", " ".join(e.get("tags", [])), e.get("sub", "")]).lower()
+                     " ".join(e.get("tags", [])), e.get("sub", "")]).lower()
     scores = defaultdict(int)
     scores[base] += w
     for scene, words in KEYWORDS.items():
