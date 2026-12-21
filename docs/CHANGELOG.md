@@ -1,3 +1,17 @@
+# 2026-12-21 · v0.17.15 · 面向 Agent 的静态检索接口（API + llms.txt）
+
+- **为什么做**：让外部 Agent / LLM 能快速从站点检索条目，而不是抓 HTML 或把 2.3 MB 的 `entries.json` 整个塞进上下文；所有接口仍是 GitHub Pages 上的静态 JSON，带 CORS `*`，零后端、无需 Key。
+- **新增产物**：
+  - `dist/llms.txt`：给 LLM / Agent 的端点目录、推荐检索流程、全部分类 / 场景链接、字段口径与限制。
+  - `dist/api/index.json`：机器目录（约 14 KB），含版本 / 日期 / 计数、端点模板、字段说明（`field_notes`）、搜索索引字段、8 类型（含 43 二级的 slug、计数、分片 URL）与 7 场景。
+  - `dist/api/search-index.json`：精简全量检索索引（`id/name/zh/repo/type/sub/scene/types/scenes/tags/summary/source/stars/likes/downloads/updated/lic_norm/lic_cat/host/doclang/fresh/hist_ref`），默认按星数 / likes 降序；不含 `notes`，候选确认后再取单条详情。
+  - `dist/api/by-type/<slug>.json`（8 个）、`dist/api/by-sub/<type_slug>/<sub_slug>.json`（43 个）、`dist/api/by-scene/<slug>.json`（7 个）：分类 / 场景分片，使用 `entries-lite` 字段（含 `notes`）。
+  - `dist/api/entries/<id>.json`（1840 个）：单条完整详情（含 `notes`、`license`、`repo_url`、`alts` 等）。
+- **检索流程（写入 `llms.txt` 与 `api/index.json`）**：先读 `llms.txt` 或 `api/index.json` → 按分类拉分片，或拉一次 `search-index.json` 本地匹配 → 对 3–8 条候选调用 `api/entries/{id}.json`；避免把 `data/entries.json` 直接灌进上下文。
+- **分类与数据**：无条目增删、无分类调整、无 `scripts/taxonomy.py` 变更；仍为 1840 条 / 8 类型 / 43 二级 / 7 场景；分类分片按归属计数（与站点筛选、统计同口径），一条多归属条目可出现在多个分片。
+- **文档与版本**：`scripts/build.py` 的 `APP_VERSION` 0.17.14 → 0.17.15，并新增 slug 校验（类型 / 二级 / 场景必须与 `taxonomy.py` 完全一致、slug 不重复）与分片计数断言；`README.md`、`site/templates/about.html` 增加 Agent 接口入口说明；`/data/entries.json` 与 `/data/entries-lite.json` 继续保留兼容。
+- **数据产物**：构建 `built 1840 entries -> dist/ (3758 files)`；新增 `llms.txt`、`api/index.json`、`api/search-index.json`、8 个类型分片、43 个二级分片、7 个场景分片与 1840 个单条详情文件；`validate_data.py`、`sync_docs.py --check` 通过。
+
 # 2026-12-21 · v0.17.14 · 每日收录（1818 → 1840）
 
 - **新增 22 条**：GitHub 12 条、HF 开放权重 10 条。GitHub：DwarfStar（推理与训练 / 推理引擎）、Project Maya（推理与训练 / 推理引擎）、GNM（生成媒体 / 3D 与数字人）、Cinetic Studio（工具与协议 / Skill，次归生成媒体 / 代码生成视频）、Blender Agent Skills（工具与协议 / Skill，次归生成媒体 / 3D 与数字人）、Anarlog（Agent / 个人助理）、OpenHack（评测与观测 / 安全与红队）、Claude-Red（工具与协议 / Skill，次归评测与观测 / 安全与红队）、Anatomy（工具与协议 / Skill，次归生成媒体 / 图像生成）、OpenAI Math（评测与观测 / 评测基准）、Gemini DemoLab（工具与协议 / Skill，次归场景编程开发）、earshot（工具与协议 / Skill，次归生成媒体 / 语音音频）。HF：GLM-5.3（模型 / LLM）、Qwen3.6-35B-A3B（模型 / 多模态模型）、Qwen3-Coder-Next（模型 / LLM）、Nemotron-Labs Cascade-3-30B-A3B（模型 / LLM）、GLM-OCR（模型 / 多模态模型）、LocateAnything-3B（模型 / 多模态模型）、VibeVoice-1.5B（生成媒体 / 语音音频）、BGE-small-en-v1.5（模型 / 嵌入与重排）、ms-marco-MiniLM-L6-v2（模型 / 嵌入与重排）、multilingual-e5-large（模型 / 嵌入与重排）。

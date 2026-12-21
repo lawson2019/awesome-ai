@@ -114,10 +114,21 @@
 - **项目 Logo**：构建时抓仓库所属账号的 GitHub 头像，抓不到回落 GitHub 图标。
 - **模型权重入口**：开源模型条目直挂 Hugging Face / ModelScope，点开就能下载。
 - **详情页**：SPEC 表（star / 7 日 / 30 日 / 最后提交 / 许可 / 类型 / 二级 / 部署 / 文档 / 仓库）、已知的坑、同类替代。
-- **开放数据**：全量条目导出为 [`/data/entries.json`](https://lawson2019.github.io/awesome-ai/data/entries.json)，精简字段版为 `/data/entries-lite.json`，CC0-1.0 释出。
+- **开放数据**：全量条目导出为 [`/data/entries.json`](https://lawson2019.github.io/awesome-ai/data/entries.json)，精简字段版为 `/data/entries-lite.json`，CC0-1.0 释出；另有一组面向外部 Agent 的静态检索接口（见下节）。
 - **像素风 UI**：Fusion Pixel 12px 字体（SIL OFL 1.1），32px 网格、硬阴影、CRT 扫描线、零圆角。
 
 > 站点目前不提供账号体系、评分、收藏、站内评论与真实访问量统计；也不做付费收录。
+
+## 给外部 Agent 的检索入口（静态 API）
+
+站点每次构建时自动生成一组只读 JSON 接口，全部托管在 GitHub Pages、带 `Access-Control-Allow-Origin: *`、无需 API Key，适合外部 Agent / LLM 用 1–3 次小请求完成检索：
+
+- **先读 [`/llms.txt`](https://lawson2019.github.io/awesome-ai/llms.txt)**：给 LLM / Agent 的端点目录、推荐检索流程、分类 slug 与字段口径。
+- **机器目录 [`/api/index.json`](https://lawson2019.github.io/awesome-ai/api/index.json)**：约 14 KB，含 8 类型 / 43 二级 / 7 场景的 slug、计数、端点模板与字段定义。
+- **轻量搜索索引 `/api/search-index.json`**：全量条目（摘要、标签、分类、指标、许可），下载一次后本地过滤；适合关键词 + 条件筛选。
+- **分类 / 场景分片**：`/api/by-type/{slug}.json`、`/api/by-sub/{type_slug}/{sub_slug}.json`、`/api/by-scene/{slug}.json`，按需拉取小分片，不必加载整库。
+- **单条详情 `/api/entries/{id}.json`**：完整 `notes`、`license`、指标与仓库链接。
+- **兼容保留**：全量 `/data/entries.json` 与 `/data/entries-lite.json` 不删除；静态接口没有服务端 `?q=` 查询/分页，关键词检索需拉索引后本地过滤。
 
 ## 本地跑
 

@@ -37,8 +37,112 @@ SITE_URL = os.environ.get("SITE_URL", "https://example.github.io").rstrip("/")
 
 HIGH_STAR = 10000
 TOP_N = 30
-APP_VERSION = "0.17.14"
+APP_VERSION = "0.17.15"
 FEED_N = 30
+API_SCHEMA_VERSION = 1
+
+# 面向外部 Agent 的静态检索接口使用稳定 ASCII slug，不直接暴露中文路径。
+TYPE_SLUGS = {
+    "模型": "models",
+    "Agent": "agents",
+    "工具与协议": "tools",
+    "检索与知识": "rag",
+    "推理与训练": "inference",
+    "评测与观测": "eval",
+    "生成媒体": "media",
+    "清单": "lists",
+}
+
+SUB_SLUGS = {
+    ("模型", "LLM"): "llm",
+    ("模型", "多模态模型"): "multimodal",
+    ("模型", "语音识别"): "speech-recognition",
+    ("模型", "嵌入与重排"): "embedding-rerank",
+    ("模型", "端侧小模型"): "on-device-models",
+    ("Agent", "编排架构"): "orchestration",
+    ("Agent", "Agent Harness"): "agent-harness",
+    ("Agent", "ADE / 工作台"): "ade-workbench",
+    ("Agent", "多智能体"): "multi-agent",
+    ("Agent", "个人助理"): "personal-assistant",
+    ("Agent", "编码与开发 Agent"): "coding-agent",
+    ("Agent", "移动端 Agent"): "mobile-agent",
+    ("Agent", "垂直与办公 Agent"): "vertical-office",
+    ("Agent", "记忆"): "memory",
+    ("工具与协议", "MCP 服务"): "mcp-servers",
+    ("工具与协议", "MCP 开发与生态"): "mcp-dev",
+    ("工具与协议", "Skill"): "skills",
+    ("工具与协议", "交互协议"): "interaction-protocols",
+    ("工具与协议", "爬虫与采集"): "crawling",
+    ("工具与协议", "浏览器操作"): "browser-automation",
+    ("工具与协议", "电脑操作"): "computer-use",
+    ("检索与知识", "RAG 框架"): "rag-frameworks",
+    ("检索与知识", "文档解析"): "doc-parsing",
+    ("检索与知识", "向量库"): "vector-db",
+    ("检索与知识", "GraphRAG"): "graphrag",
+    ("推理与训练", "推理引擎"): "inference-engines",
+    ("推理与训练", "推理服务与部署"): "serving-deploy",
+    ("推理与训练", "API 网关与路由"): "api-gateway",
+    ("推理与训练", "端侧推理"): "on-device-inference",
+    ("推理与训练", "微调与对齐"): "fine-tuning",
+    ("推理与训练", "分布式与数据"): "distributed-data",
+    ("评测与观测", "评测基准"): "benchmarks",
+    ("评测与观测", "评测框架"): "eval-frameworks",
+    ("评测与观测", "安全与红队"): "security-red-team",
+    ("评测与观测", "可观测与追踪"): "observability",
+    ("生成媒体", "图像生成"): "image",
+    ("生成媒体", "视频生成"): "video",
+    ("生成媒体", "代码生成视频"): "code-to-video",
+    ("生成媒体", "语音音频"): "speech-audio",
+    ("生成媒体", "3D 与数字人"): "3d-avatars",
+    ("清单", "综合清单"): "general-lists",
+    ("清单", "垂直清单"): "niche-lists",
+    ("清单", "中文与路线"): "chinese-roadmaps",
+}
+
+SCENE_SLUGS = {
+    "编程开发": "coding",
+    "工作与生活": "work-life",
+    "研究与分析": "research",
+    "内容创作": "content",
+    "学习与教学": "learning",
+    "数据与自动化": "data-automation",
+    "模型与部署": "model-deploy",
+}
+
+FIELD_NOTES = {
+    "id": "稳定条目标识，用于 /api/entries/{id}.json 与详情页 URL",
+    "name": "项目名称",
+    "zh": "中文名或中文定位",
+    "repo": "GitHub owner/repo，或 Hugging Face repo id",
+    "type": "主类型",
+    "sub": "主二级分类",
+    "scene": "主使用场景",
+    "types": "全部类型归属（主类型在首位，可能多归属）",
+    "subs": "全部二级归属，[{type, sub}]，主二级在首位",
+    "scenes": "全部场景归属（主场景在首位）",
+    "tags": "人工标签数组",
+    "summary": "中文摘要",
+    "notes": "人工撰写的「已知的坑」与限制",
+    "host": "可自托管程度：yes / partial / no",
+    "doclang": "文档语言：英文 / 中文 / 双语",
+    "source": "github 或 hf",
+    "stars": "GitHub star 快照；HF 条目为 null",
+    "likes": "Hugging Face likes 快照；GitHub 条目为 null",
+    "downloads": "Hugging Face downloads 快照；GitHub 条目为 null",
+    "updated": "最后提交或权重更新日期 YYYY-MM-DD",
+    "license": "原始许可标识（接口原样保留）",
+    "lic_norm": "归一后的许可简称",
+    "lic_cat": "许可选型分类：permissive / copyleft / nc / unknown",
+    "fresh": "最后更新距今不超过 30 天",
+    "hist_ref": "超过一年未更新或已归档，仅作历史参考",
+    "alt": "同类替代项目 repo 列表（库内已有条目）",
+}
+
+SEARCH_INDEX_FIELDS = [
+    "id", "name", "zh", "repo", "type", "sub", "scene", "types", "scenes",
+    "tags", "summary", "source", "stars", "likes", "downloads",
+    "updated", "lic_norm", "lic_cat", "host", "doclang", "fresh", "hist_ref",
+]
 
 
 def lic_label(v) -> str:
@@ -310,6 +414,299 @@ def cohort_metrics(rows: list[dict]) -> dict[str, dict]:
     return out
 
 
+def build_agent_api(api, lite, rows, type_counts, sub_counts, scene_counts, generated, repo, compact) -> dict:
+    """生成面向外部 Agent 的只读静态检索接口（/api/* 与 /llms.txt）。
+
+    设计目标：外部 Agent 用 1–3 次小请求完成「按分类找 / 关键词找 / 看详情」，
+    不需要整站 HTML，也不默认把 2 MB+ 的全量 entries.json 塞进上下文。
+    """
+    base_url = f"{SITE_URL}{BASE}"
+    total = len(api)
+
+    def url(path: str) -> str:
+        return f"{base_url}/{path.lstrip('/')}"
+
+    def need_slug(mapping, key, label):
+        slug = mapping.get(key)
+        if not slug:
+            raise SystemExit(f"missing API slug for {label}: {key!r}")
+        return slug
+
+    for label, mapping in (("type", TYPE_SLUGS), ("sub", SUB_SLUGS), ("scene", SCENE_SLUGS)):
+        values = list(mapping.values())
+        if len(set(values)) != len(values):
+            raise SystemExit(f"duplicate API {label} slugs")
+
+    if set(TYPE_SLUGS) != set(TYPES):
+        raise SystemExit("TYPE_SLUGS must cover exactly scripts/taxonomy.TYPES")
+    expected_subs = {(t, s) for t in TYPES for s in SUBS[t]}
+    if set(SUB_SLUGS) != expected_subs:
+        raise SystemExit("SUB_SLUGS must cover exactly scripts/taxonomy.SUBS")
+    if set(SCENE_SLUGS) != set(SCENES):
+        raise SystemExit("SCENE_SLUGS must cover exactly scripts/taxonomy.SCENES")
+
+    api_dir = DIST / "api"
+    entries_dir = api_dir / "entries"
+    entries_dir.mkdir(parents=True, exist_ok=True)
+
+    for entry in api:
+        eid = entry["id"]
+        if not eid or "/" in eid or "\\" in eid or eid in {".", ".."}:
+            raise SystemExit(f"unsafe entry id for API: {eid!r}")
+        (entries_dir / f"{eid}.json").write_text(
+            compact({"version": APP_VERSION, "generated_at": generated, "entry": entry}),
+            encoding="utf-8",
+        )
+
+    row_by_id = {r["id"]: r for r in rows}
+    search_entries = []
+    for e in lite:
+        r = row_by_id[e["id"]]
+        search_entries.append({
+            "id": e["id"],
+            "name": e["name"],
+            "zh": e.get("zh", ""),
+            "repo": e["repo"],
+            "type": e["type"],
+            "sub": e["sub"],
+            "scene": e["scene"],
+            "types": e["types"],
+            "scenes": e["scenes"],
+            "tags": e.get("tags", []),
+            "summary": e.get("summary", ""),
+            "source": r["source"],
+            "stars": r.get("stars"),
+            "likes": r.get("likes"),
+            "downloads": r.get("downloads"),
+            "updated": r.get("updated"),
+            "lic_norm": r.get("lic_norm"),
+            "lic_cat": r.get("lic_cat"),
+            "host": r.get("host"),
+            "doclang": r.get("doclang"),
+            "fresh": r.get("fresh"),
+            "hist_ref": r.get("hist_ref"),
+        })
+    (api_dir / "search-index.json").write_text(
+        compact({
+            "version": APP_VERSION,
+            "generated_at": generated,
+            "count": total,
+            "fields": SEARCH_INDEX_FIELDS,
+            "sort": "default order: GitHub stars / Hugging Face likes descending",
+            "entries": search_entries,
+        }),
+        encoding="utf-8",
+    )
+
+    type_items = []
+    for t in TYPES:
+        t_slug = need_slug(TYPE_SLUGS, t, "type")
+        t_entries = [e for e in lite if t in e["types"]]
+        if len(t_entries) != type_counts[t]:
+            raise SystemExit(f"API type count mismatch for {t}: {len(t_entries)} != {type_counts[t]}")
+        (api_dir / "by-type").mkdir(parents=True, exist_ok=True)
+        (api_dir / "by-type" / f"{t_slug}.json").write_text(
+            compact({
+                "version": APP_VERSION,
+                "generated_at": generated,
+                "count": len(t_entries),
+                "filter": {"type": {"name": t, "slug": t_slug, "en": EN_TYPE[t]}},
+                "entries": t_entries,
+            }),
+            encoding="utf-8",
+        )
+
+        subs_info = []
+        for s in SUBS[t]:
+            s_slug = need_slug(SUB_SLUGS, (t, s), "sub")
+            s_entries = [
+                e for e in lite
+                if any(x["type"] == t and x["sub"] == s for x in e["subs"])
+            ]
+            if len(s_entries) != sub_counts[t][s]:
+                raise SystemExit(f"API sub count mismatch for {t}/{s}: {len(s_entries)} != {sub_counts[t][s]}")
+            sub_dir = api_dir / "by-sub" / t_slug
+            sub_dir.mkdir(parents=True, exist_ok=True)
+            (sub_dir / f"{s_slug}.json").write_text(
+                compact({
+                    "version": APP_VERSION,
+                    "generated_at": generated,
+                    "count": len(s_entries),
+                    "filter": {
+                        "type": {"name": t, "slug": t_slug, "en": EN_TYPE[t]},
+                        "sub": {"name": s, "slug": s_slug, "en": EN_SUB[t][s]},
+                    },
+                    "entries": s_entries,
+                }),
+                encoding="utf-8",
+            )
+            subs_info.append({
+                "name": s,
+                "slug": s_slug,
+                "en": EN_SUB[t][s],
+                "count": len(s_entries),
+                "endpoint": url(f"api/by-sub/{t_slug}/{s_slug}.json"),
+            })
+
+        type_items.append({
+            "name": t,
+            "slug": t_slug,
+            "en": EN_TYPE[t],
+            "count": type_counts[t],
+            "endpoint": url(f"api/by-type/{t_slug}.json"),
+            "subs": subs_info,
+        })
+
+    scene_items = []
+    for s in SCENES:
+        s_slug = need_slug(SCENE_SLUGS, s, "scene")
+        s_entries = [e for e in lite if s in e["scenes"]]
+        if len(s_entries) != scene_counts[s]:
+            raise SystemExit(f"API scene count mismatch for {s}: {len(s_entries)} != {scene_counts[s]}")
+        (api_dir / "by-scene").mkdir(parents=True, exist_ok=True)
+        (api_dir / "by-scene" / f"{s_slug}.json").write_text(
+            compact({
+                "version": APP_VERSION,
+                "generated_at": generated,
+                "count": len(s_entries),
+                "filter": {"scene": {"name": s, "slug": s_slug, "en": EN_SCENE[s]}},
+                "entries": s_entries,
+            }),
+            encoding="utf-8",
+        )
+        scene_items.append({
+            "name": s,
+            "slug": s_slug,
+            "en": EN_SCENE[s],
+            "count": scene_counts[s],
+            "description": SCENE_DESC[s],
+            "endpoint": url(f"api/by-scene/{s_slug}.json"),
+        })
+
+    endpoints = {
+        "llms_txt": url("llms.txt"),
+        "catalog": url("api/index.json"),
+        "search_index": url("api/search-index.json"),
+        "entry": url("api/entries/{id}.json"),
+        "by_type": url("api/by-type/{type_slug}.json"),
+        "by_sub": url("api/by-sub/{type_slug}/{sub_slug}.json"),
+        "by_scene": url("api/by-scene/{scene_slug}.json"),
+        "entries_full": url("data/entries.json"),
+        "entries_lite": url("data/entries-lite.json"),
+    }
+    sub_total = sum(len(v) for v in SUBS.values())
+    api_index = {
+        "name": "awesome-ai",
+        "description": "中文优先的 AI 开源选型索引：每条带中文摘要、已知的坑与每日指标快照。",
+        "schema_version": API_SCHEMA_VERSION,
+        "version": APP_VERSION,
+        "generated_at": generated,
+        "count": total,
+        "site_url": f"{base_url}/",
+        "repo_url": f"https://github.com/{repo}",
+        "data_license": "CC0-1.0",
+        "cors": "*",
+        "auth": "none",
+        "endpoints": endpoints,
+        "recommended_flow": [
+            "1. Read this catalog or /llms.txt once.",
+            "2. Browse by category with /api/by-type|by-sub|by-scene shards, OR fetch /api/search-index.json once and filter locally for keyword queries.",
+            "3. Fetch /api/entries/{id}.json only for shortlisted candidates; avoid loading data/entries.json into context unless doing bulk offline analysis.",
+        ],
+        "search_index": {
+            "endpoint": endpoints["search_index"],
+            "count": total,
+            "fields": SEARCH_INDEX_FIELDS,
+            "sort": "GitHub stars / Hugging Face likes descending (default order)",
+            "note": "No server-side ?q= parameter: download once and filter locally. This index carries summary/tags for recall; fetch /api/entries/{id}.json for full notes, license and links.",
+        },
+        "field_notes": FIELD_NOTES,
+        "type_count": len(TYPES),
+        "sub_count": sub_total,
+        "scene_count": len(SCENES),
+        "membership_note": "types/subs/scenes may have multiple memberships; shard counts count memberships, while count is the number of deduplicated entries.",
+        "types": type_items,
+        "scenes": scene_items,
+        "update_policy": "收录每日 09:00（Asia/Shanghai）更新；指标为每日抓取快照，不是实时值。",
+        "caveats": [
+            "指标是抓取快照，不应作为实时 star / likes / downloads 数据源。",
+            "lic_norm 只是归一简称，选型前仍需核对原文许可；lic_cat 是粗分类，不构成法律意见。",
+            "notes 是中文人工提示，包含已知限制与坑。",
+            "GitHub Pages CDN 缓存约 10 分钟，偶发 503 可重试 2–3 次。",
+        ],
+    }
+    (api_dir / "index.json").write_text(compact(api_index), encoding="utf-8")
+
+    lines = [
+        "# awesome-ai",
+        "",
+        f"> 中文优先的 AI 开源选型索引：每条带中文摘要与「已知的坑」。当前 {total} 条 / "
+        f"{len(TYPES)} 类型 / {sub_total} 二级 / {len(SCENES)} 场景；版本 v{APP_VERSION}，数据日期 {generated}。",
+        "",
+        f"站点：{base_url}/ · 仓库：https://github.com/{repo} · 数据许可：CC0-1.0",
+        "",
+        "本文件给外部 Agent / LLM 使用。所有接口都是 GitHub Pages 上的静态 JSON，带 "
+        "`Access-Control-Allow-Origin: *`，无需 API Key；中文内容保留原文。",
+        "",
+        "## 推荐检索流程",
+        "",
+        f"1. 先读机器目录 [{endpoints['catalog']}]({endpoints['catalog']})（很小）：包含全部分类 slug、计数、字段说明、端点模板。",
+        "2. 按分类或场景浏览：直接拉对应分片，例如 "
+        "`api/by-type/{type_slug}.json`、`api/by-sub/{type_slug}/{sub_slug}.json`、`api/by-scene/{scene_slug}.json`。",
+        f"3. 自由关键词检索：拉一次 [{endpoints['search_index']}]({endpoints['search_index']})（精简索引，含 name / zh / repo / tags / summary / 指标），在本地匹配并过滤；不要为单次查询拉全量 entries.json。",
+        "4. 对 3–8 条候选调用 `api/entries/{id}.json` 取完整字段（notes / license / 指标），再给出推荐或引用。",
+        "5. 仅做整库离线分析时才拉 `data/entries-lite.json` 或 `data/entries.json`。",
+        "",
+        "## 端点",
+        "",
+        "| 用途 | URL | 说明 |",
+        "| --- | --- | --- |",
+        f"| 机器目录 | {endpoints['catalog']} | 分类 slug、计数、字段说明、端点模板 |",
+        f"| 轻量搜索索引 | {endpoints['search_index']} | 全量条目，供一次下载后本地过滤 |",
+        "| 单条详情 | `api/entries/{id}.json` | 完整 notes、许可、指标、链接 |",
+        "| 类型分片 | `api/by-type/{type_slug}.json` | 该类型全部条目（精简字段） |",
+        "| 二级分片 | `api/by-sub/{type_slug}/{sub_slug}.json` | 该二级全部条目（精简字段） |",
+        "| 场景分片 | `api/by-scene/{scene_slug}.json` | 该场景全部条目（精简字段） |",
+        f"| 全量精简数据 | {endpoints['entries_lite']} | 兼容旧接口 |",
+        f"| 全量完整数据 | {endpoints['entries_full']} | 最大，按需使用 |",
+        "",
+        f"## 分类（{len(TYPES)} 类型 / {sub_total} 二级）",
+        "",
+    ]
+    for t in type_items:
+        lines.append(f"### {t['name']} / {t['en']}（{t['count']} 条）")
+        lines.append("")
+        lines.append(f"- 全部：[{t['endpoint']}]({t['endpoint']})")
+        sub_links = " · ".join(f"[{s['name']}]({s['endpoint']}) ({s['count']})" for s in t["subs"])
+        lines.append(f"- 二级：{sub_links}")
+        lines.append("")
+    lines.append(f"## 使用场景（{len(SCENES)}）")
+    lines.append("")
+    for s in scene_items:
+        lines.append(f"- [{s['name']}]({s['endpoint']})（{s['count']} 条）：{s['description']}")
+    lines += [
+        "",
+        "## 字段与口径",
+        "",
+        "- 完整字段及含义见 `api/index.json` 的 `field_notes`；搜索索引字段见 `search_index.fields`。",
+        "- `type/sub/scene` 是主分类，`types/subs/scenes` 是全部归属（含主分类，可多归属）；分片按归属计数，"
+        "所以分类计数之和可大于条目总数，`count` 仍是去重条目数。",
+        "- `stars`（GitHub）与 `likes/downloads`（Hugging Face）互斥，另一侧为 null；`source` 标明来源。",
+        "- `notes` 是人工写的已知限制；`lic_cat` 只把许可粗分为 permissive / copyleft / nc / unknown，"
+        "选型前仍需读 `license` / 项目原文。",
+        "",
+        "## 限制",
+        "",
+        "- 静态接口没有服务端 `?q=` 查询或分页；请下载 `search-index.json` 后本地筛选，或直接拉分类分片。",
+        "- 指标为每日快照，不是实时值；`hist_ref=true` 表示超过一年未更新或已归档，仅作历史参考。",
+        "- GitHub Pages CDN 缓存约 10 分钟，偶发 503 时重试 2–3 次即可。",
+        "- 避免把 `data/entries.json` 直接灌进上下文；优先「catalog → 分片或搜索索引 → 单条详情」。",
+        "",
+    ]
+    (DIST / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+    return api_index
+
+
 def main() -> int:
     rows, meta, generated, snaps = load()
     if not rows:
@@ -481,6 +878,12 @@ def main() -> int:
         compact({"version": APP_VERSION, "generated_at": generated, "count": total,
                  "entries": lite}),
         encoding="utf-8",
+    )
+
+    build_agent_api(
+        api=api, lite=lite, rows=rows, type_counts=type_counts,
+        sub_counts=sub_counts, scene_counts=scene_counts,
+        generated=generated, repo=repo, compact=compact,
     )
 
     # RSS 2.0：按最后更新时间取最近 FEED_N 条；pubDate 只用真实 updated，不虚构。
