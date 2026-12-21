@@ -1,3 +1,26 @@
+# 2026-12-22 · v0.18.0 · 前端 UI/UX 实测改版
+
+- **实测方式**：以真人浏览器节奏逐页走查线上 v0.17.16（1920×993 桌面 + 390px 窄屏 CDP 模拟），覆盖首页 hero / 统计条 / 搜索 / 类型·二级·场景·硬指标筛选 / 排序 / 渐进加载 / 空态 / 清除筛选 / 回到顶部、3 条不同类型详情页（GitHub Agent、HF 评测基准、生成媒体）、`/stats/`、`/about/`、404、深浅色与中英切换；截图存 `docs/ui-audit-1222-*.png`。走查全程无控制台报错、无 404 静态资源。
+- **问题清单（按优先级）**：
+  - **P0-1 空态 / 筛选后残留对比按钮裸露**：`update()` 只隐藏 `.card` 锚点，`.card-wrap` 内的 `.cmp-toggle` 兄弟节点未隐藏，实测 230 个「＋」按钮漂浮在空列表区（证据 `ui-audit-1222-empty.png`）。
+  - **P0-2 卡片长摘要无截断**：v0.17.16 起卡片展示完整 150–250 字摘要，`.summary` 未做行数收敛，实测卡片高 314–376px（均值 320px），三列下列表冗长、扫读效率低（证据 `ui-audit-1222-home.png`）。
+  - **P1-1 桌面 hero 右侧 320px 死区**：`.hero` 保留 `padding-right:320px` 与未使用的 `.hero-art` 规则，模板并无对应元素，右侧留白浪费。
+  - **P1-2 非目录页头部搜索失效**：`/about/`、`/stats/`、404、详情页输入头部搜索框无反应（URL 不变），而 404 文案引导「点上面的搜索框」，自相矛盾。
+  - **P1-3 详情页主 CTA 重复**：主区 `.entry-cta` 与侧栏 `.spec-actions` 各渲染一个相同的「打开仓库 / 模型卡」主按钮（证据 `ui-audit-1222-entry-langgraph.png`、`ui-audit-1222-entry-mmlu.png`）。
+  - **P2-1** CSS 选择器笔误 `.chip on,.chip.on`（`.chip on` 为非法选择器，属脏规则）。
+  - **P2-2** CRT 扫描线覆层常开，`prefers-reduced-motion` 下未关闭。
+  - **P2-3** 移动端侧栏类型列表与筛选抽屉重复提供类型入口（记录在案，本轮未改）。
+- **落地改动**：
+  1. **修复空态残留按钮**：`assets/app.js` 渲染更新时，不可见条目隐藏整个 `.card-wrap`（含对比开关），重新可见时复位；SSR 与 JS 动态卡片走同一套逻辑。
+  2. **卡片摘要 5 行收敛**：`assets/style.css` `.card .summary` 加 `-webkit-line-clamp:5` 与溢出隐藏，列表卡片高度更整齐、首屏可见更多条目；完整 150–250 字摘要仍在详情页 `.dsum` 完整展示。
+  3. **移除 hero 死区**：删除 `.hero` 的 `padding-right:320px / min-height:150px` 与未使用的 `.hero-art` 规则及媒体查询残留，hero 占满内容宽度。
+  4. **非目录页搜索可跳转**：`assets/app.js` 为无网格页面的头部搜索框绑定回车，跳转 `/?q=<词>`，404 引导成立。
+  5. **详情页 CTA 去重**：`site/templates/entry.html` 侧栏不再重复渲染主「打开仓库 / 模型卡」按钮，仅保留「模型 · 无权重入口」时的 HF 搜索辅助链接；主入口以主区 `.entry-cta` 为准。
+  6. **可访问性与打磨**：修复 `.chip.on` 选择器笔误；`prefers-reduced-motion` 下关闭 CRT 覆层；筛选计数徽标在有激活条件时点亮（`.on` 态）；既有焦点环、`aria-pressed`、`aria-live` 逻辑保留。对比度复核：深色 dim 5.9:1、浅色 dim 6.6:1，均过 WCAG AA（4.5:1）。
+- **影响文件**：`assets/app.js`、`assets/style.css`、`site/templates/entry.html`、`scripts/build.py`（版本号）、`docs/CHANGELOG.md`；未改任何 `data/*.json`、`scripts/taxonomy.py`、`/api/*`、`entries.json` / `entries-lite.json` 字段口径。
+- **数据口径不变**：仍为 1840 条 / 8 类型 / 43 二级 / 7 场景；v15 的 Harness / ADE / 编排架构三分与 v15.2 默认星数排序保持不变；无条目增删、无分类调整。
+- **校验与产物**：`validate_data.py`、`sync_docs.py --check`、`BASE_PATH=/awesome-ai SITE_URL=https://lawson2019.github.io python3 scripts/build.py` 均通过；`entries.json` / `entries-lite.json` 的 version 0.18.0、count 1840、generated_at 2026-12-22（构建输出见下条日报）。
+
 # 2026-12-22 · v0.17.16 · 全站移除「已知的坑」，全量扩写 1840 条项目介绍
 
 - **为什么做**：原 `notes` 只写限制与槽点，信息面偏窄；改为每条 150–250 字客观项目介绍，讲清定位、核心能力与使用场景，许可、部署形态、文档语言等硬信息继续留在规格字段。
