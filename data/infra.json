@@ -3023,5 +3023,50 @@
    "michaelfeil/infinity"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "ds4",
+  "name": "DwarfStar",
+  "zh": "DeepSeek 本地推理引擎",
+  "repo": "antirez/ds4",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "antirez 打造的 DwarfStar 原生推理引擎，面向 DeepSeek V4 Flash/PRO、GLM 5.x、Qwen3.8/4 等模型，支持 Metal、CUDA、ROCm 与 SSD streaming。",
+  "tags": [
+   "本地推理",
+   "DeepSeek",
+   "Metal",
+   "CUDA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是通用 GGUF runner，必须使用项目生成的 GGUF 权重；当前仍快速迭代、beta 质量；Metal 是主目标，大模型依赖 64/96GB+ 内存或 NVMe SSD streaming，CUDA 以 DGX Spark 为主。",
+  "alt": [
+   "ggml-org/llama.cpp"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "project-maya",
+  "name": "Project Maya",
+  "zh": "超大 MoE 消费级本地推理",
+  "repo": "mw00/project-maya",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "把超大 MoE 的专家权重按热度分置 GPU、RAM 与 NVMe 的本地推理引擎，覆盖 GLM-5.3、DeepSeek-V4.1、MiniMax-M3.1 等模型。",
+  "tags": [
+   "本地推理",
+   "MoE",
+   "NVMe",
+   "GGUF"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "模型文件常达 75–470GB，需要高速 NVMe 与至少 32GB 内存；8GB 显卡仅适用于部分 Maya-XS 配置，推荐 NVIDIA cc7.0+ 或受支持 AMD GPU；Windows 支持但 WSL2 仅限 Intel Arc 例外；模型权重遵循各自上游许可。",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "scene": "模型与部署"
  }
 ]

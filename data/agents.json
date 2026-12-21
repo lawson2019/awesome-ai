@@ -5249,5 +5249,24 @@
    "mem0ai/mem0"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "anarlog",
+  "name": "Anarlog",
+  "zh": "本地优先 AI 会议记事本",
+  "repo": "fastrepl/anarlog",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "基于 GPUI 的本地优先 AI 会议记事本，支持实时转写、会议纪要与对话，数据存在本地 SQLite，可选本地模型或自带 API Key。",
+  "tags": [
+   "会议",
+   "语音转写",
+   "本地优先",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "macOS 15+ 为主支持，Windows/Linux 仍是 Beta；实时本地转写依赖 Apple Silicon，其他平台需选 Whisper 或外部服务；Pro 云同步默认开启，可手动关闭；共享笔记/文件夹会发送摘要与文本；MIT。",
+  "scene": "工作与生活"
  }
 ]

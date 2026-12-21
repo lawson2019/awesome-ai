@@ -1,7 +1,179 @@
 {
  "generated_at": "2026-12-21",
- "count": 1818,
+ "count": 1840,
  "repos": {
+  "antirez/ds4": {
+   "repo": "antirez/ds4",
+   "stars": 25048,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "mw00/project-maya": {
+   "repo": "mw00/project-maya",
+   "stars": 4323,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "google/GNM": {
+   "repo": "google/GNM",
+   "stars": 4245,
+   "updated": "2026-12-19",
+   "license": "Apache-2.0"
+  },
+  "Leonxlnx/cinetic": {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 6891,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "EL4CTEO/blender-skills": {
+   "repo": "EL4CTEO/blender-skills",
+   "stars": 6934,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "fastrepl/anarlog": {
+   "repo": "fastrepl/anarlog",
+   "stars": 11784,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "openhackai/OpenHack": {
+   "repo": "openhackai/OpenHack",
+   "stars": 2961,
+   "updated": "2026-12-20",
+   "license": "AGPL-3.0"
+  },
+  "SnailSploit/Claude-Red": {
+   "repo": "SnailSploit/Claude-Red",
+   "stars": 12967,
+   "updated": "2026-11-17",
+   "license": "MIT"
+  },
+  "wheresryan22/anatomy": {
+   "repo": "wheresryan22/anatomy",
+   "stars": 32079,
+   "updated": "2026-10-18",
+   "license": "MIT"
+  },
+  "openai/math": {
+   "repo": "openai/math",
+   "stars": 21802,
+   "updated": "2026-12-20",
+   "license": "Apache-2.0"
+  },
+  "google-gemini/demolab": {
+   "repo": "google-gemini/demolab",
+   "stars": 8143,
+   "updated": "2026-12-08",
+   "license": "Apache-2.0"
+  },
+  "Leonxlnx/earshot": {
+   "repo": "Leonxlnx/earshot",
+   "stars": 7563,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "zai-org/GLM-5.3": {
+   "repo": "zai-org/GLM-5.3",
+   "source": "hf",
+   "kind": "text-generation",
+   "likes": 2653,
+   "downloads": 655534,
+   "updated": "2026-10-14",
+   "license": "other",
+   "error": null
+  },
+  "Qwen/Qwen3.6-35B-A3B": {
+   "repo": "Qwen/Qwen3.6-35B-A3B",
+   "source": "hf",
+   "kind": "image-text-to-text",
+   "likes": 3263,
+   "downloads": 3214229,
+   "updated": "2026-11-07",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "Qwen/Qwen3-Coder-Next": {
+   "repo": "Qwen/Qwen3-Coder-Next",
+   "source": "hf",
+   "kind": "text-generation",
+   "likes": 1772,
+   "downloads": 371624,
+   "updated": "2026-02-03",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+   "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "source": "hf",
+   "kind": "text-generation",
+   "likes": 449,
+   "downloads": 4868,
+   "updated": "2026-12-19",
+   "license": "other",
+   "error": null
+  },
+  "zai-org/GLM-OCR": {
+   "repo": "zai-org/GLM-OCR",
+   "source": "hf",
+   "kind": "image-to-text",
+   "likes": 2254,
+   "downloads": 2107389,
+   "updated": "2026-09-11",
+   "license": "mit",
+   "error": null
+  },
+  "nvidia/LocateAnything-3B": {
+   "repo": "nvidia/LocateAnything-3B",
+   "source": "hf",
+   "kind": "image-text-to-text",
+   "likes": 3220,
+   "downloads": 15558,
+   "updated": "2026-06-12",
+   "license": "other",
+   "error": null
+  },
+  "microsoft/VibeVoice-1.5B": {
+   "repo": "microsoft/VibeVoice-1.5B",
+   "source": "hf",
+   "kind": "text-to-speech",
+   "likes": 2524,
+   "downloads": 48463,
+   "updated": "2026-01-22",
+   "license": "mit",
+   "error": null
+  },
+  "BAAI/bge-small-en-v1.5": {
+   "repo": "BAAI/bge-small-en-v1.5",
+   "source": "hf",
+   "kind": "feature-extraction",
+   "likes": 592,
+   "downloads": 37726172,
+   "updated": "2024-02-22",
+   "license": "mit",
+   "error": null
+  },
+  "cross-encoder/ms-marco-MiniLM-L6-v2": {
+   "repo": "cross-encoder/ms-marco-MiniLM-L6-v2",
+   "source": "hf",
+   "kind": "text-ranking",
+   "likes": 338,
+   "downloads": 48013715,
+   "updated": "2026-08-09",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "intfloat/multilingual-e5-large": {
+   "repo": "intfloat/multilingual-e5-large",
+   "source": "hf",
+   "kind": "feature-extraction",
+   "likes": 1271,
+   "downloads": 7884591,
+   "updated": "2026-04-02",
+   "license": "mit",
+   "error": null
+  },
   "Qwen/Qwen3.8-27B": {
    "repo": "Qwen/Qwen3.8-27B",
    "source": "hf",

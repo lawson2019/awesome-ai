@@ -2763,5 +2763,194 @@
   "doclang": "英文",
   "notes": "需要 Node.js 22+ 及能加载 SKILL.md 的 Agent（Claude Code、Codex、Cursor 等）；完整流程通常跑数小时，/100x-mockup 约 15 分钟但跳过独立复核；会以你的权限执行项目命令，并在 .100x/、verify/ 和家目录写文件；形式化检查只建模局部性质，不能证明整个系统正确；多轮审查很耗模型额度。",
   "scene": "编程开发"
+ },
+ {
+  "id": "cinetic",
+  "name": "Cinetic Studio",
+  "zh": "编码 Agent 动态设计技能",
+  "repo": "Leonxlnx/cinetic",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向编码 Agent 的 v3 动态设计技能包，从脚本、动画、配乐到导出检查生成产品发布片和功能演示视频。",
+  "tags": [
+   "Skill",
+   "动态设计",
+   "视频",
+   "Remotion"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "本地渲染依赖 Python 3.10+ 与 FFmpeg（libx264、ffprobe），完整效果需安装 numpy/scipy/skia-python 等可选依赖；Codex/Claude Code 插件含 Studio 与 Cinetic 2 Remotion kit；没有自带模型，成片质量取决于所用编码 Agent。",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "代码生成视频"
+    ]
+   ]
+  },
+  "alt": [
+   "remotion-dev/remotion",
+   "Vincentwei1021/video-shotcraft"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "blender-skills",
+  "name": "Blender Agent Skills",
+  "zh": "Blender 3D 智能体技能包",
+  "repo": "EL4CTEO/blender-skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "给编码 Agent 使用的 28 个 Blender 技能与 45 个无头工具，覆盖建模、动画、渲染和导出校验，适配 Blender 5.2 LTS / 5.3。",
+  "tags": [
+   "Skill",
+   "Blender",
+   "3D",
+   "无头渲染"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "后台 runner 需要 Python 3.9+ 与 Blender，原生高斯 splats 仅支持 Blender 5.3；npm 包版本可能落后于仓库；支持 Claude Code、Codex、Cursor、Gemini CLI、Copilot 等，需要单独安装 Blender。",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ]
+  },
+  "alt": [
+   "EL4CTEO/rust-blender-mcp",
+   "ahujasid/mcp-for-blender"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "claude-red",
+  "name": "Claude-Red",
+  "zh": "Claude 红队安全技能集",
+  "repo": "SnailSploit/Claude-Red",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向授权红队与安全研究的 Claude 技能集合，含 78 个 SKILL.md、覆盖 23 类进攻安全场景，可按分类安装到 Claude Skills。",
+  "tags": [
+   "Skill",
+   "红队",
+   "渗透测试",
+   "安全"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅用于授权红队、漏洞赏金、CTF 与安全研究；内容是方法论与操作指引，不包含漏洞利用工具；GitHub 最后更新于 2026-11-17；MIT。",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  },
+  "alt": [
+   "anthropics/skills"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "anatomy",
+  "name": "Anatomy",
+  "zh": "可交互等距插画技能",
+  "repo": "wheresryan22/anatomy",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "让 Agent 生成可交互等距插画与解释图的技能，使用 SVG、WebGL 和 3D 模式呈现机械、仪器、工具的结构与运动。",
+  "tags": [
+   "Skill",
+   "信息图",
+   "WebGL",
+   "可视化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "不是图表库，不画坐标轴、人物或精确地图；生成过程刻意偏慢，完整 3D 轨道审计可达 15–20 分钟；WebGL 用于着色器，3D 模式仍是 Beta；需要 Node.js 20.10+，零 npm 依赖，检查步骤需 Chrome/Chromium。",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  },
+  "scene": "内容创作"
+ },
+ {
+  "id": "demolab",
+  "name": "Gemini DemoLab",
+  "zh": "Gemini 团队创意技能库",
+  "repo": "google-gemini/demolab",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Gemini 团队的创意、前端与实验性 Agent Skills 集合，包含 deep-research、gemini-frontend-design、nano-banana-parallax 等。",
+  "tags": [
+   "Skill",
+   "Gemini",
+   "前端设计",
+   "深度研究"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "多数技能针对 Gemini 4 与 Nano Banana 3 调校，离开 Gemini 生态未必能复现官方评估效果；支持通过 Vercel/Context7 skills CLI 或 Claude Code、Cursor、Codex 等安装；Apache-2.0。",
+  "alt": [
+   "anthropics/skills",
+   "vercel-labs/agent-skills"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "earshot",
+  "name": "earshot",
+  "zh": "Agent 程序化音效生成",
+  "repo": "Leonxlnx/earshot",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向编码 Agent 的 CPU 程序化音效生成工具，内置 922 种设计 / 384 个家族，提供 CLI、Python、MCP 与 Claude Code 插件。",
+  "tags": [
+   "Skill",
+   "音效",
+   "程序化音频",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做环境音与拟音，不做语音、唱歌、旋律或复杂乐器；真实录音类音效受目录覆盖限制，没有的只能靠合成；CPU-only，Python 3.10+，写 ogg/mp3/m4a/webm 需 ffmpeg；生成音效可自由使用；MIT。",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  },
+  "scene": "内容创作"
  }
 ]

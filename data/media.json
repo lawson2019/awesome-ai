@@ -5144,5 +5144,50 @@
    ]
   },
   "scene": "内容创作"
+ },
+ {
+  "id": "gnm",
+  "name": "GNM",
+  "zh": "Google 参数化 3D 人体模型",
+  "repo": "google/GNM",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "Google 的 GNM 参数化 3D 人体模型与感知栈，当前开源 GNM Head 高保真头部统计模型和单目图像/视频拟合工具 GNM Prediction。",
+  "tags": [
+   "3D 人体",
+   "参数化模型",
+   "数字人",
+   "计算机视觉"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "当前只开源头部模型与感知拟合，不包含完整人体或全身生成器；需要 Python 3.12+、LLVM>=15 与 ffmpeg，Linux/macOS/Windows 安装方式不同；Apache-2.0。",
+  "alt": [
+   "facebook/sam3"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "vibevoice-1-5b",
+  "name": "VibeVoice-1.5B",
+  "zh": "微软长音频多说话人 TTS",
+  "repo": "microsoft/VibeVoice-1.5B",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "微软 VibeVoice 系列的 1.5B 语音合成模型，采用 7.5Hz 声学/语义 tokenizer 与 next-token diffusion，可生成约 90 分钟、最多 4 位说话人的中英文对话音频。",
+  "tags": [
+   "TTS",
+   "语音合成",
+   "多说话人",
+   "长音频"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方定位研究用途，不建议未经进一步测试直接商用；仅支持英语和中文，只做语音不做背景音/音乐/音效；VibeVoice-Large 在 HF 已禁用，1.5B 仍可用；生成音频需披露 AI 合成身份；MIT。",
+  "alt": [
+   "kyutai-labs/pocket-tts"
+  ],
+  "scene": "内容创作"
  }
 ]

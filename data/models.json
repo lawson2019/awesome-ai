@@ -6354,5 +6354,211 @@
    ]
   },
   "scene": "模型与部署"
+ },
+ {
+  "id": "glm-5-3",
+  "name": "GLM-5.3",
+  "zh": "智谱 753B MoE 旗舰模型",
+  "repo": "zai-org/GLM-5.3",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "智谱 753B MoE 旗舰开放权重模型，主打编码与长程 Agent 任务，原生 1M 上下文，支持 low/high/max 三档 reasoning_effort。",
+  "tags": [
+   "LLM",
+   "MoE",
+   "编程",
+   "长上下文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重文件约 755GB，需多卡或量化方案；GLM-5.3 自定义许可（非 MIT），年营收超过 100 亿美元的模型即服务运营方商用前须通过 Z.AI 安全审查；reasoning_effort 默认 max，聊天场景需显式 clear_thinking=true；不要与多模态的 GLM-5.3-Flash 混淆。",
+  "alt": [
+   "zai-org/GLM-5.2",
+   "zai-org/GLM-5.3-Flash"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "qwen3-6-35b-a3b",
+  "name": "Qwen3.6-35B-A3B",
+  "zh": "通义千问 35B 多模态 MoE",
+  "repo": "Qwen/Qwen3.6-35B-A3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Qwen3.6 首个开放权重变体，35B 总参 / 3B 激活的多模态 MoE，主打编程、前端工作流与仓库级推理，支持 262K 原生上下文与 Thinking Preservation。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "编程",
+   "长上下文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "BF16 权重文件约 72GB，官方建议用较新版本的 Transformers/vLLM/SGLang；默认 262,144 上下文易 OOM，扩展至 1.01M 需额外上下文方案；图片/视频/文本统一输入；Apache-2.0。",
+  "alt": [
+   "Qwen/Qwen3.8-27B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "qwen3-coder-next",
+  "name": "Qwen3-Coder-Next",
+  "zh": "Qwen 80B 编码 Agent 模型",
+  "repo": "Qwen/Qwen3-Coder-Next",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "面向编码 Agent 与本地开发的 80B MoE 模型（3B 激活），原生 256K 上下文，强调长程推理、工具调用与执行失败恢复。",
+  "tags": [
+   "LLM",
+   "编程",
+   "MoE",
+   "Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只支持非思考模式，不生成 think 块；BF16 权重约 159GB；上下文 262,144，官方建议使用最新 Transformers；适配 Claude Code、Qwen Code、Cline 等多种 CLI/IDE；Apache-2.0。",
+  "alt": [
+   "QwenLM/Qwen3-Coder"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "nemotron-labs-cascade-3-30b-a3b",
+  "name": "Nemotron-Labs Cascade-3-30B-A3B",
+  "zh": "NVIDIA 30B Agentic MoE",
+  "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "NVIDIA Labs 推出的 30B MoE（3B 激活）开放权重模型，面向 agentic coding、终端与工具调用，配置上下文上限 1,048,576 tokens。",
+  "tags": [
+   "LLM",
+   "MoE",
+   "Agent",
+   "编程"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "OpenMDW-1.1 许可（非 Apache/MIT），商用前需核对条款；支持思考/指令两种模板，vLLM 需 >=0.25.1；超长上下文非常吃显存；由 NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 后训练而来。",
+  "scene": "编程开发"
+ },
+ {
+  "id": "glm-ocr",
+  "name": "GLM-OCR",
+  "zh": "智谱轻量文档 OCR 模型",
+  "repo": "zai-org/GLM-OCR",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "智谱 0.9B 文档 OCR 模型，结合 CogViT 与 PP-DocLayout-V3 处理复杂表格、代码文档、印章等版面，支持多语言。",
+  "tags": [
+   "OCR",
+   "多模态",
+   "文档解析",
+   "轻量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "官方称 0.9B 参数，支持 vLLM/SGLang/Ollama；SDK 只覆盖文档解析，信息抽取需按 JSON schema 直接推理；完整流水线依赖 Apache-2.0 的 PP-DocLayout-V3，需同时遵守两份许可；模型 MIT。",
+  "alt": [
+   "deepseek-ai/DeepSeek-OCR",
+   "baidu/Unlimited-OCR"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "locateanything-3b",
+  "name": "LocateAnything-3B",
+  "zh": "NVIDIA 视觉定位多模态模型",
+  "repo": "nvidia/LocateAnything-3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "NVIDIA 的 3B 视觉定位模型，用并行 box 解码做开放集目标检测、短语/指代定位与 GUI 元素 grounding，默认 Hybrid 模式。",
+  "tags": [
+   "视觉定位",
+   "多模态",
+   "目标检测",
+   "Grounding"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "权重为 NVIDIA License，仅限学术与非营利研究，禁止商用（NVIDIA 及关联方除外）；底层 Qwen2.5-3B-Instruct 与 MoonViT 各有许可；推理代码在 NVlabs/Eagle 的 Embodied 目录，TensorRT-LLM 尚未支持。",
+  "alt": [
+   "facebook/sam3"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "bge-small-en-v1-5",
+  "name": "BGE-small-en-v1.5",
+  "zh": "BGE 轻量英文嵌入模型",
+  "repo": "BAAI/bge-small-en-v1.5",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "BAAI 的 33M 参数英文嵌入模型，12 层、384 维、512 token 上限，CPU 友好，常用于英文检索与语义相似度基线。",
+  "tags": [
+   "嵌入",
+   "检索",
+   "英文",
+   "轻量"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "仅面向英文，中文/多语言检索应改用多语言模型；检索短查询→长段落建议用 FlagEmbedding 的 encode_queries() 加指令，且不要给 passage 加指令；最大长度 512 token，长文本需切块；MIT。",
+  "alt": [
+   "BAAI/bge-m3"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "ms-marco-minilm-l6-v2",
+  "name": "ms-marco-MiniLM-L6-v2",
+  "zh": "经典英文检索重排模型",
+  "repo": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "基于 MiniLM-L6 的 22.7M 参数英文 cross-encoder 重排模型，输入 query-passage 对并输出相关性分数，适合对召回 top-k 做精排。",
+  "tags": [
+   "重排",
+   "Cross-Encoder",
+   "检索",
+   "英文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "只做英文 MS MARCO 段落重排，不能生成向量做召回；最大 512 token，长文档需截断或分块；对每个候选都要前向一次，top-k 较大时延迟明显；Apache-2.0。",
+  "alt": [
+   "BAAI/bge-reranker-v2-m3"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "multilingual-e5-large",
+  "name": "multilingual-e5-large",
+  "zh": "E5 多语言嵌入模型",
+  "repo": "intfloat/multilingual-e5-large",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "intfloat 的 560M 参数多语言 E5 嵌入模型，1024 维向量，支持约 100 种语言，适合跨语言检索与语义匹配。",
+  "tags": [
+   "嵌入",
+   "多语言",
+   "检索",
+   "E5"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "notes": "所有输入需显式加前缀：检索 query 用 “query: ”、passage 用 “passage: ”（非检索任务可用 query 前缀）；超过 512 token 会被截断，长文档必须切块；低资源语言效果可能下降；MIT。",
+  "alt": [
+   "intfloat/e5-large-v2"
+  ],
+  "scene": "研究与分析"
  }
 ]
