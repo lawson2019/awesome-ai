@@ -180,13 +180,7 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
 .side-item.on svg{color:var(--lime)}
 
 /* ---------- hero ---------- */
-.hero{margin-bottom:24px;position:relative;padding-right:320px;min-height:150px}
-.hero-art{
-  position:absolute;right:0;top:0;width:288px;height:224px;
-  image-rendering:pixelated;opacity:.95;
-  filter:drop-shadow(0 0 24px rgba(184,244,95,.06));
-  pointer-events:none;
-}
+.hero{margin-bottom:24px;position:relative}
 .kicker{
   font-family:var(--font-px);font-size:11px;color:var(--cyan);
   letter-spacing:.5px;margin:0 0 10px;display:flex;align-items:center;gap:8px;
@@ -235,7 +229,7 @@ aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);o
   transition:transform .08s;
 }
 .chip:hover{color:var(--ink);border-color:var(--line)}
-.chip on,.chip.on{background:var(--lime-fill);color:var(--on-accent);border-color:var(--lime);box-shadow:2px 2px 0 var(--accent-shadow)}
+.chip.on{background:var(--lime-fill);color:var(--on-accent);border-color:var(--lime);box-shadow:2px 2px 0 var(--accent-shadow)}
 .chip.on:active{transform:translate(1px,1px);box-shadow:none}
 .chip em{font-style:normal;opacity:.6;margin-left:5px}
 .chip.zero{opacity:.38}
@@ -296,6 +290,7 @@ select:focus{border-color:var(--lime)}
 }
 .card .summary{
   margin:0;font-size:12.5px;line-height:1.65;color:var(--body);
+  display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;
 }
 .card .tags{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0 12px}
 .tag{
@@ -408,8 +403,6 @@ select:focus{border-color:var(--lime)}
   .filters{grid-template-columns:1fr}
   .frow:nth-child(odd){border-right:0}
   .frow:not(:last-child){border-bottom:2px solid var(--line-2)}
-  .hero{padding-right:0;min-height:0}
-  .hero-art{display:none}
   .wrap{grid-template-columns:minmax(0,1fr);gap:20px}
   aside,main{min-width:0}
   aside{
@@ -485,6 +478,7 @@ select:focus{border-color:var(--lime)}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
+  body::after{display:none!important}
 }
 
 /* ---------- v2: 二级分类 / Logo / 权重入口 ---------- */

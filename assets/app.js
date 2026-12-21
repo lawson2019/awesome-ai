@@ -240,7 +240,21 @@
 
   /* ================= 目录页：筛选 / 搜索 / 渐进加载 / 对比 ================= */
   var grid = $('#grid');
-  if (!grid) { initThemeAndLang(); return; }
+  if (!grid) {
+    initThemeAndLang();
+    /* 非目录页：头部搜索回车跳到目录并带上查询词 */
+    (function () {
+      var inp = $('#q');
+      if (!inp) return;
+      inp.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          var v = inp.value.trim();
+          location.href = BASE + (v ? '/?q=' + encodeURIComponent(v) : '/');
+        }
+      });
+    })();
+    return;
+  }
 
   var PAGE = 100; // 每屏增量渲染条数
   var records = []; // { data, el|null }
@@ -760,12 +774,15 @@
       var visible = i < visibleCount;
       if (visible) {
         var wrap = ensureEl(rec);
+        wrap.hidden = false;
         frag.appendChild(wrap);
         rec.el.hidden = false;
         shown++;
         highlightCard(rec, collectTerms(rec.data, currentTokens()));
       } else if (rec.el) {
         rec.el.hidden = true;
+        var hiddenWrap = rec.el.closest('.card-wrap');
+        if (hiddenWrap) hiddenWrap.hidden = true;
       }
     });
     grid.appendChild(frag);
@@ -829,6 +846,7 @@
         (state.scene !== 'all' ? 1 : 0) + Object.keys(state.quality).filter(function (k) { return state.quality[k]; }).length +
         (state.excludeHist ? 1 : 0);
       fc.textContent = n;
+      fc.classList.toggle('on', n > 0);
     }
 
     /* 条目链接回带来源筛选串 */
