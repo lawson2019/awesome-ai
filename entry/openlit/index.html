@@ -22,13 +22,13 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenLIT（OTel AI 观测） · awesome-ai</title>
-<meta name="description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。">
+<meta name="description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 OTel、成本、护栏 等方向。项目支持自托管部署，文档以英文为主。">
 <meta name="theme-color" content="#0a0b12">
 <meta name="base" content="/awesome-ai">
 <link rel="canonical" href="https://lawson2019.github.io/awesome-ai/entry/openlit/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="OpenLIT（OTel AI 观测） · awesome-ai">
-<meta property="og:description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。">
+<meta property="og:description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 OTel、成本、护栏 等方向。项目支持自托管部署，文档以英文为主。">
 <meta property="og:url" content="https://lawson2019.github.io/awesome-ai/entry/openlit/">
 <meta property="og:site_name" content="awesome-ai">
 <meta property="og:locale" content="zh_CN">
@@ -38,13 +38,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
 <meta name="twitter:title" content="OpenLIT（OTel AI 观测） · awesome-ai">
-<meta name="twitter:description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。">
+<meta name="twitter:description" content="OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 OTel、成本、护栏 等方向。项目支持自托管部署，文档以英文为主。">
 <link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
 <link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/awesome-ai/assets/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication",
- "name":"OpenLIT","description":"OpenTelemetry \u539f\u751f\u7684 Agent/LLM \u89c2\u6d4b\u5c42\uff0c\u8ffd\u8e2a\u3001\u8bc4\u6d4b\u3001\u62a4\u680f\u3001\u6210\u672c\u4e0e GPU \u76d1\u63a7\u4e00\u4f53\u3002","url":"https://github.com/openlit/openlit",
+ "name":"OpenLIT","description":"OpenTelemetry \u539f\u751f\u7684 Agent/LLM \u89c2\u6d4b\u5c42\uff0c\u8ffd\u8e2a\u3001\u8bc4\u6d4b\u3001\u62a4\u680f\u3001\u6210\u672c\u4e0e GPU \u76d1\u63a7\u4e00\u4f53\u3002\u6309\u80fd\u529b\u5212\u5206\uff0c\u5b83\u5c5e\u4e8e\u300c\u8bc4\u6d4b\u4e0e\u89c2\u6d4b / \u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a\u300d\u65b9\u5411\uff0c\u4e3b\u8981\u56f4\u7ed5 LLM \u6216 Agent \u8c03\u7528\u94fe\u8def\u3001\u6210\u672c\u3001\u5ef6\u8fdf\u4e0e\u8fd0\u884c\u72b6\u6001\u8bb0\u5f55\u5206\u6790\u5c55\u5f00\u3002\u5728\u300c\u6a21\u578b\u4e0e\u90e8\u7f72\u300d\u573a\u666f\u4e0b\uff0c\u53ef\u670d\u52a1\u4e8e\u63a8\u7406\u5f15\u64ce\u3001\u7f51\u5173\u3001\u91cf\u5316\u3001\u7aef\u4fa7\u3001\u8bad\u7ec3\u4e0e\u8fd0\u7ef4\u7b49\u4efb\u52a1\u3002\u4ece\u5173\u952e\u8bcd\u770b\uff0c\u5b83\u8986\u76d6 OTel\u3001\u6210\u672c\u3001\u62a4\u680f \u7b49\u65b9\u5411\u3002\u9879\u76ee\u652f\u6301\u81ea\u6258\u7ba1\u90e8\u7f72\uff0c\u6587\u6863\u4ee5\u82f1\u6587\u4e3a\u4e3b\u3002","url":"https://github.com/openlit/openlit",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
  "license":"Apache-2.0"}
@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-21</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-22</div>
   </div>
 </header>
 
@@ -101,7 +101,7 @@
             <h1>OpenLIT</h1>
 <span class="zh">OTel AI 观测</span>          </div>
         </div>
-        <p class="dsum">OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。</p>
+        <p class="dsum">OpenTelemetry 原生的 Agent/LLM 观测层，追踪、评测、护栏、成本与 GPU 监控一体。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 OTel、成本、护栏 等方向。项目支持自托管部署，文档以英文为主。</p>
 
         <div class="meta-strip">
           <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
@@ -117,8 +117,6 @@
           <a class="btn" href="https://github.com/openlit/openlit" target="_blank" rel="noopener"
              data-entry-id="openlit" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
         </div>
-
-        <div class="note note-inline"><p><b data-i18n="entry.pitfalls">已知的坑：</b>埋点覆盖 70+ 集成，但深度分析与报表要接自己的 OTel 后端；成本按调用口径归集，口径需对齐。</p></div>
 
         <div class="block">
           <h2 data-i18n="entry.tags">标签与归属</h2>
@@ -179,7 +177,7 @@
    data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="7587" data-updated="2026-12-20"
-   data-name="openllmetry" data-s="openllmetry 链路追踪 基于 opentelemetry 的 genai 埋点库，为 llm 调用与工具链自动打标准 span。 只做埋点与 otel 导出，界面、存储与告警要另接 phoenix、jaeger 或商业后端。 评测与观测 可观测与追踪 模型与部署 traceloop/openllmetry 可观测 otel 链路追踪"
+   data-name="openllmetry" data-s="openllmetry 链路追踪 基于 opentelemetry 的 genai 埋点库，为 llm 调用与工具链自动打标准 span。它定位于「评测与观测 / 可观测与追踪」，内容聚焦 llm 或 agent 调用链路、成本、延迟与运行状态记录分析。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 可观测、otel、链路追踪 等方向。部署方面，项目支持自托管部署，文档语言是英文。 评测与观测 可观测与追踪 模型与部署 traceloop/openllmetry 可观测 otel 链路追踪"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/traceloop.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -187,7 +185,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>OpenLLMetry<small>链路追踪</small></h3>
-  <p class="summary">基于 OpenTelemetry 的 GenAI 埋点库，为 LLM 调用与工具链自动打标准 span。</p>
+  <p class="summary">基于 OpenTelemetry 的 GenAI 埋点库，为 LLM 调用与工具链自动打标准 span。它定位于「评测与观测 / 可观测与追踪」，内容聚焦 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 可观测、OTel、链路追踪 等方向。部署方面，项目支持自托管部署，文档语言是英文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="可观测与追踪">可观测与追踪</span><span class="tag">可观测</span><span class="tag">OTel</span><span class="tag">链路追踪</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -211,7 +209,7 @@
    data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="38853" data-updated="2026-12-18"
-   data-name="langfuse" data-s="langfuse llm 可观测 追踪、成本、评测、提示词管理一体，自托管友好。 数据量大后存储成本要规划。 评测与观测 可观测与追踪 模型与部署 langfuse/langfuse 可观测 追踪 自托管"
+   data-name="langfuse" data-s="langfuse llm 可观测 追踪、成本、评测、提示词管理一体，自托管友好。它定位于「评测与观测 / 可观测与追踪」，内容聚焦 llm 或 agent 调用链路、成本、延迟与运行状态记录分析。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。核心标签包括可观测、追踪、自托管。部署方面，项目支持自托管部署，文档语言是英文。 评测与观测 可观测与追踪 模型与部署 langfuse/langfuse 可观测 追踪 自托管"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/langfuse.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -219,7 +217,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>Langfuse<small>LLM 可观测</small></h3>
-  <p class="summary">追踪、成本、评测、提示词管理一体，自托管友好。</p>
+  <p class="summary">追踪、成本、评测、提示词管理一体，自托管友好。它定位于「评测与观测 / 可观测与追踪」，内容聚焦 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。核心标签包括可观测、追踪、自托管。部署方面，项目支持自托管部署，文档语言是英文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="可观测与追踪">可观测与追踪</span><span class="tag">可观测</span><span class="tag">追踪</span><span class="tag">自托管</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -238,7 +236,7 @@
    data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="29306" data-updated="2026-12-20"
-   data-name="mlflow" data-s="mlflow 模型管理平台 开源 ai 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。 llm 评测与 prompt 管理是后加模块，深度不及专用评测框架；实验对比 ui 偏传统 ml 习惯。 评测与观测 可观测与追踪 模型与部署 mlflow/mlflow 模型管理 实验追踪 评测"
+   data-name="mlflow" data-s="mlflow 模型管理平台 开源 ai 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 llm 或 agent 调用链路、成本、延迟与运行状态记录分析展开。核心标签包括模型管理、实验追踪、评测。项目支持自托管部署，文档以英文为主。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。 评测与观测 可观测与追踪 模型与部署 mlflow/mlflow 模型管理 实验追踪 评测"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/mlflow.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -246,7 +244,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>MLflow<small>模型管理平台</small></h3>
-  <p class="summary">开源 AI 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。</p>
+  <p class="summary">开源 AI 工程平台，实验记录、模型注册、评测与监控贯通，可本地或私有化部署。按能力划分，它属于「评测与观测 / 可观测与追踪」方向，主要围绕 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析展开。核心标签包括模型管理、实验追踪、评测。项目支持自托管部署，文档以英文为主。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="可观测与追踪">可观测与追踪</span><span class="tag">模型管理</span><span class="tag">实验追踪</span><span class="tag">评测</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -265,7 +263,7 @@
    data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="23685" data-updated="2026-12-18"
-   data-name="opik" data-s="opik 评测与监控 comet 开源的 llm 评测平台，追踪、数据集、实验管理齐全。 生态较新，集成数量还在追赶。 评测与观测 可观测与追踪 模型与部署 comet-ml/opik 可观测 评测 平台"
+   data-name="opik" data-s="opik 评测与监控 comet 开源的 llm 评测平台，追踪、数据集、实验管理齐全。在索引中归入「评测与观测」下的「可观测与追踪」二级分类，核心关注点是 llm 或 agent 调用链路、成本、延迟与运行状态记录分析。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括可观测、评测、平台。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。 评测与观测 可观测与追踪 模型与部署 comet-ml/opik 可观测 评测 平台"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/comet-ml.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -273,7 +271,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>Opik<small>评测与监控</small></h3>
-  <p class="summary">Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。</p>
+  <p class="summary">Comet 开源的 LLM 评测平台，追踪、数据集、实验管理齐全。在索引中归入「评测与观测」下的「可观测与追踪」二级分类，核心关注点是 LLM 或 Agent 调用链路、成本、延迟与运行状态记录分析。部署方面，项目支持自托管部署，文档语言是英文。项目特征包括可观测、评测、平台。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="可观测与追踪">可观测与追踪</span><span class="tag">可观测</span><span class="tag">评测</span><span class="tag">平台</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -322,8 +320,8 @@
           </div>
         </div>
         <p class="spec-note">
-          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
-          <span>2026-12-21</span>
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；项目介绍为人工整理。</span>
+          <span>2026-12-22</span>
         </p>
       </aside>
     </div>
@@ -334,15 +332,15 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-21　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-22　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
       <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
-      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.15</span><br>
-      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.16</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与许可判断</span>
     </div>
   </div>
 </footer>

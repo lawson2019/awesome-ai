@@ -22,13 +22,13 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shimmy（Rust WebGPU 推理） · awesome-ai</title>
-<meta name="description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。">
+<meta name="description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。在索引中归入「推理与训练」下的「推理引擎」二级分类，核心关注点是模型加载、量化、KV 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为双语。项目特征包括本地推理、Rust、OpenAI兼容。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。">
 <meta name="theme-color" content="#0a0b12">
 <meta name="base" content="/awesome-ai">
 <link rel="canonical" href="https://lawson2019.github.io/awesome-ai/entry/shimmy/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Shimmy（Rust WebGPU 推理） · awesome-ai">
-<meta property="og:description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。">
+<meta property="og:description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。在索引中归入「推理与训练」下的「推理引擎」二级分类，核心关注点是模型加载、量化、KV 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为双语。项目特征包括本地推理、Rust、OpenAI兼容。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。">
 <meta property="og:url" content="https://lawson2019.github.io/awesome-ai/entry/shimmy/">
 <meta property="og:site_name" content="awesome-ai">
 <meta property="og:locale" content="zh_CN">
@@ -38,13 +38,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
 <meta name="twitter:title" content="Shimmy（Rust WebGPU 推理） · awesome-ai">
-<meta name="twitter:description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。">
+<meta name="twitter:description" content="纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。在索引中归入「推理与训练」下的「推理引擎」二级分类，核心关注点是模型加载、量化、KV 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为双语。项目特征包括本地推理、Rust、OpenAI兼容。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。">
 <link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
 <link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/awesome-ai/assets/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication",
- "name":"Shimmy","description":"\u7eaf Rust/WGSL \u672c\u5730\u63a8\u7406\u7a0b\u5e8f\uff0c\u5355\u4e8c\u8fdb\u5236\u8dd1 GGUF \u5e76\u66b4\u9732 OpenAI \u517c\u5bb9\u63a5\u53e3\uff0c\u4e0d\u4f9d\u8d56 Python\u3002","url":"https://github.com/Michael-A-Kuykendall/shimmy",
+ "name":"Shimmy","description":"\u7eaf Rust/WGSL \u672c\u5730\u63a8\u7406\u7a0b\u5e8f\uff0c\u5355\u4e8c\u8fdb\u5236\u8dd1 GGUF \u5e76\u66b4\u9732 OpenAI \u517c\u5bb9\u63a5\u53e3\uff0c\u4e0d\u4f9d\u8d56 Python\u3002\u5728\u7d22\u5f15\u4e2d\u5f52\u5165\u300c\u63a8\u7406\u4e0e\u8bad\u7ec3\u300d\u4e0b\u7684\u300c\u63a8\u7406\u5f15\u64ce\u300d\u4e8c\u7ea7\u5206\u7c7b\uff0c\u6838\u5fc3\u5173\u6ce8\u70b9\u662f\u6a21\u578b\u52a0\u8f7d\u3001\u91cf\u5316\u3001KV \u7f13\u5b58\u4e0e\u591a\u786c\u4ef6\u540e\u7aef\u6267\u884c\u3002\u9879\u76ee\u652f\u6301\u81ea\u6258\u7ba1\u90e8\u7f72\uff0c\u4e3b\u8981\u6587\u6863\u8bed\u8a00\u4e3a\u53cc\u8bed\u3002\u9879\u76ee\u7279\u5f81\u5305\u62ec\u672c\u5730\u63a8\u7406\u3001Rust\u3001OpenAI\u517c\u5bb9\u3002\u9002\u7528\u4e8e\u300c\u6a21\u578b\u4e0e\u90e8\u7f72\u300d\u573a\u666f\uff0c\u8986\u76d6\u63a8\u7406\u5f15\u64ce\u3001\u7f51\u5173\u3001\u91cf\u5316\u3001\u7aef\u4fa7\u3001\u8bad\u7ec3\u4e0e\u8fd0\u7ef4\u7b49\u7528\u9014\u3002","url":"https://github.com/Michael-A-Kuykendall/shimmy",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
  "license":"Apache-2.0"}
@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-21</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-22</div>
   </div>
 </header>
 
@@ -101,7 +101,7 @@
             <h1>Shimmy</h1>
 <span class="zh">Rust WebGPU 推理</span>          </div>
         </div>
-        <p class="dsum">纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。</p>
+        <p class="dsum">纯 Rust/WGSL 本地推理程序，单二进制跑 GGUF 并暴露 OpenAI 兼容接口，不依赖 Python。在索引中归入「推理与训练」下的「推理引擎」二级分类，核心关注点是模型加载、量化、KV 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为双语。项目特征包括本地推理、Rust、OpenAI兼容。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。</p>
 
         <div class="meta-strip">
           <span class="badge info" data-i18n="entry.badge.half">半年内更新</span>
@@ -117,8 +117,6 @@
           <a class="btn" href="https://github.com/Michael-A-Kuykendall/shimmy" target="_blank" rel="noopener"
              data-entry-id="shimmy" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
         </div>
-
-        <div class="note note-inline"><p><b data-i18n="entry.pitfalls">已知的坑：</b>WebGPU 后端在部分老显卡驱动上兼容性一般，支持的模型结构与量化格式不如成熟运行时全。</p></div>
 
         <div class="block">
           <h2 data-i18n="entry.tags">标签与归属</h2>
@@ -179,7 +177,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u7aef\u4fa7\u63a8\u7406", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="139997" data-updated="2026-12-20"
-   data-name="llama.cpp" data-s="llama.cpp 本地推理引擎 把模型量化到能在笔记本和手机上跑，gguf 生态的根。 极致优化在 cpu/metal，大规模 gpu 服务别用它。 推理与训练 端侧推理 模型与部署 ggml-org/llama.cpp 推理 cpu 量化"
+   data-name="llama.cpp" data-s="llama.cpp 本地推理引擎 把模型量化到能在笔记本和手机上跑，gguf 生态的根。按能力划分，它属于「推理与训练 / 端侧推理」方向，主要围绕 pc、手机、嵌入式设备或单机上的模型运行展开。从关键词看，它覆盖 推理、cpu、量化 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。 推理与训练 端侧推理 模型与部署 ggml-org/llama.cpp 推理 cpu 量化"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/ggml-org.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -187,7 +185,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>llama.cpp<small>本地推理引擎</small></h3>
-  <p class="summary">把模型量化到能在笔记本和手机上跑，GGUF 生态的根。</p>
+  <p class="summary">把模型量化到能在笔记本和手机上跑，GGUF 生态的根。按能力划分，它属于「推理与训练 / 端侧推理」方向，主要围绕 PC、手机、嵌入式设备或单机上的模型运行展开。从关键词看，它覆盖 推理、CPU、量化 等方向。部署方面，项目支持自托管部署，文档语言是英文。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="端侧推理">端侧推理</span><span class="tag">推理</span><span class="tag">CPU</span><span class="tag">量化</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -206,7 +204,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u5f15\u64ce", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="7957" data-updated="2026-12-04"
-   data-name="mistral.rs" data-s="mistral.rs rust 推理库 rust 实现的 llm 推理库，无 python 依赖，cpu 与 cuda 后端都支持，便于嵌入生产二进制。 个人主导项目，新模型架构跟进比官方引擎慢；只提供推理库，服务化组件要自己补。 推理与训练 推理引擎 模型与部署 ericlbuehler/mistral.rs rust cpu 端侧"
+   data-name="mistral.rs" data-s="mistral.rs rust 推理库 rust 实现的 llm 推理库，无 python 依赖，cpu 与 cuda 后端都支持，便于嵌入生产二进制。按能力划分，它属于「推理与训练 / 推理引擎」方向，主要围绕模型加载、量化、kv 缓存与多硬件后端执行展开。项目特征包括 rust、cpu、端侧。部署方面，项目支持自托管部署，文档语言是英文。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。 推理与训练 推理引擎 模型与部署 ericlbuehler/mistral.rs rust cpu 端侧"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/ericlbuehler.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -214,7 +212,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>mistral.rs<small>Rust 推理库</small></h3>
-  <p class="summary">Rust 实现的 LLM 推理库，无 Python 依赖，CPU 与 CUDA 后端都支持，便于嵌入生产二进制。</p>
+  <p class="summary">Rust 实现的 LLM 推理库，无 Python 依赖，CPU 与 CUDA 后端都支持，便于嵌入生产二进制。按能力划分，它属于「推理与训练 / 推理引擎」方向，主要围绕模型加载、量化、KV 缓存与多硬件后端执行展开。项目特征包括 Rust、CPU、端侧。部署方面，项目支持自托管部署，文档语言是英文。适用于「模型与部署」场景，覆盖推理引擎、网关、量化、端侧、训练与运维等用途。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理引擎">推理引擎</span><span class="tag">Rust</span><span class="tag">CPU</span><span class="tag">端侧</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -238,7 +236,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u5f15\u64ce", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}, {"sub": "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="99205" data-updated="2026-12-20"
-   data-name="vllm" data-s="vllm 高吞吐推理引擎 生产环境默认选择，pagedattention 把吞吐拉满，openai 兼容接口开箱可用。 新模型支持常滞后发布几天，急着上线要跟主干。 推理与训练 推理引擎 模型与部署 vllm-project/vllm 推理 gpu 高吞吐"
+   data-name="vllm" data-s="vllm 高吞吐推理引擎 生产环境默认选择，pagedattention 把吞吐拉满，openai 兼容接口开箱可用。它定位于「推理与训练 / 推理引擎」，内容聚焦模型加载、量化、kv 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 推理、gpu、高吞吐 等方向。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。 推理与训练 推理引擎 模型与部署 vllm-project/vllm 推理 gpu 高吞吐"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/vllm-project.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -246,7 +244,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>vLLM<small>高吞吐推理引擎</small></h3>
-  <p class="summary">生产环境默认选择，PagedAttention 把吞吐拉满，OpenAI 兼容接口开箱可用。</p>
+  <p class="summary">生产环境默认选择，PagedAttention 把吞吐拉满，OpenAI 兼容接口开箱可用。它定位于「推理与训练 / 推理引擎」，内容聚焦模型加载、量化、KV 缓存与多硬件后端执行。项目支持自托管部署，主要文档语言为英文。从关键词看，它覆盖 推理、GPU、高吞吐 等方向。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理引擎">推理引擎</span><span class="tag">推理</span><span class="tag">GPU</span><span class="tag">高吞吐</span><span class="tag more" title="次归属">+1</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -265,7 +263,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u5f15\u64ce", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="44486" data-updated="2026-12-19"
-   data-name="airllm" data-s="airllm 超低显存推理 逐层卸载把 70b 大模型塞进单张 4gb 显卡推理，不靠量化蒸馏，以换时间为代价压低显存门槛。 显存换速度，生成吞吐明显低于常规推理框架；超长上下文与批量服务不适合用它扛线上流量。 推理与训练 推理引擎 模型与部署 lyogavin/airllm 显存优化 层卸载 大模型"
+   data-name="airllm" data-s="airllm 超低显存推理 逐层卸载把 70b 大模型塞进单张 4gb 显卡推理，不靠量化蒸馏，以换时间为代价压低显存门槛。按能力划分，它属于「推理与训练 / 推理引擎」方向，主要围绕模型加载、量化、kv 缓存与多硬件后端执行展开。项目特征包括显存优化、层卸载、大模型。项目支持自托管部署，文档以英文为主。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。 推理与训练 推理引擎 模型与部署 lyogavin/airllm 显存优化 层卸载 大模型"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/lyogavin.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -273,7 +271,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>AirLLM<small>超低显存推理</small></h3>
-  <p class="summary">逐层卸载把 70B 大模型塞进单张 4GB 显卡推理，不靠量化蒸馏，以换时间为代价压低显存门槛。</p>
+  <p class="summary">逐层卸载把 70B 大模型塞进单张 4GB 显卡推理，不靠量化蒸馏，以换时间为代价压低显存门槛。按能力划分，它属于「推理与训练 / 推理引擎」方向，主要围绕模型加载、量化、KV 缓存与多硬件后端执行展开。项目特征包括显存优化、层卸载、大模型。项目支持自托管部署，文档以英文为主。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理引擎">推理引擎</span><span class="tag">显存优化</span><span class="tag">层卸载</span><span class="tag">大模型</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -292,7 +290,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u63a8\u7406\u5f15\u64ce", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
    data-fresh="1"
    data-stars="40024" data-updated="2026-12-19"
-   data-name="sglang" data-s="sglang 结构化生成引擎 前缀复用与结构化输出做得极好，rag 与多轮对话场景优势明显。 配置项多，调优需要读文档。 推理与训练 推理引擎 模型与部署 sgl-project/sglang 推理 结构化输出 高吞吐"
+   data-name="sglang" data-s="sglang 结构化生成引擎 前缀复用与结构化输出做得极好，rag 与多轮对话场景优势明显。它定位于「推理与训练 / 推理引擎」，内容聚焦模型加载、量化、kv 缓存与多硬件后端执行。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。核心标签包括推理、结构化输出、高吞吐。部署方面，项目支持自托管部署，文档语言是英文。 推理与训练 推理引擎 模型与部署 sgl-project/sglang 推理 结构化输出 高吞吐"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/sgl-project.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -300,7 +298,7 @@
     <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
   </div>
   <h3>SGLang<small>结构化生成引擎</small></h3>
-  <p class="summary">前缀复用与结构化输出做得极好，RAG 与多轮对话场景优势明显。</p>
+  <p class="summary">前缀复用与结构化输出做得极好，RAG 与多轮对话场景优势明显。它定位于「推理与训练 / 推理引擎」，内容聚焦模型加载、量化、KV 缓存与多硬件后端执行。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。核心标签包括推理、结构化输出、高吞吐。部署方面，项目支持自托管部署，文档语言是英文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="推理引擎">推理引擎</span><span class="tag">推理</span><span class="tag">结构化输出</span><span class="tag">高吞吐</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -349,8 +347,8 @@
           </div>
         </div>
         <p class="spec-note">
-          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
-          <span>2026-12-21</span>
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；项目介绍为人工整理。</span>
+          <span>2026-12-22</span>
         </p>
       </aside>
     </div>
@@ -361,15 +359,15 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-21　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-22　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
       <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
-      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.15</span><br>
-      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.16</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与许可判断</span>
     </div>
   </div>
 </footer>

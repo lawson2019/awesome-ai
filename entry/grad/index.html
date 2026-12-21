@@ -22,13 +22,13 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grad（任务小模型后训练栈） · awesome-ai</title>
-<meta name="description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。">
+<meta name="description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。从关键词看，它覆盖 后训练、SFT、RL、小模型 等方向。项目支持自托管部署，文档以英文为主。">
 <meta name="theme-color" content="#0a0b12">
 <meta name="base" content="/awesome-ai">
 <link rel="canonical" href="https://lawson2019.github.io/awesome-ai/entry/grad/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Grad（任务小模型后训练栈） · awesome-ai">
-<meta property="og:description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。">
+<meta property="og:description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。从关键词看，它覆盖 后训练、SFT、RL、小模型 等方向。项目支持自托管部署，文档以英文为主。">
 <meta property="og:url" content="https://lawson2019.github.io/awesome-ai/entry/grad/">
 <meta property="og:site_name" content="awesome-ai">
 <meta property="og:locale" content="zh_CN">
@@ -38,13 +38,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
 <meta name="twitter:title" content="Grad（任务小模型后训练栈） · awesome-ai">
-<meta name="twitter:description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。">
+<meta name="twitter:description" content="把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。从关键词看，它覆盖 后训练、SFT、RL、小模型 等方向。项目支持自托管部署，文档以英文为主。">
 <link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
 <link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/awesome-ai/assets/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication",
- "name":"Grad","description":"\u628a\u7ebf\u4e0a\u8c03\u7528\u8f68\u8ff9\u53d8\u6210 100M\u201327B \u4e13\u7528\u5c0f\u6a21\u578b\u7684\u540e\u8bad\u7ec3\u6808\uff1aCLI \u7ba1\u6570\u636e\u5bfc\u5165\uff08Langfuse / Braintrust / PostHog\uff09\u3001SFT \u4e0e RL \u914d\u65b9\u3001\u6210\u672c\u9884\u4f30\u3001\u90e8\u7f72\u6216\u5bfc\u51fa LoRA\uff0c\u53ef\u7528 vLLM / SGLang \u81ea\u5df1\u8d77\uff0c\u4e5f\u80fd\u8d70\u6258\u7ba1\u4e91\u3002","url":"https://github.com/Gradiated/grad",
+ "name":"Grad","description":"\u628a\u7ebf\u4e0a\u8c03\u7528\u8f68\u8ff9\u53d8\u6210 100M\u201327B \u4e13\u7528\u5c0f\u6a21\u578b\u7684\u540e\u8bad\u7ec3\u6808\uff1aCLI \u7ba1\u6570\u636e\u5bfc\u5165\uff08Langfuse / Braintrust / PostHog\uff09\u3001SFT \u4e0e RL \u914d\u65b9\u3001\u6210\u672c\u9884\u4f30\u3001\u90e8\u7f72\u6216\u5bfc\u51fa LoRA\uff0c\u53ef\u7528 vLLM / SGLang \u81ea\u5df1\u8d77\uff0c\u4e5f\u80fd\u8d70\u6258\u7ba1\u4e91\u3002\u5728\u7d22\u5f15\u4e2d\u5f52\u5165\u300c\u63a8\u7406\u4e0e\u8bad\u7ec3\u300d\u4e0b\u7684\u300c\u5fae\u8c03\u4e0e\u5bf9\u9f50\u300d\u4e8c\u7ea7\u5206\u7c7b\uff0c\u6838\u5fc3\u5173\u6ce8\u70b9\u662f\u76d1\u7763\u5fae\u8c03\u3001\u504f\u597d\u4f18\u5316\u3001\u5f3a\u5316\u5b66\u4e60\u4e0e\u540e\u8bad\u7ec3\u6d41\u7a0b\u3002\u4ece\u5173\u952e\u8bcd\u770b\uff0c\u5b83\u8986\u76d6 \u540e\u8bad\u7ec3\u3001SFT\u3001RL\u3001\u5c0f\u6a21\u578b \u7b49\u65b9\u5411\u3002\u9879\u76ee\u652f\u6301\u81ea\u6258\u7ba1\u90e8\u7f72\uff0c\u6587\u6863\u4ee5\u82f1\u6587\u4e3a\u4e3b\u3002","url":"https://github.com/Gradiated/grad",
  "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
  "license":"MIT"}
@@ -81,7 +81,7 @@
 </svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
       </a>
     </div>
-    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-21</div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1840</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-22</div>
   </div>
 </header>
 
@@ -101,7 +101,7 @@
             <h1>Grad</h1>
 <span class="zh">任务小模型后训练栈</span>          </div>
         </div>
-        <p class="dsum">把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。</p>
+        <p class="dsum">把线上调用轨迹变成 100M–27B 专用小模型的后训练栈：CLI 管数据导入（Langfuse / Braintrust / PostHog）、SFT 与 RL 配方、成本预估、部署或导出 LoRA，可用 vLLM / SGLang 自己起，也能走托管云。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。从关键词看，它覆盖 后训练、SFT、RL、小模型 等方向。项目支持自托管部署，文档以英文为主。</p>
 
         <div class="meta-strip">
           <span class="badge ok" data-i18n="entry.badge.fresh">近 30 天有提交</span>
@@ -117,8 +117,6 @@
           <a class="btn" href="https://github.com/Gradiated/grad" target="_blank" rel="noopener"
              data-entry-id="grad" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
         </div>
-
-        <div class="note note-inline"><p><b data-i18n="entry.pitfalls">已知的坑：</b>MIT；目前 Beta，CLI 与配方会变；grad login 要 Gradiated 账号，默认数据加载在本机、权重更新在云端 GPU，要全本地用 grad local 或自建 Kubernetes；导出的是 LoRA 适配器，基座要对齐；效果取决于轨迹数据质量。</p></div>
 
         <div class="block">
           <h2 data-i18n="entry.tags">标签与归属</h2>
@@ -179,7 +177,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u5fae\u8c03\u4e0e\u5bf9\u9f50", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
    data-fresh="1"
    data-stars="84789" data-updated="2026-12-20"
-   data-name="unsloth" data-s="unsloth 省显存微调 把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。 支持的模型架构有限，冷门模型要等适配。 推理与训练 微调与对齐 研究与分析 unslothai/unsloth 微调 显存优化 lora"
+   data-name="unsloth" data-s="unsloth 省显存微调 把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。按能力划分，它属于「推理与训练 / 微调与对齐」方向，主要围绕监督微调、偏好优化、强化学习与后训练流程展开。适用于「研究与分析」场景，覆盖论文、推理、rag、知识库、评测与数据分析等用途。从关键词看，它覆盖 微调、显存优化、lora 等方向。项目支持自托管部署，文档以英文为主。 推理与训练 微调与对齐 研究与分析 unslothai/unsloth 微调 显存优化 lora"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/unslothai.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -187,7 +185,7 @@
     <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
   </div>
   <h3>Unsloth<small>省显存微调</small></h3>
-  <p class="summary">把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。</p>
+  <p class="summary">把微调显存砍掉一半、速度翻倍，单卡玩家的现实选择。按能力划分，它属于「推理与训练 / 微调与对齐」方向，主要围绕监督微调、偏好优化、强化学习与后训练流程展开。适用于「研究与分析」场景，覆盖论文、推理、RAG、知识库、评测与数据分析等用途。从关键词看，它覆盖 微调、显存优化、LoRA 等方向。项目支持自托管部署，文档以英文为主。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="微调与对齐">微调与对齐</span><span class="tag">微调</span><span class="tag">显存优化</span><span class="tag">LoRA</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -206,7 +204,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u5fae\u8c03\u4e0e\u5bf9\u9f50", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
    data-fresh="1"
    data-stars="76636" data-updated="2026-12-11"
-   data-name="llama-factory" data-s="llama-factory 微调一站式 中文社区最常用的微调框架，百种模型一套配置搞定。 默认参数不一定适合你的数据，别照抄。 推理与训练 微调与对齐 研究与分析 hiyouga/llama-factory 中文团队 微调 lora"
+   data-name="llama-factory" data-s="llama-factory 微调一站式 中文社区最常用的微调框架，百种模型一套配置搞定。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。在「研究与分析」场景下，可服务于论文、推理、rag、知识库、评测与数据分析等任务。核心标签包括中文团队、微调、lora。部署方面，项目支持自托管部署，文档语言是中文。 推理与训练 微调与对齐 研究与分析 hiyouga/llama-factory 中文团队 微调 lora"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/hiyouga.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -214,7 +212,7 @@
     <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
   </div>
   <h3>LLaMA-Factory<small>微调一站式</small></h3>
-  <p class="summary">中文社区最常用的微调框架，百种模型一套配置搞定。</p>
+  <p class="summary">中文社区最常用的微调框架，百种模型一套配置搞定。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。在「研究与分析」场景下，可服务于论文、推理、RAG、知识库、评测与数据分析等任务。核心标签包括中文团队、微调、LoRA。部署方面，项目支持自托管部署，文档语言是中文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="微调与对齐">微调与对齐</span><span class="tag">中文团队</span><span class="tag">微调</span><span class="tag">LoRA</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -238,7 +236,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u5fae\u8c03\u4e0e\u5bf9\u9f50", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
    data-fresh="0"
    data-stars="102652" data-updated="2026-03-26"
-   data-name="autoresearch" data-s="autoresearch 给 agent 自动跑单卡 llm 训练的极简研究台 karpathy 的极简自主研究实验框架：给 ai agent 一台单 nvidia gpu 的 nanochat 训练环境，让它整夜改 `train.py`，每次固定训练 5 分钟并按 val_bpb 保留或丢弃，约每小时 12 次实验；核心只有 `prepare.py` / `train.py` / `program.md` 三个文件。 github 未提供 license（not specified，默认版权保留，二次分发或商用前需联系作者）；只面向单块 nvidia gpu（作者在 h100 上测试），需要 python 3.10+ 与 uv，不支持多卡 / 分布式；核心训练只有 5 分钟固定预算，val_bpb 适合架构快速筛选但不是完整训练结论；仓库最后代码提交停在 2026-03-26，属轻量参考实现；让 agent 自主改代码并执行时要先隔离环境、关闭不必要的写权限。 推理与训练 微调与对齐 研究与分析 karpathy/autoresearch 自主研究 llm 训练 nanochat 单卡 agent"
+   data-name="autoresearch" data-s="autoresearch 给 agent 自动跑单卡 llm 训练的极简研究台 karpathy 的极简自主研究实验框架：给 ai agent 一台单 nvidia gpu 的 nanochat 训练环境，让它整夜改 `train.py`，每次固定训练 5 分钟并按 val_bpb 保留或丢弃，约每小时 12 次实验；核心只有 `prepare.py` / `train.py` / `program.md` 三个文件。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。项目支持自托管部署，主要文档语言为英文。 推理与训练 微调与对齐 研究与分析 karpathy/autoresearch 自主研究 llm 训练 nanochat 单卡 agent"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/karpathy.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -246,7 +244,7 @@
     <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
   </div>
   <h3>autoresearch<small>给 Agent 自动跑单卡 LLM 训练的极简研究台</small></h3>
-  <p class="summary">Karpathy 的极简自主研究实验框架：给 AI Agent 一台单 NVIDIA GPU 的 nanochat 训练环境，让它整夜改 `train.py`，每次固定训练 5 分钟并按 val_bpb 保留或丢弃，约每小时 12 次实验；核心只有 `prepare.py` / `train.py` / `program.md` 三个文件。</p>
+  <p class="summary">Karpathy 的极简自主研究实验框架：给 AI Agent 一台单 NVIDIA GPU 的 nanochat 训练环境，让它整夜改 `train.py`，每次固定训练 5 分钟并按 val_bpb 保留或丢弃，约每小时 12 次实验；核心只有 `prepare.py` / `train.py` / `program.md` 三个文件。在索引中归入「推理与训练」下的「微调与对齐」二级分类，核心关注点是监督微调、偏好优化、强化学习与后训练流程。项目支持自托管部署，主要文档语言为英文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="微调与对齐">微调与对齐</span><span class="tag">自主研究</span><span class="tag">LLM 训练</span><span class="tag">nanochat</span><span class="tag">单卡</span><span class="tag">Agent</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -265,7 +263,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u5fae\u8c03\u4e0e\u5bf9\u9f50", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
    data-fresh="0"
    data-stars="30210" data-updated="2023-05-30"
-   data-name="stanford alpaca" data-s="stanford alpaca 指令微调复现 stanford alpaca 指令微调复现，52k 合成指令数据与训练脚本，开启低成本对齐潮流。 数据与模型已过时，作教学与基线参考。 推理与训练 微调与对齐 研究与分析 tatsu-lab/stanford_alpaca 指令微调 合成数据 llama 教学"
+   data-name="stanford alpaca" data-s="stanford alpaca 指令微调复现 stanford alpaca 指令微调复现，52k 合成指令数据与训练脚本，开启低成本对齐潮流。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。主要面向研究与分析场景，可用于论文、推理、rag、知识库、评测与数据分析。从关键词看，它覆盖 指令微调、合成数据、llama、教学 等方向。部署方面，项目支持自托管部署，文档语言是英文。 推理与训练 微调与对齐 研究与分析 tatsu-lab/stanford_alpaca 指令微调 合成数据 llama 教学"
    data-hist="1">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/tatsu-lab.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -273,7 +271,7 @@
     <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
   </div>
   <h3>Stanford Alpaca<small>指令微调复现</small></h3>
-  <p class="summary">Stanford Alpaca 指令微调复现，52k 合成指令数据与训练脚本，开启低成本对齐潮流。</p>
+  <p class="summary">Stanford Alpaca 指令微调复现，52k 合成指令数据与训练脚本，开启低成本对齐潮流。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。主要面向研究与分析场景，可用于论文、推理、RAG、知识库、评测与数据分析。从关键词看，它覆盖 指令微调、合成数据、LLaMA、教学 等方向。部署方面，项目支持自托管部署，文档语言是英文。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="微调与对齐">微调与对齐</span><span class="tag">指令微调</span><span class="tag">合成数据</span><span class="tag">LLaMA</span><span class="tag">教学</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -292,7 +290,7 @@
    data-types='["\u63a8\u7406\u4e0e\u8bad\u7ec3"]' data-subs='[{"sub": "\u5fae\u8c03\u4e0e\u5bf9\u9f50", "type": "\u63a8\u7406\u4e0e\u8bad\u7ec3"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
    data-fresh="1"
    data-stars="25463" data-updated="2026-12-18"
-   data-name="flashattention" data-s="flashattention 注意力加速 io 感知的精确注意力实现，省显存又提速，训练侧事实标准。 预编译轮子滞后于新版 cuda/pytorch，新卡或新版本常需本地编译。 推理与训练 微调与对齐 研究与分析 dao-ailab/flash-attention 注意力 显存优化 加速"
+   data-name="flashattention" data-s="flashattention 注意力加速 io 感知的精确注意力实现，省显存又提速，训练侧事实标准。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。部署方面，项目支持自托管部署，文档语言是英文。核心标签包括注意力、显存优化、加速。主要面向研究与分析场景，可用于论文、推理、rag、知识库、评测与数据分析。 推理与训练 微调与对齐 研究与分析 dao-ailab/flash-attention 注意力 显存优化 加速"
    data-hist="0">
   <div class="card-top">
     <img class="logo-img" src="/awesome-ai/assets/logos/dao-ailab.png" alt="" width="32" height="32" loading="lazy" decoding="async">
@@ -300,7 +298,7 @@
     <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
   </div>
   <h3>FlashAttention<small>注意力加速</small></h3>
-  <p class="summary">IO 感知的精确注意力实现，省显存又提速，训练侧事实标准。</p>
+  <p class="summary">IO 感知的精确注意力实现，省显存又提速，训练侧事实标准。它定位于「推理与训练 / 微调与对齐」，内容聚焦监督微调、偏好优化、强化学习与后训练流程。部署方面，项目支持自托管部署，文档语言是英文。核心标签包括注意力、显存优化、加速。主要面向研究与分析场景，可用于论文、推理、RAG、知识库、评测与数据分析。</p>
   <div class="tags"><span class="tag sub" data-cat="sub" data-val="微调与对齐">微调与对齐</span><span class="tag">注意力</span><span class="tag">显存优化</span><span class="tag">加速</span></div>
   <div class="card-foot">
     <span class="metric" title="GitHub Star">
@@ -349,8 +347,8 @@
           </div>
         </div>
         <p class="spec-note">
-          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；「已知的坑」为人工判断。</span>
-          <span>2026-12-21</span>
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；项目介绍为人工整理。</span>
+          <span>2026-12-22</span>
         </p>
       </aside>
     </div>
@@ -361,15 +359,15 @@
   <div class="foot-in">
     <div>
       AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
-      <span data-i18n="foot.updated">数据更新</span> 2026-12-21　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-22　·　1840 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
     </div>
     <div class="foot-right">
       <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
       <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
       <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
-      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.15</span><br>
-      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与「已知的坑」判断</span>
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.17.16</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与许可判断</span>
     </div>
   </div>
 </footer>

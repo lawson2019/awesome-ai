@@ -50,7 +50,7 @@
     'foot.json': 'Data JSON',
     'foot.rss': 'RSS',
     'foot.license': 'Content CC0-1.0 / code MIT',
-    'foot.warn': 'Stars are not usability — check last commit and known pitfalls',
+    'foot.warn': 'Stars are not usability — check last commit and license',
     'a11y.skip': 'Skip to main content',
     'card.hist': 'Historical reference',
 
@@ -97,7 +97,6 @@
     'cmp.field.host': 'Deployment',
     'cmp.field.doclang': 'Docs',
     'cmp.field.barrier': 'Onboarding barrier',
-    'cmp.field.notes': 'Known pitfalls',
     'cmp.field.repo': 'Repository',
     'cmp.empty': 'No entry selected yet',
 
@@ -108,7 +107,6 @@
     'entry.cmp': 'Compare',
     'entry.cmp.manual': 'Direct alternatives · curated',
     'entry.cmp.auto': 'Others in this sub-category',
-    'entry.pitfalls': 'Known pitfalls: ',
     'entry.badge.fresh': 'Committed ≤30d',
     'entry.badge.half': 'Updated ≤6mo',
     'entry.badge.stale': 'No update 6–12mo',
@@ -132,7 +130,7 @@
     'entry.spec.top': 'Highest in group',
     'entry.open.repo': 'Open repo',
     'entry.open.model': 'Open model card',
-    'entry.source.note': 'Stars and last commit are fetched daily; known pitfalls are editorial.',
+    'entry.source.note': 'Stars and last commit are fetched daily; the project overview is editorial.',
 
     'stats.title': 'Data',
     'stats.back': '← Back to index',
@@ -155,7 +153,7 @@
 
     'about.title': 'About',
     'about.back': '← Back to index',
-    'about.notice': 'Long-form notes on this page are Chinese-only for now; the rest of the UI switches to English.'
+    'about.notice': 'Long-form project overviews on this page are Chinese-only for now; the rest of the UI switches to English.'
   };
 
   /* 构建期注入的分类英文名：{type:{}, sub:{}, scene:{}, host:{}, doclang:{}} */
@@ -296,7 +294,6 @@
       lic: c.dataset.lic || '—',
       scene: c.dataset.scene || '',
       source: c.dataset.source || '',
-      notes: c.dataset.notes || '',
       logo: c.dataset.logo || '',
       hasLogo: c.dataset.hasLogo === '1',
       repo: c.dataset.repo || '',
@@ -323,7 +320,7 @@
 
   function fetchedRecord(x) {
     var tags = x.tags || [];
-    var blob = [x.name, x.zh, x.summary, x.notes, x.type, x.sub, x.scene, x.repo, tags.join(' ')]
+    var blob = [x.name, x.zh, x.summary, x.type, x.sub, x.scene, x.repo, tags.join(' ')]
       .join(' ').toLowerCase().replace(/"/g, ' ');
     var hist = x.hist_ref === true || (x.age != null && x.age > 365);
     var repo = x.repo || '';
@@ -346,7 +343,6 @@
       lic: x.lic_norm || x.license_label || '—',
       scene: x.scene || '',
       source: x.source || '',
-      notes: x.notes || '',
       logo: x.logo || '',
       hasLogo: !!x.has_logo,
       repo: repo,
@@ -516,7 +512,7 @@
     a.dataset.hist = d.hist ? '1' : '0';
     a.dataset.host = d.host; a.dataset.hostLabel = d.hostLabel; a.dataset.doclang = d.doclang;
     a.dataset.lic = d.lic; a.dataset.scene = d.scene; a.dataset.source = d.source;
-    a.dataset.zh = d.zh; a.dataset.notes = d.notes;
+    a.dataset.zh = d.zh;
     a.dataset.logo = d.logo; a.dataset.hasLogo = d.hasLogo ? '1' : '0';
     a.dataset.repo = d.repo; a.dataset.repoUrl = d.repoUrl;
     a.dataset.sub = d.sub; a.dataset.type = d.type;
@@ -666,7 +662,6 @@
     'cmp.field.host': '部署形态',
     'cmp.field.doclang': '文档语言',
     'cmp.field.barrier': '上手门槛',
-    'cmp.field.notes': '已知的坑',
     'cmp.field.repo': '仓库链接'
   };
   function cmpLabel(key) { return root.lang === 'en' ? EN[key] : CMP_ZH[key]; }
@@ -695,7 +690,6 @@
       { key: 'host', label: 'cmp.field.host', get: function (d) { return d.hostLabel || '—'; } },
       { key: 'doclang', label: 'cmp.field.doclang', get: function (d) { return d.doclang || '—'; } },
       { key: 'barrier', label: 'cmp.field.barrier', get: function () { return null; } }, // 暂无上手门槛字段，不编造
-      { key: 'notes', label: 'cmp.field.notes', get: function (d) { return d.notes || null; } },
       { key: 'repo', label: 'cmp.field.repo', get: function (d) { return d.repoUrl; } }
     ];
 
