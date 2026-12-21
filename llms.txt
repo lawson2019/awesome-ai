@@ -1,0 +1,94 @@
+# awesome-ai
+
+> 中文优先的 AI 开源选型索引：每条带中文摘要与「已知的坑」。当前 1840 条 / 8 类型 / 43 二级 / 7 场景；版本 v0.17.15，数据日期 2026-12-21。
+
+站点：https://lawson2019.github.io/awesome-ai/ · 仓库：https://github.com/lawson2019/awesome-ai · 数据许可：CC0-1.0
+
+本文件给外部 Agent / LLM 使用。所有接口都是 GitHub Pages 上的静态 JSON，带 `Access-Control-Allow-Origin: *`，无需 API Key；中文内容保留原文。
+
+## 推荐检索流程
+
+1. 先读机器目录 [https://lawson2019.github.io/awesome-ai/api/index.json](https://lawson2019.github.io/awesome-ai/api/index.json)（很小）：包含全部分类 slug、计数、字段说明、端点模板。
+2. 按分类或场景浏览：直接拉对应分片，例如 `api/by-type/{type_slug}.json`、`api/by-sub/{type_slug}/{sub_slug}.json`、`api/by-scene/{scene_slug}.json`。
+3. 自由关键词检索：拉一次 [https://lawson2019.github.io/awesome-ai/api/search-index.json](https://lawson2019.github.io/awesome-ai/api/search-index.json)（精简索引，含 name / zh / repo / tags / summary / 指标），在本地匹配并过滤；不要为单次查询拉全量 entries.json。
+4. 对 3–8 条候选调用 `api/entries/{id}.json` 取完整字段（notes / license / 指标），再给出推荐或引用。
+5. 仅做整库离线分析时才拉 `data/entries-lite.json` 或 `data/entries.json`。
+
+## 端点
+
+| 用途 | URL | 说明 |
+| --- | --- | --- |
+| 机器目录 | https://lawson2019.github.io/awesome-ai/api/index.json | 分类 slug、计数、字段说明、端点模板 |
+| 轻量搜索索引 | https://lawson2019.github.io/awesome-ai/api/search-index.json | 全量条目，供一次下载后本地过滤 |
+| 单条详情 | `api/entries/{id}.json` | 完整 notes、许可、指标、链接 |
+| 类型分片 | `api/by-type/{type_slug}.json` | 该类型全部条目（精简字段） |
+| 二级分片 | `api/by-sub/{type_slug}/{sub_slug}.json` | 该二级全部条目（精简字段） |
+| 场景分片 | `api/by-scene/{scene_slug}.json` | 该场景全部条目（精简字段） |
+| 全量精简数据 | https://lawson2019.github.io/awesome-ai/data/entries-lite.json | 兼容旧接口 |
+| 全量完整数据 | https://lawson2019.github.io/awesome-ai/data/entries.json | 最大，按需使用 |
+
+## 分类（8 类型 / 43 二级）
+
+### 模型 / Models（284 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/models.json](https://lawson2019.github.io/awesome-ai/api/by-type/models.json)
+- 二级：[LLM](https://lawson2019.github.io/awesome-ai/api/by-sub/models/llm.json) (107) · [多模态模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/multimodal.json) (94) · [语音识别](https://lawson2019.github.io/awesome-ai/api/by-sub/models/speech-recognition.json) (39) · [嵌入与重排](https://lawson2019.github.io/awesome-ai/api/by-sub/models/embedding-rerank.json) (26) · [端侧小模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/on-device-models.json) (19)
+
+### Agent / Agents（373 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/agents.json](https://lawson2019.github.io/awesome-ai/api/by-type/agents.json)
+- 二级：[编排架构](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/orchestration.json) (75) · [Agent Harness](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/agent-harness.json) (27) · [ADE / 工作台](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/ade-workbench.json) (29) · [多智能体](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/multi-agent.json) (48) · [个人助理](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/personal-assistant.json) (41) · [编码与开发 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/coding-agent.json) (76) · [移动端 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/mobile-agent.json) (22) · [垂直与办公 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/vertical-office.json) (52) · [记忆](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/memory.json) (19)
+
+### 工具与协议 / Tools & Protocols（365 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/tools.json](https://lawson2019.github.io/awesome-ai/api/by-type/tools.json)
+- 二级：[MCP 服务](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-servers.json) (96) · [MCP 开发与生态](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-dev.json) (51) · [Skill](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/skills.json) (117) · [交互协议](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/interaction-protocols.json) (12) · [爬虫与采集](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/crawling.json) (27) · [浏览器操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/browser-automation.json) (30) · [电脑操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/computer-use.json) (39)
+
+### 检索与知识 / RAG & Knowledge（153 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/rag.json](https://lawson2019.github.io/awesome-ai/api/by-type/rag.json)
+- 二级：[RAG 框架](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/rag-frameworks.json) (47) · [文档解析](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/doc-parsing.json) (43) · [向量库](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/vector-db.json) (33) · [GraphRAG](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/graphrag.json) (32)
+
+### 推理与训练 / Inference & Training（227 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/inference.json](https://lawson2019.github.io/awesome-ai/api/by-type/inference.json)
+- 二级：[推理引擎](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/inference-engines.json) (36) · [推理服务与部署](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/serving-deploy.json) (36) · [API 网关与路由](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/api-gateway.json) (36) · [端侧推理](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/on-device-inference.json) (38) · [微调与对齐](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/fine-tuning.json) (49) · [分布式与数据](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/distributed-data.json) (39)
+
+### 评测与观测 / Eval & Observability（129 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/eval.json](https://lawson2019.github.io/awesome-ai/api/by-type/eval.json)
+- 二级：[评测基准](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/benchmarks.json) (36) · [评测框架](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/eval-frameworks.json) (28) · [安全与红队](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/security-red-team.json) (38) · [可观测与追踪](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/observability.json) (31)
+
+### 生成媒体 / Generative Media（257 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/media.json](https://lawson2019.github.io/awesome-ai/api/by-type/media.json)
+- 二级：[图像生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/image.json) (77) · [视频生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/video.json) (61) · [代码生成视频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/code-to-video.json) (12) · [语音音频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/speech-audio.json) (84) · [3D 与数字人](https://lawson2019.github.io/awesome-ai/api/by-sub/media/3d-avatars.json) (38)
+
+### 清单 / Lists（115 条）
+
+- 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/lists.json](https://lawson2019.github.io/awesome-ai/api/by-type/lists.json)
+- 二级：[综合清单](https://lawson2019.github.io/awesome-ai/api/by-sub/lists/general-lists.json) (9) · [垂直清单](https://lawson2019.github.io/awesome-ai/api/by-sub/lists/niche-lists.json) (57) · [中文与路线](https://lawson2019.github.io/awesome-ai/api/by-sub/lists/chinese-roadmaps.json) (49)
+
+## 使用场景（7）
+
+- [编程开发](https://lawson2019.github.io/awesome-ai/api/by-scene/coding.json)（456 条）：写代码、代码审查、IDE 与编码 Agent、开发者工具
+- [工作与生活](https://lawson2019.github.io/awesome-ai/api/by-scene/work-life.json)（194 条）：办公文档、会议、助理、客服销售、个人生活
+- [研究与分析](https://lawson2019.github.io/awesome-ai/api/by-scene/research.json)（433 条）：论文、推理、RAG、知识库、评测与数据分析
+- [内容创作](https://lawson2019.github.io/awesome-ai/api/by-scene/content.json)（344 条）：图像、视频、音频、3D、设计与写作
+- [学习与教学](https://lawson2019.github.io/awesome-ai/api/by-scene/learning.json)（120 条）：教程、课程、清单、路线与面试
+- [数据与自动化](https://lawson2019.github.io/awesome-ai/api/by-scene/data-automation.json)（103 条）：爬虫、浏览器与电脑操作、RPA、数据管道
+- [模型与部署](https://lawson2019.github.io/awesome-ai/api/by-scene/model-deploy.json)（211 条）：推理引擎、网关、量化、端侧、训练与运维
+
+## 字段与口径
+
+- 完整字段及含义见 `api/index.json` 的 `field_notes`；搜索索引字段见 `search_index.fields`。
+- `type/sub/scene` 是主分类，`types/subs/scenes` 是全部归属（含主分类，可多归属）；分片按归属计数，所以分类计数之和可大于条目总数，`count` 仍是去重条目数。
+- `stars`（GitHub）与 `likes/downloads`（Hugging Face）互斥，另一侧为 null；`source` 标明来源。
+- `notes` 是人工写的已知限制；`lic_cat` 只把许可粗分为 permissive / copyleft / nc / unknown，选型前仍需读 `license` / 项目原文。
+
+## 限制
+
+- 静态接口没有服务端 `?q=` 查询或分页；请下载 `search-index.json` 后本地筛选，或直接拉分类分片。
+- 指标为每日快照，不是实时值；`hist_ref=true` 表示超过一年未更新或已归档，仅作历史参考。
+- GitHub Pages CDN 缓存约 10 分钟，偶发 503 时重试 2–3 次即可。
+- 避免把 `data/entries.json` 直接灌进上下文；优先「catalog → 分片或搜索索引 → 单条详情」。
