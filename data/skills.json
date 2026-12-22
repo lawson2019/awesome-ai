@@ -2818,5 +2818,152 @@
    ]
   },
   "scene": "内容创作"
+ },
+ {
+  "id": "mengto-skills",
+  "name": "MengTo Skills",
+  "zh": "设计与创意 Agent 技能库",
+  "repo": "MengTo/Skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "MengTo / DesignCode 开源的设计与创意 Agent Skill 合集，覆盖 Web 设计、UI、3D、插画、游戏开发、程序化影片与视频剪辑等目录，把落地页、Three.js 场景、游戏机制与动画效果拆成可交给 Codex、Claude Code、Cursor 执行的 SKILL.md 与示例代码。按能力划分，它属于「工具与协议 / Skill」方向，同时关联生成媒体 / 图像生成与 3D 与数字人，面向用编码 Agent 构建视觉页面、交互场景和游戏的创作者。文档语言为英文。",
+  "tags": [
+   "Skill",
+   "Web 设计",
+   "3D",
+   "游戏开发",
+   "Three.js"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Leonxlnx/cinetic",
+   "wheresryan22/anatomy"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "scenario-skills",
+  "name": "Scenario Agent Skills",
+  "zh": "Scenario 多模态内容技能库",
+  "repo": "scenario-labs/skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Scenario 官方 Agent Skills 库，教 Claude Code、Codex、Cursor 等编码 Agent 通过 Scenario MCP 生成图像、视频、音频、贴图、天空盒与 3D 资产，并提供模型选择、调用前估价与角色品牌一致性控制；另含驱动 Blender、Maya、ZBrush、Unreal、Unity 的技能组。按能力划分，它属于「工具与协议 / Skill」方向，次归生成媒体 / 图像生成与视频生成，主要面向游戏美术、广告与内容创作流程。文档语言为英文。",
+  "tags": [
+   "Skill",
+   "Scenario MCP",
+   "图像生成",
+   "视频生成",
+   "3D"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "google-gemini/gemini-skills",
+   "google-gemini/demolab"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ],
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "blender-anything",
+  "name": "Blender Anything",
+  "zh": "手机视频重建 Blender 场景技能",
+  "repo": "TiElixir/blender-anything",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "面向编码 Agent 的 Blender 场景重建技能：输入手机拍摄的室内或场地视频，自动求解相机位姿、结合地砖或已知门高恢复真实尺寸、拟合光照并生成可编辑的 Blender 场景，同时标注每个物体是实测、估计还是猜测。支持 Claude Code 插件与通用 SKILL.md，需要 Blender 5、ffmpeg 与 Python 3.10+，也可用 LiDAR 或地图校验。它属于「工具与协议 / Skill」方向，次归生成媒体 / 3D 与数字人，面向内容创作场景，文档语言为英文。",
+  "tags": [
+   "Skill",
+   "Blender",
+   "3D 重建",
+   "相机求解",
+   "视频转 3D"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "EL4CTEO/blender-skills",
+   "EL4CTEO/rust-blender-mcp"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "paperdraw",
+  "name": "PaperDraw",
+  "zh": "论文图表绘制 Agent 工作流",
+  "repo": "xzx34/PaperDraw",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "供编码 Agent 绘制科研论文图表的工作流工具，由 Claude Code、Codex 等操作，覆盖 LaTeX 论文的 Figure 1、实验图、实验表格与附录：主对话负责组织与呈现，每次规划、绘制、校对和安装使用精简上下文，多个模型可并行独立画同一张图，由作者选出后继续细化、校对并装回论文。项目还提供版式与审美规范、参考图和技能入口，减少图表风格不一与事实错误。按能力划分，它属于「工具与协议 / Skill」方向，次归生成媒体 / 图像生成，主要面向研究与分析场景，文档语言为双语。",
+  "tags": [
+   "Skill",
+   "科研绘图",
+   "论文图表",
+   "Claude Code",
+   "Codex"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "google-research/paper-orchestra",
+   "mikutyan4/P-Accept"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  }
 ]

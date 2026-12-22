@@ -5035,5 +5035,88 @@
   "host": "yes",
   "doclang": "英文",
   "scene": "工作与生活"
+ },
+ {
+  "id": "odysseus",
+  "name": "Odysseus",
+  "zh": "自托管 AI 工作台",
+  "repo": "odysseus-dev/odysseus",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "自托管 AI 工作台，把对话、Agent、MCP 工具、文件、Shell 与记忆整合到一个界面，并提供 Cookbook 本地模型部署、Deep Research 多步检索报告、模型盲测 Compare、文档编辑、邮件收发、笔记任务与 CalDAV 日历。支持 Docker 部署与本地或云端多模型，适合把日常办公与个人 Agent 留在自己服务器上的用户。按能力划分，它属于「Agent / 个人助理」方向，主要面向工作与生活场景，文档语言为英文。",
+  "tags": [
+   "AI 工作台",
+   "自托管",
+   "多模型",
+   "Deep Research",
+   "本地模型",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "open-webui/open-webui",
+   "openclaw/openclaw",
+   "LibreChat-AI/LibreChat"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "daily-stock-analysis",
+  "name": "Daily Stock Analysis",
+  "zh": "多市场 LLM 股票分析系统",
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "LLM 驱动的多市场股票智能分析系统，覆盖 A 股、港股、美股、日股、韩股、台股、澳股与 ETF，聚合行情、K 线、技术指标、公告、新闻和基本面数据，生成含评分、买卖点位、风险提示与操作清单的决策报告。支持 Web 工作台、20 种内置策略的 Agent 问股、持仓与回测，并可通过 GitHub Actions、Docker 或本地定时任务运行，推送到企业微信、飞书、Telegram、Discord、Slack 或邮箱。它属于「Agent / 垂直与办公 Agent」方向，文档为双语。",
+  "tags": [
+   "股票分析",
+   "多市场",
+   "LLM",
+   "决策看板",
+   "自动推送"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "TauricResearch/TradingAgents",
+   "ArvinLovegood/go-stock",
+   "HKUDS/Vibe-Trading"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "mirabase",
+  "name": "Mirabase",
+  "zh": "Agent 团队上下文与记忆系统",
+  "repo": "mirabase/mirabase",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "面向 AI Agent 与团队的上下文和记忆系统：把带版本的文件、可检索知识库与长期记忆编译成带引用、受 token 预算约束的上下文包，供 Claude Code、Codex、Cursor 等 MCP 客户端共享同一个 Space；同时提供 REST API、多语言 SDK 与自托管部署。Context Compiler 降低上下文开销并保留出处，适合跨 Agent 协作与可审计记忆。它属于「Agent / 记忆」方向，次归检索与知识 / RAG 框架，主要面向编程开发场景，文档语言为英文。",
+  "tags": [
+   "Agent 记忆",
+   "上下文工程",
+   "版本化知识",
+   "MCP",
+   "团队协作"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "mem0ai/mem0",
+   "topoteretes/cognee"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "RAG 框架"
+    ]
+   ]
+  }
  }
 ]

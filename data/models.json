@@ -287,7 +287,7 @@
   "host": "partial",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "hubs": [
    {
@@ -6287,5 +6287,93 @@
    "intfloat/e5-large-v2"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "relic-y2k-20b-chat",
+  "name": "Relic-Y2K-20B-Chat",
+  "zh": "知识截止 1999 年的时间点模型",
+  "repo": "GeneralReasoning/Relic-Y2K-20B-Chat",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "General Reasoning 发布的 20B 时间点语言模型，预训练语料只包含 2000 年 1 月 1 日之前的文本，知识截止在 1999 年 12 月 31 日，支持 131072 token 上下文，可用于把历史观点、预测或科学估计与后来真实发生的结果做可验证对照，也适合历史模拟与 2000 年前知识问答。它是 Relic 系列的首个开放模型，采用 Apache-2.0 许可并提供对话权重。按能力划分，它属于「模型 / LLM」方向，主要面向研究与分析场景，文档语言为英文。",
+  "tags": [
+   "20B",
+   "时间点模型",
+   "历史预测",
+   "对话",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "scene": "研究与分析"
+ },
+ {
+  "id": "smolswarm-9b",
+  "name": "SmolSwarm-9B",
+  "zh": "多智能体协作 9B 模型",
+  "repo": "HuggingFaceSwarms/SmolSwarm-9B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Hugging Face 的 SmolSwarm 系列 9B 开放模型，基于 Qwen3.5-9B 在 FineSwarms-Math 上做 SFT，专门训练成多智能体 swarm 中的协作者，让多个小模型分工完成数学推理与长任务。模型卡报告 4 个 SmolSwarm-9B 智能体可达到 16 个基础 Qwen3.5-9B 智能体的准确率并显著减少输出 token。模型采用 Apache-2.0 许可，属于「模型 / LLM」方向，面向研究与分析场景，文档语言为英文。",
+  "tags": [
+   "9B",
+   "多智能体",
+   "Agent Swarm",
+   "数学推理",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "scene": "研究与分析"
+ },
+ {
+  "id": "matilda-quokka-1-40b",
+  "name": "Matilda Quokka 1 40B",
+  "zh": "40B 多模态推理模型",
+  "repo": "Maincode/Matilda-Quokka-1-40B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Maincode 的 40B 多模态推理模型，由两个 Qwen 27B 模型经 Relay 层 retrofit 拼接并配 Quokka 图像编码器，支持文本与图像输入；项目称其在数学、代码、工具调用及 SWE-bench、Terminal-Bench 等基准表现突出，可完成多步推理、工具调用和沙箱编码任务。模型采用 Apache-2.0 许可，需 trust_remote_code 或 vLLM 插件加载，属于「模型 / 多模态模型」方向，主要面向编程开发场景，文档语言为英文。",
+  "tags": [
+   "40B",
+   "多模态",
+   "推理",
+   "代码",
+   "Tool Use",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "nemotron-3-5-decision-8b",
+  "name": "NVIDIA Nemotron 3.5 Decision 8B",
+  "zh": "8B 决策与结构化输出模型",
+  "repo": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "NVIDIA Nemotron 3.5 Decision 是 8.49B 的开放决策模型，基于 Ministral 3 稠密 Transformer，从 Nemotron-Labs-Diffusion-8B 微调而来，支持最长 128K token 输入，输出 JSON 决策、概率与评分。它用于模型与工具选择、动作复核、文档分流、告警分级与升级判断，可在自有 GPU 上部署并继续微调。模型采用 OpenMDW-1.1 许可，属于「模型 / 端侧小模型」方向，面向模型与部署场景，文档语言为英文。",
+  "tags": [
+   "8B",
+   "决策模型",
+   "结构化输出",
+   "分类",
+   "NVIDIA",
+   "OpenMDW"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "jaredpalmer/kev"
+  ],
+  "scene": "模型与部署"
  }
 ]

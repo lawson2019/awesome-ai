@@ -3,7 +3,7 @@
   "id": "comfyui",
   "name": "ComfyUI",
   "zh": "节点式图像工作流",
-  "repo": "comfyanonymous/ComfyUI",
+  "repo": "Comfy-Org/ComfyUI",
   "type": "生成媒体",
   "sub": "图像生成",
   "summary": "节点式生成工作流，图生图、视频、ControlNet 全靠连。在索引中归入「生成媒体」下的「图像生成」二级分类，核心关注点是图像、设计稿与视觉内容的生成或编辑。在「内容创作」场景下，可服务于图像、视频、音频、3D、设计与写作等任务。核心标签包括图像生成、工作流、节点。部署方面，项目支持自托管部署，文档语言是英文。",
@@ -43,7 +43,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -63,7 +63,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -441,7 +441,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -659,7 +659,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -1652,7 +1652,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI",
+   "Comfy-Org/ComfyUI",
    "AUTOMATIC1111/stable-diffusion-webui"
   ],
   "scene": "内容创作",
@@ -1766,7 +1766,7 @@
   "doclang": "英文",
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -1807,7 +1807,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "comfyanonymous/ComfyUI",
+   "Comfy-Org/ComfyUI",
    "huggingface/diffusers"
   ],
   "scene": "内容创作"
@@ -1995,7 +1995,7 @@
   "doclang": "英文",
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作"
  },
@@ -2016,7 +2016,7 @@
   "doclang": "英文",
   "alt": [
    "AUTOMATIC1111/stable-diffusion-webui",
-   "comfyanonymous/ComfyUI"
+   "Comfy-Org/ComfyUI"
   ],
   "scene": "内容创作",
   "also": {
@@ -4959,6 +4959,87 @@
   "doclang": "英文",
   "alt": [
    "kyutai-labs/pocket-tts"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "bob",
+  "name": "Bob",
+  "zh": "Agent 原生 3D 建模引擎",
+  "repo": "Bndrwe/bob",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "专为 AI Agent 设计的 3D 建模、布光与路径追踪引擎，核心是单个约 1.11 MB 的无依赖二进制文件；用精简脚本描述几何、材质、灯光和相机，返回闭合实体、孔洞、体积等紧凑检查结果供 Agent 自纠错，并提供 MCP 服务器与技能封装，可导出模型和渲染图供 Blender 等工具继续编辑。按能力划分，它属于「生成媒体 / 3D 与数字人」方向，次归工具与协议 / MCP 服务，适合自动化 3D 建模与批量变体生成。文档语言为英文。",
+  "tags": [
+   "3D 建模",
+   "路径追踪",
+   "Agent 原生",
+   "MCP",
+   "单文件"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "wrong-nebula/sculta",
+   "Sandflow-ai/sand3d"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "quail-voice-focus",
+  "name": "Quail Voice Focus",
+  "zh": "实时主说话人隔离与语音增强模型",
+  "repo": "ai-coustics/quail-voice-focus",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "ai-coustics 的实时主说话人隔离与语音增强模型，面向语音转写和语音 Agent：在 30 ms 延迟内抑制噪声、混响、竞争人声与背景语音，突出前景说话人，无需 GPU 即可运行，并提供 Python、Rust、C/C++、Node.js 与 WebAssembly SDK；模型卡称其可显著降低多家 STT 的词错误率。它不适用于多人同时说话场景，推理需要 SDK 许可密钥，模型采用自定义许可，属于「生成媒体 / 语音音频」方向，主要面向内容创作与语音前端处理，文档语言为英文。",
+  "tags": [
+   "语音增强",
+   "语音隔离",
+   "实时",
+   "CPU",
+   "语音 Agent"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "Rikorose/DeepFilterNet"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "caramel-2",
+  "name": "Caramel-2",
+  "zh": "Apple Silicon 本地英语 TTS",
+  "repo": "naklecha/caramel-2",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "naklecha 发布的 1.1B 英语文本转语音模型，面向 Apple Silicon 本地离线运行：一个模型内置男女两个英文声音，支持普通、思考、开心、兴奋、严肃、喊叫等六种语气，以及停顿、笑声、犹豫和结巴等自然口语表现，可通过代码或本地工具生成语音。项目采用 Apache-2.0 许可，模型卡明确允许商业使用，代码与使用说明在 GitHub 同步开源，适合在消费级硬件上制作对话和旁白。按能力划分，它属于「生成媒体 / 语音音频」方向，主要面向内容创作场景，文档语言为英文。",
+  "tags": [
+   "TTS",
+   "1.1B",
+   "Apple Silicon",
+   "MLX",
+   "离线"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "kyutai-labs/pocket-tts",
+   "microsoft/VibeVoice-1.5B"
   ],
   "scene": "内容创作"
  }

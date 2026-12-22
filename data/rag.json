@@ -3099,5 +3099,39 @@
   "host": "yes",
   "doclang": "双语",
   "scene": "研究与分析"
+ },
+ {
+  "id": "knolo",
+  "name": "Knolo",
+  "zh": "可验证 Agent 知识共享框架",
+  "repo": "HiveForensics-AI/knolo-core",
+  "type": "检索与知识",
+  "sub": "RAG 框架",
+  "summary": "面向 Agent 间知识共享的开源框架：把知识打包成可移植、可校验的 Knowledge Image，用摘要固定版本，通过 MCP 在本地挂载，并以确定性检索从知识镜像和证据图中返回最小证据集与可验证回执；不依赖向量库，也不调用模型。提供 TypeScript 包、规范与一致性测试，适合需要跨 Agent 传递可审计知识、离线复用和来源证明的场景。按能力划分，它属于「检索与知识 / RAG 框架」方向，次归工具与协议 / MCP 服务，主要面向研究与分析场景，文档语言为英文。",
+  "tags": [
+   "Agent 知识",
+   "Knowledge Image",
+   "可验证",
+   "MCP",
+   "确定性检索"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "topoteretes/cognee",
+   "mem0ai/mem0"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
  }
 ]

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-22",
- "count": 1840,
+ "count": 1857,
  "repos": {
   "antirez/ds4": {
    "repo": "antirez/ds4",
@@ -6043,12 +6043,6 @@
    "updated": "2026-12-18",
    "license": "Apache-2.0"
   },
-  "comfyanonymous/ComfyUI": {
-   "repo": "comfyanonymous/ComfyUI",
-   "stars": 152203,
-   "updated": "2026-12-20",
-   "license": "GPL-3.0"
-  },
   "composio-community/awesome-codex-skills": {
    "repo": "composio-community/awesome-codex-skills",
    "stars": 17636,
@@ -11653,6 +11647,138 @@
    "stars": 2992,
    "updated": "2026-12-20",
    "license": "Apache-2.0"
+  },
+  "Comfy-Org/ComfyUI": {
+   "repo": "Comfy-Org/ComfyUI",
+   "stars": 152373,
+   "updated": "2026-12-21",
+   "license": "GPL-3.0"
+  },
+  "odysseus-dev/odysseus": {
+   "repo": "odysseus-dev/odysseus",
+   "stars": 96514,
+   "updated": "2026-12-21",
+   "license": "AGPL-3.0"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "stars": 78149,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "MengTo/Skills": {
+   "repo": "MengTo/Skills",
+   "stars": 12464,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "scenario-labs/skills": {
+   "repo": "scenario-labs/skills",
+   "stars": 5694,
+   "updated": "2026-12-20",
+   "license": "MIT"
+  },
+  "Bndrwe/bob": {
+   "repo": "Bndrwe/bob",
+   "stars": 2820,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "TiElixir/blender-anything": {
+   "repo": "TiElixir/blender-anything",
+   "stars": 1859,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "mirabase/mirabase": {
+   "repo": "mirabase/mirabase",
+   "stars": 1107,
+   "updated": "2026-12-21",
+   "license": "Apache-2.0"
+  },
+  "HiveForensics-AI/knolo-core": {
+   "repo": "HiveForensics-AI/knolo-core",
+   "stars": 1199,
+   "updated": "2026-12-21",
+   "license": "Apache-2.0"
+  },
+  "JJordan0C/owlr-ai": {
+   "repo": "JJordan0C/owlr-ai",
+   "stars": 1152,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "web-casa/divemakeup": {
+   "repo": "web-casa/divemakeup",
+   "stars": 1279,
+   "updated": "2026-12-21",
+   "license": "not identifiable by github"
+  },
+  "xzx34/PaperDraw": {
+   "repo": "xzx34/PaperDraw",
+   "stars": 1050,
+   "updated": "2026-12-16",
+   "license": "Apache-2.0"
+  },
+  "GeneralReasoning/Relic-Y2K-20B-Chat": {
+   "repo": "GeneralReasoning/Relic-Y2K-20B-Chat",
+   "source": "hf",
+   "kind": "model",
+   "likes": 379,
+   "downloads": 2119,
+   "updated": "2026-12-21",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "naklecha/caramel-2": {
+   "repo": "naklecha/caramel-2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 413,
+   "downloads": 5929,
+   "updated": "2026-12-16",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "HuggingFaceSwarms/SmolSwarm-9B": {
+   "repo": "HuggingFaceSwarms/SmolSwarm-9B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 320,
+   "downloads": 1468,
+   "updated": "2026-12-17",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "Maincode/Matilda-Quokka-1-40B": {
+   "repo": "Maincode/Matilda-Quokka-1-40B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 441,
+   "downloads": 3039,
+   "updated": "2026-12-21",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16": {
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "source": "hf",
+   "kind": "model",
+   "likes": 313,
+   "downloads": 7108,
+   "updated": "2026-12-17",
+   "license": "openmdw-1.1",
+   "error": null
+  },
+  "ai-coustics/quail-voice-focus": {
+   "repo": "ai-coustics/quail-voice-focus",
+   "source": "hf",
+   "kind": "model",
+   "likes": 36,
+   "downloads": 12457975,
+   "updated": "2026-12-03",
+   "license": "other",
+   "error": null
   }
  }
 }
