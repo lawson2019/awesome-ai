@@ -6375,5 +6375,75 @@
    "jaredpalmer/kev"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "microsoft-mage",
+  "name": "Mage",
+  "zh": "微软 4B 多模态模型家族",
+  "repo": "microsoft/Mage",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Mage 是微软开源的 4B 参数多模态模型家族，包含负责图像与视频理解及主动流式处理的 Mage-VL、负责文生图与指令编辑的 Mage-Flow，以及能混合执行 GUI、代码与终端操作的 Mage-VL-Cowork 三个成员。整个系列围绕统一的编解码对齐效率设计，目标是让视觉理解、生成与电脑操作研究能在有限算力下进行受控实验、后训练与垂直领域微调。项目采用 MIT 许可，文档语言为英文，按「模型 / 多模态模型」收录，服务「研究与分析」场景。",
+  "tags": [
+   "多模态",
+   "4B",
+   "图像视频理解",
+   "图像生成",
+   "电脑操作"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "google/gemma-4-31B-it",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "hydra-1-flash",
+  "name": "Hydra 1 Flash",
+  "zh": "Perplexity 321B 多智能体研究模型",
+  "repo": "perplexity-ai/hydra-1-flash",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Hydra 1 Flash 是 Perplexity 开源的 321B MoE 模型，每次激活 8/288 个专家，基于 GLM-5.3-Flash 后训练，并以强化学习训练多智能体网页研究能力。多个同策略副本通过共享留言板协同拆解、质疑与汇总证据，配合 harness 与 FP8-GPTQ 权重在 Hopper GPU 推理；K=4 时奖励由 65.5 提升到 80.6，并在法律研究基准上位列开源权重第一。模型采用 MIT 许可，文档为英文，归入「模型 / LLM」，服务「研究与分析」场景。",
+  "tags": [
+   "LLM",
+   "MoE",
+   "多智能体",
+   "深度研究",
+   "321B"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "zai-org/GLM-5.3",
+   "moonshotai/Kimi-K3.1-Pro"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "embeddinggemma-biomed",
+  "name": "EmbeddingGemma Biomed",
+  "zh": "生物医学多模态嵌入模型",
+  "repo": "google/embeddinggemma-biomed",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "EmbeddingGemma Biomed 是 Google 基于 EmbeddingGemma 2 推出的 0.7B 生物医学多模态嵌入模型，支持文本与图像统一向量表示，面向多语言生物医学语义检索、RAG、聚类与相似度任务。它可复用 Transformers 与 sentence-transformers 生态；权重采用 Health AI Developer Foundations 许可，并在 HF 设自动门控。模型归入「模型 / 嵌入与重排」，服务「研究与分析」场景，文档为英文。",
+  "tags": [
+   "多模态嵌入",
+   "生物医学",
+   "语义检索",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "google/embeddinggemma-2",
+   "Qwen/Qwen3-Embedding-8B"
+  ],
+  "scene": "研究与分析"
  }
 ]

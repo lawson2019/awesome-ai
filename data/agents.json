@@ -245,7 +245,7 @@
   "id": "opencode",
   "name": "OpenCode",
   "zh": "开源编码 Agent",
-  "repo": "sst/opencode",
+  "repo": "anomalyco/opencode",
   "type": "Agent",
   "sub": "编码与开发 Agent",
   "summary": "开源编码 Agent，多模型可切换，TUI 体验完整。按能力划分，它属于「Agent / 编码与开发 Agent」方向，主要围绕代码生成、修改、审查和工程任务执行展开。从关键词看，它覆盖 编码 Agent、TUI、多模型 等方向。部署方面，项目支持自托管部署，文档语言是英文。在「编程开发」场景下，可服务于写代码、代码审查、IDE 与编码 Agent、开发者工具等任务。",
@@ -277,7 +277,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "sst/opencode"
+   "anomalyco/opencode"
   ],
   "scene": "编程开发"
  },
@@ -5115,6 +5115,187 @@
     [
      "检索与知识",
      "RAG 框架"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "multica",
+  "name": "Multica",
+  "zh": "编码 Agent 团队工作区",
+  "repo": "multica-ai/multica",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "Multica 是面向编码 Agent 的团队工作区，把 Claude Code、Codex、Cursor 等接入同一块共享任务板。团队可把 issue 分配给 Agent，让它在自控的本机或云端运行时中领取执行，支持定时检查、Webhook 与人工审核 diff，意图、决策与改动保留在同一 issue 上下文中。采用 Apache 2.0 基础的 Multica License，可自托管，提供中英文界面，归入「Agent / ADE / 工作台」并次归「编排架构」，服务「编程开发」场景。",
+  "tags": [
+   "编码 Agent",
+   "团队工作台",
+   "任务看板",
+   "多 Agent 协作"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "ParadevAI/Paradev",
+   "paperclipai/paperclip"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "openmaic",
+  "name": "OpenMAIC",
+  "zh": "多智能体互动课堂",
+  "repo": "THU-MAIC/OpenMAIC",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "清华大学 MAIC 团队开源的多智能体互动课堂系统，可把主题、PDF 或网址一键生成带 AI 教师与同学的多 Agent 课堂。课堂包含讲解、白板绘图、互动组件、随堂测验、PBL 项目与可编辑幻灯片，内置 Agent Workbench 负责对话式课程构建，并通过多 Agent 调度、播放状态机与动作引擎支持实时互动，可导出 PPTX、HTML 与 MP4。项目采用 MIT 许可，中英文文档，归入「Agent / 垂直与办公 Agent」并次归「多智能体」，服务「学习与教学」场景。",
+  "tags": [
+   "多智能体",
+   "互动课堂",
+   "课程生成",
+   "PBL"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "666ghj/MiroFish",
+   "crewAIInc/crewAI"
+  ],
+  "scene": "学习与教学",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "多智能体"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ai-job-search",
+  "name": "AI Job Search",
+  "zh": "Claude Code 求职流水线",
+  "repo": "ai-job-search-dev/ai-job-search",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "AI Job Search 把 Claude Code 变成全流程求职助理，通过 /setup、/scrape、/apply、/rank、/interview、/outcome 等命令完成从资料整理到投递复盘的闭环。它能按个人资料检索并去重职位、按匹配度批量排序、生成并审核定制简历与求职信、准备面试与模拟问答，同时保留人工确认步骤，支持接入社区招聘门户技能与多种文档模板。项目采用 MIT 许可，自托管运行，文档为英文，归入「Agent / 垂直与办公 Agent」，服务「工作与生活」场景。",
+  "tags": [
+   "求职",
+   "Claude Code",
+   "简历",
+   "面试"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "career-ops-hq/career-ops",
+   "srbhr/Resume-Matcher"
+  ],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "lobsterai",
+  "name": "LobsterAI",
+  "zh": "网易有道桌面 AI Agent",
+  "repo": "netease-youdao/LobsterAI",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "网易有道开源的全栈桌面 AI Agent，覆盖 macOS、Windows、手机端与 7 个以上 IM 渠道。它能读取本地文件、运行工具、驱动浏览器、编辑 Office 文档，并在侧栏预览与协作修改网页、图表、图片和 PDF；内置三档权限与交互审批，支持定时任务、远程派单、自带 API Key 或本地模型。采用 MIT 许可，基于 DeepSeek Harness 运行时，归入「Agent / 个人助理」并次归「工具与协议 / 电脑操作」，服务「工作与生活」场景，中英双语文档。",
+  "tags": [
+   "桌面 Agent",
+   "Office",
+   "手机远程",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "openclaw/openclaw",
+   "dataelement/dsh-desktop"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cuga",
+  "name": "CUGA",
+  "zh": "企业策略可控 Agent Harness",
+  "repo": "cuga-project/cuga-agent",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "CUGA 是面向企业的策略可控 Agent Harness，把业务请求转化为跨应用、API 与文档的操作。它可在私有云或隔离环境部署，接入私有模型与工具，提供意图拦截、工具审批、Playbook 引导、工具级护栏，以及工具短名单、调用预算与成本回执等推理控制，配套 Python SDK 与 Kubernetes 部署方案。项目采用 Apache-2.0 许可，中英文文档，归入「Agent / Agent Harness」并次归「垂直与办公 Agent」，面向「工作与生活」「数据与自动化」场景。",
+  "tags": [
+   "企业 Agent",
+   "策略控制",
+   "私有化",
+   "Python SDK"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "OpenHands/OpenHands"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "垂直与办公 Agent"
+    ]
+   ],
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
+ },
+ {
+  "id": "dograh",
+  "name": "Dograh AI",
+  "zh": "开源语音 Agent 平台",
+  "repo": "dograh-hq/dograh",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "Dograh 是开源的语音 Agent 平台，定位为 Vapi 与 Retell 的可自托管替代品。它提供可视化工作流编辑器，可组合任意 LLM、TTS 与 STT 供应商构建外呼、客服等生产级语音代理，并允许 AI 编码助手通过 MCP 设计和修改工作流；一条 Docker Compose 命令即可在本地或远程服务器启动，遥测可关闭。项目采用 BSD-2-Clause 许可，中、英、日文档，归入「Agent / 垂直与办公 Agent」并次归「生成媒体 / 语音音频」，服务「工作与生活」场景。",
+  "tags": [
+   "语音 Agent",
+   "可视化编排",
+   "MCP",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "QwenAudio/CosyVoice",
+   "microsoft/VibeVoice-1.5B"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
     ]
    ]
   }

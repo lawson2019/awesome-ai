@@ -175,5 +175,38 @@
    "yetone/magpie"
   ],
   "scene": "工作与生活"
+ },
+ {
+  "id": "plano",
+  "name": "Plano",
+  "zh": "Agent 原生代理与数据面",
+  "repo": "katanemo/plano",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "Plano 是面向 Agentic 应用的代理服务器与数据面，统一处理路由编排、模型路由、护栏与可观测性。它支持多 Agent 低延迟编排，按模型名、别名或偏好路由到不同 LLM，提供越狱防护、内容审核与记忆 Filter Chain，并以 Agentic Signals 与 OpenTelemetry 输出追踪指标；基于 Envoy 构建，可自托管。采用 Apache-2.0 许可，文档为英文，归入「推理与训练 / API 网关与路由」，服务「模型与部署」场景。",
+  "tags": [
+   "AI 网关",
+   "智能路由",
+   "护栏",
+   "OpenTelemetry"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "yetone/magpie",
+   "router-for-me/CLIProxyAPI"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  }
 ]

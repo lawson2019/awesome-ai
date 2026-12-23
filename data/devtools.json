@@ -707,7 +707,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "sst/opencode"
+   "anomalyco/opencode"
   ],
   "scene": "编程开发"
  },
@@ -923,7 +923,7 @@
   "host": "yes",
   "doclang": "双语",
   "alt": [
-   "sst/opencode"
+   "anomalyco/opencode"
   ],
   "scene": "编程开发"
  },
@@ -1028,7 +1028,7 @@
   "doclang": "英文",
   "alt": [
    "OleksandrChekhovskyi/hax",
-   "sst/opencode"
+   "anomalyco/opencode"
   ],
   "scene": "编程开发"
  },
@@ -1634,7 +1634,7 @@
   "host": "yes",
   "doclang": "双语",
   "alt": [
-   "sst/opencode",
+   "anomalyco/opencode",
    "plandex-ai/plandex"
   ],
   "scene": "编程开发"
@@ -1655,7 +1655,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "sst/opencode",
+   "anomalyco/opencode",
    "plandex-ai/plandex"
   ],
   "scene": "编程开发"
@@ -1676,7 +1676,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "sst/opencode",
+   "anomalyco/opencode",
    "cline/cline"
   ],
   "scene": "编程开发"
@@ -2063,7 +2063,7 @@
   "host": "yes",
   "doclang": "英文",
   "alt": [
-   "sst/opencode"
+   "anomalyco/opencode"
   ],
   "scene": "编程开发"
  },

@@ -2183,5 +2183,79 @@
    "mksglu/context-mode"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "uqlm",
+  "name": "UQLM",
+  "zh": "LLM 幻觉检测与不确定性量化",
+  "repo": "cvs-health/uqlm",
+  "type": "评测与观测",
+  "sub": "评测框架",
+  "summary": "UQLM 是 CVS Health 开源的 Python 库，用不确定性量化检测大模型输出中的幻觉。它为每条回答返回 0 到 1 的置信度分数，包含基于多次采样一致性的黑盒评分器、依赖 token 概率的白盒评分器、LLM-as-Judge 评分器以及集成策略，可在延迟、成本与模型可访问性之间权衡。库内有 JMLR、TMLR 与 EMNLP 论文支撑，可通过 pip 安装并接入评测流水线。项目采用 Apache-2.0 许可，文档为英文，归入「评测与观测 / 评测框架」，服务「研究与分析」场景。",
+  "tags": [
+   "幻觉检测",
+   "不确定性量化",
+   "LLM-as-Judge",
+   "Python"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "confident-ai/deepeval",
+   "explodinggradients/ragas"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "websitebench",
+  "name": "WebsiteBench",
+  "zh": "浏览器重建网站 Agent 基准",
+  "repo": "TIGER-AI-Lab/WebsiteBench",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "summary": "WebsiteBench 是 TIGER-AI-Lab 发布的浏览器 Agent 全栈网站重建基准：给定生产级网站，Agent 需通过浏览器探索并逆向实现外观与行为尽量一致的全栈版本。基准包含 70 个网站与 46,916 个隐藏测试用例，每题含 302 到 2,016 项检查，只有功能检查通过且视觉检查点归一化 SSIM 达到 0.99 才算通过，按通过比例计分。项目采用 Apache-2.0 许可，文档为英文，归入「评测与观测 / 评测基准」，服务「编程开发」场景。",
+  "tags": [
+   "浏览器 Agent",
+   "网站复刻",
+   "全栈评测",
+   "SSIM"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "TIGER-AI-Lab/ClawBench",
+   "xlang-ai/OSWorld"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "prismor",
+  "name": "Prismor",
+  "zh": "AI Agent 运行时安全控制面",
+  "repo": "PrismorSec/prismor",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "Prismor 是面向 AI Agent 的运行时安全控制面，覆盖终端、生产环境与浏览器 Agent，可盘点影子 Agent 并通过可自定义策略进行观察或强制执行。它针对提示注入、记忆投毒、破坏性命令、密钥外泄与权限提升等风险，记录 Agent 的命令执行、文件与凭据访问和外部 API 调用，并在本地仪表盘中展示与审计；支持通过 Skill 快速接入。项目采用 Apache-2.0 许可，文档为英文，归入「评测与观测 / 安全与红队」并次归「可观测与追踪」，服务「模型与部署」场景。",
+  "tags": [
+   "运行时安全",
+   "Agent 控制面",
+   "策略护栏",
+   "审计"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "microsoft/agent-governance-toolkit",
+   "snyk/agent-scan"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
  }
 ]

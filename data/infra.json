@@ -2928,5 +2928,121 @@
    "vllm-project/vllm"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "hyperqwen",
+  "name": "HyperQwen",
+  "zh": "消费级 GPU 的 Qwen 高速服务",
+  "repo": "syv-ai/HyperQwen",
+  "type": "推理与训练",
+  "sub": "推理服务与部署",
+  "summary": "HyperQwen 面向消费级 GPU 的 Qwen 本地推理优化，让 Qwen4-35B-A3B 在单张 24GB RTX 3090 上通过 OpenAI 兼容 API 运行。基于 vLLM 补丁与转换权重，单用户散文约 226 tok/s、代码与数学约 385–880 tok/s。Apache-2.0 许可，需要 Linux/WSL2、Docker 与 NVIDIA Container Toolkit，文档为英文，归入「推理与训练 / 推理服务与部署」，服务「模型与部署」场景。",
+  "tags": [
+   "Qwen",
+   "vLLM",
+   "消费级 GPU",
+   "OpenAI 兼容"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "vllm-project/vllm",
+   "sgl-project/sglang"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "tensorfold",
+  "name": "TensorFold",
+  "zh": "Zig 跨平台本地推理引擎",
+  "repo": "ashhart/TensorFold",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "TensorFold 是用 Zig 编写的本地大模型推理引擎，从单一二进制直接在 Apple Silicon、NVIDIA 与 AMD GPU 上读取 checkpoint、分词并运行 Metal、CUDA 或 HIP 内核，不依赖 Python 或 MLX。它提供 macOS、Linux 与 Windows 安装包及命令行工具，可把本地模型接入编码 Agent。项目采用 Apache-2.0 许可，文档为英文，归入「推理与训练 / 推理引擎」，服务「模型与部署」场景。",
+  "tags": [
+   "推理引擎",
+   "Zig",
+   "Metal",
+   "CUDA",
+   "HIP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "ml-explore/mlx"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "exllamav3",
+  "name": "ExLlamaV3",
+  "zh": "消费级 GPU 量化推理库",
+  "repo": "turboderp-org/exllamav3",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "ExLlamaV3 是面向消费级 NVIDIA CUDA 与 AMD ROCm GPU 的本地 LLM 推理库，提供 EXL3 量化、2–8 bit KV Cache 量化、张量并行与专家并行、CPU 卸载、动态批处理和多模态支持。它可让较大的 MoE 模型在有限显存下运行，支持主流 Hugging Face 架构、Transformers 插件，并可通过 TabbyAPI 提供 OpenAI 兼容接口。采用 MIT 许可，文档为英文，归入「推理与训练 / 推理引擎」，服务「模型与部署」场景。",
+  "tags": [
+   "推理引擎",
+   "EXL3 量化",
+   "消费级 GPU",
+   "MoE"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "inferssd",
+  "name": "InferSSD",
+  "zh": "SSD 流式 MoE 推理引擎",
+  "repo": "wici-ai/inferssd",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "InferSSD 基于 llama.cpp 构建，用 SSD 扩展显存与内存运行超出硬件容量的 MoE 大模型，直接读取 GGUF 权重并提供浏览器聊天与 OpenAI 兼容 API。已测试 DeepSeek-V4.1-Flash-1017、Qwen4-35B-A3B 等模型，支持 macOS、Windows 与 Linux 的 Metal / CUDA / ROCm / Vulkan 后端。采用 Apache-2.0 许可，中英文文档，归入「推理与训练 / 推理引擎」，服务「模型与部署」场景。",
+  "tags": [
+   "推理引擎",
+   "MoE",
+   "SSD 卸载",
+   "GGUF"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "react-native-executorch",
+  "name": "React Native ExecuTorch",
+  "zh": "React Native 端侧推理库",
+  "repo": "software-mansion/react-native-executorch",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "React Native ExecuTorch 是 Software Mansion 基于 Meta ExecuTorch 构建的 React Native 端侧推理库，让移动应用在手机本地运行语言模型、视觉模型、语音合成与语音转写等模型，推理无需网络请求。它提供预导出的常用模型集合、可直接调用的任务管线，也支持导入自定义 .pte 模型构建新管线，并保持离线运行与数据不出设备。项目采用 MIT 许可，文档为英文，按「推理与训练 / 端侧推理」收录，服务「模型与部署」与「编程开发」场景。",
+  "tags": [
+   "端侧推理",
+   "React Native",
+   "ExecuTorch",
+   "移动端"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "pytorch/executorch",
+   "google-ai-edge/LiteRT-LM"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "scenes": [
+    "编程开发"
+   ]
+  }
  }
 ]

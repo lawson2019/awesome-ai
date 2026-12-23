@@ -2965,5 +2965,54 @@
     ]
    ]
   }
+ },
+ {
+  "id": "google-skills",
+  "name": "Google Agent Skills",
+  "zh": "Google 官方 Agent 技能库",
+  "repo": "google/skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Google 官方维护的 Agent Skills 集合，把 Google Cloud 等产品的最佳实践封装为技能包，覆盖 IAM、云架构、多 Agent 安全、AlloyDB 混合检索、GKE 推理迁移与 RAG 等主题。可通过 npx skills add google/skills 安装到编码 Agent，面向 Google Cloud 开发运维。采用 Apache-2.0 许可，文档为英文，归入「工具与协议 / Skill」，服务「编程开发」场景。",
+  "tags": [
+   "Agent Skill",
+   "Google Cloud",
+   "IAM",
+   "RAG"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills",
+   "google-gemini/gemini-skills"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "open-artifacts",
+  "name": "Open Artifacts",
+  "zh": "编码 Agent 本地工件工作台",
+  "repo": "openartifactsai/open-artifacts",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Open Artifacts 是面向编码 Agent 的开放工件格式与本地工作台。它通过本地守护进程和 /open-artifacts 技能，让编码 Agent 把幻灯片、UI 设计、文档与短动画写成普通文件夹，并在浏览器中修改、评论和导出 PDF / PPTX / HTML，评论可发回 Agent 会话。内容保存在本机，无需账号或上传，支持自带 API Key 与 MCP；采用 Apache-2.0 许可，中英日文档，归入「工具与协议 / Skill」，服务「工作与生活」「内容创作」场景。",
+  "tags": [
+   "Agent Skill",
+   "交互式工件",
+   "幻灯片",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "hugohe3/ppt-master",
+   "allweonedev/presentation-ai"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
  }
 ]

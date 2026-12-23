@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-23",
- "count": 1857,
+ "count": 1882,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -10514,12 +10514,6 @@
    "updated": "2026-12-22",
    "license": "Apache-2.0"
   },
-  "sst/opencode": {
-   "repo": "sst/opencode",
-   "stars": 235368,
-   "updated": "2026-12-22",
-   "license": "MIT"
-  },
   "stablyai/orca": {
    "repo": "stablyai/orca",
    "stars": 204832,
@@ -11779,6 +11773,174 @@
    "stars": 3031,
    "updated": "2026-12-22",
    "license": "Apache-2.0"
+  },
+  "anomalyco/opencode": {
+   "repo": "anomalyco/opencode",
+   "stars": 235376,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "perplexity-ai/hydra-1-flash": {
+   "repo": "perplexity-ai/hydra-1-flash",
+   "source": "hf",
+   "kind": "model",
+   "likes": 313,
+   "downloads": 1698,
+   "updated": "2026-12-22",
+   "license": "mit",
+   "error": null
+  },
+  "google/embeddinggemma-biomed": {
+   "repo": "google/embeddinggemma-biomed",
+   "source": "hf",
+   "kind": "model",
+   "likes": 319,
+   "downloads": 1847,
+   "updated": "2026-12-17",
+   "license": "other",
+   "error": null
+  },
+  "KingNish/Chotu-TTS-v0.3": {
+   "repo": "KingNish/Chotu-TTS-v0.3",
+   "source": "hf",
+   "kind": "model",
+   "likes": 333,
+   "downloads": 2167,
+   "updated": "2026-12-20",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "NVIDIA/NOCA": {
+   "repo": "NVIDIA/NOCA",
+   "stars": 8806,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "google/skills": {
+   "repo": "google/skills",
+   "stars": 26740,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "multica-ai/multica": {
+   "repo": "multica-ai/multica",
+   "stars": 61359,
+   "updated": "2026-12-22",
+   "license": "not identifiable by github"
+  },
+  "THU-MAIC/OpenMAIC": {
+   "repo": "THU-MAIC/OpenMAIC",
+   "stars": 48752,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "ai-job-search-dev/ai-job-search": {
+   "repo": "ai-job-search-dev/ai-job-search",
+   "stars": 76837,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "netease-youdao/LobsterAI": {
+   "repo": "netease-youdao/LobsterAI",
+   "stars": 6821,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "cuga-project/cuga-agent": {
+   "repo": "cuga-project/cuga-agent",
+   "stars": 1222,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "openartifactsai/open-artifacts": {
+   "repo": "openartifactsai/open-artifacts",
+   "stars": 2036,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "katanemo/plano": {
+   "repo": "katanemo/plano",
+   "stars": 7156,
+   "updated": "2026-12-13",
+   "license": "Apache-2.0"
+  },
+  "syv-ai/HyperQwen": {
+   "repo": "syv-ai/HyperQwen",
+   "stars": 2901,
+   "updated": "2026-12-14",
+   "license": "Apache-2.0"
+  },
+  "ashhart/TensorFold": {
+   "repo": "ashhart/TensorFold",
+   "stars": 2840,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "turboderp-org/exllamav3": {
+   "repo": "turboderp-org/exllamav3",
+   "stars": 2039,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "wici-ai/inferssd": {
+   "repo": "wici-ai/inferssd",
+   "stars": 1179,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "software-mansion/react-native-executorch": {
+   "repo": "software-mansion/react-native-executorch",
+   "stars": 1830,
+   "updated": "2026-12-22",
+   "license": "not identifiable by github"
+  },
+  "cvs-health/uqlm": {
+   "repo": "cvs-health/uqlm",
+   "stars": 1217,
+   "updated": "2026-12-18",
+   "license": "Apache-2.0"
+  },
+  "TIGER-AI-Lab/WebsiteBench": {
+   "repo": "TIGER-AI-Lab/WebsiteBench",
+   "stars": 1155,
+   "updated": "2026-12-09",
+   "license": "Apache-2.0"
+  },
+  "PrismorSec/prismor": {
+   "repo": "PrismorSec/prismor",
+   "stars": 1226,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "dograh-hq/dograh": {
+   "repo": "dograh-hq/dograh",
+   "stars": 6447,
+   "updated": "2026-12-22",
+   "license": "BSD-2-Clause"
+  },
+  "Tencent-Hunyuan/AuK": {
+   "repo": "Tencent-Hunyuan/AuK",
+   "stars": 1659,
+   "updated": "2026-11-10",
+   "license": "not identifiable by github"
+  },
+  "Aratako/Irodori-TTS": {
+   "repo": "Aratako/Irodori-TTS",
+   "stars": 2011,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "cloudspannerecosystem/spannercg": {
+   "repo": "cloudspannerecosystem/spannercg",
+   "stars": 2404,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "microsoft/Mage": {
+   "repo": "microsoft/Mage",
+   "stars": 1822,
+   "updated": "2026-11-02",
+   "license": "MIT"
   }
  }
 }

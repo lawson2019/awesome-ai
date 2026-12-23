@@ -3133,5 +3133,27 @@
     ]
    ]
   }
+ },
+ {
+  "id": "spannercg",
+  "name": "SpannerCG",
+  "zh": "团队共享代码图谱",
+  "repo": "cloudspannerecosystem/spannercg",
+  "type": "检索与知识",
+  "sub": "GraphRAG",
+  "summary": "SpannerCG 是运行在 Google Cloud Spanner 上的团队共享代码图谱：平台团队为每个仓库建立一次索引并发布到共享实例，工程师的 AI 编码 Agent 即可读取同一份图谱，无需在本地逐仓建立索引。它面向「这个功能如何工作」这类问题返回精确源码、调用路径与变更影响范围，既可查询已克隆仓库，也能查询尚未克隆的仓库；本地单机可用 Spanner Omni 部署。项目采用 MIT 许可，文档语言为英文，按「检索与知识 / GraphRAG」收录，服务「编程开发」场景。",
+  "tags": [
+   "代码图谱",
+   "代码检索",
+   "Google Spanner",
+   "团队共享"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "CodeGraphContext/CodeGraphContext",
+   "tirth8205/code-review-graph"
+  ],
+  "scene": "编程开发"
  }
 ]

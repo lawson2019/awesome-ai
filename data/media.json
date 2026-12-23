@@ -5042,5 +5042,75 @@
    "microsoft/VibeVoice-1.5B"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "auk",
+  "name": "AuK",
+  "zh": "腾讯混元 1.5B 语音生成与编辑模型",
+  "repo": "Tencent-Hunyuan/AuK",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "AuK 是腾讯混元开源的 1.5B 语音生成与编辑基础模型，基于数百万小时音频训练，通过统一的自然语言指令接口支持零样本与指令 TTS、内容与声学编辑、副语言特征编辑、语音增强和音源分离等任务。模型提供高质量版 AuK 与 4 步蒸馏快速版 AuK-Flash，已接入 vLLM-Omni、SGLang-Omni、audio.cpp GGUF 与 Apple Silicon MLX 等推理路径。项目采用 MIT 许可，文档语言为英文，按「生成媒体 / 语音音频」收录，服务「内容创作」场景。",
+  "tags": [
+   "语音生成",
+   "语音编辑",
+   "零样本 TTS",
+   "1.5B",
+   "语音增强"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "QwenAudio/CosyVoice",
+   "microsoft/VibeVoice-1.5B"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "irodori-tts",
+  "name": "Irodori-TTS",
+  "zh": "Flow Matching 日语 TTS",
+  "repo": "Aratako/Irodori-TTS",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Irodori-TTS 是 Flow Matching 语音合成模型 v5 的训练与推理代码库，由 RF-DiT 生成连续 DACVAE 潜变量再经声码器还原波形。它支持文字描述音色的 Voice Caption、参考音频声音克隆、情绪与语速等 Style Caption、行内自由描述与七类作用域标签，以及录音续写；官方提供 Small 权重，可配合 SGLang-Omni 或 OpenAI 兼容服务部署。项目采用 MIT 许可，文档为英文，归入「生成媒体 / 语音音频」，服务「内容创作」场景。",
+  "tags": [
+   "TTS",
+   "Flow Matching",
+   "语音设计",
+   "声音克隆",
+   "日语"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "hexgrad/Kokoro-82M",
+   "QwenAudio/CosyVoice"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "chotu-tts-v03",
+  "name": "Chotu-TTS v0.3",
+  "zh": "0.95MB 端侧超轻 TTS",
+  "repo": "KingNish/Chotu-TTS-v0.3",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Chotu-TTS v0.3 是面向端侧与浏览器的超轻量英语语音合成模型，仅 792K 参数，INT8 ONNX 权重约 0.95MB，在 CPU 上可达到约 5ms 首包延迟和最高 125 倍实时速度，并提供 8 种内置音色、24kHz 输出与流式合成。它可在普通 CPU、浏览器 WASM 或资源受限设备上离线运行，UTMOS 约 4.35，同时支持命令行与 Python 调用。模型采用 Apache-2.0 许可，文档语言为英文，按「生成媒体 / 语音音频」收录，服务「内容创作」场景。",
+  "tags": [
+   "TTS",
+   "超轻量",
+   "ONNX",
+   "端侧",
+   "英语"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "hexgrad/Kokoro-82M",
+   "KittenML/KittenTTS"
+  ],
+  "scene": "内容创作"
  }
 ]
