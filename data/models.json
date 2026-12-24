@@ -6445,5 +6445,119 @@
    "Qwen/Qwen3-Embedding-8B"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "lyra-326m",
+  "name": "Lyra-326M",
+  "zh": "单卡从零训练的 326M 小模型",
+  "repo": "luka0x12/Lyra",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "Lyra-326M 是 326M 参数 decoder-only Transformer，从零在单张 8GB RTX 3060 Ti 上训练 6.4B token、约 180 小时，使用 FineWeb-Edu 等混合语料，开放数据流、预训练、SFT、终端聊天与 Base / Instruct 权重，验证损失 2.32。项目为 Apache-2.0，归入「模型 / 端侧小模型」，次归「LLM」，场景「学习与教学」「模型与部署」。模型规模小，适合复现与教学，不应期待复杂推理或生产级效果。",
+  "tags": [
+   "小模型",
+   "从零训练",
+   "SFT",
+   "RTX 3060 Ti",
+   "教学"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "karpathy/nanoGPT",
+   "Qwen/Qwen3.5-9B"
+  ],
+  "scene": "学习与教学",
+  "also": {
+   "subs": [
+    [
+     "模型",
+     "LLM"
+    ]
+   ],
+   "scenes": [
+    "模型与部署"
+   ]
+  }
+ },
+ {
+  "id": "glm-5-4",
+  "name": "GLM-5.4",
+  "zh": "智谱 Loop Transformer 旗舰模型",
+  "repo": "zai-org/GLM-5.4",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "GLM-5.4 是智谱首个基于 Loop Transformer 架构的旗舰开放权重模型，官方称智能水平对标 2T–3T 参数级模型，主打通用编码与 Agent 能力；模型卡提供 SGLang、vLLM、TokenSpeed 与 Transformers 本地部署示例，支持英文与中文。项目在 HF 采用自定义许可（license: other），归入「模型 / LLM」，服务「编程开发」，文档为英文。参数与上下文细节以模型卡与许可为准，部分部署路径依赖最新框架；商用前需确认许可条款。",
+  "tags": [
+   "LLM",
+   "Loop Transformer",
+   "编码",
+   "智谱",
+   "开放权重"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "zai-org/GLM-5.3",
+   "zai-org/GLM-5.2"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "sabi-noema-1-5",
+  "name": "Sabi-Noema-1.5",
+  "zh": "27B LoopRes Agentic 编码模型",
+  "repo": "sabicap/sabi-noema-1.5",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Sabi-Noema-1.5 是基于 Qwen3.8-27B 与 LoopRes（R=2）的 27B 开放权重 Agentic 编码模型，原生 256K 上下文，提供 BF16 与 GGUF 权重，Apache-2.0 许可；模型卡称多项编码与长上下文基准领先。项目归入「模型 / LLM」，场景「编程开发」。标准 vLLM / SGLang / llama.cpp 会跳过第二遍 LoopRes 计算，需安装随附插件或打补丁并确认 R=2；文档为英文。",
+  "tags": [
+   "LLM",
+   "LoopRes",
+   "Agentic Coding",
+   "27B",
+   "长上下文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen3.8-27B",
+   "Qwen/Qwen3.5-9B"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "pack-of-pups",
+  "name": "Pack of Pups",
+  "zh": "35B 三元 MoE 本地模型",
+  "repo": "LoyalAI/Pack-of-Pups",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "Pack of Pups 是 LoyalAI 开源的 35B 三元 MoE 本地模型，权重只存 -1/0/+1，三元权重约 11.6GB 并另带 Engram 查表；每层 256 个专家、每 token 激活 8 个，支持思考与工具调用，并带事实性 checkpoint，面向本地 AI 与个人助理。项目采用 Apache-2.0，归入「模型 / 端侧小模型」并次归「LLM」，服务「模型与部署」，文档为英文。体量仍明显大于 6GB 级端侧模型，需约 12GB 以上内存 / 显存与相应推理适配。",
+  "tags": [
+   "三元权重",
+   "MoE",
+   "端侧",
+   "本地模型",
+   "工具调用"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "LoyalAI/loyal-6gb",
+   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "模型",
+     "LLM"
+    ]
+   ]
+  }
  }
 ]

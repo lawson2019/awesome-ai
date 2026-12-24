@@ -3155,5 +3155,113 @@
    "tirth8205/code-review-graph"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "pdfctx",
+  "name": "pdfctx",
+  "zh": "Agent 文档检索与引用工具",
+  "repo": "StanislavV01/pdfctx",
+  "type": "检索与知识",
+  "sub": "文档解析",
+  "summary": "pdfctx 是面向 AI Agent 的文档检索工具，支持 PDF/Word/PPT/HTML/Markdown，把文档建成带页码和边界框的章节树，提供导航、检索、引用与上下文打包，可接 Claude、Cursor 或 MCP 客户端；无需索引模型与 API Key，作者称 FinanceBench 留出集答对率 97%、证据页检索约 50ms。项目为 MIT，归入「检索与知识 / 文档解析」，次归「工具与协议 / MCP 服务」，场景「研究与分析」。复杂表格与扫描件效果取决于解析质量。",
+  "tags": [
+   "文档检索",
+   "MCP",
+   "引用",
+   "PDF",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "opendataloader-project/opendataloader-pdf",
+   "PaddlePaddle/PaddleOCR"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "turboocr",
+  "name": "TurboOCR",
+  "zh": "GPU 文档解析服务",
+  "repo": "aiptimizer/TurboOCR",
+  "type": "检索与知识",
+  "sub": "文档解析",
+  "summary": "TurboOCR 是 Linux + NVIDIA GPU 的 CUDA/TensorRT 文档解析服务，基于 PP-OCRv6，整合 OCR、版面、表格、公式与阅读顺序为 Markdown，提供 HTTP/gRPC。官方称 RTX 5090 收据 OCR 559 张/秒、整页 20 页/秒。MIT，归入「检索与知识 / 文档解析」，次归「推理与训练 / 推理服务与部署」，场景「研究与分析」「模型与部署」。仅 NVIDIA 后端可用，Metal / OpenVINO 测试中，v3 有破坏性变更。",
+  "tags": [
+   "OCR",
+   "文档解析",
+   "TensorRT",
+   "PP-OCRv6",
+   "gRPC"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "PaddlePaddle/PaddleOCR",
+   "datalab-to/surya"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "推理与训练"
+   ],
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ],
+   "scenes": [
+    "模型与部署"
+   ]
+  }
+ },
+ {
+  "id": "indra-ocr",
+  "name": "Indra OCR",
+  "zh": "CPU 超轻量 OCR 流水线",
+  "repo": "datalab-to/indra",
+  "type": "检索与知识",
+  "sub": "文档解析",
+  "summary": "Indra OCR 是 Datalab 的 CPU-first 超轻量 OCR 流水线，基于 ONNX Runtime，无需 PyTorch 与 GPU，可把 PDF / 图片转为 Markdown、文本或带边界框的 JSON，支持 80+ 语言、手写与倾斜扫描，OmniParseBench 默认数学模式得 78.9。项目为 Apache-2.0，归入「检索与知识 / 文档解析」，次归「模型 / 多模态模型」，场景「研究与分析」「数据与自动化」。手写草书与浅铅笔仍较难，复杂表格建议配合更强模型。",
+  "tags": [
+   "OCR",
+   "CPU",
+   "ONNX",
+   "文档解析",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "datalab-to/surya",
+   "allenai/olmocr"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "模型"
+   ],
+   "subs": [
+    [
+     "模型",
+     "多模态模型"
+    ]
+   ],
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
  }
 ]

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-24",
- "count": 1882,
+ "count": 1907,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -11941,6 +11941,176 @@
    "stars": 3035,
    "updated": "2026-12-23",
    "license": "Apache-2.0"
+  },
+  "Core-Mate/OpenGUI": {
+   "repo": "Core-Mate/OpenGUI",
+   "stars": 1798,
+   "updated": "2026-11-16",
+   "license": "not identifiable by github"
+  },
+  "NVIDIA/AutoFA": {
+   "repo": "NVIDIA/AutoFA",
+   "stars": 1014,
+   "updated": "2026-12-21",
+   "license": "not identifiable by github"
+  },
+  "Oldcircle/geo-sleuth": {
+   "repo": "Oldcircle/geo-sleuth",
+   "stars": 8857,
+   "updated": "2026-12-02",
+   "license": "MIT"
+  },
+  "PycKamil/skyfall": {
+   "repo": "PycKamil/skyfall",
+   "stars": 1916,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "QingYunA/answer-me-with-html": {
+   "repo": "QingYunA/answer-me-with-html",
+   "stars": 7085,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "ShenSeanChen/waku-agent": {
+   "repo": "ShenSeanChen/waku-agent",
+   "stars": 2516,
+   "updated": "2026-12-18",
+   "license": "MIT"
+  },
+  "StanislavV01/pdfctx": {
+   "repo": "StanislavV01/pdfctx",
+   "stars": 1193,
+   "updated": "2026-12-14",
+   "license": "MIT"
+  },
+  "Tencent-Hunyuan/Prism": {
+   "repo": "Tencent-Hunyuan/Prism",
+   "stars": 1240,
+   "updated": "2026-10-31",
+   "license": "not identifiable by github"
+  },
+  "activeloopai/hivemind": {
+   "repo": "activeloopai/hivemind",
+   "stars": 1682,
+   "updated": "2026-12-16",
+   "license": "Apache-2.0"
+  },
+  "aiptimizer/TurboOCR": {
+   "repo": "aiptimizer/TurboOCR",
+   "stars": 1178,
+   "updated": "2026-09-27",
+   "license": "MIT"
+  },
+  "datalab-to/indra": {
+   "repo": "datalab-to/indra",
+   "stars": 2205,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "davidondrej/cloudroom": {
+   "repo": "davidondrej/cloudroom",
+   "stars": 2918,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "goodnight000/api-anything": {
+   "repo": "goodnight000/api-anything",
+   "stars": 4658,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "luka0x12/Lyra": {
+   "repo": "luka0x12/Lyra",
+   "stars": 2070,
+   "updated": "2026-12-03",
+   "license": "Apache-2.0"
+  },
+  "matt1398/claude-devtools": {
+   "repo": "matt1398/claude-devtools",
+   "stars": 4101,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "n4ze3m/tiny-voca": {
+   "repo": "n4ze3m/tiny-voca",
+   "stars": 1064,
+   "updated": "2026-12-20",
+   "license": "Apache-2.0"
+  },
+  "nace-ai/kapitsa": {
+   "repo": "nace-ai/kapitsa",
+   "stars": 1062,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "reticlehq/reticle": {
+   "repo": "reticlehq/reticle",
+   "stars": 1376,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "synchopate/llama-modchip": {
+   "repo": "synchopate/llama-modchip",
+   "stars": 1499,
+   "updated": "2026-12-20",
+   "license": "Apache-2.0"
+  },
+  "voyager-so/vork": {
+   "repo": "voyager-so/vork",
+   "stars": 2800,
+   "updated": "2026-12-22",
+   "license": "not identifiable by github"
+  },
+  "LoyalAI/Pack-of-Pups": {
+   "repo": "LoyalAI/Pack-of-Pups",
+   "source": "hf",
+   "kind": "model",
+   "likes": 305,
+   "downloads": 2756,
+   "updated": "2026-12-19",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "facebook/DeFormer": {
+   "repo": "facebook/DeFormer",
+   "source": "hf",
+   "kind": "model",
+   "likes": 324,
+   "downloads": 0,
+   "updated": "2026-12-18",
+   "license": "cc-by-nc-4.0",
+   "error": null
+  },
+  "sabicap/sabi-noema-1.5": {
+   "repo": "sabicap/sabi-noema-1.5",
+   "source": "hf",
+   "kind": "model",
+   "likes": 379,
+   "downloads": 2245,
+   "updated": "2026-12-16",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "zai-org/GLM-5.4": {
+   "repo": "zai-org/GLM-5.4",
+   "source": "hf",
+   "kind": "model",
+   "likes": 554,
+   "downloads": 328,
+   "updated": "2026-12-23",
+   "license": "other",
+   "error": null
+  },
+  "zai-org/SCAIL-2": {
+   "repo": "zai-org/SCAIL-2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 372,
+   "downloads": 21253,
+   "updated": "2026-12-20",
+   "license": "mit",
+   "error": null
   }
  }
 }

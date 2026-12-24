@@ -2263,5 +2263,73 @@
     "研究与分析"
    ]
   }
+ },
+ {
+  "id": "opengui",
+  "name": "OpenGUI",
+  "zh": "Android 手机 GUI Agent 框架",
+  "repo": "Core-Mate/OpenGUI",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "OpenGUI 是面向 Android 真机的移动 GUI Agent 框架，通过截图理解界面并执行点击、滑动、输入与跨屏导航，可用于手机自动化、App 测试与信息整理；可接入 WorkBuddy 与 DeepSeek Harness 插件，支持可视化查看与接管。源码 BUSL-1.1（2030-04-29 转 Apache-2.0，限非生产），归入「Agent / 移动端 Agent」，次归「工具与协议 / 电脑操作」，场景「数据与自动化」「编程开发」。需 Android 设备与 Agent。",
+  "tags": [
+   "Android",
+   "移动端 Agent",
+   "GUI Agent",
+   "App 测试",
+   "DeepSeek Harness"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "mobile-next/mobile-mcp",
+   "minitap-ai/mobile-use"
+  ],
+  "scene": "数据与自动化",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "api-anything",
+  "name": "API Anything",
+  "zh": "把网站变成 Agent 可调用 API",
+  "repo": "goodnight000/api-anything",
+  "type": "工具与协议",
+  "sub": "爬虫与采集",
+  "summary": "API Anything 会学习网站页面自身发出的网络请求，让 Agent、终端或代码直接调用并拿到 JSON，通常无需打开浏览器；内置 120+ 站点，支持 Node 22.13+ 的 CLI 与本地 MCP 服务，也可通过复制浏览器 cookie 登录站点。项目为 MIT，归入「工具与协议 / 爬虫与采集」并次归「MCP 服务」，服务「数据与自动化」场景。接口随站点改版可能失效，需要重新教站点；需要登录的站点涉及 cookie 权限与账号风险，只在可信本地环境使用。",
+  "tags": [
+   "网站 API",
+   "MCP",
+   "爬虫",
+   "Agent 工具",
+   "JSON"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "tinyfish-io/agentql",
+   "0xMassi/webclaw"
+  ],
+  "scene": "数据与自动化",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
  }
 ]

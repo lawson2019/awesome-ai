@@ -3044,5 +3044,70 @@
     "编程开发"
    ]
   }
+ },
+ {
+  "id": "kapitsa",
+  "name": "Kapitsa",
+  "zh": "Apple Silicon 本地推理引擎",
+  "repo": "nace-ai/kapitsa",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "Kapitsa 是 Apple Silicon 本地推理引擎，可把编码 Agent CLI 一键接到 Qwen4-35B-A3B、Nemotron、Flint 等模型，并提供 OpenAI/Anthropic 兼容 API；基于 MLX 量化与 KFlash 优化，官方称 M5 Max 在 32K 上下文仍有 35 tok/s。Apache-2.0，归入「推理与训练 / 推理引擎」并次归「端侧推理」，服务「模型与部署」「编程开发」。仅支持 M1+ 与 macOS 14+，部分模型只读文本。",
+  "tags": [
+   "Apple Silicon",
+   "推理引擎",
+   "MLX",
+   "编码 Agent",
+   "OpenAI API"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ml-explore/mlx",
+   "waybarrios/vllm-mlx"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "llama-modchip",
+  "name": "llama-modchip",
+  "zh": "零 GPU MoE 推理引擎",
+  "repo": "synchopate/llama-modchip",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "llama-modchip 是基于 llama.cpp 的 CPU/混合推理栈，面向 3B–763B 稀疏 MoE，集成 0-GPU CPU-RAM 缓存、MaxQ 量化、SIMD/Metal 内核、投机解码与多机内存池，提供 OpenAI 兼容网关；官方称可在 64GiB 内存、无 GPU 上跑 DeepSeek-V4.1 763B。项目为 Apache-2.0，归入「推理与训练 / 推理引擎」，次归「推理服务与部署」，场景「模型与部署」。依赖特定 llama.cpp 补丁分支，配置需调参。",
+  "tags": [
+   "CPU 推理",
+   "MoE",
+   "投机解码",
+   "llama.cpp",
+   "OpenAI API"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "wici-ai/inferssd"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  }
 ]

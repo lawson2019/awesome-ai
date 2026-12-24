@@ -5299,5 +5299,145 @@
     ]
    ]
   }
+ },
+ {
+  "id": "skyfall",
+  "name": "Skyfall",
+  "zh": "macOS 本地电脑操作 Agent",
+  "repo": "PycKamil/skyfall",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "Skyfall 是 macOS 本地优先 computer-use Agent，用 LiteRT-LM 与 Gemma 4 E2B 在 Apple Neural Engine 本地规划，经无障碍树与视觉定位执行点击输入，动作前需确认。项目为 MIT，归入「Agent / 个人助理」并次归「工具与协议 / 电脑操作」，服务「工作与生活」。当前为 alpha，仅支持 Apple Silicon 与 macOS 27+，依赖夜间版 LiteRT-LM，需下载约 3.2GB 模型，可能误操作。",
+  "tags": [
+   "macOS",
+   "电脑操作",
+   "本地模型",
+   "语音控制",
+   "Apple Silicon"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "openclaw/openclaw",
+   "osaurus-ai/osaurus"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cloudroom",
+  "name": "Cloudroom",
+  "zh": "云端编码 Agent 工作台",
+  "repo": "davidondrej/cloudroom",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "Cloudroom 是云端编码 Agent 工作台：Claude Code、Codex、Pi、OpenCode 等保持各自 CLI，每个会话运行在独立沙箱与 Git 分支，Rust 控制面负责进程、队列与恢复，支持 Mac 与云端间迁移会话。Apache-2.0，归入「Agent / ADE / 工作台」，次归「Agent Harness」，服务「编程开发」。桌面端支持 macOS 13+/Linux/Windows 11，云端核心可 Ubuntu 24.04 自托管；桌面端会上报使用统计。",
+  "tags": [
+   "编码 Agent",
+   "云端沙箱",
+   "Harness",
+   "会话迁移",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "multica-ai/multica",
+   "getpaseo/paseo"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "waku-agent",
+  "name": "Waku Agent",
+  "zh": "可读自托管 Agent Harness",
+  "repo": "ShenSeanChen/waku-agent",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "Waku Agent 是本地优先的个人 AI 助手与可读性优先的 Agent Harness：约 95 行 Python 主循环，SQLite 单文件保存语义 / 情景 / 程序性记忆，事件收件箱、定时器、审批与 outbox 支撑常驻运行，并内置确定性测试与 LLM-as-judge 评测。项目为 MIT，归入「Agent / Agent Harness」，次归「记忆」与「评测与观测 / 评测框架」，服务「工作与生活」「编程开发」。代码偏教学与参考实现，文档英文，生产部署需自行补齐安全与运维。",
+  "tags": [
+   "Agent Harness",
+   "本地优先",
+   "记忆",
+   "评测",
+   "SQLite"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "autonomous-ai/openharness"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "记忆"
+    ],
+    [
+     "评测与观测",
+     "评测框架"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "hivemind",
+  "name": "Hivemind",
+  "zh": "跨 Agent 共享记忆与技能库",
+  "repo": "activeloopai/hivemind",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "Hivemind 是 Activeloop 的跨 Agent 共享记忆：接入 Claude Code、Codex、Cursor 等，把会话、工具调用与结果写成 trace 存入 Deeplake，自动沉淀可复用 SKILL.md，提供混合检索、会话 wiki 与跨机器同步。项目为 Apache-2.0，归入「Agent / 记忆」，次归「工具与协议 / Skill」，场景「编程开发」。需要登录 Deeplake（存储可 BYOC），Claude Cowork 接入仍为 Alpha。",
+  "tags": [
+   "记忆",
+   "共享技能",
+   "Agent Trace",
+   "Deep Lake",
+   "跨 Agent"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "supermemoryai/supermemory",
+   "zilliztech/memsearch"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  }
  }
 ]

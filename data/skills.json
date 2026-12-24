@@ -3014,5 +3014,56 @@
     "内容创作"
    ]
   }
+ },
+ {
+  "id": "geo-sleuth",
+  "name": "geo-sleuth",
+  "zh": "照片地理定位 Agent Skill",
+  "repo": "Oldcircle/geo-sleuth",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "geo-sleuth 是面向编码 Agent 的 Skill，用 OpenStreetMap 几何、高程、卫星影像、街景与反向图片搜索推断照片拍摄位置，输出坐标、误差半径、镜头朝向和卫星证据图；脚本负责候选排序与证据留存，模型只判断少量候选。项目为 MIT，归入「工具与协议 / Skill」，场景「研究与分析」。需要 Python 3.10+、uv、Chrome/Chromium，首次运行会下载约 2.4GB 模型并访问外部地图服务；结果依赖网络与影像覆盖，不保证隐私。",
+  "tags": [
+   "Agent Skill",
+   "地理定位",
+   "OSINT",
+   "OpenStreetMap",
+   "证据链"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Panniantong/Agent-Reach",
+   "browser-use/browser-use"
+  ],
+  "scene": "研究与分析"
+ },
+ {
+  "id": "answer-me-with-html",
+  "name": "Answer Me With HTML",
+  "zh": "把硬问题生成可视化解释页的 Skill",
+  "repo": "QingYunA/answer-me-with-html",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Answer Me With HTML 是让 Agent 把复杂问题转成解释页的 Skill：模型只写简短 Markdown，随附 CLI 约 50ms 生成 HTML/CSS/SVG 页面，把问题变成可交互图文，作者称输出 token 约为手写 HTML 的 1/8。项目为 MIT，归入「工具与协议 / Skill」，场景「学习与教学」「研究与分析」，提供中 / 英 / 日文文档。页面质量取决于 Markdown 草稿，复杂交互与数据仍需人工复核，且依赖可运行命令的 Agent。",
+  "tags": [
+   "Agent Skill",
+   "HTML",
+   "可视化解释",
+   "教学",
+   "SVG"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "openartifactsai/open-artifacts",
+   "hugohe3/ppt-master"
+  ],
+  "scene": "学习与教学",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
  }
 ]

@@ -2257,5 +2257,90 @@
     ]
    ]
   }
+ },
+ {
+  "id": "reticle",
+  "name": "Reticle",
+  "zh": "Agent 改动验证与证据层",
+  "repo": "reticlehq/reticle",
+  "type": "评测与观测",
+  "sub": "评测框架",
+  "summary": "Reticle 是编码 Agent 的结果证明层：在真实浏览器或桌面应用中驱动流程，读取 DOM、网络、控制台、应用状态与源码行，返回 pass / fail / cannot tell 及证据，能指出需修复的 file:line；兼容支持 MCP 的 Agent，并可将通过路径保存为无模型回放与 CI gate。项目为 Apache-2.0，归入「评测与观测 / 评测框架」，次归「可观测与追踪」，场景「编程开发」。需要 Node 20.11+ 与本地应用，无法判断时返回 unknown。",
+  "tags": [
+   "Agent 评测",
+   "验证",
+   "MCP",
+   "浏览器",
+   "证据"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ChromeDevTools/chrome-devtools-mcp",
+   "browser-use/browser-use"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "autofa",
+  "name": "AutoFA",
+  "zh": "Agent 评测失败自动分析",
+  "repo": "NVIDIA/AutoFA",
+  "type": "评测与观测",
+  "sub": "评测框架",
+  "summary": "AutoFA 是 NVIDIA 的自动化失败分析工具包，读取 NeMo Gym / Harbor / EvalRDL 的评测运行，先预检奖励作弊，再让 Claude Code / Codex 从轨迹挖出失败机制并生成 Python 检测器，并按固定分类法标注失败模式、对比 token 与轮次成本。源码 Apache-2.0，文档与素材 CC-BY-4.0，归入「评测与观测 / 评测框架」，次归「可观测与追踪」，场景「研究与分析」。当前为研究预览，需已有评测轨迹与编码 Agent。",
+  "tags": [
+   "失败分析",
+   "Agent 评测",
+   "NeMo Gym",
+   "可观测",
+   "NVIDIA"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "NVIDIA-NeMo/Gym",
+   "openai/evals"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "可观测与追踪"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "claude-devtools",
+  "name": "Claude DevTools",
+  "zh": "Claude Code 会话调试面板",
+  "repo": "matt1398/claude-devtools",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
+  "summary": "Claude DevTools 是本地运行的 Claude Code 会话调试工具，直接读取机器上的会话日志，用可视化界面还原思考步骤、工具调用输入输出、子 Agent 活动、上下文窗口占用、token 使用与团队协作消息，解决终端只显示折叠摘要、--verbose 又过于嘈杂的问题。项目为 MIT，归入「评测与观测 / 可观测与追踪」，服务「编程开发」场景，文档为英文。主要面向 Claude Code 日志格式，版本升级后日志结构变化可能影响解析；本地日志包含敏感内容，分享截图或导出前需脱敏。",
+  "tags": [
+   "可观测",
+   "Claude Code",
+   "调试",
+   "Token 统计",
+   "本地"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "traceloop/openllmetry",
+   "JJordan0C/owlr-ai"
+  ],
+  "scene": "编程开发"
  }
 ]
