@@ -1,6 +1,6 @@
 # awesome-ai
 
-> 中文优先的 AI 开源选型索引：每条带 150–250 字中文项目介绍。当前 1882 条 / 8 类型 / 43 二级 / 7 场景；版本 v0.18.2，数据日期 2026-12-23。
+> 中文优先的 AI 开源选型索引：每条带 150–250 字中文项目介绍。当前 1907 条 / 8 类型 / 43 二级 / 7 场景；版本 v0.18.3，数据日期 2026-12-24。
 
 站点：https://lawson2019.github.io/awesome-ai/ · 仓库：https://github.com/lawson2019/awesome-ai · 数据许可：CC0-1.0
 
@@ -29,40 +29,40 @@
 
 ## 分类（8 类型 / 43 二级）
 
-### 模型 / Models（291 条）
+### 模型 / Models（296 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/models.json](https://lawson2019.github.io/awesome-ai/api/by-type/models.json)
-- 二级：[LLM](https://lawson2019.github.io/awesome-ai/api/by-sub/models/llm.json) (110) · [多模态模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/multimodal.json) (96) · [语音识别](https://lawson2019.github.io/awesome-ai/api/by-sub/models/speech-recognition.json) (39) · [嵌入与重排](https://lawson2019.github.io/awesome-ai/api/by-sub/models/embedding-rerank.json) (27) · [端侧小模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/on-device-models.json) (20)
+- 二级：[LLM](https://lawson2019.github.io/awesome-ai/api/by-sub/models/llm.json) (114) · [多模态模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/multimodal.json) (97) · [语音识别](https://lawson2019.github.io/awesome-ai/api/by-sub/models/speech-recognition.json) (39) · [嵌入与重排](https://lawson2019.github.io/awesome-ai/api/by-sub/models/embedding-rerank.json) (27) · [端侧小模型](https://lawson2019.github.io/awesome-ai/api/by-sub/models/on-device-models.json) (22)
 
-### Agent / Agents（382 条）
+### Agent / Agents（387 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/agents.json](https://lawson2019.github.io/awesome-ai/api/by-type/agents.json)
-- 二级：[编排架构](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/orchestration.json) (76) · [Agent Harness](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/agent-harness.json) (28) · [ADE / 工作台](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/ade-workbench.json) (30) · [多智能体](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/multi-agent.json) (49) · [个人助理](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/personal-assistant.json) (43) · [编码与开发 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/coding-agent.json) (76) · [移动端 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/mobile-agent.json) (22) · [垂直与办公 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/vertical-office.json) (57) · [记忆](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/memory.json) (20)
+- 二级：[编排架构](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/orchestration.json) (76) · [Agent Harness](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/agent-harness.json) (30) · [ADE / 工作台](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/ade-workbench.json) (31) · [多智能体](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/multi-agent.json) (49) · [个人助理](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/personal-assistant.json) (44) · [编码与开发 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/coding-agent.json) (76) · [移动端 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/mobile-agent.json) (23) · [垂直与办公 Agent](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/vertical-office.json) (57) · [记忆](https://lawson2019.github.io/awesome-ai/api/by-sub/agents/memory.json) (22)
 
-### 工具与协议 / Tools & Protocols（376 条）
+### 工具与协议 / Tools & Protocols（383 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/tools.json](https://lawson2019.github.io/awesome-ai/api/by-type/tools.json)
-- 二级：[MCP 服务](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-servers.json) (98) · [MCP 开发与生态](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-dev.json) (51) · [Skill](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/skills.json) (123) · [交互协议](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/interaction-protocols.json) (12) · [爬虫与采集](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/crawling.json) (27) · [浏览器操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/browser-automation.json) (30) · [电脑操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/computer-use.json) (42)
+- 二级：[MCP 服务](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-servers.json) (100) · [MCP 开发与生态](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/mcp-dev.json) (51) · [Skill](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/skills.json) (126) · [交互协议](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/interaction-protocols.json) (12) · [爬虫与采集](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/crawling.json) (28) · [浏览器操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/browser-automation.json) (30) · [电脑操作](https://lawson2019.github.io/awesome-ai/api/by-sub/tools/computer-use.json) (44)
 
-### 检索与知识 / RAG & Knowledge（156 条）
+### 检索与知识 / RAG & Knowledge（159 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/rag.json](https://lawson2019.github.io/awesome-ai/api/by-type/rag.json)
-- 二级：[RAG 框架](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/rag-frameworks.json) (49) · [文档解析](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/doc-parsing.json) (43) · [向量库](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/vector-db.json) (33) · [GraphRAG](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/graphrag.json) (33)
+- 二级：[RAG 框架](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/rag-frameworks.json) (49) · [文档解析](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/doc-parsing.json) (46) · [向量库](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/vector-db.json) (33) · [GraphRAG](https://lawson2019.github.io/awesome-ai/api/by-sub/rag/graphrag.json) (33)
 
-### 推理与训练 / Inference & Training（233 条）
+### 推理与训练 / Inference & Training（237 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/inference.json](https://lawson2019.github.io/awesome-ai/api/by-type/inference.json)
-- 二级：[推理引擎](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/inference-engines.json) (39) · [推理服务与部署](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/serving-deploy.json) (37) · [API 网关与路由](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/api-gateway.json) (37) · [端侧推理](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/on-device-inference.json) (39) · [微调与对齐](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/fine-tuning.json) (49) · [分布式与数据](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/distributed-data.json) (39)
+- 二级：[推理引擎](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/inference-engines.json) (41) · [推理服务与部署](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/serving-deploy.json) (39) · [API 网关与路由](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/api-gateway.json) (37) · [端侧推理](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/on-device-inference.json) (40) · [微调与对齐](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/fine-tuning.json) (49) · [分布式与数据](https://lawson2019.github.io/awesome-ai/api/by-sub/inference/distributed-data.json) (40)
 
-### 评测与观测 / Eval & Observability（135 条）
+### 评测与观测 / Eval & Observability（139 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/eval.json](https://lawson2019.github.io/awesome-ai/api/by-type/eval.json)
-- 二级：[评测基准](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/benchmarks.json) (37) · [评测框架](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/eval-frameworks.json) (30) · [安全与红队](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/security-red-team.json) (39) · [可观测与追踪](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/observability.json) (34)
+- 二级：[评测基准](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/benchmarks.json) (37) · [评测框架](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/eval-frameworks.json) (33) · [安全与红队](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/security-red-team.json) (39) · [可观测与追踪](https://lawson2019.github.io/awesome-ai/api/by-sub/eval/observability.json) (37)
 
-### 生成媒体 / Generative Media（268 条）
+### 生成媒体 / Generative Media（273 条）
 
 - 全部：[https://lawson2019.github.io/awesome-ai/api/by-type/media.json](https://lawson2019.github.io/awesome-ai/api/by-type/media.json)
-- 二级：[图像生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/image.json) (80) · [视频生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/video.json) (62) · [代码生成视频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/code-to-video.json) (12) · [语音音频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/speech-audio.json) (90) · [3D 与数字人](https://lawson2019.github.io/awesome-ai/api/by-sub/media/3d-avatars.json) (41)
+- 二级：[图像生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/image.json) (80) · [视频生成](https://lawson2019.github.io/awesome-ai/api/by-sub/media/video.json) (65) · [代码生成视频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/code-to-video.json) (13) · [语音音频](https://lawson2019.github.io/awesome-ai/api/by-sub/media/speech-audio.json) (93) · [3D 与数字人](https://lawson2019.github.io/awesome-ai/api/by-sub/media/3d-avatars.json) (42)
 
 ### 清单 / Lists（115 条）
 
@@ -71,13 +71,13 @@
 
 ## 使用场景（7）
 
-- [编程开发](https://lawson2019.github.io/awesome-ai/api/by-scene/coding.json)（465 条）：写代码、代码审查、IDE 与编码 Agent、开发者工具
-- [工作与生活](https://lawson2019.github.io/awesome-ai/api/by-scene/work-life.json)（201 条）：办公文档、会议、助理、客服销售、个人生活
-- [研究与分析](https://lawson2019.github.io/awesome-ai/api/by-scene/research.json)（442 条）：论文、推理、RAG、知识库、评测与数据分析
-- [内容创作](https://lawson2019.github.io/awesome-ai/api/by-scene/content.json)（354 条）：图像、视频、音频、3D、设计与写作
-- [学习与教学](https://lawson2019.github.io/awesome-ai/api/by-scene/learning.json)（121 条）：教程、课程、清单、路线与面试
-- [数据与自动化](https://lawson2019.github.io/awesome-ai/api/by-scene/data-automation.json)（106 条）：爬虫、浏览器与电脑操作、RPA、数据管道
-- [模型与部署](https://lawson2019.github.io/awesome-ai/api/by-scene/model-deploy.json)（219 条）：推理引擎、网关、量化、端侧、训练与运维
+- [编程开发](https://lawson2019.github.io/awesome-ai/api/by-scene/coding.json)（474 条）：写代码、代码审查、IDE 与编码 Agent、开发者工具
+- [工作与生活](https://lawson2019.github.io/awesome-ai/api/by-scene/work-life.json)（203 条）：办公文档、会议、助理、客服销售、个人生活
+- [研究与分析](https://lawson2019.github.io/awesome-ai/api/by-scene/research.json)（448 条）：论文、推理、RAG、知识库、评测与数据分析
+- [内容创作](https://lawson2019.github.io/awesome-ai/api/by-scene/content.json)（359 条）：图像、视频、音频、3D、设计与写作
+- [学习与教学](https://lawson2019.github.io/awesome-ai/api/by-scene/learning.json)（123 条）：教程、课程、清单、路线与面试
+- [数据与自动化](https://lawson2019.github.io/awesome-ai/api/by-scene/data-automation.json)（109 条）：爬虫、浏览器与电脑操作、RPA、数据管道
+- [模型与部署](https://lawson2019.github.io/awesome-ai/api/by-scene/model-deploy.json)（225 条）：推理引擎、网关、量化、端侧、训练与运维
 
 ## 字段与口径
 
