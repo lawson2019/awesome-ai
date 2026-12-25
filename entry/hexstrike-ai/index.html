@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<script>
+/* 主题/语言在首屏前定好，避免闪一下再变。URL 参数优先，其次 localStorage。 */
+(function () {
+  try {
+    var u = new URLSearchParams(location.search);
+    var t = u.get('theme') || localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') {
+      document.documentElement.setAttribute('data-theme', t);
+      localStorage.setItem('theme', t);
+    }
+    var l = u.get('lang') || localStorage.getItem('lang');
+    if (l === 'en' || l === 'zh') {
+      document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+      localStorage.setItem('lang', l);
+    }
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexStrike AI（安全测试 MCP 平台） · awesome-ai</title>
+<meta name="description" content="HexStrike AI（v6.0）是面向授权安全测试的 MCP 自动化平台，通过 MCP Server 把 Claude、GPT、Copilot 等 Agent 接到 150+ 安全工具与 12+ 自主 Agent，覆盖 Web、网络、云与 CTF 等场景，内置工具选择、参数优化、攻击链发现与缓存。MIT 许可，归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文；主要使用 Docker/Linux，最近提交停留在 2026-08。">
+<meta name="theme-color" content="#0a0b12">
+<meta name="base" content="/awesome-ai">
+<link rel="canonical" href="https://lawson2019.github.io/awesome-ai/entry/hexstrike-ai/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HexStrike AI（安全测试 MCP 平台） · awesome-ai">
+<meta property="og:description" content="HexStrike AI（v6.0）是面向授权安全测试的 MCP 自动化平台，通过 MCP Server 把 Claude、GPT、Copilot 等 Agent 接到 150+ 安全工具与 12+ 自主 Agent，覆盖 Web、网络、云与 CTF 等场景，内置工具选择、参数优化、攻击链发现与缓存。MIT 许可，归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文；主要使用 Docker/Linux，最近提交停留在 2026-08。">
+<meta property="og:url" content="https://lawson2019.github.io/awesome-ai/entry/hexstrike-ai/">
+<meta property="og:site_name" content="awesome-ai">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lawson2019.github.io/awesome-ai/assets/og.png">
+<meta name="twitter:title" content="HexStrike AI（安全测试 MCP 平台） · awesome-ai">
+<meta name="twitter:description" content="HexStrike AI（v6.0）是面向授权安全测试的 MCP 自动化平台，通过 MCP Server 把 Claude、GPT、Copilot 等 Agent 接到 150+ 安全工具与 12+ 自主 Agent，覆盖 Web、网络、云与 CTF 等场景，内置工具选择、参数优化、攻击链发现与缓存。MIT 许可，归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文；主要使用 Docker/Linux，最近提交停留在 2026-08。">
+<link rel="alternate" type="application/rss+xml" title="awesome-ai RSS" href="/awesome-ai/feed.xml">
+<link rel="icon" href="/awesome-ai/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/awesome-ai/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication",
+ "name":"HexStrike AI","description":"HexStrike AI\uff08v6.0\uff09\u662f\u9762\u5411\u6388\u6743\u5b89\u5168\u6d4b\u8bd5\u7684 MCP \u81ea\u52a8\u5316\u5e73\u53f0\uff0c\u901a\u8fc7 MCP Server \u628a Claude\u3001GPT\u3001Copilot \u7b49 Agent \u63a5\u5230 150+ \u5b89\u5168\u5de5\u5177\u4e0e 12+ \u81ea\u4e3b Agent\uff0c\u8986\u76d6 Web\u3001\u7f51\u7edc\u3001\u4e91\u4e0e CTF \u7b49\u573a\u666f\uff0c\u5185\u7f6e\u5de5\u5177\u9009\u62e9\u3001\u53c2\u6570\u4f18\u5316\u3001\u653b\u51fb\u94fe\u53d1\u73b0\u4e0e\u7f13\u5b58\u3002MIT \u8bb8\u53ef\uff0c\u5f52\u5165\u300c\u5de5\u5177\u4e0e\u534f\u8bae / MCP \u670d\u52a1\u300d\u5e76\u6b21\u5f52\u300c\u8bc4\u6d4b\u4e0e\u89c2\u6d4b / \u5b89\u5168\u4e0e\u7ea2\u961f\u300d\uff0c\u670d\u52a1\u300c\u6a21\u578b\u4e0e\u90e8\u7f72\u300d\uff0c\u6587\u6863\u4e3a\u82f1\u6587\uff1b\u4e3b\u8981\u4f7f\u7528 Docker/Linux\uff0c\u6700\u8fd1\u63d0\u4ea4\u505c\u7559\u5728 2026-08\u3002","url":"https://github.com/0x4m4/hexstrike-ai",
+ "applicationCategory":"DeveloperApplication","operatingSystem":"Any",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "license":"MIT"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">跳到主内容</a>
+<header class="hud">
+  <div class="hud-in">
+    <a class="logo" href="/awesome-ai/">
+      <span class="logo-mark"></span>
+      <b>AWESOME<em>.AI</em><span class="caret"></span></b>
+    </a>
+    <nav class="hud-nav" aria-label="主导航">
+      <a href="/awesome-ai/" class="on" data-i18n="nav.index">目录</a>
+      <a href="/awesome-ai/stats/" class="" data-i18n="nav.stats">数据</a>
+      <a href="/awesome-ai/about/" class="" data-i18n="nav.about">关于</a>
+    </nav>
+    <div class="search">
+      <svg class="sicon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+      <input id="q" type="search" placeholder="搜项目 / 能力 / 标签" autocomplete="off" aria-label="搜索" data-i18n-ph="search.ph">
+      <kbd>/</kbd>
+    </div>
+    <div class="hud-tools">
+      <button class="tool-btn" id="langBtn" type="button" aria-label="切换界面语言 / Switch language">EN</button>
+      <button class="tool-btn" id="themeBtn" type="button" aria-label="切换深浅色 / Toggle theme" aria-pressed="false">
+        <svg class="ico-sun" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="3" y="0" width="2" height="1"/><rect x="3" y="7" width="2" height="1"/><rect x="0" y="3" width="1" height="2"/><rect x="7" y="3" width="1" height="2"/><rect x="2" y="2" width="4" height="4"/></svg>
+        <svg class="ico-moon" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="4" y="1" width="3" height="1"/><rect x="3" y="2" width="1" height="4"/><rect x="4" y="6" width="3" height="1"/><rect x="6" y="2" width="1" height="4"/></svg>
+        <span id="themeLabel">LIGHT</span>
+      </button>
+      <a class="hud-gh" href="https://github.com/lawson2019/awesome-ai" target="_blank" rel="noopener" aria-label="去 GitHub 点 Star / Star on GitHub">
+        <svg class="" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+  <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 3.99 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48l-.01 2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+</svg><span data-i18n="hud.star">STAR</span><b id="starCount" hidden></b>
+      </a>
+    </div>
+    <div class="hud-stat"><span data-i18n="hud.index">INDEX</span> <b>1937</b> · <span data-i18n="hud.updated">UPDATED</span> 2026-12-25</div>
+  </div>
+</header>
+
+<div class="wrap solo">
+  <main id="main">
+    <div class="crumb">
+      <a id="backIndex" href="/awesome-ai/" data-i18n="entry.crumb">目录</a> /
+      <a href="/awesome-ai/?type=%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%8D%8F%E8%AE%AE"><span data-cat="type" data-val="工具与协议">工具与协议</span></a> /
+      HexStrike AI
+    </div>
+
+    <div class="detail">
+      <div class="entry-col">
+        <div class="entry-head">
+          <div class="dtitle">
+            <img class="logo-img" src="/awesome-ai/assets/logos/0x4m4.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+            <h1>HexStrike AI</h1>
+<span class="zh">安全测试 MCP 平台</span>          </div>
+        </div>
+        <p class="dsum">HexStrike AI（v6.0）是面向授权安全测试的 MCP 自动化平台，通过 MCP Server 把 Claude、GPT、Copilot 等 Agent 接到 150+ 安全工具与 12+ 自主 Agent，覆盖 Web、网络、云与 CTF 等场景，内置工具选择、参数优化、攻击链发现与缓存。MIT 许可，归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文；主要使用 Docker/Linux，最近提交停留在 2026-08。</p>
+
+        <div class="meta-strip">
+          <span class="badge info" data-i18n="entry.badge.half">半年内更新</span>
+
+          <span class="badge ok" data-i18n="entry.lic.free">宽松许可</span>
+
+          <span class="badge"><span data-cat="host" data-val="yes">可自托管</span></span>
+          <span class="badge"><span data-cat="doclang" data-val="英文">英文</span><span data-i18n="entry.docs">文档</span></span>
+          <span class="badge info"><span data-i18n="entry.fits">适合</span><span data-cat="scene" data-val="模型与部署">模型与部署</span></span>
+        </div>
+
+        <div class="entry-cta">
+          <a class="btn" href="https://github.com/0x4m4/hexstrike-ai" target="_blank" rel="noopener"
+             data-entry-id="hexstrike-ai" data-target="repo"><span data-i18n="entry.open.repo">打开仓库</span> ↗</a>
+        </div>
+
+        <div class="block">
+          <h2 data-i18n="entry.tags">标签与归属</h2>
+          <div class="tags">
+            <span class="tag sub"><span data-cat="type" data-val="工具与协议">工具与协议</span> / <span data-cat="sub" data-val="MCP 服务">MCP 服务</span></span>
+            <span class="tag sub"><span data-cat="type" data-val="评测与观测">评测与观测</span> / <span data-cat="sub" data-val="安全与红队">安全与红队</span> <i>+</i></span>
+<span class="tag">MCP</span><span class="tag">安全测试</span><span class="tag">渗透测试</span><span class="tag">红队</span><span class="tag">多 Agent</span>          </div>
+        </div>
+
+        <div class="block">
+          <h2><span data-i18n="entry.cohort">同类坐标</span><span class="panel-sub">STARS</span></h2>
+          <div class="cohort">
+            <div class="cohort-head">
+              <span class="cohort-title" data-cat="sub" data-val="MCP 服务">MCP 服务</span>
+              <span class="cohort-sub" data-i18n="entry.cohort.top5">同子分类前 5 · 条长按最大值归一</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/mcp-servers/">MCP Servers</a></span>
+              <span class="cohort-bar"><i style="width:100.0%"></i></span>
+              <span class="cohort-val">93.2k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/codegraph/">CodeGraph</a></span>
+              <span class="cohort-bar"><i style="width:87.0%"></i></span>
+              <span class="cohort-val">81.0k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/context7/">Context7</a></span>
+              <span class="cohort-bar"><i style="width:71.8%"></i></span>
+              <span class="cohort-val">66.9k</span>
+            </div>
+            <div class="cohort-row">
+              <span class="cohort-name"><a href="/awesome-ai/entry/chrome-devtools-mcp/">Chrome DevTools MCP</a></span>
+              <span class="cohort-bar"><i style="width:69.3%"></i></span>
+              <span class="cohort-val">64.6k</span>
+            </div>
+            <div class="cohort-row self">
+              <span class="cohort-name">HexStrike AI</span>
+              <span class="cohort-bar"><i style="width:18.0%"></i></span>
+              <span class="cohort-val">16.7k</span>
+            </div>
+            <p class="cohort-note zh-only">
+              同子分类 98 条，中位 <b>4.6k</b>；本品star高于 <b>82.7%</b> 的同类，同类型 380 条中高于 71.3%。样本仅本站收录，不代表整个生态。
+            </p>
+            <p class="cohort-note en-only">
+              Median <b>4.6k</b> across 98 projects in <b><span data-cat="sub" data-val="MCP 服务">MCP 服务</span></b>; this one is above <b>82.7%</b> of them, and above 71.3% of 380 in <span data-cat="type" data-val="工具与协议">工具与协议</span>. Sample = this index only.
+            </p>
+          </div>
+        </div>
+
+        <div class="block">
+          <h2 data-i18n="entry.cmp">可比项目</h2>
+          <div class="cmp-group">
+            <h3 class="cmp-title"><span data-i18n="entry.cmp.manual">直接替代 · 人工标注</span></h3>
+            <div class="rel-grid">
+<div class="card-wrap" data-id="strix">
+<a class="card" href="/awesome-ai/entry/strix/"
+   data-id="strix"
+   data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u5b89\u5168\u4e0e\u7ea2\u961f", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
+   data-fresh="1"
+   data-stars="82064" data-updated="2026-12-24"
+   data-name="strix" data-s="strix ai 渗透测试 开源自主 ai 渗透测试工具，自动发现并修复应用漏洞，可接入 github actions 在 pr 阶段拦截。按能力划分，它属于「评测与观测 / 安全与红队」方向，主要围绕提示注入、越狱、agent 安全与渗透测试等安全工具或靶场展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 渗透测试、自主 agent、ci 集成 等方向。部署方面，项目支持自托管部署，文档语言是英文。 评测与观测 安全与红队 模型与部署 usestrix/strix 渗透测试 自主 agent ci 集成"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/usestrix.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="评测与观测">评测与观测</span></span>
+    <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
+  </div>
+  <h3>Strix<small>AI 渗透测试</small></h3>
+  <p class="summary">开源自主 AI 渗透测试工具，自动发现并修复应用漏洞，可接入 GitHub Actions 在 PR 阶段拦截。按能力划分，它属于「评测与观测 / 安全与红队」方向，主要围绕提示注入、越狱、Agent 安全与渗透测试等安全工具或靶场展开。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。从关键词看，它覆盖 渗透测试、自主 Agent、CI 集成 等方向。部署方面，项目支持自托管部署，文档语言是英文。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="安全与红队">安全与红队</span><span class="tag">渗透测试</span><span class="tag">自主 Agent</span><span class="tag">CI 集成</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">82.1k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-24</span>
+    <span class="lic">Apache-2.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="strix" aria-pressed="false"
+        aria-label="加入对比：Strix" title="对比">＋</button>
+</div><div class="card-wrap" data-id="cyberstrike">
+<a class="card" href="/awesome-ai/entry/cyberstrike/"
+   data-id="cyberstrike"
+   data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "\u5b89\u5168\u4e0e\u7ea2\u961f", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u6a21\u578b\u4e0e\u90e8\u7f72"]'
+   data-fresh="1"
+   data-stars="4555" data-updated="2026-12-24"
+   data-name="cyberstrike" data-s="cyberstrike ai 渗透 agent 开源 ai agent 执行渗透测试，可接 claude、gpt、gemini 等百余家模型，多语言界面。按能力划分，它属于「评测与观测 / 安全与红队」方向，主要围绕提示注入、越狱、agent 安全与渗透测试等安全工具或靶场展开。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。核心标签包括渗透测试、多模型接入、多语言。项目支持自托管部署，主要文档语言为双语。 评测与观测 安全与红队 模型与部署 cyberstrikeus/cyberstrike 渗透测试 多模型接入 多语言"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/cyberstrikeus.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="评测与观测">评测与观测</span></span>
+    <span class="cscene" data-cat="scene" data-val="模型与部署">模型与部署</span>
+  </div>
+  <h3>CyberStrike<small>AI 渗透 Agent</small></h3>
+  <p class="summary">开源 AI Agent 执行渗透测试，可接 Claude、GPT、Gemini 等百余家模型，多语言界面。按能力划分，它属于「评测与观测 / 安全与红队」方向，主要围绕提示注入、越狱、Agent 安全与渗透测试等安全工具或靶场展开。主要面向模型与部署场景，可用于推理引擎、网关、量化、端侧、训练与运维。核心标签包括渗透测试、多模型接入、多语言。项目支持自托管部署，主要文档语言为双语。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="安全与红队">安全与红队</span><span class="tag">渗透测试</span><span class="tag">多模型接入</span><span class="tag">多语言</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">4.6k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-24</span>
+    <span class="lic">AGPL-3.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="cyberstrike" aria-pressed="false"
+        aria-label="加入对比：CyberStrike" title="对比">＋</button>
+</div>            </div>
+          </div>
+          <div class="cmp-group">
+            <h3 class="cmp-title"><span data-i18n="entry.cmp.auto">同类其他 · 同子分类热门</span></h3>
+            <div class="rel-grid">
+<div class="card-wrap" data-id="security-audit-skill">
+<a class="card" href="/awesome-ai/entry/security-audit-skill/"
+   data-id="security-audit-skill"
+   data-types='["\u5de5\u5177\u4e0e\u534f\u8bae", "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "Skill", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}, {"sub": "\u5b89\u5168\u4e0e\u7ea2\u961f", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u7f16\u7a0b\u5f00\u53d1"]'
+   data-fresh="1"
+   data-stars="90082" data-updated="2026-12-17"
+   data-name="security audit skill" data-s="security audit skill 多阶段安全审计技能 cloudflare 开源的多阶段安全审计技能，产出可机器校验的发现。在索引中归入「工具与协议」下的「skill」二级分类，核心关注点是编码 agent 的技能文档、脚本与工作流扩展包。项目支持自托管部署，主要文档语言为英文。项目特征包括安全审计、漏洞、技能、cloudflare。主要面向编程开发场景，可用于写代码、代码审查、ide 与编码 agent、开发者工具。 工具与协议 skill 编程开发 cloudflare/security-audit-skill 安全审计 漏洞 技能 cloudflare"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/cloudflare.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="工具与协议">工具与协议</span></span>
+    <span class="cscene" data-cat="scene" data-val="编程开发">编程开发</span>
+  </div>
+  <h3>Security Audit Skill<small>多阶段安全审计技能</small></h3>
+  <p class="summary">Cloudflare 开源的多阶段安全审计技能，产出可机器校验的发现。在索引中归入「工具与协议」下的「Skill」二级分类，核心关注点是编码 Agent 的技能文档、脚本与工作流扩展包。项目支持自托管部署，主要文档语言为英文。项目特征包括安全审计、漏洞、技能、Cloudflare。主要面向编程开发场景，可用于写代码、代码审查、IDE 与编码 Agent、开发者工具。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="Skill">Skill</span><span class="tag">安全审计</span><span class="tag">漏洞</span><span class="tag">技能</span><span class="tag">Cloudflare</span><span class="tag more" title="次归属">+2</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">90.1k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-17</span>
+    <span class="lic">MIT</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="security-audit-skill" aria-pressed="false"
+        aria-label="加入对比：Security Audit Skill" title="对比">＋</button>
+</div><div class="card-wrap" data-id="prompt-optimizer">
+<a class="card" href="/awesome-ai/entry/prompt-optimizer/"
+   data-id="prompt-optimizer"
+   data-types='["\u8bc4\u6d4b\u4e0e\u89c2\u6d4b", "\u5de5\u5177\u4e0e\u534f\u8bae"]' data-subs='[{"sub": "\u8bc4\u6d4b\u6846\u67b6", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}, {"sub": "MCP \u670d\u52a1", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}]' data-scenes='["\u7814\u7a76\u4e0e\u5206\u6790"]'
+   data-fresh="1"
+   data-stars="44068" data-updated="2026-12-24"
+   data-name="prompt optimizer" data-s="prompt optimizer 提示词优化与对比工具 prompt optimizer 是提示词优化、测试与对比工具，提供 web 应用、桌面端、chrome 扩展和 docker 部署。它支持一键优化、变量模板、多模型 arena 对比、提示词资产保存与评估，并配套 mcp 指南，可用于写作、编码和业务提示词的迭代。项目实际采用 agpl-3.0（github 许可徽章未识别），归入「评测与观测 / 评测框架」并次归「工具与协议 / mcp 服务」，服务「研究与分析」，文档为双语。 评测与观测 评测框架 研究与分析 linshenkx/prompt-optimizer 提示词优化 评测 arena mcp 自托管"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/linshenkx.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="评测与观测">评测与观测</span></span>
+    <span class="cscene" data-cat="scene" data-val="研究与分析">研究与分析</span>
+  </div>
+  <h3>Prompt Optimizer<small>提示词优化与对比工具</small></h3>
+  <p class="summary">Prompt Optimizer 是提示词优化、测试与对比工具，提供 Web 应用、桌面端、Chrome 扩展和 Docker 部署。它支持一键优化、变量模板、多模型 Arena 对比、提示词资产保存与评估，并配套 MCP 指南，可用于写作、编码和业务提示词的迭代。项目实际采用 AGPL-3.0（GitHub 许可徽章未识别），归入「评测与观测 / 评测框架」并次归「工具与协议 / MCP 服务」，服务「研究与分析」，文档为双语。</p>
+  <div class="tags"><span class="tag sub" data-cat="sub" data-val="评测框架">评测框架</span><span class="tag">提示词优化</span><span class="tag">评测</span><span class="tag">Arena</span><span class="tag">MCP</span><span class="tag">自托管</span><span class="tag more" title="次归属">+2</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">44.1k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-12-24</span>
+    <span class="lic">AGPL-3.0</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="prompt-optimizer" aria-pressed="false"
+        aria-label="加入对比：Prompt Optimizer" title="对比">＋</button>
+</div><div class="card-wrap" data-id="claude-red">
+<a class="card" href="/awesome-ai/entry/claude-red/"
+   data-id="claude-red"
+   data-types='["\u5de5\u5177\u4e0e\u534f\u8bae", "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"]' data-subs='[{"sub": "Skill", "type": "\u5de5\u5177\u4e0e\u534f\u8bae"}, {"sub": "\u5b89\u5168\u4e0e\u7ea2\u961f", "type": "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b"}]' data-scenes='["\u7f16\u7a0b\u5f00\u53d1"]'
+   data-fresh="0"
+   data-stars="13540" data-updated="2026-11-17"
+   data-name="claude-red" data-s="claude-red claude 红队安全技能集 面向授权红队与安全研究的 claude 技能集合，含 78 个 skill.md、覆盖 23 类进攻安全场景，可按分类安装到 claude skills。在索引中归入「工具与协议」下的「skill」二级分类，核心关注点是编码 agent 的技能文档、脚本与工作流扩展包。核心标签包括 skill、红队、渗透测试、安全。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、ide 与编码 agent、开发者工具等用途。 工具与协议 skill 编程开发 snailsploit/claude-red skill 红队 渗透测试 安全"
+   data-hist="0">
+  <div class="card-top">
+    <img class="logo-img" src="/awesome-ai/assets/logos/snailsploit.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+    <span class="ctype"><svg class="" width="14" height="14" viewBox="0 0 8 8" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="2" width="1" height="4"/><rect x="5" y="2" width="1" height="4"/><rect x="3" y="3" width="2" height="1"/></svg><span data-cat="type" data-val="工具与协议">工具与协议</span></span>
+    <span class="cscene" data-cat="scene" data-val="编程开发">编程开发</span>
+  </div>
+  <h3>Claude-Red<small>Claude 红队安全技能集</small></h3>
+  <p class="summary">面向授权红队与安全研究的 Claude 技能集合，含 78 个 SKILL.md、覆盖 23 类进攻安全场景，可按分类安装到 Claude Skills。在索引中归入「工具与协议」下的「Skill」二级分类，核心关注点是编码 Agent 的技能文档、脚本与工作流扩展包。核心标签包括 Skill、红队、渗透测试、安全。项目支持自托管部署，主要文档语言为英文。适用于「编程开发」场景，覆盖写代码、代码审查、IDE 与编码 Agent、开发者工具等用途。</p>
+  <div class="tags"><span class="tag">Skill</span><span class="tag">红队</span><span class="tag">渗透测试</span><span class="tag">安全</span><span class="tag more" title="次归属">+2</span></div>
+  <div class="card-foot">
+    <span class="metric" title="GitHub Star">
+      <span class="metric-ico" aria-hidden="true">★</span>
+      <span class="metric-num">13.5k</span>
+      <span class="metric-kind">stars</span>
+    </span>
+    <span class="date">2026-11-17</span>
+    <span class="lic">MIT</span>  </div>
+</a>
+<button class="cmp-toggle" type="button" data-cmp="claude-red" aria-pressed="false"
+        aria-label="加入对比：Claude-Red" title="对比">＋</button>
+</div>            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="entry-side">
+        <div class="spec">
+          <div class="spec-head">SPEC</div>
+          <dl>
+            <div class="grp" data-i18n="entry.spec.heat">热度</div>
+            <div class="row"><dt>STARS</dt><dd class="mono">16.7k</dd></div>
+            <div class="row"><dt data-i18n="entry.spec.peer">同类位置</dt><dd><span data-i18n="entry.spec.above">高于同类</span> 82.7%</dd></div>
+
+            <div class="grp" data-i18n="entry.spec.maint">维护</div>
+            <div class="row"><dt>LAST COMMIT</dt><dd class="mono">2026-08-03</dd></div>
+            <div class="row"><dt>AGE</dt><dd class="mono"><span data-i18n="entry.badge.half">半年内更新</span></dd></div>
+
+            <div class="grp" data-i18n="entry.spec.lic">许可与部署</div>
+            <div class="row"><dt>LICENSE</dt><dd><span class="mono">MIT</span> · <span data-i18n="entry.lic.free">宽松</span></dd></div>
+            <div class="row"><dt>DEPLOY</dt><dd><span data-cat="host" data-val="yes">可自托管</span></dd></div>
+            <div class="row"><dt>DOCS</dt><dd><span data-cat="doclang" data-val="英文">英文</span></dd></div>
+
+            <div class="grp" data-i18n="entry.spec.tax">归属</div>
+            <div class="row"><dt>TYPE / SUB</dt><dd class="member">
+              <span><span data-cat="type" data-val="工具与协议">工具与协议</span> / <span data-cat="sub" data-val="MCP 服务">MCP 服务</span></span>
+              <span><span data-cat="type" data-val="评测与观测">评测与观测</span> / <span data-cat="sub" data-val="安全与红队">安全与红队</span><i data-i18n="entry.spec.secondary">次归属</i></span>
+            </dd></div>
+            <div class="row"><dt>SCENE</dt><dd class="member">
+              <span><span data-cat="scene" data-val="模型与部署">模型与部署</span></span>
+            </dd></div>
+            <div class="row"><dt>REPO</dt><dd class="mono"><a class="repo-link" href="https://github.com/0x4m4/hexstrike-ai" target="_blank" rel="noopener" data-entry-id="hexstrike-ai" data-target="repo">0x4m4/hexstrike-ai</a></dd></div>
+          </dl>
+        </div>
+        <p class="spec-note">
+          <span data-i18n="entry.source.note">星数与最后提交为每日自动抓取；项目介绍为人工整理。</span>
+          <span>2026-12-25</span>
+        </p>
+      </aside>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      AWESOME.AI　·　<span data-i18n="foot.tagline">中文优先的 AI 开源索引</span><br>
+      <span data-i18n="foot.updated">数据更新</span> 2026-12-25　·　1937 <span data-i18n="foot.entries">条</span>　·　<span data-i18n="foot.stars">星数为抓取值，非实时</span>
+    </div>
+    <div class="foot-right">
+      <a href="/awesome-ai/about/" data-i18n="foot.rules">收录标准</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai/issues/new" rel="noopener" data-i18n="foot.nominate">提名条目</a>　·　
+      <a href="https://github.com/lawson2019/awesome-ai" rel="noopener">GitHub</a>　·　
+      <a href="/awesome-ai/data/entries.json" data-i18n="foot.json">数据 JSON</a>　·　
+      <a href="/awesome-ai/feed.xml" data-i18n="foot.rss">RSS</a>　·　<span data-i18n="foot.license">内容 CC0-1.0 / 代码 MIT</span>　·　<span class="ver">v0.18.4</span><br>
+      <span data-i18n="foot.warn">star 不等于可用，请结合最后提交与许可判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script id="i18n-tax" type="application/json">{"doclang": {"\u4e2d\u6587": "Chinese", "\u53cc\u8bed": "Bilingual", "\u82f1\u6587": "English"}, "host": {"no": "Cloud only", "partial": "Partial self-host", "yes": "Self-host"}, "scene": {"\u5185\u5bb9\u521b\u4f5c": "Content", "\u5b66\u4e60\u4e0e\u6559\u5b66": "Learning", "\u5de5\u4f5c\u4e0e\u751f\u6d3b": "Work \u0026 Life", "\u6570\u636e\u4e0e\u81ea\u52a8\u5316": "Data \u0026 Automation", "\u6a21\u578b\u4e0e\u90e8\u7f72": "Model \u0026 Deploy", "\u7814\u7a76\u4e0e\u5206\u6790": "Research", "\u7f16\u7a0b\u5f00\u53d1": "Coding"}, "sub": {"Agent": {"ADE / \u5de5\u4f5c\u53f0": "ADE / Workbench", "Agent Harness": "Agent Harness", "\u4e2a\u4eba\u52a9\u7406": "Personal Assistant", "\u5782\u76f4\u4e0e\u529e\u516c Agent": "Vertical \u0026 Office", "\u591a\u667a\u80fd\u4f53": "Multi-agent", "\u79fb\u52a8\u7aef Agent": "Mobile Agent", "\u7f16\u6392\u67b6\u6784": "Orchestration", "\u7f16\u7801\u4e0e\u5f00\u53d1 Agent": "Coding Agent", "\u8bb0\u5fc6": "Memory"}, "\u5de5\u5177\u4e0e\u534f\u8bae": {"MCP \u5f00\u53d1\u4e0e\u751f\u6001": "MCP Dev \u0026 Ecosystem", "MCP \u670d\u52a1": "MCP Servers", "Skill": "Skills", "\u4ea4\u4e92\u534f\u8bae": "Interaction Protocols", "\u6d4f\u89c8\u5668\u64cd\u4f5c": "Browser Automation", "\u722c\u866b\u4e0e\u91c7\u96c6": "Crawling", "\u7535\u8111\u64cd\u4f5c": "Computer Use"}, "\u63a8\u7406\u4e0e\u8bad\u7ec3": {"API \u7f51\u5173\u4e0e\u8def\u7531": "API Gateway", "\u5206\u5e03\u5f0f\u4e0e\u6570\u636e": "Distributed \u0026 Data", "\u5fae\u8c03\u4e0e\u5bf9\u9f50": "Fine-tuning", "\u63a8\u7406\u5f15\u64ce": "Inference Engines", "\u63a8\u7406\u670d\u52a1\u4e0e\u90e8\u7f72": "Serving \u0026 Deploy", "\u7aef\u4fa7\u63a8\u7406": "On-device Inference"}, "\u68c0\u7d22\u4e0e\u77e5\u8bc6": {"GraphRAG": "GraphRAG", "RAG \u6846\u67b6": "RAG Frameworks", "\u5411\u91cf\u5e93": "Vector DBs", "\u6587\u6863\u89e3\u6790": "Doc Parsing"}, "\u6a21\u578b": {"LLM": "LLM", "\u591a\u6a21\u6001\u6a21\u578b": "Multimodal", "\u5d4c\u5165\u4e0e\u91cd\u6392": "Embedding \u0026 Rerank", "\u7aef\u4fa7\u5c0f\u6a21\u578b": "On-device Models", "\u8bed\u97f3\u8bc6\u522b": "Speech Recognition"}, "\u6e05\u5355": {"\u4e2d\u6587\u4e0e\u8def\u7ebf": "Chinese \u0026 Roadmaps", "\u5782\u76f4\u6e05\u5355": "Niche Lists", "\u7efc\u5408\u6e05\u5355": "General Lists"}, "\u751f\u6210\u5a92\u4f53": {"3D \u4e0e\u6570\u5b57\u4eba": "3D \u0026 Avatars", "\u4ee3\u7801\u751f\u6210\u89c6\u9891": "Code-to-Video", "\u56fe\u50cf\u751f\u6210": "Image", "\u89c6\u9891\u751f\u6210": "Video", "\u8bed\u97f3\u97f3\u9891": "Speech \u0026 Audio"}, "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": {"\u53ef\u89c2\u6d4b\u4e0e\u8ffd\u8e2a": "Observability", "\u5b89\u5168\u4e0e\u7ea2\u961f": "Security \u0026 Red Team", "\u8bc4\u6d4b\u57fa\u51c6": "Benchmarks", "\u8bc4\u6d4b\u6846\u67b6": "Eval Frameworks"}}, "type": {"Agent": "Agents", "\u5de5\u5177\u4e0e\u534f\u8bae": "Tools \u0026 Protocols", "\u63a8\u7406\u4e0e\u8bad\u7ec3": "Inference \u0026 Training", "\u68c0\u7d22\u4e0e\u77e5\u8bc6": "RAG \u0026 Knowledge", "\u6a21\u578b": "Models", "\u6e05\u5355": "Lists", "\u751f\u6210\u5a92\u4f53": "Generative Media", "\u8bc4\u6d4b\u4e0e\u89c2\u6d4b": "Eval \u0026 Observability"}}</script>
+<script src="/awesome-ai/assets/app.js" defer></script>
+</body>
+</html>
