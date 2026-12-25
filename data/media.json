@@ -5260,5 +5260,135 @@
     ]
    ]
   }
+ },
+ {
+  "id": "lumreels",
+  "name": "LumReels",
+  "zh": "代码生成短视频工具",
+  "repo": "lumtekvn/lumreels",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "LumReels 把文字变成 160+ 风格短视频：AI 为文案编写 HTML/SVG/WebGL 动画场景并渲染 MP4，支持多种画幅，本地音乐/音效与英越双语 TTS，可用 Ollama/LM Studio 或 Claude、DeepSeek、Gemini。支持播客切片及 Claude Code/Codex/Gemini CLI 插件。MIT 许可，归入「生成媒体 / 代码生成视频」并次归视频生成，服务「内容创作」，文档为英文；依赖 Node/ffmpeg 与模型或 API。",
+  "tags": [
+   "短视频",
+   "代码生成视频",
+   "HTML/SVG",
+   "本地 TTS",
+   "Agent 插件"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "voyager-so/vork"
+  ],
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  },
+  "scene": "内容创作"
+ },
+ {
+  "id": "krea-2-turbo",
+  "name": "Krea 2 Turbo",
+  "zh": "8 步蒸馏文生图模型",
+  "repo": "krea/Krea-2-Turbo",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Krea 2 Turbo 是 Krea AI 从零训练的开源权重图像生成模型 Krea 2 的 8 步蒸馏版本，面向快速高质量文生图，支持约 1K–2K 分辨率，官方推荐 8 步、关闭 CFG 并使用 mu=1.15；配套 diffusers 的 Krea2Pipeline 与推理代码。采用 Krea 2 Community License 且需在 Hugging Face 同意门控条款，归入「生成媒体 / 图像生成」，服务「内容创作」，文档为英文；训练 LoRA 建议使用 Raw 基础模型。",
+  "tags": [
+   "文生图",
+   "Krea",
+   "蒸馏",
+   "8 步",
+   "Diffusers"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "krea/Krea-2-Raw",
+   "black-forest-labs/flux-3-image-klein"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "krea-2-raw",
+  "name": "Krea 2 Raw",
+  "zh": "Krea 2 基础图像模型",
+  "repo": "krea/Krea-2-Raw",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Krea 2 Raw 是 Krea AI 的 Krea 2 基础图像生成模型，未经蒸馏，多样性与可塑性高，适合继续预训练与 LoRA 训练；官方建议在 Raw 上训练 LoRA 后应用到 Turbo 做推理。模型约 1K 分辨率，使用完整采样器与 CFG（默认 52 步、CFG 3.5），配套 diffusers Krea2Pipeline。采用 Krea 2 Community License，需 HF 门控同意，归入「生成媒体 / 图像生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "文生图",
+   "Krea",
+   "基础模型",
+   "LoRA 训练",
+   "Diffusers"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "krea/Krea-2-Turbo",
+   "black-forest-labs/flux-3-image-klein"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "dust-research-1-9b",
+  "name": "Dust Research v1 9B",
+  "zh": "文本图像转 3D 程序模型",
+  "repo": "Sandflow/dust-research-v1-9b",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "Dust Research v1 9B 是基于 Qwen3.5-9B 后训练的 3D 生成模型，把文本或图像转成可编辑的 Sand3D Python 程序，而非直接输出网格：程序包含命名部件和真实尺寸，运行后可得到 3D 资产，修改数值即可生成变体。支持硬表面、植物/岩石等有机资产与 CAD 零件，不面向生物/人物；需要约 40GB 显存。采用 CC-BY-NC-4.0 非商业许可，归入「生成媒体 / 3D 与数字人」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "3D 生成",
+   "Sand3D",
+   "CAD",
+   "图像转 3D",
+   "代码生成"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "scene": "内容创作"
+ },
+ {
+  "id": "comfy-tatami",
+  "name": "Comfy Tatami",
+  "zh": "纹理转 PBR 材质 LoRA",
+  "repo": "Comfy-Org/Comfy-Tatami",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "Comfy Tatami 是把纹理图转为 PBR 材质贴图的 ComfyUI LoRA 套件，五个模型分别生成 basecolor、normal、height、roughness 与 AO；基于 Marigold v2 LoRA 在 Qwen-Image-Edit-2509 上微调。需搭配 Qwen-Image-Edit-2509 int8、Marigold embedding 与 VAE。Apache-2.0，归入「生成媒体 / 3D 与数字人」并次归图像生成，服务「内容创作」，文档为英文。",
+  "tags": [
+   "PBR",
+   "ComfyUI",
+   "LoRA",
+   "材质贴图",
+   "图像编辑"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "OpenMOSS/MOSS-Image"
+  ],
+  "also": {
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  },
+  "scene": "内容创作"
  }
 ]

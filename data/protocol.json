@@ -78,5 +78,28 @@
    "ag-ui-protocol/ag-ui"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "open-intelligent-ui",
+  "name": "Open Intelligent UI",
+  "zh": "无组件目录生成式 UI",
+  "repo": "wzc520pyfm/open-intelligent-ui",
+  "type": "工具与协议",
+  "sub": "交互协议",
+  "summary": "Open Intelligent UI 是不依赖预置组件目录的生成式 UI 方案：模型直接编写 MDX 风格的 IUI 标记，渲染器把流式输出变成可交互界面；UI SDK 提供 55 个入口、367 个部件的交互行为，DESIGN.md 把颜色、字体、圆角、间距与动效 token 转成 CSS 变量并写入系统提示，附四种内置主题与动效技能。项目为 MIT，归入「工具与协议 / 交互协议」，服务「编程开发」，文档为双语；需要接入 UI SDK 和设计规范。",
+  "tags": [
+   "生成式 UI",
+   "DESIGN.md",
+   "UI SDK",
+   "交互协议",
+   "流式渲染"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "thesysdev/openui",
+   "a2ui-project/a2ui"
+  ],
+  "scene": "编程开发"
  }
 ]

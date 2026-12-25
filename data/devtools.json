@@ -2334,5 +2334,27 @@
    "NousResearch/hermes-agent"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "monty",
+  "name": "Monty",
+  "zh": "AI 代码安全 Python 沙箱",
+  "repo": "pydantic/monty",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "Monty 是 Pydantic 用 Rust 编写的安全 Python 沙箱，专为运行 AI 生成的代码设计，避免容器沙箱的延迟与运维成本。MIT 许可，提供 Python、JavaScript 与 Rust 绑定；沙箱内没有文件系统、环境变量和网络，只能通过宿主显式传入的函数与挂载访问外部。官方称复用低于 1ms，另提供 Logfire 托管 Agent Sandboxes。归入「Agent / 编码与开发 Agent」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "Python 沙箱",
+   "Rust",
+   "代码执行",
+   "Agent",
+   "Pydantic"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "opensandbox-group/OpenSandbox"
+  ],
+  "scene": "编程开发"
  }
 ]

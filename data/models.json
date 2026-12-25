@@ -6559,5 +6559,105 @@
     ]
    ]
   }
+ },
+ {
+  "id": "zdtaichu-5-1-4b",
+  "name": "ZDTaichu5.1-4B",
+  "zh": "具身多模态基础模型",
+  "repo": "Taichu-AI/ZDTaichu5.1-4B",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "ZDTaichu5.1-4B 是面向物理世界理解与长程具身动作的 4B 多模态基础模型，采用 Qwen3.5-4B 语言解码器与 C-RADIOv4-H 视觉编码器，可接收文本、单/多视角图像和视频，输出推理、结构化动作计划及可执行 Python 机器人控制程序。配套 PyRUA 执行 Harness、四套仿真评测、SFT/在线 RL 流水线与轨迹数据，并支持双臂真机。Apache-2.0，归入「模型 / 多模态模型」，服务「模型与部署」，文档为双语；需仿真器或机器人栈。",
+  "tags": [
+   "具身智能",
+   "多模态",
+   "4B",
+   "机器人",
+   "VLA"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "ruview",
+  "name": "RuView",
+  "zh": "WiFi 空间感知平台",
+  "repo": "ruvnet/RuView",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "RuView 是 WiFi CSI 空间感知平台：用低成本 ESP32 节点采集信道状态信息，做存在/人数检测、呼吸心率、活动/跌倒识别、17 关键点姿态估计与房间映射，并提供模型训练/RVF/LoRA 工作流、HOMECORE 自动化、Home Assistant/HomeKit/Matter 集成与 MCP Server。MIT 许可，归入「模型 / 多模态模型」并次归「工具与协议 / MCP 服务」，服务「工作与生活」，文档为英文；需专用硬件与校准，部分精度声明仍待真实数据验证。",
+  "tags": [
+   "WiFi CSI",
+   "空间感知",
+   "多模态",
+   "智能家居",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  },
+  "scene": "工作与生活"
+ },
+ {
+  "id": "ornith-1-5-35b-a3b",
+  "name": "Ornith-1.5-35B-A3B",
+  "zh": "35B MoE 编码模型",
+  "repo": "ornith-ai/Ornith-1.5-35B-A3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Ornith-1.5-35B-A3B 是 Ornith AI 的 35B MoE 语言模型，每 token 激活约 3B 参数，核心是把任务生成、scaffold 构建与解 rollout 纳入端到端自我提升循环，并用强化学习持续优化；在 Ornith 1.0 基础上基于 Qwen3.5/Gemma4 做继续预训练与后训练。官方称其在编码与 Agent 基准上领先同规模模型，另有 9B/122B、MLX 与 GGUF 版本。MIT 许可，归入「模型 / LLM」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "LLM",
+   "MoE",
+   "编码",
+   "Agent",
+   "自我提升"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B",
+   "zai-org/GLM-5.4"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "dinov3-vitl16",
+  "name": "DINOv3 ViT-L/16",
+  "zh": "自监督视觉基础模型",
+  "repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+  "source": "hf",
+  "type": "模型",
+  "sub": "嵌入与重排",
+  "summary": "DINOv3 ViT-L/16 是 Meta 的 DINOv3 自监督视觉基础模型，在 LVD-1689M 数据上预训练，可提取通用密集视觉特征与图像级表示，用于分割、深度估计、分类与检索等下游任务；模型提供 Transformers 的 dinov3_vit 实现，兼容 timm/Transformers 生态。HF 点赞约 3,896、下载约 57 万，但采用 DINOv3 License、需人工门控提交资料后访问。归入「模型 / 嵌入与重排」，服务「研究与分析」，文档为英文。",
+  "tags": [
+   "视觉基础模型",
+   "DINOv3",
+   "自监督",
+   "特征提取",
+   "Meta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "facebook/sam-3d-body-dinov3"
+  ],
+  "scene": "研究与分析"
  }
 ]

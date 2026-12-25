@@ -2994,5 +2994,103 @@
    "mksglu/context-mode"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "repomix",
+  "name": "Repomix",
+  "zh": "仓库打包与 MCP 服务",
+  "repo": "yamadashy/repomix",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "Repomix 把整个代码仓库打包成便于 LLM 读取的单一文件，支持忽略规则、Token 统计、Tree-sitter 压缩与 Secretlint 密钥过滤，可通过 npx/CLI 或在线版运行。项目支持 --mcp 作为 Model Context Protocol 服务器让助手读取本地或远程仓库，并可用 --skill-generate 生成 Claude Agent Skills。MIT 许可，归入「工具与协议 / MCP 服务」并次归 Skill，服务「编程开发」，文档为英文。",
+  "tags": [
+   "代码打包",
+   "MCP",
+   "Token 统计",
+   "密钥过滤",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "upstash/context7"
+  ],
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  },
+  "scene": "编程开发"
+ },
+ {
+  "id": "codegraph",
+  "name": "CodeGraph",
+  "zh": "本地代码知识图谱",
+  "repo": "colbymchenry/codegraph",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "CodeGraph 是本地优先的代码知识图谱与语义检索工具，使用 Rust 内核为仓库建立跨文件符号、调用与路由关系图，并随代码变化增量同步。它提供 CLI、MCP 工具与库接口，可接入 Claude Code、Cursor、Codex、OpenCode、Gemini 等编码 Agent，帮助精确检索上下文、评估改动影响。项目为 MIT，归入「工具与协议 / MCP 服务」并次归「检索与知识 / GraphRAG」，服务「编程开发」，文档为英文；云端平台另在预览。",
+  "tags": [
+   "代码图谱",
+   "MCP",
+   "语义检索",
+   "Rust",
+   "本地优先"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "oraios/serena",
+   "vitali87/code-graph-rag"
+  ],
+  "also": {
+   "types": [
+    "检索与知识"
+   ],
+   "subs": [
+    [
+     "检索与知识",
+     "GraphRAG"
+    ]
+   ]
+  },
+  "scene": "编程开发"
+ },
+ {
+  "id": "hexstrike-ai",
+  "name": "HexStrike AI",
+  "zh": "安全测试 MCP 平台",
+  "repo": "0x4m4/hexstrike-ai",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "HexStrike AI（v6.0）是面向授权安全测试的 MCP 自动化平台，通过 MCP Server 把 Claude、GPT、Copilot 等 Agent 接到 150+ 安全工具与 12+ 自主 Agent，覆盖 Web、网络、云与 CTF 等场景，内置工具选择、参数优化、攻击链发现与缓存。MIT 许可，归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文；主要使用 Docker/Linux，最近提交停留在 2026-08。",
+  "tags": [
+   "MCP",
+   "安全测试",
+   "渗透测试",
+   "红队",
+   "多 Agent"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "usestrix/strix",
+   "CyberStrikeus/CyberStrike"
+  ],
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  },
+  "scene": "模型与部署"
  }
 ]

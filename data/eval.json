@@ -2342,5 +2342,38 @@
    "JJordan0C/owlr-ai"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "prompt-optimizer",
+  "name": "Prompt Optimizer",
+  "zh": "提示词优化与对比工具",
+  "repo": "linshenkx/prompt-optimizer",
+  "type": "评测与观测",
+  "sub": "评测框架",
+  "summary": "Prompt Optimizer 是提示词优化、测试与对比工具，提供 Web 应用、桌面端、Chrome 扩展和 Docker 部署。它支持一键优化、变量模板、多模型 Arena 对比、提示词资产保存与评估，并配套 MCP 指南，可用于写作、编码和业务提示词的迭代。项目实际采用 AGPL-3.0（GitHub 许可徽章未识别），归入「评测与观测 / 评测框架」并次归「工具与协议 / MCP 服务」，服务「研究与分析」，文档为双语。",
+  "tags": [
+   "提示词优化",
+   "评测",
+   "Arena",
+   "MCP",
+   "自托管"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "promptfoo/promptfoo"
+  ],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  },
+  "scene": "研究与分析"
  }
 ]

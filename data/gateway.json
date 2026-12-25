@@ -23,7 +23,7 @@
   "id": "new-api",
   "name": "New API",
   "zh": "One API 活跃分支",
-  "repo": "Calcium-Ion/new-api",
+  "repo": "QuantumNous/new-api",
   "type": "推理与训练",
   "sub": "API 网关与路由",
   "summary": "在 One API 上加多协议、计费和更好用的后台，社区更新快，默认选这个。它定位于「推理与训练 / API 网关与路由」，内容聚焦多模型或多供应商的请求路由、配额管理与统一接口。项目特征包括网关、多协议、计费。部署方面，项目支持自托管部署，文档语言是中文。在「模型与部署」场景下，可服务于推理引擎、网关、量化、端侧、训练与运维等任务。",
@@ -208,5 +208,28 @@
     ]
    ]
   }
+ },
+ {
+  "id": "freellmapi",
+  "name": "FreeLLMAPI",
+  "zh": "免费模型聚合网关",
+  "repo": "tashfeenahmed/freellmapi",
+  "type": "推理与训练",
+  "sub": "API 网关与路由",
+  "summary": "FreeLLMAPI 把 87 家提供商的免费额度与 1,313 个模型端点聚合到一个 OpenAI 兼容的 /v1 接口，覆盖聊天、嵌入、图像与音频；路由器按可用性选模并在限流时故障转移，密钥加密存储并跟踪配额。支持桌面应用与本地部署，可直接接入 OpenAI 兼容客户端和编码 Agent。项目为 MIT，归入「推理与训练 / API 网关与路由」，服务「模型与部署」，文档为双语；免费目录与付费实时目录存在延迟差异。",
+  "tags": [
+   "网关",
+   "OpenAI 兼容",
+   "故障转移",
+   "免费额度",
+   "本地部署"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "QuantumNous/new-api",
+   "songquanpeng/one-api"
+  ],
+  "scene": "模型与部署"
  }
 ]

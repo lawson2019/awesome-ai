@@ -5439,5 +5439,213 @@
     ]
    ]
   }
+ },
+ {
+  "id": "warp",
+  "name": "Warp",
+  "zh": "Agentic 开发环境与终端",
+  "repo": "warpdotdev/warp",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "Warp 是由终端演进的 Agentic 开发环境（ADE），内置编码 Agent，也可接入 Claude Code、Codex、Gemini CLI 等外部 Agent，并提供 Warp Drive、会话管理与 Warp Factories 云端编排。客户端已开源：UI 框架 warpui_core/warpui 为 MIT，其余代码为 AGPL-3.0；部分云端与团队能力依赖 Warp 服务。归入「Agent / ADE / 工作台」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "ADE",
+   "终端",
+   "编码 Agent",
+   "多 Agent",
+   "开源客户端"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "davidondrej/cloudroom",
+   "multica-ai/multica"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "sandbox-runtime",
+  "name": "Sandbox Runtime",
+  "zh": "Agent 操作系统沙箱",
+  "repo": "anthropics/sandbox-runtime",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "Anthropic Sandbox Runtime（srt）是无需容器的 OS 级沙箱：macOS 用 sandbox-exec、Linux 用 bubblewrap，配合代理做网络 allowlist，可限制文件系统、网络与 Unix socket。它供 Agent、本地 MCP Server、bash 和任意进程调用，目前为 Beta 研究预览。Apache-2.0，归入「Agent / Agent Harness」并次归「评测与观测 / 安全与红队」，服务「模型与部署」，文档为英文。",
+  "tags": [
+   "沙箱",
+   "Agent 安全",
+   "MCP",
+   "bubblewrap",
+   "Anthropic"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "agent-infra/sandbox",
+   "opensandbox-group/OpenSandbox"
+  ],
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  },
+  "scene": "模型与部署"
+ },
+ {
+  "id": "horizon",
+  "name": "Horizon",
+  "zh": "AI 新闻雷达",
+  "repo": "Thysrael/Horizon",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "Horizon 是本地可部署的 AI 新闻雷达：聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub、财经资讯等来源，按自定义 0–10 评分规则与 Processing Profiles 过滤、去重和排序，再生成中英文每日简报，支持飞书、邮件、微信等推送。v2.0 引入自定义处理配置，项目为 MIT，归入「Agent / 垂直与办公 Agent」，服务「工作与生活」，文档为双语；需要配置各来源与 LLM 凭证。",
+  "tags": [
+   "新闻聚合",
+   "日报",
+   "RSS",
+   "LLM 摘要",
+   "飞书推送"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [],
+  "scene": "工作与生活"
+ },
+ {
+  "id": "alma",
+  "name": "Alma",
+  "zh": "跨端 Agent Harness",
+  "repo": "yetone/alma",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "Alma 是 AI Agent Harness 与 herdr 的跨端 GUI 客户端，覆盖 macOS、Windows、Linux、iOS 与 Android。它把 Claude Code、Codex、pi 等 Agent 集中展示为对话并提示待回复会话；内置 Agent 支持多模型、Skills、MCP、浏览器与本地记忆。MIT 许可，归入「Agent / Agent Harness」并次归「Agent / 记忆」，服务「编程开发」，文档为英文；构建需 Go、Node 22+ 与 pnpm。",
+  "tags": [
+   "Agent Harness",
+   "跨端",
+   "编码 Agent",
+   "MCP",
+   "本地记忆"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "ShenSeanChen/waku-agent"
+  ],
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "记忆"
+    ]
+   ]
+  },
+  "scene": "编程开发"
+ },
+ {
+  "id": "miniskydive",
+  "name": "MiniSkydive",
+  "zh": "全双工桌面语音 Agent",
+  "repo": "MiG-NJU/MiniSkydive",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "MiniSkydive 是南京大学等开源的全双工桌面 Agent：持续监听语音并观察屏幕变化，能在用户说完前开始执行动作，支持随时打断、快/慢规划模式和跨应用计算机记忆。项目覆盖 macOS、Windows、Linux 与 Android，其中 macOS 为完整原生体验，其余为预览版。团队同时发布 Skydive-Arena 实时桌面评测（13 项任务、5 类能力）。Apache-2.0，归入「Agent / 个人助理」并次归「工具与协议 / 电脑操作」，服务「工作与生活」，文档为双语。",
+  "tags": [
+   "桌面 Agent",
+   "全双工",
+   "语音控制",
+   "电脑操作",
+   "Skydive"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "PycKamil/skyfall",
+   "openclaw/openclaw"
+  ],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  },
+  "scene": "工作与生活"
+ },
+ {
+  "id": "mrnote",
+  "name": "MRNote",
+  "zh": "一体化 AI 办公工作区",
+  "repo": "mrnote-ai/MRNote",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "MRNote 是开源一体化 AI 工作区，把笔记、无界画布、数据库、日历与真实 Word/Excel/PowerPoint/PDF 编辑放在同一画布，支持多人实时协作，对标 Notion、Miro 与 Office。AI 可在文档与表格内工作，提供 MCP 与 npm SDK；开源编辑器与工作区前端。AGPL-3.0 并带署名/品牌附加条款，归入「Agent / 垂直与办公 Agent」并次归「工具与协议 / MCP 服务」，服务「工作与生活」，文档为双语；商用需留意附加条款。",
+  "tags": [
+   "办公",
+   "文档",
+   "画布",
+   "MCP",
+   "协作"
+  ],
+  "host": "partial",
+  "doclang": "双语",
+  "alt": [
+   "multica-ai/multica"
+  ],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  },
+  "scene": "工作与生活"
+ },
+ {
+  "id": "ruby-llm",
+  "name": "RubyLLM",
+  "zh": "Ruby AI 开发框架",
+  "repo": "crmne/ruby_llm",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "RubyLLM 是 Ruby 生态的统一 AI 框架，用一致的 API 封装 OpenAI、Anthropic、Gemini 及本地模型，支持多模态输入与画图，并提供 Tools、RubyLLM::Agent、MCP 客户端/服务器、工作流与 Rails 约定。适合用 Ruby 构建聊天、Agent 与多模型应用。MIT 许可，归入「Agent / 编排架构」并次归「工具与协议 / MCP 服务」，服务「编程开发」，文档为英文；部分能力需 RubyLLM::MCP 等配套 gem。",
+  "tags": [
+   "Ruby",
+   "Agent 框架",
+   "多模型",
+   "MCP",
+   "Rails"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "langchain-ai/langchain"
+  ],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  },
+  "scene": "编程开发"
  }
 ]

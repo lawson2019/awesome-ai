@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-25",
- "count": 1907,
+ "count": 1937,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -2155,12 +2155,6 @@
    "stars": 3032,
    "updated": "2024-04-14",
    "license": "not specified"
-  },
-  "Calcium-Ion/new-api": {
-   "repo": "Calcium-Ion/new-api",
-   "stars": 54162,
-   "updated": "2026-12-24",
-   "license": "AGPL-3.0"
   },
   "Canner/WrenAI": {
    "repo": "Canner/WrenAI",
@@ -12111,6 +12105,216 @@
    "stars": 3035,
    "updated": "2026-12-23",
    "license": "Apache-2.0"
+  },
+  "0x4m4/hexstrike-ai": {
+   "repo": "0x4m4/hexstrike-ai",
+   "stars": 16723,
+   "updated": "2026-08-03",
+   "license": "MIT"
+  },
+  "MiG-NJU/MiniSkydive": {
+   "repo": "MiG-NJU/MiniSkydive",
+   "stars": 1205,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "NVIDIA/skills": {
+   "repo": "NVIDIA/skills",
+   "stars": 4609,
+   "updated": "2026-12-21",
+   "license": "Apache-2.0"
+  },
+  "Osmantic/ODS": {
+   "repo": "Osmantic/ODS",
+   "stars": 8326,
+   "updated": "2026-12-19",
+   "license": "Apache-2.0"
+  },
+  "QuantumNous/new-api": {
+   "repo": "QuantumNous/new-api",
+   "stars": 54164,
+   "updated": "2026-12-24",
+   "license": "AGPL-3.0"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+   "repo": "Taichu-AI/ZDTaichu5.1-4B",
+   "stars": 2521,
+   "updated": "2026-12-20",
+   "license": "Apache-2.0"
+  },
+  "Thysrael/Horizon": {
+   "repo": "Thysrael/Horizon",
+   "stars": 16959,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "anthropics/sandbox-runtime": {
+   "repo": "anthropics/sandbox-runtime",
+   "stars": 8374,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "clipy-recorder/clipy": {
+   "repo": "clipy-recorder/clipy",
+   "stars": 5372,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "colbymchenry/codegraph": {
+   "repo": "colbymchenry/codegraph",
+   "stars": 81049,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "crmne/ruby_llm": {
+   "repo": "crmne/ruby_llm",
+   "stars": 4549,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "deepseek-ai/3FS": {
+   "repo": "deepseek-ai/3FS",
+   "stars": 12701,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "hiyouga/LlamaFactory": {
+   "repo": "hiyouga/LlamaFactory",
+   "stars": 76703,
+   "updated": "2026-12-11",
+   "license": "Apache-2.0"
+  },
+  "kalil0321/reverse-api-engineer": {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 10030,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "linshenkx/prompt-optimizer": {
+   "repo": "linshenkx/prompt-optimizer",
+   "stars": 44068,
+   "updated": "2026-12-24",
+   "license": "AGPL-3.0"
+  },
+  "lumtekvn/lumreels": {
+   "repo": "lumtekvn/lumreels",
+   "stars": 1000,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "mrnote-ai/MRNote": {
+   "repo": "mrnote-ai/MRNote",
+   "stars": 4292,
+   "updated": "2026-12-20",
+   "license": "AGPL-3.0"
+  },
+  "pipeshub-ai/pipeshub-ai": {
+   "repo": "pipeshub-ai/pipeshub-ai",
+   "stars": 4225,
+   "updated": "2026-12-25",
+   "license": "other"
+  },
+  "pydantic/monty": {
+   "repo": "pydantic/monty",
+   "stars": 9863,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "ruvnet/RuView": {
+   "repo": "ruvnet/RuView",
+   "stars": 110379,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "tashfeenahmed/freellmapi": {
+   "repo": "tashfeenahmed/freellmapi",
+   "stars": 68699,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "warpdotdev/warp": {
+   "repo": "warpdotdev/warp",
+   "stars": 66425,
+   "updated": "2026-12-23",
+   "license": "AGPL-3.0"
+  },
+  "wzc520pyfm/open-intelligent-ui": {
+   "repo": "wzc520pyfm/open-intelligent-ui",
+   "stars": 1468,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "yamadashy/repomix": {
+   "repo": "yamadashy/repomix",
+   "stars": 30113,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "yetone/alma": {
+   "repo": "yetone/alma",
+   "stars": 1270,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "Comfy-Org/Comfy-Tatami": {
+   "repo": "Comfy-Org/Comfy-Tatami",
+   "source": "hf",
+   "kind": "model",
+   "likes": 447,
+   "downloads": 739631,
+   "updated": "2026-12-22",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "Sandflow/dust-research-v1-9b": {
+   "repo": "Sandflow/dust-research-v1-9b",
+   "source": "hf",
+   "kind": "model",
+   "likes": 582,
+   "downloads": 4746,
+   "updated": "2026-12-15",
+   "license": "cc-by-nc-4.0",
+   "error": null
+  },
+  "facebook/dinov3-vitl16-pretrain-lvd1689m": {
+   "repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+   "source": "hf",
+   "kind": "model",
+   "likes": 3897,
+   "downloads": 570693,
+   "updated": "2025-08-19",
+   "license": "other",
+   "error": null
+  },
+  "krea/Krea-2-Raw": {
+   "repo": "krea/Krea-2-Raw",
+   "source": "hf",
+   "kind": "model",
+   "likes": 1686,
+   "downloads": 98187,
+   "updated": "2026-07-24",
+   "license": "other",
+   "error": null
+  },
+  "krea/Krea-2-Turbo": {
+   "repo": "krea/Krea-2-Turbo",
+   "source": "hf",
+   "kind": "model",
+   "likes": 2375,
+   "downloads": 84988,
+   "updated": "2026-07-24",
+   "license": "other",
+   "error": null
+  },
+  "ornith-ai/Ornith-1.5-35B-A3B": {
+   "repo": "ornith-ai/Ornith-1.5-35B-A3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 986,
+   "downloads": 312475,
+   "updated": "2026-08-23",
+   "license": "mit",
+   "error": null
   }
  }
 }

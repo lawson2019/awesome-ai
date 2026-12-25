@@ -2331,5 +2331,65 @@
     ]
    ]
   }
+ },
+ {
+  "id": "reverse-api-engineer",
+  "name": "Reverse API Engineer",
+  "zh": "网站转 API 客户端工具",
+  "repo": "kalil0321/reverse-api-engineer",
+  "type": "工具与协议",
+  "sub": "爬虫与采集",
+  "summary": "Reverse API Engineer 把网站变成类型化 API 客户端：浏览器抓取 HAR 流量，由 LLM 生成 Python、JS/TS、Go 等多语言客户端；支持 Claude Code、Cursor 等 Agent skill，Agent 模式依赖 Playwright/Chrome DevTools MCP。MIT 许可，归入「工具与协议 / 爬虫与采集」并次归 Skill，服务「数据与自动化」，文档为英文；依赖 Node，部分平台受 cryptography 限制。",
+  "tags": [
+   "API 逆向",
+   "HAR",
+   "代码生成",
+   "Agent Skill",
+   "爬虫"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "firecrawl/firecrawl"
+  ],
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  },
+  "scene": "数据与自动化"
+ },
+ {
+  "id": "clipy",
+  "name": "Clipy",
+  "zh": "AI 原生录屏工具",
+  "repo": "clipy-recorder/clipy",
+  "type": "工具与协议",
+  "sub": "电脑操作",
+  "summary": "Clipy 是开源的 AI 原生录屏工具，提供桌面端、Chrome 扩展、移动端与自托管方案，可录制屏幕或导入视频。它为 Claude Code、Codex、Cursor、ChatGPT 等 Agent 提供 watch 插件与技能，让 Agent 直接观看视频或屏幕内容回答问题、定位 bug；命令行录制依赖 Node.js 18.17+ 与 ffmpeg。Apache-2.0，归入「工具与协议 / 电脑操作」并次归 Skill，服务「编程开发」，文档为英文；托管与本地部署的数据路径不同。",
+  "tags": [
+   "录屏",
+   "Agent 插件",
+   "视频理解",
+   "自托管",
+   "屏幕观察"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "microsoft/playwright-mcp"
+  ],
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  },
+  "scene": "编程开发"
  }
 ]

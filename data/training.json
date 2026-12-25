@@ -1768,5 +1768,57 @@
    "jax-ml/jax"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "llamafactory",
+  "name": "LLaMA-Factory",
+  "zh": "统一大模型微调框架",
+  "repo": "hiyouga/LlamaFactory",
+  "type": "推理与训练",
+  "sub": "微调与对齐",
+  "summary": "LLaMA-Factory 是统一高效的大模型微调框架，支持 100+ LLM 与 VLM，覆盖预训练、多模态 SFT、奖励建模、PPO、DPO、KTO、ORPO 等方法，以及全参、冻结调参、LoRA 与 2–8 位 QLoRA。提供无代码 CLI 与 LLaMA Board/Web UI，可在本地、Colab 或多种 GPU/NPU 后端运行，也能用 vLLM 提供 OpenAI 风格接口。Apache-2.0，归入「推理与训练 / 微调与对齐」，服务「模型与部署」，文档为双语。",
+  "tags": [
+   "微调",
+   "SFT",
+   "LoRA",
+   "QLoRA",
+   "多模态"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "unslothai/unsloth"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "3fs",
+  "name": "3FS",
+  "zh": "AI 分布式文件系统",
+  "repo": "deepseek-ai/3FS",
+  "type": "推理与训练",
+  "sub": "分布式与数据",
+  "summary": "3FS 是面向 AI 训练与推理的高性能分布式文件系统，基于 SSD 与 RDMA 提供解耦存储、CRAQ 强一致性和事务型元数据服务，支持 FUSE、USRBIO 与原生客户端。适用于数据准备、数据加载、并行 checkpoint 与推理 KVCache；vnext 分支加入纠删码与直连 KVCache。MIT 许可，归入「推理与训练 / 分布式与数据」并次归推理服务与部署，服务「模型与部署」，文档为英文；需 FoundationDB 与 RDMA 环境。",
+  "tags": [
+   "分布式存储",
+   "KVCache",
+   "RDMA",
+   "训练基础设施",
+   "DeepSeek"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "vllm-project/vllm"
+  ],
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  },
+  "scene": "模型与部署"
  }
 ]
