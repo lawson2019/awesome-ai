@@ -6659,5 +6659,91 @@
    "facebook/sam-3d-body-dinov3"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "startlux-decision",
+  "name": "StartLux-Decision",
+  "zh": "开放决策模型家族",
+  "repo": "StartLuxLabs/StartLux-Decision",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "StartLux-Decision 是开放决策模型家族与推理引擎，输入状态与类型化问题后为每个选项输出校准概率，支持 choice、noul、score 三类问题；Instant 单次前向作答，AutoThink 在置信度不足时触发短推理。Apache-2.0 许可，覆盖 0.8B 至 27B 多尺寸并提供 vLLM、llama.cpp、MLX 后端。归入「模型 / 端侧小模型」，次归「推理与训练 / 推理引擎」，服务「模型与部署」，文档为英文。",
+  "tags": [
+   "决策模型",
+   "概率推理",
+   "AutoThink",
+   "vLLM",
+   "llama.cpp"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "jaredpalmer/kev",
+   "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "types": [
+    "推理与训练"
+   ],
+   "subs": [
+    [
+     "推理与训练",
+     "推理引擎"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "edgerock",
+  "name": "EdgeRock",
+  "zh": "固定内存多模态推理模型",
+  "repo": "rockmatrix-ai/EdgeRock",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "EdgeRock 是 Rock Matrix 的固定内存模型家族，首个开源版本 EdgeRock-4B 同时理解文本与图像，用于推理、编码和 Agent 工作流；用循环状态、局部注意力与 Rock Memory Anchors 将历史 KV 固定为每序列约 72 MiB，避免长上下文缓存膨胀。Apache-2.0 许可，归入「模型 / 多模态模型」，服务「模型与部署」，文档为英文；量化包精度与吞吐需按各模型卡验证。",
+  "tags": [
+   "固定内存",
+   "多模态",
+   "KV 缓存",
+   "长上下文",
+   "4B"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen3.6-35B-A3B",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "模型与部署"
+ },
+ {
+  "id": "hy4-1-flash",
+  "name": "Hy4.1-flash",
+  "zh": "腾讯 220B MoE 多模态模型",
+  "repo": "tencent/Hy4.1-flash",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "腾讯 Hy4.1-flash 是 220B 总参数、每 token 激活约 12B 的 MoE 多模态模型（含 64B Engram 参数），原生接受文本与图像、支持 1M 上下文，内置 5 层 DFly2.1 投机解码器，重点提升日常知识工作、前端开发与电脑操作。采用 Tencent Hy License，可自托管；归入「模型 / 多模态模型」，服务「编程开发」并次归「工作与生活」，文档为英文。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "1M 上下文",
+   "腾讯",
+   "推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "tencent/Hy3",
+   "zai-org/GLM-5.3-Flash"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "工作与生活"
+   ]
+  }
  }
 ]

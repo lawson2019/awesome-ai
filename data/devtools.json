@@ -2356,5 +2356,61 @@
    "opensandbox-group/OpenSandbox"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "craft-anything",
+  "name": "Craft Anything",
+  "zh": "洁净室逆向与重建引擎",
+  "repo": "storytold/craft-anything",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "Craft Anything 是纯 Rust 的洁净室逆向与重建引擎：用 320 个 CLI/MCP 工具检查网站、桌面/手机应用、游戏与文件，再让 Claude Code 等编码 Agent 实现新项目并对照原物迭代。MIT/Apache-2.0 双许可，支持 macOS/Windows/Linux/FreeBSD，当前为早期 alpha；无系统沙箱，依赖本机 Agent 权限。归入「Agent / 编码与开发 Agent」，次归「工具与协议 / MCP 服务」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "逆向工程",
+   "编码 Agent",
+   "MCP",
+   "Rust",
+   "洁净室"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "earendil-works/pi",
+   "browser-use/browser-use"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dsh-tui",
+  "name": "dsh-TUI",
+  "zh": "DeepSeek Harness 终端界面",
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "dsh-TUI 是 DeepSeek Harness 的终端界面（TUI），提供 Windows 一键安装包与 npm CLI，支持模型登录/供应商切换、会话管理与一键升级，内置 Node 与 DSH 的离线包。MIT 许可，要求 Node.js 24.22+；注意 Windows 默认配置带 danger-full-access 与 never 审批，敏感环境需先收紧权限。归入「Agent / ADE / 工作台」，服务「编程开发」，文档为双语。",
+  "tags": [
+   "终端 UI",
+   "DeepSeek Harness",
+   "TUI",
+   "编码 Agent"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "ccch1mneyyy/dsh-Go"
+  ],
+  "scene": "编程开发"
  }
 ]

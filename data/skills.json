@@ -3096,5 +3096,38 @@
    ]
   },
   "scene": "编程开发"
+ },
+ {
+  "id": "agent-sprite-forge",
+  "name": "Agent Sprite Forge",
+  "zh": "2D 游戏美术 Agent Skills",
+  "repo": "0x0funky/agent-sprite-forge",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Agent Sprite Forge 是面向 Claude Code、Codex、Grok 与 Antigravity 的 Agent Skills 集合，把一句需求转成 2D 游戏美术：角色、动作、地图，乃至可在浏览器直接游玩的小游戏，覆盖像素画与动画制作流程。MIT 许可，属于「工具与协议 / Skill」并次归「生成媒体 / 图像生成」，服务「内容创作」，文档为英文；实际出图质量取决于所接编码 Agent 与模型。",
+  "tags": [
+   "Agent Skills",
+   "2D 游戏素材",
+   "像素画",
+   "动画"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills",
+   "Vincentwei1021/video-shotcraft"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
  }
 ]

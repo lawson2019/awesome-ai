@@ -544,7 +544,7 @@
   "host": "yes",
   "doclang": "双语",
   "alt": [
-   "Calcium-Ion/new-api"
+   "QuantumNous/new-api"
   ],
   "scene": "模型与部署"
  },
@@ -3139,6 +3139,91 @@
     ]
    ]
   },
+  "scene": "模型与部署"
+ },
+ {
+  "id": "kvmem",
+  "name": "KVMem",
+  "zh": "长上下文 KV 虚拟化",
+  "repo": "kvmem/kvmem",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "KVMem 面向 6–16 GB 消费级显卡做百万 token 长上下文虚拟化：把完整 KV 历史留在内存/SSD，仅将活跃块按需换入 GPU，并统一 PolyStrata、NInfer、Radiance 与 llama.cpp 后端，提供 OpenAI 兼容 API。Apache-2.0 许可，支持 Windows/Linux 与 CUDA/ROCm；模型权重需另备，部分版本为预发布。归入「推理与训练 / 推理引擎」，次归「端侧推理」，服务「模型与部署」，文档为英文。",
+  "tags": [
+   "KV 缓存",
+   "长上下文",
+   "消费级 GPU",
+   "MoE",
+   "推理"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "vllm-project/vllm"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "polystrata",
+  "name": "PolyStrata",
+  "zh": "PC 本地大模型推理引擎",
+  "repo": "simplexai-labs/PolyStrata",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "PolyStrata 是本地大模型推理引擎，让普通 PC 运行 Qwen3.8-Flash-Next、Hy4-Flash、GLM 5.3 Flash、DeepSeek V4 Flash 等 14 个模型，并提供 OpenAI 兼容服务供编码 Agent 使用。MIT 许可，覆盖 NVIDIA/AMD 与 Apple Silicon 路径；其中 13 个模型在此引擎上属实验性支持，部分模型另有商业营收门槛。归入「推理与训练 / 推理引擎」，次归「端侧推理」，服务「模型与部署」，文档为英文。",
+  "tags": [
+   "本地推理",
+   "大模型",
+   "消费级 GPU",
+   "MoE",
+   "OpenAI API"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ggml-org/llama.cpp",
+   "ollama/ollama"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hyperflare-inference",
+  "name": "NVIDIA Hyperflare",
+  "zh": "面向新款 GPU 的本地推理服务",
+  "repo": "NVIDIA/hyperflare-inference",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "NVIDIA Hyperflare 是面向 SM103/SM120/SM121 GPU（含 DGX Spark）的本地推理服务器：用 PyTorch/Transformers/FlashInfer 在构建期调优并捕获 CUDA Graph，运行时由 Rust 的 Helios 提供长对话与工具调用服务，无需 Python。Apache-2.0 许可；仅聚焦选定模型与本地工作负载，不定位为 vLLM 替代。归入「推理与训练 / 推理引擎」，服务「模型与部署」，文档为英文。",
+  "tags": [
+   "推理服务",
+   "NVIDIA",
+   "DGX Spark",
+   "Rust",
+   "长上下文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "vllm-project/vllm",
+   "sgl-project/sglang"
+  ],
   "scene": "模型与部署"
  }
 ]

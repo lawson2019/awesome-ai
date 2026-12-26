@@ -5390,5 +5390,49 @@
    ]
   },
   "scene": "内容创作"
+ },
+ {
+  "id": "fireredtts3",
+  "name": "FireRedTTS3",
+  "zh": "统一语音生成与编辑模型",
+  "repo": "FireRedTeam/FireRedTTS3",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "FireRedTTS3 是统一语音生成与编辑模型，基于语义增强的连续语音表示；Base 版支持 24 种语言与 21 种中文方言的零样本音色克隆，Instruct 版用自然语言完成音色设计与语义/声学语音编辑。Apache-2.0 许可，提供 PyTorch 训练/推理代码及 HF 权重；归入「生成媒体 / 语音音频」，服务「内容创作」，文档为英文；仓库最近更新停留在 2026-09。",
+  "tags": [
+   "TTS",
+   "语音克隆",
+   "语音编辑",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "FireRedTeam/FireRedASR",
+   "ResembleAI/chatterbox"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "joyai-video-edit",
+  "name": "JoyAI-Video-Edit",
+  "zh": "实时流式视频编辑模型",
+  "repo": "jd-opensource/JoyAI-Video-Edit",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "JoyAI-Video-Edit 是面向实时流式视频编辑的自回归扩散系统：输入实时摄像头流或视频与自然语言指令，因果地逐帧编辑，无需预设视频长度或回看未来帧；由 MLLM 条件编码器、因果视频 VAE 与 16B 多模态扩散 Transformer 组成。Apache-2.0 许可，消费级单卡 RTX 5090 可跑 840×480@24FPS；归入「生成媒体 / 视频生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "视频编辑",
+   "流式生成",
+   "自回归扩散",
+   "实时"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Wan-AI/Wan2.2-TI2V-5B",
+   "Lightricks/LTX-2"
+  ],
+  "scene": "内容创作"
  }
 ]

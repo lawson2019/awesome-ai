@@ -2375,5 +2375,59 @@
    ]
   },
   "scene": "研究与分析"
+ },
+ {
+  "id": "zoetrope",
+  "name": "zoetrope",
+  "zh": "编码 Agent 会话流程图",
+  "repo": "furkankly/zoetrope",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
+  "summary": "zoetrope 是面向 Claude Code、Codex 与 pi 会话的实时流程图可视化工具，可在终端或浏览器里观察编码 Agent 的调用、步骤与分支，帮助定位卡点与调试工作流。MIT 许可，Rust 实现，发布到 crates.io；归入「评测与观测 / 可观测与追踪」，服务「编程开发」，文档为英文；它只读会话状态，不负责运行或调度 Agent。",
+  "tags": [
+   "可观测",
+   "编码 Agent",
+   "流程图",
+   "终端",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix"
+  ],
+  "scene": "编程开发"
+ },
+ {
+  "id": "0security",
+  "name": "0security",
+  "zh": "AI 测试与安全平台",
+  "repo": "0sec-labs/0security",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "0security 是面向代码、AI 应用与 Agent 的测试、提示词优化与安全平台：支持审查代码变更、比较提示词/模型表现、生成提示词变体、红队测试与模型文件检查，并把证据与修复建议交给编码 Agent 验证。Apache-2.0 许可，提供 Node.js 24+ CLI 与 foxguard 扫描器；归入「评测与观测 / 安全与红队」，次归「评测框架」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "安全测试",
+   "提示词评测",
+   "红队",
+   "代码审查",
+   "CLI"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "promptfoo/promptfoo",
+   "confident-ai/deepeval"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "评测与观测",
+     "评测框架"
+    ]
+   ]
+  }
  }
 ]

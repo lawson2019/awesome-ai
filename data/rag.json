@@ -3297,5 +3297,39 @@
    ]
   },
   "scene": "研究与分析"
+ },
+ {
+  "id": "utopia",
+  "name": "Utopia",
+  "zh": "双时态企业知识图谱底座",
+  "repo": "deeplethe/utopia",
+  "type": "检索与知识",
+  "sub": "GraphRAG",
+  "summary": "Utopia 是 DeepLethe 开源的「企业世界模型」底座：以双时态知识图谱记录事实何时为真、系统何时得知，支持矛盾检测、推理、模拟和人工复核，提供文档摄取、图谱浏览器与 MCP 访问。Apache-2.0 许可，单个 Rust 二进制加 Postgres/pgvector 即可运行；归入「检索与知识 / GraphRAG」，次归「工具与协议 / MCP 服务」，服务「研究与分析」，文档为英文。",
+  "tags": [
+   "知识图谱",
+   "双时态",
+   "GraphRAG",
+   "MCP",
+   "Postgres"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "neo4j/neo4j-graphrag-python",
+   "topoteretes/cognee"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
  }
 ]

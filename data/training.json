@@ -1820,5 +1820,36 @@
    ]
   },
   "scene": "模型与部署"
+ },
+ {
+  "id": "loongsage",
+  "name": "LoongSage",
+  "zh": "生产级 Agentic RL 后训练框架",
+  "repo": "baidu-baige/LoongSage",
+  "type": "推理与训练",
+  "sub": "微调与对齐",
+  "summary": "LoongSage 是百度 AI 云开源的生产级 Agentic RL 后训练框架：以 Ray 调度、Megatron-Core 训练、SGLang 推理，强调超大规模模型、agent 零侵入接入与训推一致性，并附带经验证的训练配方。Apache-2.0 许可，代码约 1.6 万行；归入「推理与训练 / 微调与对齐」，次归「分布式与数据」，服务「模型与部署」，文档为双语。",
+  "tags": [
+   "Agentic RL",
+   "后训练",
+   "Megatron-Core",
+   "SGLang",
+   "Ray"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "volcengine/verl",
+   "OpenRLHF/OpenRLHF"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "分布式与数据"
+    ]
+   ]
+  }
  }
 ]

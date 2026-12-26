@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-26",
- "count": 1937,
+ "count": 1963,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -9753,12 +9753,6 @@
    "updated": "2026-12-11",
    "license": "MIT"
   },
-  "nightly-labs/openbot": {
-   "repo": "nightly-labs/openbot",
-   "stars": 19248,
-   "updated": "2026-12-24",
-   "license": "not identifiable by github"
-  },
   "nihui/h3-ncnn-vulkan": {
    "repo": "nihui/h3-ncnn-vulkan",
    "stars": 2972,
@@ -12315,6 +12309,172 @@
    "stars": 3046,
    "updated": "2026-12-25",
    "license": "Apache-2.0"
+  },
+  "0sec-labs/0security": {
+   "repo": "0sec-labs/0security",
+   "stars": 2055,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "0x0funky/agent-sprite-forge": {
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 7420,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "AgnesAI-Labs/agnes-harness": {
+   "repo": "AgnesAI-Labs/agnes-harness",
+   "stars": 5244,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "Ephemeral-AI-Lab/layerfs": {
+   "repo": "Ephemeral-AI-Lab/layerfs",
+   "stars": 3440,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "FireRedTeam/FireRedTTS3": {
+   "repo": "FireRedTeam/FireRedTTS3",
+   "stars": 1677,
+   "updated": "2026-09-08",
+   "license": "Apache-2.0"
+  },
+  "Johnson-Durui/Companion-Space": {
+   "repo": "Johnson-Durui/Companion-Space",
+   "stars": 1003,
+   "updated": "2026-12-23",
+   "license": "Apache-2.0"
+  },
+  "NVIDIA/hyperflare-inference": {
+   "repo": "NVIDIA/hyperflare-inference",
+   "stars": 1101,
+   "updated": "2026-12-25",
+   "license": "Apache-2.0"
+  },
+  "OpenSenseNova/SenseNova-RoboRSI": {
+   "repo": "OpenSenseNova/SenseNova-RoboRSI",
+   "stars": 1489,
+   "updated": "2026-12-04",
+   "license": "Apache-2.0"
+  },
+  "StartLuxLabs/StartLux-Decision": {
+   "repo": "StartLuxLabs/StartLux-Decision",
+   "stars": 1824,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "baidu-baige/LoongSage": {
+   "repo": "baidu-baige/LoongSage",
+   "stars": 2104,
+   "updated": "2026-12-25",
+   "license": "Apache-2.0"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "stars": 9668,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "chen9965/shift": {
+   "repo": "chen9965/shift",
+   "stars": 1425,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "codeWithNitish01/OpenUltron": {
+   "repo": "codeWithNitish01/OpenUltron",
+   "stars": 4432,
+   "updated": "2026-12-26",
+   "license": "Apache-2.0"
+  },
+  "deeplethe/utopia": {
+   "repo": "deeplethe/utopia",
+   "stars": 7168,
+   "updated": "2026-12-02",
+   "license": "Apache-2.0"
+  },
+  "fudan-generative-vision/Remory": {
+   "repo": "fudan-generative-vision/Remory",
+   "stars": 1537,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "furkankly/zoetrope": {
+   "repo": "furkankly/zoetrope",
+   "stars": 1255,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "jd-opensource/JoyAI-Video-Edit": {
+   "repo": "jd-opensource/JoyAI-Video-Edit",
+   "stars": 2336,
+   "updated": "2026-12-03",
+   "license": "Apache-2.0"
+  },
+  "kvmem/kvmem": {
+   "repo": "kvmem/kvmem",
+   "stars": 1833,
+   "updated": "2026-12-26",
+   "license": "Apache-2.0"
+  },
+  "openbot-hub/openbot": {
+   "repo": "openbot-hub/openbot",
+   "stars": 19436,
+   "updated": "2026-12-26",
+   "license": "other"
+  },
+  "phone-harness/phone-harness": {
+   "repo": "phone-harness/phone-harness",
+   "stars": 7873,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "rockmatrix-ai/EdgeRock": {
+   "repo": "rockmatrix-ai/EdgeRock",
+   "stars": 1278,
+   "updated": "2026-10-23",
+   "license": "Apache-2.0"
+  },
+  "simplexai-labs/PolyStrata": {
+   "repo": "simplexai-labs/PolyStrata",
+   "stars": 3166,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "storytold/craft-anything": {
+   "repo": "storytold/craft-anything",
+   "stars": 55910,
+   "updated": "2026-12-25",
+   "license": "Apache-2.0"
+  },
+  "xzf-thu/VoiceMem": {
+   "repo": "xzf-thu/VoiceMem",
+   "stars": 2728,
+   "updated": "2026-09-14",
+   "license": "Apache-2.0"
+  },
+  "yetone/cumora": {
+   "repo": "yetone/cumora",
+   "stars": 4412,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "zj-unicom-ai/UniEmployee": {
+   "repo": "zj-unicom-ai/UniEmployee",
+   "stars": 1035,
+   "updated": "2026-12-19",
+   "license": "MIT"
+  },
+  "tencent/Hy4.1-flash": {
+   "repo": "tencent/Hy4.1-flash",
+   "source": "hf",
+   "kind": "model",
+   "likes": 356,
+   "downloads": 2967,
+   "updated": "2026-12-24",
+   "license": "other",
+   "error": null
   }
  }
 }
