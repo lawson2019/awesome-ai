@@ -3129,5 +3129,185 @@
     ]
    ]
   }
+ },
+ {
+  "id": "linkedin-skills",
+  "name": "LinkedIn Skills",
+  "zh": "LinkedIn 营销技能包",
+  "repo": "sergebulaev/linkedin-skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "LinkedIn Skills 是面向 Claude Code 与 Codex 的 LinkedIn 营销技能包，包含 12 个技能，按用户口吻撰写帖子、评论和回复，去除 AI 腔调，并在发布前等待人工确认；支持 Codex 插件市场、claude.ai 和 Claude Desktop 安装，无需编程。MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「工作与生活」并次归「内容创作」，文档为英文。",
+  "tags": [
+   "Skill",
+   "LinkedIn",
+   "内容营销",
+   "人机确认"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "JimLiu/baoyu-skills"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
+ },
+ {
+  "id": "pdd-kit",
+  "name": "PDD Kit",
+  "zh": "编码 Agent 形式化验证工具集",
+  "repo": "githubnext/pdd-kit",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "PDD Kit 是 Microsoft Research 与 GitHub Next 的研究原型，为编码 Agent 提供形式化验证技能与工具：先把需求写成逻辑规则并生成计划，再由 Agent 证明代码满足规则、运行验证器并接入 CI；支持 macOS、Linux、Windows 与 Node.js，可配合多种编码 Agent 使用。MIT 许可、可自托管；归入「工具与协议 / Skill」并次归「评测与观测 / 评测框架」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "形式化验证",
+   "编码 Agent",
+   "CI",
+   "Skill"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "评测框架"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gpt-code-video-skills",
+  "name": "GPT Code Video Skills",
+  "zh": "AI 编程视频导演技能包",
+  "repo": "zhenbai123/GPT-code-video-skills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "GPT Code Video Skills 是一套跨模型的 AI 编程视频与视频逆向技能包，支持 GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 等，内置视频拆解、提示词反推、四层 VIDEO.md 拆片规范、可视化报告、本地复刻组装引擎、662 个开源视频技能目录与 16 项端到端基准。MIT 许可、可自托管；归入「工具与协议 / Skill」并次归「生成媒体 / 代码生成视频」，服务「内容创作」，文档为双语。",
+  "tags": [
+   "代码生成视频",
+   "Skill",
+   "视频拆解",
+   "本地合成"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "kaomei/stickman-video-director"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "代码生成视频"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ref-to-pptx-skill",
+  "name": "Ref-to-PPTX",
+  "zh": "参考稿驱动的 PPTX 制作 Skill",
+  "repo": "forguse/ref-to-pptx-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Ref-to-PPTX 是给 Codex 等智能体使用的演示文稿 Skill：读取用户上传的视觉参考和内容材料，拆分版式与字级，先产出 HTML 预览与逐页截图并核对，再导出和检查可编辑的 PPTX；要求 Python 3.12+、Node.js 20+ 及 Chromium/Chrome/Edge，依赖 PPT Master 6.9.0+。MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「工作与生活」并次归「内容创作」，文档为中文。",
+  "tags": [
+   "PPTX",
+   "Skill",
+   "演示文稿",
+   "视觉参考"
+  ],
+  "host": "yes",
+  "doclang": "中文",
+  "alt": [
+   "hugohe3/ppt-master"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "scenes": [
+    "内容创作"
+   ]
+  }
+ },
+ {
+  "id": "unslop-godot",
+  "name": "Unslop Godot",
+  "zh": "Godot 代码验证 Skill",
+  "repo": "DeadInternetStudios/unslop-godot",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Unslop Godot 是面向 Codex、Claude Code 与 Cursor 的 Godot 4 验证 Skill：扫描 GDScript 与场景连接问题，在项目副本中应用修复并直接读取 Godot 报错，覆盖存档路径、暂停菜单、帧率相关移动等常见缺陷，让 Agent 在声称修复前先运行验证。需要 Node.js 20+ 与 Git，MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "Godot",
+   "GDScript",
+   "Skill",
+   "代码验证"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "icon-design",
+  "name": "Icon Design",
+  "zh": "产品图标设计 Skill",
+  "repo": "Jaksenc/icon-design",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Icon Design 是面向 Claude Code、Codex 与 Cursor 的产品图标设计 Skill：可匹配现有图标风格、修复偏心或尺寸问题、审计 SVG 目录，或从零绘制一套图标；交付前会在明暗背景与 UI 实际尺寸下检查效果，并提供描边与光学填充变体规范。MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「内容创作」并次归「编程开发」，文档为英文。",
+  "tags": [
+   "图标设计",
+   "SVG",
+   "Skill",
+   "UI 设计"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "nextlevelbuilder/ui-ux-pro-max-skill"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "paywall-expert",
+  "name": "Paywall Expert",
+  "zh": "订阅定价与付费墙决策 Skill",
+  "repo": "adaptyteam/paywall-expert",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Paywall Expert 是 Adapty 开源的 Claude Code Skill，用于订阅应用的付费墙与定价决策，支持付费墙审计、A/B 测试结论判断、涨价盈亏平衡测算、市场价格对比、App Review 风险检查与方案生成；内置 Python 3.8+ 计算器并记录历史决策。MIT 许可、可自托管，也可通过 skills CLI 安装到 Codex、Cursor 等 Agent；归入「工具与协议 / Skill」，服务「工作与生活」，文档为英文。",
+  "tags": [
+   "付费墙",
+   "订阅定价",
+   "Skill",
+   "A/B 测试"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "scene": "工作与生活"
  }
 ]

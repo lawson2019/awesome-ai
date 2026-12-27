@@ -3225,5 +3225,27 @@
    "sgl-project/sglang"
   ],
   "scene": "模型与部署"
+ },
+ {
+  "id": "neutts-mini-1",
+  "name": "NeuTTS Mini 1",
+  "zh": "端侧多语种语音克隆 TTS",
+  "repo": "neuphonic/neutts-mini-1",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "NeuTTS Mini 1 是 Neuphonic 的 NeuTTS 系列端侧 TTS 模型，支持英语、法语、德语、西班牙语、葡萄牙语、意大利语、韩语、中文与日语共 9 种语言，提供声音克隆与 GGUF 量化权重，可在本地设备运行；权重采用 NeuTTS Open License 1.1，需在 Hugging Face 同意条款后下载，语音编码器为 Apache-2.0、日语词典为 BSD-3-Clause。归入「生成媒体 / 语音音频」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "TTS",
+   "语音克隆",
+   "端侧",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "neuphonic/neutts"
+  ],
+  "scene": "内容创作"
  }
 ]

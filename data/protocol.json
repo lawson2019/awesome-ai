@@ -101,5 +101,37 @@
    "a2ui-project/a2ui"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "pirate-context-protocol",
+  "name": "Pirate Context Protocol",
+  "zh": "用链接连接 LLM 与受控应用",
+  "repo": "thom-heinrich/piratecontextprotocol",
+  "type": "工具与协议",
+  "sub": "交互协议",
+  "summary": "Pirate Context Protocol（PCP）是开放交互协议，让任意可访问网页的 LLM 通过普通 HTTPS 链接读取或操作受控应用；首个页面展示可用数据与动作，链接权限决定后续请求范围，无需安装专用客户端。项目提供 Python 服务端、Cockpit 控制台、MCP 应用接入与 Docker 部署。MIT 许可、可自托管；归入「工具与协议 / 交互协议」，次归「MCP 服务」，服务「编程开发」并次归「数据与自动化」，文档为英文。",
+  "tags": [
+   "交互协议",
+   "LLM",
+   "MCP",
+   "HTTPS 链接"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "modelcontextprotocol/modelcontextprotocol"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ],
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
  }
 ]

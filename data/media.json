@@ -5434,5 +5434,58 @@
    "Lightricks/LTX-2"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "deep-live-cam",
+  "name": "Deep-Live-Cam",
+  "zh": "实时换脸与视频深伪工具",
+  "repo": "hacksider/Deep-Live-Cam",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "Deep-Live-Cam 是实时换脸与视频深伪工具，只需一张人脸图片即可在图片、视频或摄像头画面中完成单人或多人换脸，提供 Webcam、视频和图片模式，支持 Windows、macOS Silicon、CPU 与 NVIDIA/AMD 加速。AGPL-3.0 许可，但内置模型受 InsightFace 非商业研究许可限制；项目内置不适宜内容过滤并要求取得肖像同意，归入「生成媒体 / 视频生成」并次归「图像生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "换脸",
+   "视频生成",
+   "实时",
+   "Deepfake"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "图像生成"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "actionmesh-v2",
+  "name": "ActionMeshV2",
+  "zh": "视频驱动的 4D 动画生成",
+  "repo": "facebook/ActionMeshV2",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "summary": "ActionMeshV2 是 Meta 的 4D 动画生成模型，可将网格或 3D Gaussians 按输入视频中的运动进行驱动，将资产分解为固定身份与 128 个变形节点，只生成节点运动，从而支持长视频；支持从视频生成 4D，或将已有 GLB/PLY 资产动画化，需 PyTorch 2.4+ 与 NVIDIA GPU。权重采用 FAIR 非商业研究许可，可自托管；归入「生成媒体 / 3D 与数字人」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "4D 生成",
+   "3D 动画",
+   "Gaussian Splatting",
+   "Meta"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "apple/FLiTo",
+   "zai-org/SCAIL-2"
+  ],
+  "scene": "内容创作"
  }
 ]

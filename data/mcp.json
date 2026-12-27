@@ -3092,5 +3092,112 @@
    ]
   },
   "scene": "模型与部署"
+ },
+ {
+  "id": "ai-iam",
+  "name": "AI IAM",
+  "zh": "AI Agent 身份与 MCP 网关治理",
+  "repo": "huizhi-ai/AI-IAM",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "AI IAM 是面向人类与 AI Agent 的企业身份、RBAC 与网关治理平台，提供 OAuth 2.0 + PKCE 多租户认证、Agent 主体与委托归因、Token Exchange，以及带工具过滤和调用审计的 MCP Gateway；基于 Java 17、Spring Boot、PostgreSQL、Vue 3 与 Apache APISIX。MIT 许可、可自托管；归入「工具与协议 / MCP 服务」并次归「评测与观测 / 安全与红队」，服务「工作与生活」，文档为双语。",
+  "tags": [
+   "身份认证",
+   "RBAC",
+   "MCP 网关",
+   "多租户",
+   "审计"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "安全与红队"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "droidpod",
+  "name": "DroidPod",
+  "zh": "闲置 Android 变远程 MCP 服务器",
+  "repo": "HyunSeob/droidpod",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "DroidPod 把闲置 Android 手机变成远程 MCP 服务器：安装 APK 后无需电脑、root 或 USB 调试，Agent 可远程打开原生应用、读取屏幕、回复通知和操作托管浏览器。需 Android 9+、Tailscale 账号及 Streamable HTTP/OAuth 客户端，APK 约 200MB；MIT 许可；归入「工具与协议 / MCP 服务」，次归「Agent / 移动端 Agent」与「电脑操作」，服务「数据与自动化」并次归「工作与生活」，文档为英文。",
+  "tags": [
+   "MCP",
+   "Android",
+   "远程控制",
+   "通知自动化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "phone-harness/phone-harness",
+   "mobile-next/mobile-mcp"
+  ],
+  "scene": "数据与自动化",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "移动端 Agent"
+    ],
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ],
+   "scenes": [
+    "工作与生活"
+   ]
+  }
+ },
+ {
+  "id": "baku",
+  "name": "Baku",
+  "zh": "面向 Agent 的无头 Blender",
+  "repo": "anomalyco/baku",
+  "type": "工具与协议",
+  "sub": "MCP 服务",
+  "summary": "Baku 是面向 Agent 的无头 Blender 运行时：Agent 通过受限语言 Psychoscript 编写场景，而非任意 Python 或插件，获得精确回滚、快照与常驻热启动的 Blender 会话；提供 CLI、Skill 与 MCP 服务。GPL-3.0-or-later 许可；归入「工具与协议 / MCP 服务」，次归「生成媒体 / 3D 与数字人」，服务「内容创作」并次归「编程开发」，文档为英文。",
+  "tags": [
+   "Blender",
+   "3D 场景",
+   "MCP",
+   "Agent 运行时"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ahujasid/mcp-for-blender",
+   "EL4CTEO/blender-skills"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "3D 与数字人"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
  }
 ]

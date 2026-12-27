@@ -2412,5 +2412,45 @@
    "ccch1mneyyy/dsh-Go"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "claude-code-action",
+  "name": "Claude Code Action",
+  "zh": "GitHub 仓库编码助手 Action",
+  "repo": "anthropics/claude-code-action",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "summary": "Anthropic 官方 Claude Code GitHub Action，可在 PR、issue 与评论中响应 @claude，自动判断交互模式并完成代码问答、评审、修复与功能实现；支持 Anthropic API、Bedrock、Vertex AI、Foundry 认证，提供进度跟踪、结构化输出，并在用户自己的 GitHub runner 上运行。MIT 许可、可自托管；归入「Agent / 编码与开发 Agent」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "GitHub Action",
+   "Claude Code",
+   "代码评审",
+   "自动修复"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [],
+  "scene": "编程开发"
+ },
+ {
+  "id": "pi-web",
+  "name": "Pi Web",
+  "zh": "Pi 编码 Agent 浏览器界面",
+  "repo": "agegr/pi-web",
+  "type": "Agent",
+  "sub": "ADE / 工作台",
+  "summary": "Pi Web 是 pi 编码 Agent 的本地浏览器界面，沿用 pi 的本地配置与会话文件，可浏览和恢复会话、运行 Agent 回合、切换 Git worktree、管理模型与 API 密钥、插件及技能，并预览项目中的 Markdown、图片、音频、PDF 与 DOCX。支持 Node.js 22.19+，MIT 许可、可自托管；归入「Agent / ADE / 工作台」，服务「编程开发」，界面与文档支持多语言。",
+  "tags": [
+   "编码 Agent",
+   "Web UI",
+   "会话管理",
+   "Worktree"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "earendil-works/pi"
+  ],
+  "scene": "编程开发"
  }
 ]

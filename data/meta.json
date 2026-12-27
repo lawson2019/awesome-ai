@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-27",
- "count": 1963,
+ "count": 1987,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -12475,6 +12475,166 @@
    "stars": 3056,
    "updated": "2026-12-26",
    "license": "Apache-2.0"
+  },
+  "anthropics/claude-code-action": {
+   "repo": "anthropics/claude-code-action",
+   "stars": 11025,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "agegr/pi-web": {
+   "repo": "agegr/pi-web",
+   "stars": 9308,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "hacksider/Deep-Live-Cam": {
+   "repo": "hacksider/Deep-Live-Cam",
+   "stars": 102458,
+   "updated": "2026-12-14",
+   "license": "AGPL-3.0"
+  },
+  "sergebulaev/linkedin-skills": {
+   "repo": "sergebulaev/linkedin-skills",
+   "stars": 7292,
+   "updated": "2026-12-23",
+   "license": "MIT"
+  },
+  "pingdotgg/t3os": {
+   "repo": "pingdotgg/t3os",
+   "stars": 1339,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+   "repo": "thom-heinrich/piratecontextprotocol",
+   "stars": 1093,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "huizhi-ai/AI-IAM": {
+   "repo": "huizhi-ai/AI-IAM",
+   "stars": 1076,
+   "updated": "2026-12-22",
+   "license": "MIT"
+  },
+  "sherwinvishesh/Intelligent-Model-Router": {
+   "repo": "sherwinvishesh/Intelligent-Model-Router",
+   "stars": 1101,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "pibotspace/PiBot": {
+   "repo": "pibotspace/PiBot",
+   "stars": 1066,
+   "updated": "2026-12-22",
+   "license": "Apache-2.0"
+  },
+  "HyunSeob/droidpod": {
+   "repo": "HyunSeob/droidpod",
+   "stars": 1033,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "githubnext/pdd-kit": {
+   "repo": "githubnext/pdd-kit",
+   "stars": 1132,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "anomalyco/baku": {
+   "repo": "anomalyco/baku",
+   "stars": 1623,
+   "updated": "2026-12-27",
+   "license": "GPL-3.0"
+  },
+  "zhenbai123/GPT-code-video-skills": {
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "stars": 1610,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "clipy-recorder/video-to-markdown": {
+   "repo": "clipy-recorder/video-to-markdown",
+   "stars": 1023,
+   "updated": "2026-12-25",
+   "license": "Apache-2.0"
+  },
+  "forguse/ref-to-pptx-skill": {
+   "repo": "forguse/ref-to-pptx-skill",
+   "stars": 1089,
+   "updated": "2026-12-14",
+   "license": "MIT"
+  },
+  "DeadInternetStudios/unslop-godot": {
+   "repo": "DeadInternetStudios/unslop-godot",
+   "stars": 1346,
+   "updated": "2026-12-20",
+   "license": "MIT"
+  },
+  "DeepCybo-PhysAI/360-JEPA": {
+   "repo": "DeepCybo-PhysAI/360-JEPA",
+   "stars": 1296,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "roboterax/Fast-RUA": {
+   "repo": "roboterax/Fast-RUA",
+   "stars": 1022,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "Jaksenc/icon-design": {
+   "repo": "Jaksenc/icon-design",
+   "stars": 1155,
+   "updated": "2026-12-09",
+   "license": "MIT"
+  },
+  "adaptyteam/paywall-expert": {
+   "repo": "adaptyteam/paywall-expert",
+   "stars": 1219,
+   "updated": "2026-12-24",
+   "license": "MIT"
+  },
+  "inclusionAI/Ling-3.3-flash": {
+   "repo": "inclusionAI/Ling-3.3-flash",
+   "source": "hf",
+   "kind": "model",
+   "likes": 367,
+   "downloads": 1283,
+   "updated": "2026-12-25",
+   "license": "mit",
+   "error": null
+  },
+  "neuphonic/neutts-mini-1": {
+   "repo": "neuphonic/neutts-mini-1",
+   "source": "hf",
+   "kind": "model",
+   "likes": 365,
+   "downloads": 7353,
+   "updated": "2026-12-22",
+   "license": "other",
+   "error": null
+  },
+  "facebook/ActionMeshV2": {
+   "repo": "facebook/ActionMeshV2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 333,
+   "downloads": 2597,
+   "updated": "2026-12-22",
+   "license": "other",
+   "error": null
+  },
+  "TelegramMessenger/TinyASR": {
+   "repo": "TelegramMessenger/TinyASR",
+   "source": "hf",
+   "kind": "model",
+   "likes": 285,
+   "downloads": 0,
+   "updated": "2026-12-23",
+   "license": "gpl-3.0",
+   "error": null
   }
  }
 }

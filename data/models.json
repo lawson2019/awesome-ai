@@ -6745,5 +6745,105 @@
     "工作与生活"
    ]
   }
+ },
+ {
+  "id": "360-jepa",
+  "name": "360°-JEPA",
+  "zh": "全景自监督表征模型",
+  "repo": "DeepCybo-PhysAI/360-JEPA",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "360°-JEPA 是面向全景图像的自监督视觉表征模型，利用视角变化下 patch 的表征预测学习，提供三个 ViT-L/16 检查点（含 MTPano-140k），并配套 360RepBench 的 14 项评测任务与 PanoEnhance-10K 全景增强数据示例，可用于全景感知与表征学习研究。MIT 许可、可自托管；归入「模型 / 多模态模型」并次归「评测与观测 / 评测基准」，服务「研究与分析」，文档为英文。",
+  "tags": [
+   "全景视觉",
+   "JEPA",
+   "自监督",
+   "ViT",
+   "评测基准"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "facebook/dinov3-vitl16-pretrain-lvd1689m"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "types": [
+    "评测与观测"
+   ],
+   "subs": [
+    [
+     "评测与观测",
+     "评测基准"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ling-3-3-flash",
+  "name": "Ling-3.3-flash",
+  "zh": "560B 原生多模态 MoE 模型",
+  "repo": "inclusionAI/Ling-3.3-flash",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Ling-3.3-flash 是 inclusionAI 的原生多模态 MoE 模型，总参数 560B、每 token 激活 25B，采用混合线性注意力架构，支持文本、图像与视频输入及 1M token 上下文，共 72 层、512 个路由专家；官方称其在编程、文档理解与复杂问题求解上较 Ling-3.2-flash 明显提升。MIT 许可、可自托管；归入「模型 / 多模态模型」，服务「编程开发」并次归「研究与分析」，文档为英文。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "1M 上下文",
+   "inclusionAI",
+   "编程"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen4-35B-A3B",
+   "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
+ },
+ {
+  "id": "tinyasr",
+  "name": "TinyASR",
+  "zh": "75 语种端侧流式语音识别",
+  "repo": "TelegramMessenger/TinyASR",
+  "source": "hf",
+  "type": "模型",
+  "sub": "语音识别",
+  "summary": "TinyASR 是 Telegram 开源的轻量多语种语音识别项目，提供 75 种语言、约 30–38 MiB 的 INT4 量化流式模型，支持手机、桌面与浏览器端侧运行，内置标点、时间戳、分段、VAD 与语种识别。例外收录：当前 likes 未达 300 门槛，但超小体积、75 语种端侧流式 ASR 与训练/量化工具链具有明确选型价值；GPL-3.0 许可；归入「模型 / 语音识别」并次归「推理与训练 / 端侧推理」，服务「内容创作」并次归「模型与部署」，文档为英文。",
+  "tags": [
+   "ASR",
+   "端侧",
+   "多语言",
+   "INT4",
+   "流式"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "QwenAudio/SenseVoice",
+   "k2-fsa/sherpa-onnx"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "推理与训练"
+   ],
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ],
+   "scenes": [
+    "模型与部署"
+   ]
+  }
  }
 ]
