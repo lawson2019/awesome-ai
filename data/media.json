@@ -5487,5 +5487,72 @@
    "zai-org/SCAIL-2"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "bloodshot",
+  "name": "Bloodshot",
+  "zh": "代码优先的电影工作室",
+  "repo": "anomalyco/bloodshot",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "Bloodshot 是用 Blood 语言编写的代码优先电影工作室：把 3D 建模、路径追踪、流体与粒子模拟、2D 动效、合成剪辑和声音混音统一在同一代码库，每帧确定性渲染并可独立并行，输出单个原生二进制；内置 Agent 工作流与逐帧检查工具。项目处于 0.1.0 早期阶段，MIT 许可、可自托管；归入「生成媒体 / 代码生成视频」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "代码生成视频",
+   "电影制作",
+   "3D 渲染",
+   "Agent 工作流"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "remotion-dev/remotion",
+   "motion-canvas/motion-canvas"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "re-pixel",
+  "name": "RePixel",
+  "zh": "本地 AI 图像放大与修复",
+  "repo": "juansebsol/re-pixel",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "RePixel 是用 Rust 编写的本地 AI 图像放大与修复桌面应用：集成 11 个放大、去噪、去划痕、面部修复和上色模型，支持批量处理、任意输出尺寸、无缝分块、对比视图与 CLI，原图不覆盖，所有计算在本机完成。模型权重不随仓库分发，需按各自许可下载；代码采用 MIT 或 Apache-2.0 双许可；归入「生成媒体 / 图像生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "图像修复",
+   "超分辨率",
+   "本地运行",
+   "Rust"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
+   "Qwen/Qwen-Image-Edit"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "anima",
+  "name": "Anima",
+  "zh": "2B 动漫文本图像生成模型",
+  "repo": "circlestone-labs/Anima",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "Anima 是 CircleStone Labs 与 Comfy Org 合作推出的 2B 参数文本到图像模型，基于 NVIDIA Cosmos-Predict2-2B-Text2Image 微调，主打动漫角色、风格与非写实插画，提供 Base、Aesthetic 与 Turbo 版本及 ComfyUI 单文件格式；使用数百万动漫图像与约 80 万非动漫艺术图像训练。权重采用 CircleStone Labs 非商业许可、可自托管；归入「生成媒体 / 图像生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "文生图",
+   "动漫",
+   "ComfyUI",
+   "扩散模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "black-forest-labs/FLUX.1-dev",
+   "Qwen/Qwen-Image-2.1"
+  ],
+  "scene": "内容创作"
  }
 ]

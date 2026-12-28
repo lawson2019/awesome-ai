@@ -2429,5 +2429,65 @@
     ]
    ]
   }
+ },
+ {
+  "id": "gguf-radar",
+  "name": "GGUF Radar",
+  "zh": "GGUF 模型安全扫描",
+  "repo": "Root0ne/gguf-radar",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "GGUF Radar 是检查 GGUF 模型文件与 Hugging Face 模型的安全工具：在不运行模型或聊天模板的前提下发现权重末尾隐藏程序、被投毒聊天模板和可疑元数据，也覆盖 Safetensors 与 PyTorch 模型模板；可对比原始模板并生成保留原权重的干净 GGUF 副本。MIT 许可、可自托管；归入「评测与观测 / 安全与红队」，服务「模型与部署」并次归「研究与分析」，文档为英文。",
+  "tags": [
+   "GGUF",
+   "模型安全",
+   "供应链",
+   "恶意模板"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "NVIDIA/garak",
+   "protectai/llm-guard"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
+ },
+ {
+  "id": "tear",
+  "name": "Tear",
+  "zh": "确定性模拟与模型测试",
+  "repo": "anomalyco/tear",
+  "type": "评测与观测",
+  "sub": "评测框架",
+  "summary": "Tear 是用于发现并发、状态与协议缺陷的确定性测试工具：用真实应用驱动测试并通过可调度网络、时钟与执行顺序复现竞态，支持 TypeScript、Rust、Swift 属性测试与最小化、精确重放和可视化回放，同时内置 Agent Skill 帮助编码 Agent 编写首个模型测试。MIT 许可、可自托管；归入「评测与观测 / 评测框架」并次归「工具与协议 / Skill」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "模型测试",
+   "属性测试",
+   "并发",
+   "Agent Skill"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "githubnext/pdd-kit",
+   "DeadInternetStudios/unslop-godot"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  }
  }
 ]

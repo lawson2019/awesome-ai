@@ -6845,5 +6845,90 @@
     "模型与部署"
    ]
   }
+ },
+ {
+  "id": "intellect-4",
+  "name": "INTELLECT-4",
+  "zh": "面向长程 Agent 的 284B RLM",
+  "repo": "PrimeIntellect/INTELLECT-4",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "INTELLECT-4 是 Prime Intellect 从 DeepSeek-V4-Flash-Base 后训练的原生长程 Agent 模型：284B 总参、13B 激活的 MoE，采用递归语言模型（RLM）范式，在持久 Python 内核中写代码调用工具、压缩上下文并委派子任务，支持 BF16 与 MXFP8，面向长时间自治工作流。MIT 许可、可自托管；归入「模型 / LLM」，服务「编程开发」并次归「研究与分析」，文档为英文。",
+  "tags": [
+   "RLM",
+   "长程 Agent",
+   "MoE",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4.1-Flash",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "研究与分析"
+   ]
+  }
+ },
+ {
+  "id": "dory2-0-4b",
+  "name": "Dory2.0 4B",
+  "zh": "4B 循环混合架构语言模型",
+  "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "Dory2.0 4B 是 NVIDIA Nemotron Labs 的 4B 循环语言模型：基于混合 Gated DeltaProduct 与注意力架构，通过 Elastic Latent Recurrence 在推理时重复应用共享层，以可变循环次数调节计算预算，支持最长 256K 上下文，官方称增加循环可提升准确率并减少输出 token。OpenMDW 1.1 许可、可自托管；归入「模型 / LLM」并次归「模型 / 端侧小模型」，服务「模型与部署」并次归「研究与分析」，文档为英文。",
+  "tags": [
+   "NVIDIA",
+   "循环模型",
+   "4B",
+   "256K 上下文"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Qwen/Qwen3.5-9B",
+   "LiquidAI/LFM2.5-8B-A1B"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "模型",
+     "端侧小模型"
+    ]
+   ],
+   "scenes": [
+    "研究与分析"
+   ]
+  }
+ },
+ {
+  "id": "edama-petit-0-1-31b-a3b",
+  "name": "edama-petit 0.1 31B-A3B",
+  "zh": "日英双语 Mamba-2 MoE 推理模型",
+  "repo": "third-intelligence/edama-petit-0.1-31b-a3b",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "summary": "edama-petit 0.1 31B-A3B 是 Third Intelligence 从零训练的日英双语推理模型，采用混合 Mamba-2、注意力与 MoE 架构：31.2B 总参、每 token 约 3.2B 激活，基于 NVIDIA Nemotron 3 Nano 架构并拥有 128 个路由专家，支持工具调用，进行了 SFT 与强化学习后训练。当前为研究预览版，Apache-2.0 许可、可自托管；归入「模型 / LLM」，服务「研究与分析」，文档为英文。",
+  "tags": [
+   "Mamba-2",
+   "MoE",
+   "日语",
+   "研究预览"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "研究与分析"
  }
 ]

@@ -3309,5 +3309,114 @@
   "doclang": "英文",
   "alt": [],
   "scene": "工作与生活"
+ },
+ {
+  "id": "skill-distill",
+  "name": "Skill Distill",
+  "zh": "把前沿会话蒸馏成可复用技能",
+  "repo": "sybil-solutions/skill-distill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Skill Distill 是用于 Claude Code 与 Codex 的技能蒸馏工具：在会话结束后读取成功轨迹，为指定开源模型和学生 Harness 编写技能，再在 tmux 中反复运行、对比参考结果并定位首个偏差，经过三轮试验迭代到学生可复现任务，并由用户验收最终技能。要求 Python 3.10+、git 与 tmux；MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「编程开发」并次归「模型与部署」，文档为英文。",
+  "tags": [
+   "Skill 蒸馏",
+   "Claude Code",
+   "Codex",
+   "开放权重模型"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills",
+   "obra/superpowers"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "模型与部署"
+   ]
+  }
+ },
+ {
+  "id": "scrolltide-ai-studio",
+  "name": "Scrolltide AI Studio",
+  "zh": "滚动叙事网页设计 Skill",
+  "repo": "scrolltide/ai-studio-skill",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Scrolltide AI Studio 是面向 Claude 的滚动叙事网页 Skill：内置 12 个真实上线的完整滚动网站源码、基于 317 个案例提炼的版式与动效规范、可复用滚动模式，以及桌面和手机 5 个滚动检查点的 Playwright 截图验收脚本；可生成代码或提示词。Skill 部分为 MIT，内置作品与素材归 Scrolltide 专有许可；归入「工具与协议 / Skill」，服务「内容创作」并次归「编程开发」，文档为英文。",
+  "tags": [
+   "Skill",
+   "滚动动画",
+   "网页设计",
+   "Claude"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills",
+   "nextlevelbuilder/ui-ux-pro-max-skill"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "contentskills",
+  "name": "ContentSkills",
+  "zh": "AI Agent 短视频创作技能包",
+  "repo": "blotato/contentskills",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "ContentSkills 是面向 AI Agent 的短视频创作与编辑技能包：Agent 先写分镜并生成可在线预览的链接，用户批注确认后再产出视频，内置 100+ 主题样式与特效、素材库、脚本与文案及钩子技能，以及本地 Web 应用与服务器，支持 Claude Code、Codex、Cursor 等。MIT 许可、可自托管；归入「工具与协议 / Skill」并次归「生成媒体 / 视频生成」，服务「内容创作」，文档为英文。",
+  "tags": [
+   "Skill",
+   "短视频",
+   "视频编辑",
+   "内容创作"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "zhenbai123/GPT-code-video-skills",
+   "Leonxlnx/cinetic"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "视频生成"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "atlas",
+  "name": "Atlas",
+  "zh": "Claude Code 代码库结构可视化",
+  "repo": "papapitufo/atlas",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Atlas 是 Claude Code 插件：运行 /atlas 后由 Claude 阅读代码并按功能分组，再补充真实导入关系、数据库表、外部服务与 Git 历史，生成可逐层展开的交互式代码地图；支持查看每次 Claude 改动、提交时间线和 diff，并可从图中打开编辑器定位代码。提示词保存在 .git/atlas/ 不随仓库提交。MIT 许可、可自托管；归入「工具与协议 / Skill」，服务「编程开发」，文档为英文。",
+  "tags": [
+   "Claude Code",
+   "代码可视化",
+   "代码地图",
+   "Skill"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anthropics/skills",
+   "obra/superpowers"
+  ],
+  "scene": "编程开发"
  }
 ]

@@ -2432,5 +2432,74 @@
     "工作与生活"
    ]
   }
+ },
+ {
+  "id": "blood-browser",
+  "name": "Blood Browser",
+  "zh": "单文件无头浏览器与 MCP",
+  "repo": "context-dot-dev/blood-browser",
+  "type": "工具与协议",
+  "sub": "浏览器操作",
+  "summary": "Blood Browser 是用 Blood 语言从零实现的单文件无头浏览器，不依赖 Chromium，提供 HTML 提取、截图、PDF、页面交互与大规模爬取，内置 MCP 服务，并兼容 Playwright、Puppeteer 和 Selenium 脚本，让 Claude Code、Codex 与 Cursor 等 Agent 可直接浏览网页。MIT 许可、可自托管；归入「工具与协议 / 浏览器操作」并次归「工具与协议 / MCP 服务」，服务「数据与自动化」并次归「编程开发」，文档为英文。",
+  "tags": [
+   "无头浏览器",
+   "MCP",
+   "爬虫",
+   "自动化"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "microsoft/playwright-mcp",
+   "browser-use/browser-use"
+  ],
+  "scene": "数据与自动化",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ],
+   "scenes": [
+    "编程开发"
+   ]
+  }
+ },
+ {
+  "id": "lusor",
+  "name": "Lusor",
+  "zh": "云端真机移动 Agent 控制",
+  "repo": "lusor-ai/lusor",
+  "type": "Agent",
+  "sub": "移动端 Agent",
+  "summary": "Lusor 是面向移动 Agent 的真机控制平台与开源 CLI/SDK：可远程驱动真实 iPhone 与 Android 应用，支持确定性 phone.* 脚本、AI Agent 回退和 MCP 接入，兼容主流 AI 客户端，也支持本地 adb、模拟器与云端手机。iOS 个人配对需 Lusor 账号，云手机为付费托管；MIT 许可；归入「Agent / 移动端 Agent」并次归「工具与协议 / 电脑操作」，服务「数据与自动化」并次归「工作与生活」，文档为英文。",
+  "tags": [
+   "移动 Agent",
+   "Android",
+   "iOS",
+   "MCP"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "phone-harness/phone-harness",
+   "mobile-next/mobile-mcp"
+  ],
+  "scene": "数据与自动化",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ],
+   "scenes": [
+    "工作与生活"
+   ]
+  }
  }
 ]

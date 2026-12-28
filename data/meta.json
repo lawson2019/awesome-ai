@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-28",
- "count": 1987,
+ "count": 2003,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -12635,6 +12635,118 @@
    "stars": 3056,
    "updated": "2026-12-26",
    "license": "Apache-2.0"
+  },
+  "EL4CTEO/fast-anything": {
+   "repo": "EL4CTEO/fast-anything",
+   "stars": 8359,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "anomalyco/bloodshot": {
+   "repo": "anomalyco/bloodshot",
+   "stars": 4615,
+   "updated": "2026-12-28",
+   "license": "MIT"
+  },
+  "juansebsol/re-pixel": {
+   "repo": "juansebsol/re-pixel",
+   "stars": 1905,
+   "updated": "2026-12-27",
+   "license": "Apache-2.0"
+  },
+  "circlestone-labs/Anima": {
+   "repo": "circlestone-labs/Anima",
+   "source": "hf",
+   "kind": "model",
+   "likes": 2820,
+   "downloads": 3165085,
+   "updated": "2026-12-02",
+   "license": "other",
+   "error": null
+  },
+  "context-dot-dev/blood-browser": {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 3309,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "lusor-ai/lusor": {
+   "repo": "lusor-ai/lusor",
+   "stars": 1758,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "sybil-solutions/skill-distill": {
+   "repo": "sybil-solutions/skill-distill",
+   "stars": 1683,
+   "updated": "2026-11-21",
+   "license": "MIT"
+  },
+  "scrolltide/ai-studio-skill": {
+   "repo": "scrolltide/ai-studio-skill",
+   "stars": 2100,
+   "updated": "2026-12-22",
+   "license": "other"
+  },
+  "blotato/contentskills": {
+   "repo": "blotato/contentskills",
+   "stars": 1228,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "papapitufo/atlas": {
+   "repo": "papapitufo/atlas",
+   "stars": 1007,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "Root0ne/gguf-radar": {
+   "repo": "Root0ne/gguf-radar",
+   "stars": 1066,
+   "updated": "2026-12-21",
+   "license": "MIT"
+  },
+  "anomalyco/tear": {
+   "repo": "anomalyco/tear",
+   "stars": 2324,
+   "updated": "2026-12-28",
+   "license": "MIT"
+  },
+  "starixs/StarDive": {
+   "repo": "starixs/StarDive",
+   "stars": 1048,
+   "updated": "2026-12-27",
+   "license": "other"
+  },
+  "PrimeIntellect/INTELLECT-4": {
+   "repo": "PrimeIntellect/INTELLECT-4",
+   "source": "hf",
+   "kind": "model",
+   "likes": 337,
+   "downloads": 4590,
+   "updated": "2026-12-24",
+   "license": "mit",
+   "error": null
+  },
+  "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
+   "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "source": "hf",
+   "kind": "model",
+   "likes": 323,
+   "downloads": 7023,
+   "updated": "2026-12-22",
+   "license": "other",
+   "error": null
+  },
+  "third-intelligence/edama-petit-0.1-31b-a3b": {
+   "repo": "third-intelligence/edama-petit-0.1-31b-a3b",
+   "source": "hf",
+   "kind": "model",
+   "likes": 302,
+   "downloads": 3489,
+   "updated": "2026-12-26",
+   "license": "apache-2.0",
+   "error": null
   }
  }
 }

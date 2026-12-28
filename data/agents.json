@@ -6030,5 +6030,38 @@
     "编程开发"
    ]
   }
+ },
+ {
+  "id": "stardive",
+  "name": "StarDive",
+  "zh": "原生语音桌面控制 Agent",
+  "repo": "starixs/StarDive",
+  "type": "Agent",
+  "sub": "个人助理",
+  "summary": "StarDive 是面向 macOS 与 Windows 的原生中文语音桌面 Agent：支持后台 AX 控件操作与前台真实键鼠双模式、10 秒声纹、小岛交互和锁屏停麦，全量留痕并限制单应用共享边界，可接入自有 API Key、本地 Ollama/LM Studio、Codex CLI 与 MCP。开源自编译版无需登录；源码采用 PolyForm Noncommercial 1.0.0 许可，文档为双语；归入「Agent / 个人助理」并次归「工具与协议 / 电脑操作」，服务「工作与生活」。",
+  "tags": [
+   "语音助手",
+   "桌面控制",
+   "本地模型",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "browser-use/browser-use",
+   "openinterpreter/openinterpreter"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "电脑操作"
+    ]
+   ]
+  }
  }
 ]
