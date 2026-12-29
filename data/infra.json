@@ -3247,5 +3247,68 @@
    "neuphonic/neutts"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "inferrax",
+  "name": "Inferrax",
+  "zh": "Apple Silicon 原生推理引擎",
+  "repo": "erfanzar/inferrax",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "Inferrax 是面向 Apple Silicon 的 Rust + Metal 推理引擎与 OpenAI/Anthropic 兼容服务：无需 Python、MLX 或 llama.cpp，读取 MLX SafeTensors、.rax 与 HF 仓库，支持 763B/95B MoE 及 Qwen4-35B-A3B，带 SSD 前缀 KV 缓存与投机解码，可作 Claude、Codex Agent CLI 后端。MIT 许可，仅支持 macOS，当前验证 Metal 4.1 与 M 系列。",
+  "tags": [
+   "Rust",
+   "Metal",
+   "Apple Silicon",
+   "推理引擎",
+   "MoE",
+   "投机解码"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "ml-explore/mlx",
+   "ggml-org/llama.cpp"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hkv-cuda-l4",
+  "name": "HKV-CUDA-L4",
+  "zh": "单卡 48GB L40S 长上下文推理引擎",
+  "repo": "Symbolia-Assurance/hybrid-cls-v2",
+  "type": "推理与训练",
+  "sub": "推理引擎",
+  "summary": "HKV-CUDA-L4 是 Symbolia 开源的 KV 缓存与快速权重预填充方案，基于 HorizonKV 的 NVMe 分页，让 Qwen4-35B-A3B 在单张 48GB L40S 上处理 128K 长上下文：用 O_DIRECT 将 int8 K/V 页存到本地 NVMe，空闲 0 显存、活跃约 109 MiB，提供 vLLM v1 连接器、DFlash 2 适配与 HMAC 隔离。MIT 许可，需 Linux + CUDA/Triton 与 vLLM 0.36.0rc1。",
+  "tags": [
+   "KV 缓存",
+   "NVMe",
+   "vLLM",
+   "CUDA",
+   "长上下文",
+   "Qwen4"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "vllm-project/vllm"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "subs": [
+    [
+     "推理与训练",
+     "推理服务与部署"
+    ]
+   ]
+  }
  }
 ]

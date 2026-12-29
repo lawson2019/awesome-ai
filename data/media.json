@@ -5554,5 +5554,67 @@
    "Qwen/Qwen-Image-2.1"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "zonos3-small",
+  "name": "ZONOS3-Small",
+  "zh": "61B MoE 统一音频模型",
+  "repo": "Zyphra/ZONOS3-Small",
+  "source": "hf",
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/Zyphra/ZONOS3-Small"
+   }
+  ],
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "ZONOS3-Small 是 Zyphra 开源的多语种音频语言 MoE 模型，总参数 61B、激活 3.9B，采用 48 层 Gated DeltaNet 与全局注意力混合主干及 ZAC 1 编解码器，统一文本转语音、语音识别、语音翻译、音频理解与音效生成；支持 100 多种语音语言、195 种翻译语言、最长 240 秒参考音频的零样本音色克隆、文本描述音色设计与多说话人对话。权重为 Apache-2.0，可用官方 zonos3-serve 在 NVIDIA Hopper 自托管。",
+  "tags": [
+   "TTS",
+   "ASR",
+   "音频理解",
+   "MoE",
+   "语音克隆",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "Zyphra/Zonos",
+   "fishaudio/fish-speech"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "magi-2",
+  "name": "MAGI-2",
+  "zh": "482B 音视频联合生成模型",
+  "repo": "sand-ai/MAGI-2",
+  "source": "hf",
+  "hubs": [
+   {
+    "k": "hf",
+    "u": "https://huggingface.co/sand-ai/MAGI-2"
+   }
+  ],
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "例外收录：MAGI-2 是 Sand.ai 的 482B 总参、约 27B 激活的音视频联合生成扩散 Transformer，支持文生视频、首帧图生视频与 R2V；HF 仓库提供 965GB bf16 权重，推理代码在 SandAI-org/MAGI-2。首日 HF 221 likes、0 下载、GitHub 207 star 未达门槛，但为 MAGI-1 继代且权重与代码齐全，选型价值明确；需 8 卡各约 240GB 显存，采用 MAGI 社区许可（非商业免费）。",
+  "tags": [
+   "音视频生成",
+   "MoE",
+   "扩散 Transformer",
+   "R2V",
+   "社区许可",
+   "例外收录"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "SandAI-org/MAGI-1",
+   "MiniMaxAI/MiniMax-H3"
+  ],
+  "scene": "内容创作"
  }
 ]

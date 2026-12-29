@@ -6063,5 +6063,33 @@
     ]
    ]
   }
+ },
+ {
+  "id": "open-factory-spec",
+  "name": "Open Factory Spec",
+  "zh": "声明式软件工厂规范",
+  "repo": "warpdotdev/open-factory-spec",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "Open Factory Spec 是 Warp 开源的声明式软件工厂规范：用 factory.yaml、Markdown 与 JSON Schema 描述多 Agent 软件工厂的蓝图、worker、技能、自动化触发、沙箱 runner、治理权限和 LLM-as-a-judge 评分，把编排、模型与 harness 选择及评估基准纳入版本控制；仓库提供规范正文、13 份 schema 与完整文档，不绑定具体运行时，MIT 许可，适合把多编码 Agent 流程做成可复现配置的团队。",
+  "tags": [
+   "软件工厂",
+   "声明式规范",
+   "多 Agent",
+   "YAML",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "github/gh-aw",
+   "langchain-ai/langgraph"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "scenes": [
+    "模型与部署"
+   ]
+  }
  }
 ]
