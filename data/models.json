@@ -6930,5 +6930,78 @@
    "Qwen/Qwen4-35B-A3B"
   ],
   "scene": "研究与分析"
+ },
+ {
+  "id": "agent-venus-35b-a3b",
+  "name": "Agent-Venus-35BA3B",
+  "zh": "35B 多模态智能体模型",
+  "repo": "inclusionAI/Agent-Venus-35BA3B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Agent-Venus-35BA3B 是蚂蚁 inclusionAI 的 35B 总参 / 3B 激活多模态 MoE 智能体模型，基于 Qwen4-35B-A3B 微调，覆盖工具调用、技能遵循、终端与文件操作、浏览器搜索及桌面电脑操作。官方给出 20 项能力与 11 项安全基准对比，Apache-2.0 可自托管，并提供 CUA Skill；归入「模型 / 多模态模型」，兼作编码 Agent。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "Agent",
+   "电脑操作",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "inclusionAI/UI-Venus",
+   "Qwen/Qwen4-35B-A3B"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "编码与开发 Agent"
+    ]
+   ],
+   "scenes": [
+    "数据与自动化"
+   ]
+  }
+ },
+ {
+  "id": "minicpm-o-5-5",
+  "name": "MiniCPM-o 5.5",
+  "zh": "面壁全双工全模态 5.5",
+  "repo": "openbmb/MiniCPM-o-5_5",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "MiniCPM-o 5.5 是面壁智能的 35B-A3B 全双工全模态智能体模型，原生处理实时视频与音频流，可同时说话、推理和调用工具；采用 OmniAgent-Flow 与 DuFlex 交互范式，支持配合 CPM-o Desktop 调度编码 Agent，官方称在 100B 以下全模态模型领先，Apache-2.0 可自托管。例外收录：截至扫描 291 likes 未达 300 门槛，作为库内 MiniCPM-o 4.5 正式继代具明确选型价值。",
+  "tags": [
+   "全模态",
+   "全双工",
+   "MoE",
+   "omni-agent",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "openbmb/MiniCPM-o-4_5",
+   "OpenBMB/MiniCPM-V"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ]
+  }
  }
 ]

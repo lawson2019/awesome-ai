@@ -5616,5 +5616,89 @@
    "MiniMaxAI/MiniMax-H3"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "iris-360",
+  "name": "iris-360",
+  "zh": "9B 360° 全景图模型",
+  "repo": "speridlabs/iris-360",
+  "source": "hf",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "iris-360 是 Speridlabs 的 9B 开源权重全景图模型，基于 FLUX.2 klein，支持从文字、1–4 张照片或两者结合生成 3K 等距柱状 360° 全景图，面向 VR、游戏天空盒与环境设计；提供 dev / fast / base 变体与 8-bit 权重，16GB 显存可运行，模型卡给出与多种全景模型的对比。权重采用非商业开放许可。",
+  "tags": [
+   "360全景",
+   "文生图",
+   "FLUX.2",
+   "全景生成",
+   "非商业"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "black-forest-labs/FLUX.2-dev",
+   "omerbt/MultiDiffusion"
+  ],
+  "scene": "内容创作"
+ },
+ {
+  "id": "voicebag",
+  "name": "VoiceBag",
+  "zh": "Android 离线多模型 TTS",
+  "repo": "Renakoni/VoiceBag",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "VoiceBag 是 Android 离线多模型 TTS 与音色克隆工作台，集成 GPT-SoVITS、Ming-TTS、Qwen3-TTS、VoxCPM、CosyVoice3、OmniVoice、IndexTTS-2.5 等模型，约 5 秒参考音频即可克隆音色，支持 WebGPU / Vulkan / OpenCL 与高通 QNN / Hexagon 加速，并提供本地 HTTP API 与 QQ 原生语音消息。AGPL-3.0，需 ARM64 与 Android 11+。",
+  "tags": [
+   "TTS",
+   "声音克隆",
+   "Android",
+   "端侧推理",
+   "AGPL-3.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "QwenLM/Qwen3-TTS",
+   "n4ze3m/tiny-voca"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "推理与训练"
+   ],
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ],
+   "scenes": [
+    "工作与生活"
+   ]
+  }
+ },
+ {
+  "id": "neonclipping",
+  "name": "NeonClipping",
+  "zh": "本地 AI 长视频切片",
+  "repo": "iamajmeena/neonclipping",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "NeonClipping 是本地运行的 AI 长视频切片工具：粘贴 YouTube / Twitch / Kick 链接或本地 MP4，结合音频响度、人声、字幕与本地 LLM 评分，生成带标题、钩子和字幕的 9:16 竖屏片段；支持 11 种主播布局、自动摄像头定位、52 种字幕语言与自定义编辑，全程不上传。AGPL-3.0，依赖本地 Ollama 与 Whisper 等组件。",
+  "tags": [
+   "视频切片",
+   "本地运行",
+   "字幕",
+   "短视频",
+   "AGPL-3.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "clipy-recorder/clipy",
+   "Vincentwei1021/video-shotcraft"
+  ],
+  "scene": "内容创作"
  }
 ]

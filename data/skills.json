@@ -3445,5 +3445,39 @@
     "内容创作"
    ]
   }
+ },
+ {
+  "id": "huashu-art-motion",
+  "name": "huashu-art-motion",
+  "zh": "艺术动画代码生成技能",
+  "repo": "alchaincyf/huashu-art-motion",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "huashu-art-motion 是面向编码 Agent 的艺术动画技能包，内置 30 余种艺术风格、9 种解说语法与 8 类参数化片段，把绘画风格、角色和场景转成可渲染的代码动画，并提供带旁白的短片参考流程与完整示例；通过 npx skills add 安装。MIT 许可、可自托管，归入 Skill 并次归代码生成视频。",
+  "tags": [
+   "Agent Skill",
+   "艺术动画",
+   "代码动画",
+   "视频生成",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Leonxlnx/cinetic",
+   "Vincentwei1021/video-shotcraft"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "代码生成视频"
+    ]
+   ]
+  }
  }
 ]

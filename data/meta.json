@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-30",
- "count": 2009,
+ "count": 2016,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -12791,6 +12791,60 @@
    "stars": 3082,
    "updated": "2026-12-29",
    "license": "Apache-2.0"
+  },
+  "inclusionAI/Agent-Venus-35BA3B": {
+   "repo": "inclusionAI/Agent-Venus-35BA3B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 333,
+   "downloads": 7776,
+   "updated": "2026-12-29",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "openbmb/MiniCPM-o-5_5": {
+   "repo": "openbmb/MiniCPM-o-5_5",
+   "source": "hf",
+   "kind": "model",
+   "likes": 291,
+   "downloads": 43,
+   "updated": "2026-12-29",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "speridlabs/iris-360": {
+   "repo": "speridlabs/iris-360",
+   "source": "hf",
+   "kind": "model",
+   "likes": 331,
+   "downloads": 0,
+   "updated": "2026-12-21",
+   "license": "other",
+   "error": null
+  },
+  "alchaincyf/huashu-art-motion": {
+   "repo": "alchaincyf/huashu-art-motion",
+   "stars": 9282,
+   "updated": "2026-12-27",
+   "license": "MIT"
+  },
+  "INK-Q/agy-fast": {
+   "repo": "INK-Q/agy-fast",
+   "stars": 6575,
+   "updated": "2026-12-26",
+   "license": "MIT"
+  },
+  "Renakoni/VoiceBag": {
+   "repo": "Renakoni/VoiceBag",
+   "stars": 1030,
+   "updated": "2026-12-23",
+   "license": "AGPL-3.0"
+  },
+  "iamajmeena/neonclipping": {
+   "repo": "iamajmeena/neonclipping",
+   "stars": 3883,
+   "updated": "2026-12-06",
+   "license": "AGPL-3.0"
   }
  }
 }
