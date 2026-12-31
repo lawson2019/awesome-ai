@@ -6091,5 +6091,71 @@
     "模型与部署"
    ]
   }
+ },
+ {
+  "id": "openbot-copilotkit",
+  "name": "CopilotKit OpenBot",
+  "zh": "企业 AI 同事工作台",
+  "repo": "CopilotKit/OpenBot",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "OpenBot 是 CopilotKit 开源的 AI 同事工作台，提供 Web、桌面、iOS、Android、Slack、Teams 多端入口，可接入内置 Bot 或经 AG-UI 连接外部 Agent，统一模型、MCP 工具、计算机沙箱、审批、权限与审计；支持本地运行及 Kubernetes 自托管。应用模板为 MIT，但核心 CopilotKit Intelligence 采用单独许可，本地个人使用免费、团队生产需商用许可，适合评估企业级 Agent 工作台。",
+  "tags": [
+   "企业Agent",
+   "AG-UI",
+   "MCP",
+   "多端",
+   "MIT"
+  ],
+  "host": "partial",
+  "doclang": "英文",
+  "alt": [
+   "CopilotKit/CopilotKit",
+   "ag-ui-protocol/ag-ui"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ],
+    [
+     "Agent",
+     "ADE / 工作台"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sol-pi",
+  "name": "SoL-Pi",
+  "zh": "Agent Harness 自动优化",
+  "repo": "NVlabs/SoL-Pi",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "summary": "SoL-Pi 是 NVIDIA NVLabs 面向 Pi 编码 Agent 的开源扩展，通过自动研究提炼出 Action Fusion、ObservationPack、Evidence-Preserving Reducer、Online Context Compact 四项 Harness 效率机制；v2 新增 Model Switch 与最多 20 个并行 Worker 的 Agent Swarm，并配套 SoL-Studio。MIT 许可，附论文与配置示例，适合降低长任务 Agent 成本。",
+  "tags": [
+   "Agent Harness",
+   "自动研究",
+   "模型切换",
+   "Agent Swarm",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "earendil-works/pi",
+   "deepseek-ai/deepseek-harness"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ]
+   ]
+  }
  }
 ]

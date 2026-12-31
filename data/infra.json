@@ -3310,5 +3310,28 @@
     ]
    ]
   }
+ },
+ {
+  "id": "laya-mlx",
+  "name": "Laya-MLX",
+  "zh": "Laya 决策模型 MLX 运行时",
+  "repo": "mizorewww/laya-mlx",
+  "type": "推理与训练",
+  "sub": "端侧推理",
+  "summary": "Laya-MLX 是 Laya 决策模型的独立 MLX 移植运行时，无需 PyTorch、Transformers 或云端 API，在 Apple Silicon 上以单次双向前向输出选项、评分或 yes/no 及校准概率；M3 Max 实测单题约 7–14 毫秒，支持批量、长文档扫描、置信度门控、语言路由，以及 CLI、HTTP、MCP 和 LangChain/LlamaIndex 等集成。Apache-2.0，独立移植项目，适配上游 Laya v0.7.1，训练与微调仍在上游。",
+  "tags": [
+   "MLX",
+   "端侧推理",
+   "决策模型",
+   "MCP",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "NandhaKishorM/laya",
+   "ml-explore/mlx"
+  ],
+  "scene": "模型与部署"
  }
 ]

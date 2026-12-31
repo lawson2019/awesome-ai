@@ -5700,5 +5700,67 @@
    "Vincentwei1021/video-shotcraft"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "manimgx",
+  "name": "ManimGX",
+  "zh": "Rust 3D 动画引擎",
+  "repo": "academa-labs/manimgx",
+  "type": "生成媒体",
+  "sub": "代码生成视频",
+  "summary": "ManimGX 是兼容 Manim CE API 的 2D/3D 动画引擎，用 Rust 与 wgpu 实现 GPU 渲染，可把 Python 场景快速输出为 1080p60 MP4，也能在浏览器中经 Pyodide 与 WebGPU 运行；内置 Typst/LaTeX 数学排版、manimgx inspect 故事板与布局检查、语音同步等 Agent 友好能力。MIT 许可，支持 pip/npm 安装，适合用编码 Agent 批量制作数学、科普与三维演示视频。",
+  "tags": [
+   "Manim",
+   "3D动画",
+   "Rust",
+   "WebGPU",
+   "MIT"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "3b1b/manim",
+   "showlab/Code2Video"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "scenes": [
+    "学习与教学"
+   ]
+  }
+ },
+ {
+  "id": "ai-pose-gallery",
+  "name": "AI Pose Gallery",
+  "zh": "AI 角色参考合成工作台",
+  "repo": "anhao/ai-pose-gallery-zh",
+  "type": "生成媒体",
+  "sub": "图像生成",
+  "summary": "AI Pose Gallery 是面向 AI 绘画的角色参考与合成工作台，整合 1,000 张原创角色卡、1,439 组姿势及深度图、3,224 套服装与 1,499 位人像等 7,162 条参考数据，提供双模式合成台、12 种画风、五大图像协议与原生 ComfyUI 插件，并通过 Remote MCP 提供免安装检索。代码 MIT 开源，图库素材版权归原作者并默认启用 SFW；适合角色设定、姿势参考与多图生图工作流。",
+  "tags": [
+   "角色参考",
+   "姿势库",
+   "ComfyUI",
+   "MCP",
+   "多语言"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Comfy-Org/ComfyUI",
+   "QwenLM/Qwen-Image"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
  }
 ]

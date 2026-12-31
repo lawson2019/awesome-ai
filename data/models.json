@@ -7003,5 +7003,77 @@
     ]
    ]
   }
+ },
+ {
+  "id": "neutrino-2",
+  "name": "Neutrino-2",
+  "zh": "4.8GB 压缩推理模型",
+  "repo": "FermionResearch/Neutrino-2",
+  "source": "hf",
+  "type": "模型",
+  "sub": "端侧小模型",
+  "summary": "Neutrino-2 是 Fermion Research 的 26.4B 循环架构推理模型，压缩至 4.8GB 后保留原版约 98.8% 的九项基准平均成绩，面向 16GB MacBook Air 与 NVIDIA/CPU 本地部署；Fermion-KV 支持 131K 上下文，M5 无风扇版可达 100+ tok/s，并附 Fermion Collider 本地 Agent 入口。权重采用 Fermion Community License 1.1，个人与研究免费、较大组织商用需授权。",
+  "tags": [
+   "端侧推理",
+   "循环架构",
+   "权重压缩",
+   "Apple Silicon",
+   "自定义许可"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "LoyalAI/Pack-of-Pups"
+  ],
+  "scene": "模型与部署",
+  "also": {
+   "types": [
+    "推理与训练"
+   ],
+   "subs": [
+    [
+     "推理与训练",
+     "端侧推理"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "index-translate",
+  "name": "Index-Translate",
+  "zh": "多模态翻译模型家族",
+  "repo": "bilibili/Index-Translate",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Index-Translate 是 Bilibili 基于 Qwen3.5 构建的多语言多模态翻译模型家族，文本覆盖 150 种语言，支持原生图像翻译、格式与术语约束、长文档一致性；Index-Echo 提供端到端语音翻译与跨语言克隆配音，Index-Homura 支持音节预算控制，Omni 2B/9B/35B-A3B 统一文本、图像与中英语音任务。Apache-2.0，提供免费 API、GGUF/FP8/NVFP4 权重与 vLLM/SGLang 部署。",
+  "tags": [
+   "多模态翻译",
+   "150语言",
+   "语音克隆",
+   "长文档",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Tencent-Hunyuan/Hy-MT2",
+   "facebook/seamless-m4t-v2-large"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "生成媒体"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ]
+   ],
+   "scenes": [
+    "工作与生活"
+   ]
+  }
  }
 ]

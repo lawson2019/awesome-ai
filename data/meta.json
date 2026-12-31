@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-31",
- "count": 2016,
+ "count": 2023,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -12845,6 +12845,52 @@
    "stars": 3107,
    "updated": "2026-12-30",
    "license": "Apache-2.0"
+  },
+  "FermionResearch/Neutrino-2": {
+   "repo": "FermionResearch/Neutrino-2",
+   "source": "hf",
+   "kind": "model",
+   "likes": 1170,
+   "downloads": 19361,
+   "updated": "2026-12-27",
+   "license": "other",
+   "error": null
+  },
+  "mizorewww/laya-mlx": {
+   "repo": "mizorewww/laya-mlx",
+   "stars": 7167,
+   "updated": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  "CopilotKit/OpenBot": {
+   "repo": "CopilotKit/OpenBot",
+   "stars": 17169,
+   "updated": "2026-12-31",
+   "license": "MIT"
+  },
+  "NVlabs/SoL-Pi": {
+   "repo": "NVlabs/SoL-Pi",
+   "stars": 3777,
+   "updated": "2026-12-25",
+   "license": "MIT"
+  },
+  "academa-labs/manimgx": {
+   "repo": "academa-labs/manimgx",
+   "stars": 3185,
+   "updated": "2026-10-24",
+   "license": "MIT"
+  },
+  "bilibili/Index-Translate": {
+   "repo": "bilibili/Index-Translate",
+   "stars": 2377,
+   "updated": "2026-12-26",
+   "license": "Apache-2.0"
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "repo": "anhao/ai-pose-gallery-zh",
+   "stars": 13383,
+   "updated": "2026-12-29",
+   "license": "MIT"
   }
  }
 }
