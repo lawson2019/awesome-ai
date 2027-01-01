@@ -6816,13 +6816,14 @@
   "source": "hf",
   "type": "模型",
   "sub": "语音识别",
-  "summary": "TinyASR 是 Telegram 开源的轻量多语种语音识别项目，提供 75 种语言、约 30–38 MiB 的 INT4 量化流式模型，支持手机、桌面与浏览器端侧运行，内置标点、时间戳、分段、VAD 与语种识别。例外收录：当前 likes 未达 300 门槛，但超小体积、75 语种端侧流式 ASR 与训练/量化工具链具有明确选型价值；GPL-3.0 许可；归入「模型 / 语音识别」并次归「推理与训练 / 端侧推理」，服务「内容创作」并次归「模型与部署」，文档为英文。",
+  "summary": "TinyASR 是面向端侧与浏览器的轻量多语种语音识别库与 INT4 Zipformer 模型集合，覆盖 75 种语言及文字变体，单模型约 30–38 MiB、内存约 120 MiB。提供 Rust 库、C API 与 WebAssembly，支持流式与整段二次识别、标点与大小写、词级时间戳、长文分段、Silero VAD、语种识别与说话结束检测。Apache-2.0 许可，配套 GitHub 仓库 dkaraush/tinyasr 与训练/量化工具。",
   "tags": [
    "ASR",
    "端侧",
    "多语言",
    "INT4",
-   "流式"
+   "流式",
+   "WASM"
   ],
   "host": "yes",
   "doclang": "英文",
@@ -7073,6 +7074,44 @@
    ],
    "scenes": [
     "工作与生活"
+   ]
+  }
+ },
+ {
+  "id": "agent-venus-125b",
+  "name": "Agent-Venus-125BA6B",
+  "zh": "125B 多模态智能体模型",
+  "repo": "inclusionAI/Agent-Venus-125BA6B",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "summary": "Agent-Venus-125BA6B 是蚂蚁 inclusionAI 的 125B 总参 / 6B 激活多模态 MoE 智能体模型，基于 Qwen3.8-Flash-Next 微调，面向工具调用、文件操作、浏览器检索与桌面电脑操作。官方评测中其在 20 项能力基准中 17 项单独第一、Skill-Use 与 35B 版并列第一，并评估 11 项安全基准；支持四卡 BF16 / 256K 的 vLLM 部署。权重采用 Qwen Community License 1.0。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "Agent",
+   "电脑操作",
+   "Qwen"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "inclusionAI/Agent-Venus-35BA3B",
+   "Qwen/Qwen3.8-Flash-Next"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "编码与开发 Agent"
+    ]
+   ],
+   "scenes": [
+    "数据与自动化"
    ]
   }
  }

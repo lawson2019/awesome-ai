@@ -6157,5 +6157,139 @@
     ]
    ]
   }
+ },
+ {
+  "id": "agent-foundation",
+  "name": "Agent Foundation",
+  "zh": "a13n Agent 运行时",
+  "repo": "converge-ai-labs/agent-foundation",
+  "type": "Agent",
+  "sub": "编排架构",
+  "summary": "Agent Foundation（a13n）是可在自有基础设施上构建、运行与管理 AI Agent 的开源运行时。a13n Service 提供 Web Console，支持调试工具调用、查看成本、客户端断开后继续运行的长任务与可恢复检查点，接入多家模型、沙箱、网页搜索与记忆服务；提供 Python、TypeScript、Go、Rust SDK 与 Docker/Kubernetes 部署。Harness 在 Terminal-Bench 4.0 62 题得 58.06%，Apache-2.0。",
+  "tags": [
+   "Agent 运行时",
+   "持久化执行",
+   "多模型",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "langchain-ai/langgraph",
+   "deepseek-ai/deepseek-harness"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "open-workspace",
+  "name": "Open Workspace",
+  "zh": "组织级智能体工作空间",
+  "repo": "dream-num/openworkspace",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "Open Workspace 是面向组织的开源智能体协作工作空间，把文档、表格、幻灯片、PDF、文件、聊天、邮件、会议、日历、任务与审批集中到同一套身份和权限模型中。团队与 AI Agent 共享项目上下文、双时态知识图谱与全文/向量检索结果，可由 Agent 发现逾期任务、查找相关讨论并起草跟进；提供七个 Office 编辑器、项目与审批流、MCP 与 CLI 接口，可自托管或接入自有模型。代码 Apache-2.0，内置 Univer Office SDK 对公网部署另有许可要求。",
+  "tags": [
+   "智能体工作空间",
+   "办公协作",
+   "知识图谱",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "openbot-hub/openbot",
+   "CopilotKit/OpenBot"
+  ],
+  "scene": "工作与生活",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "knowledge-compiler",
+  "name": "Knowledge Compiler",
+  "zh": "编码 Agent 持久记忆",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "type": "Agent",
+  "sub": "记忆",
+  "summary": "Knowledge Compiler 是 GoogleCloudPlatform 开源的本地优先 Agent 记忆工具，把幻灯片、PDF、Office 文档与工作会话编译为符合 OKF v0.3 的 Markdown 笔记库，并生成 3D WebGL 知识图谱。提供 10 个可安装到 Claude Code、Codex、Gemini CLI、Cursor 的 Skills，以及 CLI 与可选 MCP 服务，支持跨会话检索、事实更新与来源追溯；无需云账号或 API Key，Apache-2.0。",
+  "tags": [
+   "Agent 记忆",
+   "OKF",
+   "Markdown",
+   "知识图谱",
+   "Skill"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "mem0ai/mem0",
+   "getzep/graphiti"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ],
+   "scenes": [
+    "研究与分析"
+   ]
+  }
+ },
+ {
+  "id": "openresearch",
+  "name": "OpenResearch",
+  "zh": "本地科研 Agent Harness",
+  "repo": "alphaXiv/OpenResearch",
+  "type": "Agent",
+  "sub": "垂直与办公 Agent",
+  "summary": "OpenResearch 是 alphaXiv 开源的本地优先科研 Agent Harness，可接入 Claude Code、Codex、OpenCode 等 Agent 或本地模型，检索 alphaXiv、bioRxiv、PubMed 文献，完成假设、实验与可复现产物。它把每次实验记录在本地 SQL 数据库，保存日志、代码与产物，支持本地、SSH、Slurm、Kubernetes、Modal、Ray 与 Hugging Face Jobs 等后端，并提供桌面应用与 CLI；MIT 许可。",
+  "tags": [
+   "科研 Agent",
+   "文献检索",
+   "实验管理",
+   "Harness"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Future-House/paper-qa",
+   "K-Dense-AI/scientific-agent-skills"
+  ],
+  "scene": "研究与分析",
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ],
+    [
+     "Agent",
+     "ADE / 工作台"
+    ]
+   ]
+  }
  }
 ]

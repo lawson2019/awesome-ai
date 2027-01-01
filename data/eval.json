@@ -2489,5 +2489,61 @@
     ]
    ]
   }
+ },
+ {
+  "id": "mantis",
+  "name": "Mantis",
+  "zh": "AI 编码 Agent 安全审计",
+  "repo": "google/mantis",
+  "type": "评测与观测",
+  "sub": "安全与红队",
+  "summary": "Mantis 是 Google 开源的 AI 编码 Agent 安全软件开发工具包，由按需加载的 Skills 与 ADK 参考 Harness 组成，覆盖威胁建模、漏洞研究、代码审查、动态复现、补丁生成与报告流程。它可在隔离容器或 microVM 沙箱中扫描代码仓库，自动验证发现并生成修复，提供 CLI 与 GitHub Action 工作流模板；官方提示所有发现需由安全人员复核，PR Action 尚未经过完整实战验证。Apache-2.0。",
+  "tags": [
+   "安全审计",
+   "漏洞复现",
+   "Skills",
+   "ADK",
+   "沙箱"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "KeygraphHQ/shannon",
+   "BitterSecurity/Decepticon"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cost-xray",
+  "name": "Cost-Xray",
+  "zh": "编码 Agent API 成本透视",
+  "repo": "tigerless-labs/cost-xray",
+  "type": "评测与观测",
+  "sub": "可观测与追踪",
+  "summary": "Cost-Xray 是面向 Claude Code 与 Codex 的本地 API 流量分析工具，通过透明代理捕获请求，把 token 与美元成本归因到系统提示词、工具 schema、MCP 区块、工具结果及缓存读写，而不只显示单次调用总价。它提供 cx 命令行界面，可从 Agent、项目、会话逐层下钻到 MCP 服务器、工具与单轮请求；采用本地前向代理，无需 API Key 或修改 Agent 配置，支持 macOS 与 Linux。MIT 许可。",
+  "tags": [
+   "成本分析",
+   "Token 归因",
+   "MCP",
+   "可观测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "langfuse/langfuse",
+   "Arize-ai/phoenix"
+  ],
+  "scene": "编程开发"
  }
 ]

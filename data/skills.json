@@ -3479,5 +3479,38 @@
     ]
    ]
   }
+ },
+ {
+  "id": "qwen-mm-plugins",
+  "name": "Qwen-MM-Plugins",
+  "zh": "Qwen 多模态 Agent 插件集",
+  "repo": "QwenLM/Qwen-MM-Plugins",
+  "type": "工具与协议",
+  "sub": "Skill",
+  "summary": "Qwen-MM-Plugins 是 Qwen 团队开源的智能体多模态插件集，让任意 Agent Harness 原生处理图像、视频、文档与 3D 内容。每个能力以 Skill 加可选 MCP 服务独立安装，core 插件可读取本地图片与视频帧、可视化文档/代码/数据/3D 模型；另提供语音与视频理解、视频记忆、视频编辑、Blender/FreeCAD 操作、硬件控制与代码生成视频等能力，并适配 Claude Code、Codex、Qwen Code 等编码 Agent。Apache-2.0。",
+  "tags": [
+   "多模态",
+   "Skill",
+   "MCP",
+   "视频理解"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "anthropics/skills",
+   "modelcontextprotocol/modelcontextprotocol"
+  ],
+  "scene": "编程开发",
+  "also": {
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 开发与生态"
+    ]
+   ],
+   "scenes": [
+    "内容创作"
+   ]
+  }
  }
 ]

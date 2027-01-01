@@ -1,6 +1,6 @@
 {
  "generated_at": "2027-01-01",
- "count": 2023,
+ "count": 2033,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -1774,7 +1774,7 @@
    "repo": "TelegramMessenger/TinyASR",
    "source": "hf",
    "kind": "model",
-   "likes": 3729,
+   "likes": 3737,
    "downloads": 0,
    "updated": "2026-12-29",
    "license": "apache-2.0",
@@ -10017,12 +10017,6 @@
    "updated": "2026-12-31",
    "license": "Apache-2.0"
   },
-  "mw00/project-maya": {
-   "repo": "mw00/project-maya",
-   "stars": 4624,
-   "updated": "2026-12-31",
-   "license": "MIT"
-  },
   "myscale/MyScaleDB": {
    "repo": "myscale/MyScaleDB",
    "stars": 1040,
@@ -12891,6 +12885,76 @@
    "stars": 3109,
    "updated": "2026-12-31",
    "license": "Apache-2.0"
+  },
+  "mw00/MayaEngine": {
+   "repo": "mw00/MayaEngine",
+   "stars": 4624,
+   "updated": "2026-12-31",
+   "license": "MIT"
+  },
+  "jub0t/Concat": {
+   "repo": "jub0t/Concat",
+   "stars": 31147,
+   "updated": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  "facebookresearch/stem-fission": {
+   "repo": "facebookresearch/stem-fission",
+   "stars": 1062,
+   "updated": "2026-12-31",
+   "license": "MIT"
+  },
+  "converge-ai-labs/agent-foundation": {
+   "repo": "converge-ai-labs/agent-foundation",
+   "stars": 2508,
+   "updated": "2026-12-31",
+   "license": "Apache-2.0"
+  },
+  "dream-num/openworkspace": {
+   "repo": "dream-num/openworkspace",
+   "stars": 2669,
+   "updated": "2026-12-31",
+   "license": "Apache-2.0"
+  },
+  "GoogleCloudPlatform/knowledge-compiler": {
+   "repo": "GoogleCloudPlatform/knowledge-compiler",
+   "stars": 1199,
+   "updated": "2026-12-29",
+   "license": "Apache-2.0"
+  },
+  "alphaXiv/OpenResearch": {
+   "repo": "alphaXiv/OpenResearch",
+   "stars": 9864,
+   "updated": "2026-12-31",
+   "license": "MIT"
+  },
+  "QwenLM/Qwen-MM-Plugins": {
+   "repo": "QwenLM/Qwen-MM-Plugins",
+   "stars": 3261,
+   "updated": "2026-12-08",
+   "license": "Apache-2.0"
+  },
+  "google/mantis": {
+   "repo": "google/mantis",
+   "stars": 3058,
+   "updated": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  "tigerless-labs/cost-xray": {
+   "repo": "tigerless-labs/cost-xray",
+   "stars": 4247,
+   "updated": "2026-12-16",
+   "license": "MIT"
+  },
+  "inclusionAI/Agent-Venus-125BA6B": {
+   "repo": "inclusionAI/Agent-Venus-125BA6B",
+   "source": "hf",
+   "kind": "model",
+   "likes": 306,
+   "downloads": 8270,
+   "updated": "2026-12-29",
+   "license": "other",
+   "error": null
   }
  }
 }

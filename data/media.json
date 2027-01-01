@@ -5762,5 +5762,61 @@
     ]
    ]
   }
+ },
+ {
+  "id": "concat",
+  "name": "Concat",
+  "zh": "本地 AI 视频剪辑器",
+  "repo": "jub0t/Concat",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "summary": "Concat 是面向 Windows、macOS、Linux 与 Android 的开源本地视频编辑器，支持按转录文本剪辑、自动字幕、长视频切短片、离线 TTS 与声音克隆、人声分离、背景移除，最高导出 4K60 的 H.264/HEVC/AV1 与透明视频。内置 MCP 服务器与 JSON-RPC API，可让 Claude 等 Agent 直接操作时间线；字幕、配音和抠像模型下载后可离线使用。AGPL-3.0-or-later，另提供年收入 10 万美元以下的闭源免费许可与商业授权。",
+  "tags": [
+   "视频剪辑",
+   "离线 AI",
+   "MCP",
+   "字幕",
+   "语音克隆"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Huanshere/VideoLingo",
+   "jd-opensource/JoyAI-Video-Edit"
+  ],
+  "scene": "内容创作",
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "工具与协议",
+     "MCP 服务"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "stem-fission",
+  "name": "Stem Fission",
+  "zh": "音乐源分离模型",
+  "repo": "facebookresearch/stem-fission",
+  "type": "生成媒体",
+  "sub": "语音音频",
+  "summary": "Stem Fission 是 Meta FAIR 开源的音乐源分离模型与参考推理实现，可将一首歌曲分离为 vocals、drums、bass、other 四条音轨，并提供去除人声混响的 dereverb 模型。v1-Large 约 10.3 亿参数、需 4.1 GB 存储与约 7 GB 显存，v1-Small 约 4.44 亿参数、可加速约 40 倍，支持 CLI 与 Python API、8 秒分块重叠及多轮精修；官方称发布时达到 SOTA。代码与权重均 MIT 许可。",
+  "tags": [
+   "音乐分离",
+   "音轨提取",
+   "去混响",
+   "Meta FAIR"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "facebookresearch/audiocraft",
+   "0xShug0/audio.cpp"
+  ],
+  "scene": "内容创作"
  }
 ]
