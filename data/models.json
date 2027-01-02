@@ -7114,5 +7114,64 @@
     "数据与自动化"
    ]
   }
+ },
+ {
+  "id": "agnes-3-1-flash",
+  "name": "Agnes 3.1 Flash",
+  "zh": "稀疏 MoE 多模态模型",
+  "repo": "Agnes-AI/Agnes-3.1-Flash",
+  "source": "hf",
+  "type": "模型",
+  "sub": "多模态模型",
+  "scene": "编程开发",
+  "summary": "Agnes AI 的稀疏 MoE 视觉语言模型，42B 总参 / 4.4B 激活，配 20B n-gram 嵌入表、0.9B MTP 与 0.45B 视觉编码器，支持 1,048,576 token 上下文、图像/视频输入、可调推理强度与原生工具调用。模型卡给出 DeepSWE 1.1 73.45、HLE-Diamond 23.80、GPQA-Diamond 85.86 等快照成绩；BF16 权重约 127GB，Apache-2.0，需 trust_remote_code，附 vLLM 插件。",
+  "tags": [
+   "多模态",
+   "MoE",
+   "1M上下文",
+   "Agentic Coding",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "AgnesAI-Labs/agnes-harness",
+   "Qwen/Qwen3.8-Flash-Next"
+  ],
+  "also": {
+   "types": [
+    "Agent"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "编码与开发 Agent"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "river-1-base",
+  "name": "River-1 Base",
+  "zh": "2.66T 稀疏基础模型",
+  "repo": "riverai-org/River-1-Base",
+  "source": "hf",
+  "type": "模型",
+  "sub": "LLM",
+  "scene": "研究与分析",
+  "summary": "River-1 Base 是 2.66T 总参 / 52.8B 激活的稀疏 MoE 基础语言模型，62 层、激活约 50.4 倍稀疏，支持原生 1,048,576 token 上下文，15.42T token 预训练。权重为 BF16、254 个分片约 5.32TB，附自包含 Transformers 参考实现与 NVFP4/MXFP8 数值契约；它是预训练基础模型而非对话模型，采用 River Open Model License，衍生模型发布需在名称中包含 River。",
+  "tags": [
+   "基础模型",
+   "MoE",
+   "1M上下文",
+   "2.66T",
+   "River"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "Qwen/Qwen4-35B-A3B"
+  ]
  }
 ]

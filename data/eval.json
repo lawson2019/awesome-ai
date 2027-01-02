@@ -2545,5 +2545,28 @@
    "Arize-ai/phoenix"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "livenerf",
+  "name": "LiveNerf",
+  "zh": "模型退化监测基准",
+  "repo": "ninjahawk/livenerf",
+  "type": "评测与观测",
+  "sub": "评测基准",
+  "scene": "研究与分析",
+  "summary": "LiveNerf 是长期、尽量确定性的模型退化监测基准，用冻结提示词、固定 CLI 与精确评分器每天重跑同一套面板，检测前沿模型发布后是否出现能力下滑。项目基于 Inspect 构建并按 Anthropic 的误差棒方法做统计，保留全部原始日志；自 2026-09-24 起持续运行 Claude Opus 5.5 面板，截至 2027-01-02 已积累 101 天、连续 9 个窗口未检出显著变化，MIT。",
+  "tags": [
+   "评测基准",
+   "模型退化",
+   "Inspect",
+   "统计检验",
+   "持续评测"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "UKGovernmentBEIS/inspect_ai",
+   "EleutherAI/lm-evaluation-harness"
+  ]
  }
 ]

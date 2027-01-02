@@ -2452,5 +2452,66 @@
    "earendil-works/pi"
   ],
   "scene": "编程开发"
+ },
+ {
+  "id": "fx",
+  "name": "fx",
+  "zh": "Zig 原生编码 Agent",
+  "repo": "vercel-labs/fx",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "scene": "编程开发",
+  "summary": "Vercel Labs 的实验性编码 Agent CLI，以 Zig 写成单一原生二进制，无运行时依赖，可在笔记本、CI 或 Agent 沙箱中运行。支持文件查找编辑、命令执行、网页搜索、子 Agent、Skills、MCP 与 AGENTS.md，提供 Agent Client Protocol 与 libfx 嵌入式接口；默认自动模式在执行构建、测试等操作前先经模型做安全审查。Apache-2.0，官方标注仍属实验状态。",
+  "tags": [
+   "编码Agent",
+   "Zig",
+   "CLI",
+   "ACP",
+   "MCP"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "anomalyco/opencode",
+   "deepseek-ai/deepseek-harness"
+  ],
+  "also": {
+   "types": [
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "Agent",
+     "Agent Harness"
+    ],
+    [
+     "工具与协议",
+     "Skill"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "space",
+  "name": "SPACE",
+  "zh": "Firecracker 沙箱平台",
+  "repo": "perplexityai/SPACE",
+  "type": "Agent",
+  "sub": "编码与开发 Agent",
+  "scene": "编程开发",
+  "summary": "Perplexity 开源的 Agent 代码执行沙箱平台，基于 Firecracker microVM，通过 HTTP API 创建 Linux 环境、执行命令、流式收集输出并管理暂停、恢复与销毁等生命周期。支持模板、热池、基础快照、Kubernetes 部署及 E2B 兼容包装层；应用决定执行内容与结果留存，SPACE 负责隔离沙箱、进程和连接，Apache-2.0。",
+  "tags": [
+   "Firecracker",
+   "Sandbox",
+   "代码执行",
+   "microVM",
+   "E2B兼容"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "e2b-dev/E2B",
+   "daytonaio/daytona"
+  ]
  }
 ]

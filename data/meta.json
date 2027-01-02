@@ -1,6 +1,6 @@
 {
  "generated_at": "2027-01-02",
- "count": 2033,
+ "count": 2043,
  "repos": {
   "zai-org/GLM-5.3": {
    "repo": "zai-org/GLM-5.3",
@@ -12955,6 +12955,74 @@
    "stars": 3109,
    "updated": "2026-12-31",
    "license": "Apache-2.0"
+  },
+  "huggingface/speech-to-speech": {
+   "repo": "huggingface/speech-to-speech",
+   "stars": 14764,
+   "updated": "2026-12-26",
+   "license": "Apache-2.0"
+  },
+  "vercel-labs/fx": {
+   "repo": "vercel-labs/fx",
+   "stars": 4460,
+   "updated": "2027-01-02",
+   "license": "Apache-2.0"
+  },
+  "Tencent-Hunyuan/Hy-Memory": {
+   "repo": "Tencent-Hunyuan/Hy-Memory",
+   "stars": 1938,
+   "updated": "2026-12-24",
+   "license": "Apache-2.0"
+  },
+  "perplexityai/SPACE": {
+   "repo": "perplexityai/SPACE",
+   "stars": 2216,
+   "updated": "2027-01-01",
+   "license": "Apache-2.0"
+  },
+  "speridlabs/idol-sdk": {
+   "repo": "speridlabs/idol-sdk",
+   "stars": 1332,
+   "updated": "2026-12-04",
+   "license": "Apache-2.0"
+  },
+  "Tencent-Hunyuan/MovieRoll": {
+   "repo": "Tencent-Hunyuan/MovieRoll",
+   "stars": 1340,
+   "updated": "2026-12-18",
+   "license": "Tencent Hunyuan Community License"
+  },
+  "ninjahawk/livenerf": {
+   "repo": "ninjahawk/livenerf",
+   "stars": 2274,
+   "updated": "2027-01-02",
+   "license": "MIT"
+  },
+  "mainplane-ai/mainplane": {
+   "repo": "mainplane-ai/mainplane",
+   "stars": 1107,
+   "updated": "2027-01-01",
+   "license": "MIT"
+  },
+  "Agnes-AI/Agnes-3.1-Flash": {
+   "repo": "Agnes-AI/Agnes-3.1-Flash",
+   "source": "hf",
+   "kind": "model",
+   "likes": 326,
+   "downloads": 98,
+   "updated": "2026-12-31",
+   "license": "apache-2.0",
+   "error": null
+  },
+  "riverai-org/River-1-Base": {
+   "repo": "riverai-org/River-1-Base",
+   "source": "hf",
+   "kind": "model",
+   "likes": 410,
+   "downloads": 15,
+   "updated": "2026-12-31",
+   "license": "other",
+   "error": null
   }
  }
 }

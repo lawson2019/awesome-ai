@@ -5818,5 +5818,51 @@
    "0xShug0/audio.cpp"
   ],
   "scene": "内容创作"
+ },
+ {
+  "id": "idol",
+  "name": "Idol",
+  "zh": "单图生成 3DGS",
+  "repo": "speridlabs/idol-sdk",
+  "type": "生成媒体",
+  "sub": "3D 与数字人",
+  "scene": "内容创作",
+  "summary": "Speridlabs 开源的单图到 3D Gaussian Splatting 模型与推理 SDK：输入一张物体照片或渲染图，自动去背景、估计相机并生成 3.2 万至 104.8 万个 3D 高斯，补全未见的侧面。采用 370M DiT、DINOv3 ViT-H+ 与 FLUX.2 VAE 条件、288M 解码器，消费级 GPU 约 7.2GB 显存、最快 2 秒内完成，支持导出标准 PLY，Apache-2.0。",
+  "tags": [
+   "3DGS",
+   "单图重建",
+   "DiT",
+   "FLUX.2",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "microsoft/TRELLIS",
+   "VAST-AI-Research/TripoSG"
+  ]
+ },
+ {
+  "id": "movieroll",
+  "name": "MovieRoll",
+  "zh": "长视频生成框架",
+  "repo": "Tencent-Hunyuan/MovieRoll",
+  "type": "生成媒体",
+  "sub": "视频生成",
+  "scene": "内容创作",
+  "summary": "腾讯混元联合北大开源的长视频生成框架，含 MovieRoll-Base 与少步蒸馏 MovieRoll-Distilled，支持文生视频、图生视频及有序多事件提示控制。通过窗口化教师强制、ODE 初始化与 CuLT-DMD 抑制长时漂移，结合分层 KV 缓存与缓存重算连续生成；Distilled 版 5 步推理，优化后可在 8GB 显存显卡上生成约 1 分钟 480×864 视频，权重采用 Tencent Hunyuan Community License。",
+  "tags": [
+   "长视频生成",
+   "T2V",
+   "I2V",
+   "蒸馏",
+   "KV Cache"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "Tencent-Hunyuan/HunyuanVideo",
+   "Wan-Video/Wan2.2"
+  ]
  }
 ]

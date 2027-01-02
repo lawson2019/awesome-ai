@@ -6291,5 +6291,109 @@
     ]
    ]
   }
+ },
+ {
+  "id": "speech-to-speech",
+  "name": "Speech to Speech",
+  "zh": "开源语音 Agent 流水线",
+  "repo": "huggingface/speech-to-speech",
+  "type": "Agent",
+  "sub": "编排架构",
+  "scene": "工作与生活",
+  "summary": "Hugging Face 开源的本地低延迟语音 Agent，默认串联 Silero VAD、Parakeet TDT、Qwen3.5-4B 与 Qwen3-TTS，各阶段均可替换。服务通过 WebSocket/WebRTC 兼容 OpenAI Realtime 协议，可承接原本面向云端 Realtime API 的应用；一条命令即可在本机开始对话，并已作为数千台 Reachy Mini 机器人的对话后端运行，Apache-2.0。",
+  "tags": [
+   "语音Agent",
+   "Realtime API",
+   "VAD",
+   "STT",
+   "TTS"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "kyutai-labs/pocket-tts",
+   "QwenLM/Qwen3-Omni"
+  ],
+  "also": {
+   "types": [
+    "生成媒体",
+    "工具与协议"
+   ],
+   "subs": [
+    [
+     "生成媒体",
+     "语音音频"
+    ],
+    [
+     "工具与协议",
+     "交互协议"
+    ]
+   ],
+   "scenes": [
+    "内容创作"
+   ]
+  }
+ },
+ {
+  "id": "hy-memory",
+  "name": "Hy Memory",
+  "zh": "双系统认知记忆",
+  "repo": "Tencent-Hunyuan/Hy-Memory",
+  "type": "Agent",
+  "sub": "记忆",
+  "scene": "编程开发",
+  "summary": "腾讯混元开源的双系统认知记忆引擎与 Python SDK，面向自进化 LLM Agent：Chat 采用 8 层长期记忆与冲突消解，Working 维护事实和可复用经验，Coding 以版本演化 diff-chain 追踪代码修改轨迹。配套本地优先的 MemHub 桌面端与 CLI，可汇聚 Claude Code、Cursor、Codex、OpenCode 等应用的对话与编码记忆，支持 Neo4j/Memgraph/Qdrant，Apache-2.0。",
+  "tags": [
+   "Agent记忆",
+   "双系统",
+   "Coding Memory",
+   "MemHub",
+   "Apache-2.0"
+  ],
+  "host": "yes",
+  "doclang": "双语",
+  "alt": [
+   "mem0ai/mem0",
+   "getzep/graphiti"
+  ],
+  "also": {
+   "scenes": [
+    "工作与生活"
+   ]
+  }
+ },
+ {
+  "id": "mainplane",
+  "name": "Mainplane",
+  "zh": "多机 Agent Harness",
+  "repo": "mainplane-ai/mainplane",
+  "type": "Agent",
+  "sub": "Agent Harness",
+  "scene": "编程开发",
+  "summary": "Mainplane 是自托管的多机 Agent Harness 与工作空间，让多个 bot 在自有 Mac、Windows、Linux 机器上运行并共享项目、记忆与文件。内置 WireGuard 私有网络，支持终端、浏览器与手机访问，可接管 Claude Code、Codex 或 OpenCode 订阅，也能通过 API Key 工作；支持项目看板、子 Agent 编排、远程 worker 与手机接管，MIT，部署前需自行连接 LLM 提供方。",
+  "tags": [
+   "Agent Harness",
+   "多机协作",
+   "自托管",
+   "WireGuard",
+   "远程控制"
+  ],
+  "host": "yes",
+  "doclang": "英文",
+  "alt": [
+   "deepseek-ai/deepseek-harness",
+   "openclaw/openclaw"
+  ],
+  "also": {
+   "subs": [
+    [
+     "Agent",
+     "编排架构"
+    ]
+   ],
+   "scenes": [
+    "工作与生活"
+   ]
+  }
  }
 ]
